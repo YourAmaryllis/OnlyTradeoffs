@@ -1,6 +1,6 @@
 # Only Tradeoffs
 
-Evaluates the official text of US ballot measures clause by clause against a fixed, label-free list of concerns, and shows for every concern whether the text supports it, conflicts with it, or both, with the exact words. It also shows who funds, supports, and opposes each measure, kept apart from the text analysis. No verdicts, no scores, no recommendations. The same instructions run on several models, and everything needed to rerun them is published.
+Evaluates the official text of US ballot measures clause by clause against a fixed, label-free list of concerns, and shows for every concern whether the text supports it, conflicts with it, or both, with the exact words. It also shows who funds, supports, and opposes each measure, kept apart from the text analysis. No verdicts, no scores, no recommendations. Official evaluation is an offline batch on one pinned Grok model (`grok-4.7`) through the xAI API, three seeds. The public site is static and never calls a model. Everything needed to rerun an evaluation is published.
 
 Start with `DESIGN.md`.
 
@@ -10,7 +10,7 @@ Start with `DESIGN.md`.
 |---|---|
 | `DESIGN.md` | Mission, rules, method, pipeline, website, next steps |
 | `research/` | Phase 0: sources, per-perspective concerns (labeled, audit only), the label-free concern list, bias review and response, coverage audit |
-| `concerns/v1-draft.yaml` | **Generated** from `research/concerns-v1.md`. What the models receive. No perspective labels |
+| `concerns/v1-draft.yaml` | **Generated** from `research/concerns-v1.md`. What the official model receives. No perspective labels |
 | `prompts/` | System prompt, user template, blocked terms, chat workflow for the do-it-yourself packs |
 | `schema/` | JSON schema every model output must match |
 | `tests/fixtures/` | Synthetic measure with a valid output and a defective one |
@@ -26,13 +26,15 @@ python3 tools/coverage_audit.py research           # research/coverage-audit.md
 python3 tools/build_concerns.py                     # concerns/v1-draft.yaml
 python3 tools/build_prompt.py <measure.json> --seed 1 [--paste]
 python3 tools/validate_output.py <measure.json> <output.json>
-python3 tools/run_eval.py <measure.json> --provider vertex|bedrock|openai --model <id> --runs 3
-python3 tools/run_batch.py <measures...> --jobs 6 -- <run_eval args>
+python3 tools/run_eval.py <measure.json>            # official: xAI API, grok-4.7, 3 seeds
+python3 tools/pipeline.py run <election-id>         # same official target, every measure
+python3 tools/run_batch.py <measures...> --jobs 6
 python3 tools/bias_check.py expand | compare
 python3 tools/build_portable.py                     # dist/portable/
+python3 tools/build_site.py                         # build/site from saved runs
 ```
 
-Python 3 with `pyyaml`, `jsonschema`, and, per provider, `boto3`, `google-genai`, or `openai`.
+Python 3 with `pyyaml`, `jsonschema`, and `jinja2` to build the site. Official runs also need `openai` and `XAI_API_KEY`. The do-it-yourself packs can still be pasted into Claude, Gemini, ChatGPT, or another chat; those chats are self-checks, not the official evaluation.
 
 ## Requirements for importing scanned filings
 

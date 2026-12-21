@@ -103,25 +103,27 @@ def zip_bundle(path, files):
 
 BUNDLE_README = """Only Tradeoffs: verification bundle for {code} ({ballot_label}), {election}
 
-Everything here is what the models received and returned. To rerun:
+Everything here is what the official run received and returned. To rerun the official evaluation:
 
-  pip install pyyaml jsonschema boto3 google-genai openai
-  python3 tools/run_eval.py measure.json --concerns values.yaml --provider <vertex|bedrock|openai> --model <id> --runs 3 --out myruns
+  pip install pyyaml jsonschema openai
+  export XAI_API_KEY=...   # your own key; official runs use the xAI API
+  python3 tools/run_eval.py measure.json --concerns values.yaml --runs 3 --out myruns
+  # defaults: --provider openai --model grok-4.7 --base-url https://api.x.ai/v1
   # compare your results (value x result, and clause x value x effect) with reconciled.json
 
 Or paste prompt.txt into any chat and compare the JSON it returns.
 
 Contents
-  measure.json          the clauses and current law the models were given
+  measure.json          the clauses and current law the model was given
   values.yaml           value list {concern_version}
   prompts/              system prompt, user template, blocked terms ({prompt_version})
   schema.json           output schema
-  runs/                 every attempt by every model: manifest, exact prompt file name, raw reply,
+  runs/                 every saved attempt for this measure: manifest, exact prompt file name, raw reply,
                         parsed output, validation errors (rejected attempts included)
   reconciled.json       the published result
   tools/                the scripts that built the prompts, validated, and reconciled
 
-Models are not fully deterministic and vendors update them, so compare findings, not wording.
+The model is not fully deterministic and vendors update models, so compare findings, not wording.
 """
 
 
@@ -169,7 +171,7 @@ def build_measure(election, m_entry, concerns, concerns_path, out_root, env, run
     pv = election["pins"]["prompt_version"]
     for f in (f"system-{pv}.md", f"user-{pv}.md", "blocked-terms.txt"):
         files[f"prompts/{f}"] = (ROOT / "prompts" / f).read_bytes()
-    for f in ("build_prompt.py", "validate_output.py", "run_eval.py", "reconcile.py"):
+    for f in ("build_prompt.py", "validate_output.py", "run_eval.py", "reconcile.py", "official.py"):
         files[f"tools/{f}"] = (ROOT / "tools" / f).read_bytes()
     for f in sorted((runs_dir / measure["measure_id"]).rglob("*.json")):
         files[f"runs/{f.relative_to(runs_dir / measure['measure_id'])}"] = f.read_bytes()
@@ -197,7 +199,8 @@ def build_measure(election, m_entry, concerns, concerns_path, out_root, env, run
         camp=campaign.measure_view(m_entry["code"], camp, ents, policy),
         policy_min=policy.get("individual_min_usd", 0), depth=3)
     (out / "index.html").write_text(page)
-    return {**meta, "slug": code_slug, "n_models": len(rec["models"]),
+    n_runs = max((len(md["seeds"]) for md in rec["models"]), default=0)
+    return {**meta, "slug": code_slug, "n_models": len(rec["models"]), "n_runs": n_runs,
             "n_shown": len(shown), "counts": counts}
 
 

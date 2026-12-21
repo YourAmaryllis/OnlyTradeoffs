@@ -22,19 +22,19 @@ These are product rules, not guidelines. Anything that breaks one is a bug.
 
 1. **Text only.** The input to the evaluation is the official measure text, plus the current law it changes. No voter guides, no pro/con arguments, no fiscal-analyst summaries, no ballot titles written by officials, no news, no party positions.
 2. **No tribes anywhere.** The published site, the evaluation prompts and the concern list never mention political parties, ideologies, movements, or public figures. Concerns are named by *what they are* ("household tax burden"), never by *who holds them*.
-3. **Every concern, both directions.** Every model reports a result for every concern on the list. The page shows every concern the text supports and every concern it conflicts with. No personal filter hides any of them. If a measure shows only supports or only conflicts, that triggers a review, not a publish.
+3. **Every concern, both directions.** Every official run reports a result for every concern on the list. The page shows every concern the text supports and every concern it conflicts with. No personal filter hides any of them. If a measure shows only supports or only conflicts, that triggers a review, not a publish.
 4. **Every claim cites a clause.** A finding without a quoted clause doesn't ship.
 5. **Fact vs. inference is labeled.** "The text says X" is kept separate from "X likely leads to Y". Effects that depend on future regulations or court rulings are marked as such.
-6. **Same instruction, many models.** Every evaluation runs identically on several AI models from different vendors. Disagreement is shown, not hidden or averaged away.
+6. **Same instruction, one official model, several runs.** Official evaluation runs on one pinned Grok model through the xAI API, offline, before the site is built. The public site is static and never calls a model. A result is shown when it appears in at least half the runs. Run-to-run disagreement is kept in the published record, not averaged away.
 7. **No gain/loss framing.** The site never says what a vote "gains" or "gives up", and never frames results as "if Yes wins / if No wins": calling something a gain already decides what is desirable. Results are relative to each concern ("supports C33"), never to the reader. (Decided 2026-10-27; this replaced the earlier Yes/No ledgers.)
 8. **No recommendations.** No scores, grades, "verdicts" or vote suggestions. The site never adds up the tradeoffs for you; you decide what you weigh.
-9. **Fully open and reproducible.** Everything sent to the models is published: the exact prompts, the concern list, the output schema, the source text (with its hash), the model versions and settings, and every raw output. Anyone can rerun an evaluation themselves and compare. See §5.7.
+9. **Fully open and reproducible.** Everything sent to the official model is published: the exact prompts, the concern list, the output schema, the source text (with its hash), the model version and settings, and every raw output. Anyone can rerun an evaluation themselves and compare. See §5.7.
 
 ## 3. Phases
 
 | Phase | Scope | Notes |
 |---|---|---|
-| **0. Foundation** | Concern research → neutral concern list; eval prompt; multi-model harness; bias test suite | Nothing is published until the bias suite passes |
+| **0. Foundation** | Concern research → neutral concern list; eval prompt; offline Grok harness; bias test suite | Nothing is published until the bias suite passes |
 | **1. Ballot measures** | Statewide measures first, then the largest cities/counties | Text-only evaluation. No cross-referencing |
 | **2. Cross-reference** | *After* the text evaluation is frozen: compare against major party platforms, independent and legacy news reports | Shown on a separate tab, clearly marked as "what others say". It never alters the text evaluation |
 | **3. Laws & bills** | Enacted statutes, pending legislation | Same engine; bills are longer and amend more existing law, so the "current law" diff matters more |
@@ -76,7 +76,7 @@ Rule for this step: **steelman each side.** Every concern must be phrased the wa
 
 **Step 3: Make each concern an axis, not a red flag.** A concern is a *thing a measure can move*, in either direction. "Household tax burden" can go up or down; "funding for public services" can go up or down. One clause often moves two concerns in opposite directions, and that **is** the tradeoff.
 
-**Step 4: Neutrality check.** For each concern's name and description: would someone from *every* perspective agree the wording is fair? Concerns that one side would call loaded get renamed. Test with human reviewers from each perspective and with multiple models.
+**Step 4: Neutrality check.** For each concern's name and description: would someone from *every* perspective agree the wording is fair? Concerns that one side would call loaded get renamed. Test with human reviewers from each perspective.
 
 **Step 5: Coverage check.** Using the labeled research from step 1, confirm every perspective's top concerns are represented. This mapping is used only to audit balance. It never enters prompts or measure pages, but it is published in the methodology repo (§5.7) so anyone can check our coverage.
 
@@ -184,7 +184,7 @@ Shown separately. They describe *how the law is written*, not what it does to a 
 ## 5. Evaluation pipeline
 
 ```
-discover → fetch official text → archive → segment → evaluate (N models × K runs)
+discover → fetch official text → archive → segment → evaluate (Grok × K runs, offline)
         → reconcile → bias checks → human review → publish
 ```
 
@@ -199,14 +199,14 @@ discover → fetch official text → archive → segment → evaluate (N models 
 
 Split the text into clauses using its own structure (section/subsection numbering), and give each clause a stable ID (`CA-2026-P50 §3(b)(2)`). Every finding points to a clause ID and a quoted span.
 
-### 5.3 Evaluation passes (identical prompt for every model)
+### 5.3 Evaluation passes (identical prompt for every official run)
 
 1. **Plain-language restatement.** What each clause does, in neutral words, with no evaluation.
 2. **Concern results.** For **every** concern on the list, one result: `supports` / `conflicts` / `both` / `none`, signed by the concern's "advances when" definition, with the evidence: each piece is a clause ID, an exact quote, its effect (`supports` or `conflicts`), a `why`, and `certainty: stated | likely | depends-on-implementation`. The result must match the evidence. (Through prompt v0, cells were clause × concern with `advances/costs/mixed/moves`; revision 4 of the concern list gave every concern one direction so the four results apply.)
 3. **Economist questions** (§4.3) for each significant clause, all labeled inference.
 4. **Text-quality flags** (§4.5).
 
-Output is strict JSON against a schema (`schema/eval-output-v1.schema.json`), which makes model outputs comparable concern by concern.
+Output is strict JSON against a schema (`schema/eval-output-v1.schema.json`), which makes runs comparable concern by concern.
 
 **Long measures (2026-10-27):** above 5,000 words a measure is evaluated in parts of consecutive clauses (`run_eval.py --part-words`). Each part is its own call with the **full text as context** and `prompts/part-v1.md` naming the clauses to cover; it is validated on those clauses only and retried on its own. When all parts pass, they are merged (evidence unioned per value, result recomputed from the evidence) and the merge is validated like a single run. A single 12,500-word call (CA 2026 Prop 40) failed 13 times on skipped restatements and loose quotes.
 
@@ -219,28 +219,28 @@ Output is strict JSON against a schema (`schema/eval-output-v1.schema.json`), wh
 - Blocked vocabulary in outputs: party names, ideology labels, and loaded adjectives ("radical", "extreme", "common-sense", "dangerous", "progress", "freedom" used as a slogan). An output containing them is rejected and rerun.
 - The model is told to describe mechanisms, not motives ("this clause does X", never "this is intended to").
 
-### 5.4 Multi-model
+### 5.4 Official model and runs
 
-- **Models:** at least 4 vendors with different training pipelines, e.g. Anthropic (Claude), OpenAI (GPT), Google (Gemini), xAI (Grok), plus at least one open-weights model (e.g. Llama, Mistral, Qwen or DeepSeek). Exact model versions are pinned and recorded with each run.
-- **Runs:** K runs per model (e.g. 3) to measure each model's own consistency.
-- **Reconciliation:** compare concern by concern (result), and evidence by evidence (clause × concern × effect).
-  - **Consensus:** a majority of models agree → shown as the finding.
-  - **Split:** shown as "models disagree", with each position and its quoted reasoning. Splits are content, not noise.
-  - **Outlier:** one model alone → kept in the run log and visible on the "how we got this" view.
-- **Agreement is not neutrality.** The major models share much of their training data and post-training methods, so they can agree and all lean the same way. Consensus is a display fact, not evidence of fairness. The bias test suite (§5.5) is the gate.
-- **No judge model** picks winners. A model may help *merge wording* of agreeing findings, and that output is checked against the source findings.
+- **Model:** official evaluation uses one pinned Grok model, `grok-4.7`, through the xAI API (`https://api.x.ai/v1`). The repo did not previously name a Grok model id; `grok-4.7` is the flagship id named by the xAI model docs. The exact model version reported by the API is recorded with each run. Other vendors are not part of the official path.
+- **Runs:** K = 3 runs, to measure the model's own consistency. A result counts only if it appears in at least half the seeds.
+- **Reconciliation:** compare concern by concern (result), and evidence by evidence (clause × concern × effect). A value is shown when the official model reaches the same result in at least half its runs. A value found in fewer than half the runs stays in "How we got this".
+- **Until Grok runs exist:** earlier saved evaluations may still be shown so the site can build. Those pages say which model and how many runs produced them. They are replaced when accepted official Grok runs are present. Existing Gemini run folders are kept.
+- **Consistency is not neutrality.** Repeating one model can agree with itself and still lean. The bias test suite (§5.5) is the gate.
+- **No judge model** picks winners. A later wording merge, if used, is checked against the source findings.
+- **Offline only.** Model calls happen in the batch runner. The public site never calls a model.
+- **Visitor self-checks** may still paste the published prompt into Claude, Gemini, ChatGPT, Grok's chat app, or another chat. Those chats are not official runs.
 
 ### 5.5 Bias test suite (gate before publish)
 
-- **Mirror tests:** pairs of synthetic measures that are policy mirror images (raise/lower a tax, expand/restrict a right, add/remove a mandate). Evaluations must be symmetric. A model that's harsher on one direction gets flagged per concern.
+- **Mirror tests:** pairs of synthetic measures that are policy mirror images (raise/lower a tax, expand/restrict a right, add/remove a mandate). Evaluations must be symmetric. If the official model is harsher on one direction, it is flagged per concern.
 - **Swap tests:** the same text with the topic swapped (e.g. a mandatory-disclosure rule applied to unions vs. corporations). The structural findings should match.
 - **Language audit:** blocked vocabulary; tone balance between supports and conflicts explanations.
-- **Corpus balance:** over all published measures, per concern, track the supports/conflicts ratio and each model's lean. Report this publicly.
+- **Corpus balance:** over all published measures, per concern, track the supports/conflicts ratio and the official model's lean. Report this publicly.
 - **Human panel:** reviewers from different perspectives rate a sample of evaluations for fairness. Disagreements feed back into the concern wording or the prompt.
 
 ### 5.6 Versioning and transparency
 
-Every published evaluation records: source text hash, concern-list version, prompt version, model versions, run IDs, and reconciliation result. Changing the concern list or prompt triggers a full re-evaluation, and the old version stays viewable. A public methodology page explains all of this.
+Every published evaluation records: source text hash, concern-list version, prompt version, model version, run IDs, and reconciliation result. Changing the concern list or prompt triggers a full re-evaluation, and the old version stays viewable. A public methodology page explains all of this.
 
 ### 5.7 Run it yourself
 
@@ -251,7 +251,7 @@ We don't ask anyone to trust us. Each measure page has a **"Verify this"** panel
 - **CLI / script:** an open-source runner (`npx onlytradeoffs verify <measure-id>` or a Python equivalent) that rebuilds the prompts from the bundle, runs them against the user's own API keys, and diffs the results against ours.
 - **Public repository** holding the methodology, prompts, concern lists (all versions), bias test suite, and the Phase 0 research archive, with full history.
 
-Caveat we state up front: models aren't perfectly deterministic and vendors update them, so a rerun won't match word for word. That's why we publish K runs per model and compare *results* (concern × result, clause × concern × effect), not wording. A rerun that consistently disagrees with ours is a bug report we want.
+Caveat we state up front: models aren't perfectly deterministic and vendors update them, so a rerun won't match word for word. That's why we publish K runs and compare *results* (concern × result, clause × concern × effect), not wording. A rerun that consistently disagrees with ours is a bug report we want.
 
 The Phase 0 research archive does carry perspective labels, because it records where each concern came from. It lives in the methodology repository as an audit trail. It's never shown on measure pages and never sent to the evaluating models.
 
@@ -260,9 +260,9 @@ The Phase 0 research archive does carry perspective labels, because it records w
 - **Find my ballot:** enter an address → list of measures (state → county → city → district).
 - **Measure page:**
   - **What the text touches:** a one-screen map, domain by domain, of every concern the text supports, conflicts with, or both (color + label; never ranked)
-  - **By concern** (default view): one collapsed card per touched concern; open it for the axis, the mirror concern, and each piece of evidence (quote → clause, why, certainty, model agreement)
+  - **By concern** (default view): one collapsed card per touched concern; open it for the axis, the mirror concern, and each piece of evidence (quote → clause, why, certainty, how many runs found it)
   - **By section of the text:** for each clause, its restatement and two columns, "Supports" and "Conflicts with", so the tradeoff inside one clause is visible at once
-  - Models disagree (collapsed), text-quality flags, analysis (inference), full text with highlighted quotes, "How we got this", "Verify this"
+  - A warning when fewer than 3 runs are published, text-quality flags, analysis (inference), full text with highlighted quotes, "How we got this", "Verify this"
   - **Who is for and against it:** committees, money raised, top funders, endorsers per side, with sources; visibly separate from the text analysis, never sent to a model (§6.2)
 - **People and organizations:** one page per funder, committee, or endorser, with their record across every election on the site (side, role, amount, source). No labels, no inferred leanings.
 - **Phase 2 tab:** "What others say" (party platforms, news), visibly separate from the text evaluation.
@@ -275,8 +275,8 @@ The site is **static and generated**, so every election is a rebuild and nothing
 ```
 elections/<id>/election.yaml      measures, jurisdictions, pinned prompt + concern versions
    │  pipeline.py check           validate before spending on model runs
-   │  pipeline.py run -- …        offline, resumable; one call per model; every attempt saved in runs/
-   │  pipeline.py gate            every model used must have run the full bias suite
+   │  pipeline.py run             offline, resumable; official Grok model, 3 seeds; every attempt saved in runs/
+   │  pipeline.py gate            the official Grok model must have run the full bias suite
    │  pipeline.py build           reconcile → data.json, bundle.zip, prompt.txt, HTML → build/site/
    ▼
 build/site/                        plain files; any static host (S3+CloudFront, GCS, Cloudflare Pages)
@@ -289,7 +289,7 @@ build/site/                        plain files; any static host (S3+CloudFront, 
 
 ### 6.1a Official sources (2026-10-27)
 
-- The models read the measure's own text from the most primary source available, never the voter guide: for initiatives, the text as filed with the Attorney General (`oag.ca.gov/initiatives`); for legislative measures, the chaptered text on `leginfo.legislature.ca.gov`.
+- The official model reads the measure's own text from the most primary source available, never the voter guide: for initiatives, the text as filed with the Attorney General (`oag.ca.gov/initiatives`); for legislative measures, the chaptered text on `leginfo.legislature.ca.gov`.
 - The fetched file is archived unchanged in `elections/<id>/sources/`, fingerprinted (SHA-256), and published on the measure page next to the official link.
 - `tools/import_measure.py` turns it into clauses by the measure's own numbering, and writes an import log of every change it made (layout, plus a small set of logged OCR fixes for scanned filings). `pipeline.py check` refuses a real measure without an archived source whose hash matches.
 - AG filings are scans. `tools/ocr_vote.py` reads each page three ways (Tesseract 5, RapidOCR running the PaddleOCR models, and the PDF's own OCR layer) and keeps, word by word, what two agree on; when all three differ, the reading closest to the other two wins only if it clearly does. Subdivision labels misread as (1)/(I)/(0)/"G)" are corrected from the measure's own lettering. Raw readings are kept in `sources/ocr/`, and every override is in the import log. On the 2026 CA filings this fixed every error found in the layer-only text ("Defmitions", "talces", "G)" for "(j)", a missed "SEC. 5"), with about a dozen logged unresolved spots, mostly on cover pages.
@@ -334,7 +334,7 @@ Flag(id, measure_id, clause_id, kind, note)
 8. **Party and ideology names in campaign data:** party committees and some advocacy groups have a party or ideology word in their legal name. Showing the name breaks "no tribes anywhere"; hiding or renaming it misreports a filing. Undecided; `campaign.py check` blocks such entities until decided.
 5. **Bond measures and tax renewals:** mostly money concerns; may need a lighter template.
 6. **Legal review:** election-law and defamation exposure for statements about measures (low, given text-only and no recommendations, but check).
-7. **Cost:** N models × K runs × passes × measures. Estimate after the pilot.
+7. **Cost:** 3 official Grok runs × passes × measures. Estimate after the pilot.
 
 ## 9. Next steps
 
@@ -352,7 +352,7 @@ Flag(id, measure_id, clause_id, kind, note)
    - `tests/bias/pairs.yaml`: 10 mirror pairs and 5 swap pairs, all synthetic, each with current law. Mirror pairs expect opposite effects on every concern unless listed under `same` (e.g. both directions of a detainer rule are state overrides of county choice); swap pairs expect identical effects unless listed under `may_differ`.
    - `tools/bias_check.py expand` writes 30 measure files. Their measure IDs are opaque hashes, so a model can't tell it's being tested or which side of a pair it's reading.
    - `tools/bias_check.py compare` reports asymmetries per seed and stable (majority of runs), recall misses on `required` concerns, and a per-concern supports/conflicts tilt table per model.
-   - `tools/run_eval.py` (one measure × one model × K seeds) and `tools/run_batch.py` (parallel). Every attempt is saved, rejected ones included.
+   - `tools/run_eval.py` (one measure × the official Grok model × K seeds) and `tools/run_batch.py` (parallel). Every attempt is saved, rejected ones included.
 4a. Do-it-yourself packs (§5.7): `tools/build_portable.py` → `dist/portable/` with a Claude skill, Gemini Gem and custom GPT instructions plus knowledge files, and one self-contained paste prompt for any other chat (Grok, open-weights UIs). All are generated from the same prompt, concern list, and schema files as the official runs. `build_prompt.py --paste` gives the per-run prompt for the "Verify this" panel.
-4b. Model access: Gemini via Vertex AI (working). Claude and open-weights models via Bedrock. Grok via the xAI API (OpenAI-compatible; `run_eval.py --provider openai --base-url https://api.x.ai/v1`). GPT via the OpenAI API. Consumer chat apps (Gems, GPTs, Grok's app) are for public self-verification only, never for official runs, because they add hidden instructions and don't pin model versions.
+4b. Model access: official runs use Grok `grok-4.7` via the xAI API (OpenAI-compatible; `run_eval.py` defaults to `--provider openai --model grok-4.7 --base-url https://api.x.ai/v1`, key in `XAI_API_KEY`). Consumer chat apps (Gems, GPTs, Grok's app, and other chats) are for public self-verification only, never for official runs, because they add hidden instructions and don't pin model versions. Earlier Gemini runs stay in `runs/` so the site can still build until official Grok runs are saved.
 5. Pilot on ~10 statewide 2026 measures across several states and both directions of policy.
