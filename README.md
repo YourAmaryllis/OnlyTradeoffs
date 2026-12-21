@@ -26,7 +26,10 @@ python3 tools/coverage_audit.py research           # research/coverage-audit.md
 python3 tools/build_concerns.py                     # concerns/v1-draft.yaml
 python3 tools/build_prompt.py <measure.json> --seed 1 [--paste]
 python3 tools/validate_output.py <measure.json> <output.json>
-python3 tools/run_eval.py <measure.json> --provider vertex|bedrock|openai --model <id> --runs 3
+python3 tools/run_eval.py <measure.json> --provider vertex|bedrock|openai|grokbuild --model <id> --runs 3
+python3 tools/run_eval.py <measure.json> --provider grokbuild --model grok-4.7 --reply reply.json
+# grokbuild reads a JSON file a Grok Build worker already wrote. It does not call an API.
+# Official Grok runs are a batch before publish, never a request made by a visitor.
 python3 tools/run_batch.py <measures...> --jobs 6 -- <run_eval args>
 python3 tools/bias_check.py expand | compare
 python3 tools/build_portable.py                     # dist/portable/
