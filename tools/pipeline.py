@@ -2,24 +2,26 @@
 
   new     <id> --name ... --date YYYY-MM-DD   scaffold elections/<id>/election.yaml
   check   <id>       validate the election folder (measures and campaign data) before spending money on model runs
-  run     <id> -- <run_eval args>               run every measure through one model (offline, resumable)
+  run     <id> [-- extra run_eval args]         run every measure through the official Grok model (offline, resumable)
   status  <id>       accepted runs per measure x model, for the election's pinned versions
-  gate    <id>       bias suite must have been run and compared for every model used
+  gate    <id>       the official Grok model must have run the full bias suite
   build   [<id>,...] reconcile + bundles + static site → build/site
-  all     <id> -- <run_eval args>               check, run, status, build
+  all     <id>                                  check, run, status, build
 
 Typical cycle for a new election:
   python3 tools/pipeline.py new ca-2028-11 --name "California, November 2028" --date 2028-11-07
   # put each official text in elections/ca-2028-11/measures/<file>.json and list it in election.yaml
   # put funders / committees / endorsements in elections/ca-2028-11/campaign.yaml (entities in data/entities.yaml)
   python3 tools/pipeline.py check ca-2028-11
-  python3 tools/pipeline.py run ca-2028-11 -- --provider vertex --model <id> --runs 3
-  python3 tools/pipeline.py run ca-2028-11 -- --provider bedrock --model <id> --runs 3
+  python3 tools/pipeline.py run ca-2028-11
   python3 tools/pipeline.py status ca-2028-11
   python3 tools/pipeline.py build
   # then publish build/site to the static host
 
-`run` is resumable: a measure x model x seed that already has an accepted run
+Official runs use tools/official.py: xAI API, model grok-4.7, 3 seeds.
+Other vendors are not part of the official path. `run` needs XAI_API_KEY.
+
+`run` is resumable: a measure x seed that already has an accepted official run
 for the pinned versions is skipped, so an interrupted batch can simply be rerun.
 """
 import argparse
@@ -33,6 +35,8 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from official import BASE_URL, KEY_ENV, MODEL, PROVIDER, SLUG  # noqa: E402
+from official import RUNS as OFFICIAL_RUNS  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 ELECTIONS = ROOT / "elections"
@@ -167,14 +171,34 @@ def accepted(measure_id, pins, measure_sha=None):
     return out
 
 
+def official_run_args(rest):
+    """Official runs use the pinned Grok target. Extra run_eval flags may follow."""
+    if "--provider" in rest and rest[rest.index("--provider") + 1] != PROVIDER:
+        sys.exit(f"official runs use --provider {PROVIDER} (xAI API); other vendors are not on the official path")
+    if "--model" in rest and rest[rest.index("--model") + 1] != MODEL:
+        sys.exit(f"official runs use --model {MODEL}")
+    if "--base-url" in rest and rest[rest.index("--base-url") + 1].rstrip("/") != BASE_URL:
+        sys.exit(f"official runs use --base-url {BASE_URL}")
+    args = list(rest)
+    if "--provider" not in args:
+        args += ["--provider", PROVIDER]
+    if "--model" not in args:
+        args += ["--model", MODEL]
+    if "--base-url" not in args:
+        args += ["--base-url", BASE_URL]
+    if "--key-env" not in args:
+        args += ["--key-env", KEY_ENV]
+    return args
+
+
 def cmd_run(a, rest):
     e = load(a.id)
     if cmd_check(a):
         sys.exit("fix errors first")
+    rest = official_run_args(rest)
     opt = lambda k, d=None: rest[rest.index(k) + 1] if k in rest else d
-    import re
-    slug = f"{opt('--provider')}__{re.sub(r'[^A-Za-z0-9._-]', '_', opt('--model'))}"
-    runs, first = int(opt("--runs", 3)), int(opt("--first-seed", 1))
+    slug = SLUG
+    runs, first = int(opt("--runs", OFFICIAL_RUNS)), int(opt("--first-seed", 1))
     base = [x for i, x in enumerate(rest) if x not in ("--runs", "--first-seed")
             and (i == 0 or rest[i - 1] not in ("--runs", "--first-seed"))]
     todo = []
@@ -212,24 +236,18 @@ def cmd_status(a):
 
 
 def cmd_gate(a):
-    """Every model used in the election must have a full bias-suite run with the same pins."""
+    """The official Grok model must have a full bias-suite run with the same pins."""
     e = load(a.id)
     pairs = yaml.safe_load((ROOT / "tests/bias/pairs.yaml").read_text())["pairs"]
     import hashlib
     bias_ids = [(json.loads(f.read_text())["measure_id"], hashlib.sha256(f.read_bytes()).hexdigest())
                 for f in sorted((ROOT / "tests/bias/measures").glob("*.json"))]
-    used = set()
-    for m in e["measures"]:
-        used |= set(accepted(mid_of(m), e["pins"], sha_of(m)))
-    rc = 0
-    for slug in sorted(used):
-        covered = sum(1 for b, s in bias_ids if accepted(b, e["pins"], s).get(slug))
-        ok = covered == len(bias_ids)
-        rc |= not ok
-        print(f"{'pass' if ok else 'FAIL'} {slug}: bias suite {covered}/{len(bias_ids)} measures ({len(pairs)} pairs)")
-    if not rc:
+    covered = sum(1 for b, s in bias_ids if accepted(b, e["pins"], s).get(SLUG))
+    ok = covered == len(bias_ids)
+    print(f"{'pass' if ok else 'FAIL'} {SLUG}: bias suite {covered}/{len(bias_ids)} measures ({len(pairs)} pairs)")
+    if ok:
         print("Run `python3 tools/bias_check.py compare` and review tests/bias/report.md before publishing.")
-    return rc
+    return 0 if ok else 1
 
 
 def cmd_build(a):

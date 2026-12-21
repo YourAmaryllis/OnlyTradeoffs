@@ -1,36 +1,43 @@
-"""Reconcile all accepted runs for one measure into one record (DESIGN.md §5.4).
+"""Reconcile accepted runs for one measure into one record (DESIGN.md §5.4).
 
 No judge model. The rules are mechanical and published.
 
+Official evaluation uses one model (tools/official.py). When that model's
+accepted runs exist, only those runs are reconciled. Until they exist, earlier
+accepted runs stay eligible so the site can still build and show analysis.
+
 Every run returns one result per concern: supports, conflicts, both, or none.
 
-Within one model (K seeds), per concern:
+Within the published model (K seeds), per concern:
   the model's result is its most common result across seeds. A result other
   than none counts only if it appears in at least half of the seeds; otherwise
   the model's result is none.
   A piece of evidence (clause x concern x effect) counts for the model if it
   appears in at least half of the seeds.
 
-Across models, per concern:
+The same rules still apply if more than one model is present in a fallback set:
   consensus        more than half of the models hold the same result (not none)
   split            at least two models found an effect, but no result has a majority
-                   (including when a majority found nothing)
   outlier          exactly one model found an effect
   below-threshold  found only in a minority of one model's seeds
 
-Consensus concerns are shown on the measure page. Splits are shown as "models
-disagree". Outliers and below-threshold appear only in "How we got this".
+Shown concerns are those with status consensus. With one official model, that
+means the model reached the result in at least half its runs. Below-threshold
+results appear only in "How we got this".
 
 Only accepted runs whose manifest matches the election's pins, whose prompt files
 (system prompt, user template, schema) are byte-identical to the current ones for
 that version, and whose measure hash matches the current measure file, are used.
 """
 import json
+import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from official import SLUG as OFFICIAL_SLUG  # noqa: E402
 
 
 def same_prompt(manifest, hashes):
@@ -94,8 +101,15 @@ def model_positions(seeds):
     return pos, ev
 
 
+def published_runs(runs):
+    """Prefer the official Grok runs. Keep earlier runs only when those are absent."""
+    if OFFICIAL_SLUG in runs:
+        return {OFFICIAL_SLUG: runs[OFFICIAL_SLUG]}
+    return runs
+
+
 def reconcile(measure, runs_dir, pins, concerns, measure_sha=None):
-    runs = load_runs(runs_dir, measure["measure_id"], pins, measure_sha)
+    runs = published_runs(load_runs(runs_dir, measure["measure_id"], pins, measure_sha))
     models = sorted(runs)
     positions, evidence = {}, {}
     for m in models:

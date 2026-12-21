@@ -12,7 +12,7 @@
   {% for m in g.measures %}
     <li class="card">
       <a href="{{ m.slug }}/index.html"><h3><span class="code">{{ m.code }}</span> {{ m.ballot_label }}</h3></a>
-      <p class="muted small">{{ m.kind }} · touches {{ m.n_shown }} value{{ 's' if m.n_shown != 1 }} · {{ m.n_models }} model{{ 's' if m.n_models != 1 }}</p>
+      <p class="muted small">{{ m.kind }} · touches {{ m.n_shown }} value{{ 's' if m.n_shown != 1 }} · {{ m.n_runs }} run{{ 's' if m.n_runs != 1 }}</p>
     </li>
   {% endfor %}
   </ul>

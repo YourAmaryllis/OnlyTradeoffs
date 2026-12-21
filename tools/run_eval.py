@@ -1,17 +1,18 @@
-"""Run one measure through one model, K times, and keep everything.
+"""Run one measure through the official model, K times, and keep everything.
 
-Every model receives the byte-identical system and user messages produced by
-build_prompt.py. No vendor-specific structured-output mode is used, so the
-instruction really is the same everywhere; the JSON is parsed from the text reply
-and checked by validate_output.py. A rejected attempt is retried (up to
---retries) and every attempt, accepted or not, is saved (DESIGN.md §5.7).
+Official evaluation is an offline batch. The default target is Grok via the xAI
+API (tools/official.py): provider openai, model grok-4.7, 3 seeds. The public
+site never calls a model.
 
-Providers (model IDs are pinned by the caller and recorded with each run):
-  bedrock   AWS Bedrock Converse API. Uses --aws-profile / AWS_PROFILE and --region.
-  vertex    Google Vertex AI (google-genai). Uses application-default credentials,
-            --gcp-project, --gcp-location.
-  openai    Any OpenAI-compatible endpoint: --base-url and an API key from the
-            env var named by --key-env (xAI: https://api.x.ai/v1, XAI_API_KEY).
+Every run receives the byte-identical system and user messages produced by
+build_prompt.py. No vendor-specific structured-output mode is used; the JSON is
+parsed from the text reply and checked by validate_output.py. A rejected attempt
+is retried (up to --retries) and every attempt, accepted or not, is saved
+(DESIGN.md §5.7).
+
+The official path is the xAI API only. --provider vertex and --provider bedrock
+remain available so a visitor can rerun a published bundle with their own keys;
+pipeline.py refuses them for official election runs.
 
 Long measures (more than --part-words words) are evaluated in parts: runs of consecutive
 clauses, each its own call with the full text as context and prompts/part-v1.md saying which
@@ -20,7 +21,8 @@ already passed is reused. When every part has passed, the parts are merged (evid
 value, result recomputed from the evidence) and the merge is validated like a normal run.
 
 Usage:
-  python3 tools/run_eval.py <measure.json> --provider vertex --model gemini-2.5-pro --runs 3
+  python3 tools/run_eval.py <measure.json>
+  python3 tools/run_eval.py <measure.json> --runs 3
 Output: runs/<measure_id>/<provider>__<model>/run<seed>.attempt<n>.json
         (parts: part-run<seed>-p<k>.attempt<n>.json, referenced from the merged run file)
 """
@@ -37,6 +39,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_prompt import ROOT, build, parts_of  # noqa: E402
+from official import BASE_URL, KEY_ENV, MODEL, PROVIDER, RUNS  # noqa: E402
 from validate_output import result_of  # noqa: E402
 from validate_output import validate  # noqa: E402
 
@@ -220,9 +223,9 @@ def run_parts(a, measure, clist, out_dir, seed, parts):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("measure")
-    ap.add_argument("--provider", choices=CALL, required=True)
-    ap.add_argument("--model", required=True)
-    ap.add_argument("--runs", type=int, default=3)
+    ap.add_argument("--provider", choices=CALL, default=PROVIDER)
+    ap.add_argument("--model", default=MODEL)
+    ap.add_argument("--runs", type=int, default=RUNS)
     ap.add_argument("--first-seed", type=int, default=1)
     ap.add_argument("--retries", type=int, default=2)
     ap.add_argument("--max-tokens", type=int, default=32000)
@@ -235,8 +238,8 @@ def main():
     ap.add_argument("--region", default="us-west-2")
     ap.add_argument("--gcp-project", default=os.environ.get("GOOGLE_CLOUD_PROJECT"))
     ap.add_argument("--gcp-location", default="global")
-    ap.add_argument("--base-url", default="https://api.x.ai/v1")
-    ap.add_argument("--key-env", default="XAI_API_KEY")
+    ap.add_argument("--base-url", default=BASE_URL)
+    ap.add_argument("--key-env", default=KEY_ENV)
     a = ap.parse_args()
 
     measure = json.loads(Path(a.measure).read_text())
