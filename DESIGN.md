@@ -214,6 +214,8 @@ Output is strict JSON against a schema (`schema/eval-output-v1.schema.json`), wh
 
 **Exact prompts:** a run counts only if its system prompt, user template, and schema are byte-identical to the current files for its version, so drafts never mix on a page.
 
+**Grok Build offline (no API key):** when `XAI_API_KEY` is not available, an official Grok run may be produced by a Grok Build worker (`run_eval.py --provider grokbuild --model grok-4.7 --reply <file>`). The worker writes the JSON; the runner only validates it and saves the attempt. That is still a batch before publish, never a call made when a visitor opens a page. It is not a second HTTP client and it does not call `api.x.ai`. Consumer chat apps stay self-verification only.
+
 **Prompt hygiene:**
 - Concern list order is randomized per run.
 - Blocked vocabulary in outputs: party names, ideology labels, and loaded adjectives ("radical", "extreme", "common-sense", "dangerous", "progress", "freedom" used as a slogan). An output containing them is rejected and rerun.
@@ -354,5 +356,5 @@ Flag(id, measure_id, clause_id, kind, note)
    - `tools/bias_check.py compare` reports asymmetries per seed and stable (majority of runs), recall misses on `required` concerns, and a per-concern supports/conflicts tilt table per model.
    - `tools/run_eval.py` (one measure × one model × K seeds) and `tools/run_batch.py` (parallel). Every attempt is saved, rejected ones included.
 4a. Do-it-yourself packs (§5.7): `tools/build_portable.py` → `dist/portable/` with a Claude skill, Gemini Gem and custom GPT instructions plus knowledge files, and one self-contained paste prompt for any other chat (Grok, open-weights UIs). All are generated from the same prompt, concern list, and schema files as the official runs. `build_prompt.py --paste` gives the per-run prompt for the "Verify this" panel.
-4b. Model access: Gemini via Vertex AI (working). Claude and open-weights models via Bedrock. Grok via the xAI API (OpenAI-compatible; `run_eval.py --provider openai --base-url https://api.x.ai/v1`). GPT via the OpenAI API. Consumer chat apps (Gems, GPTs, Grok's app) are for public self-verification only, never for official runs, because they add hidden instructions and don't pin model versions.
+4b. Model access: Gemini via Vertex AI (working). Claude and open-weights models via Bedrock. Grok via the xAI API when `XAI_API_KEY` is set (OpenAI-compatible; `run_eval.py --provider openai --base-url https://api.x.ai/v1`). When that key is not available, official Grok evaluation may instead be produced offline by a Grok Build worker (`--provider grokbuild --model grok-4.7`), still as a batch before publish and never when a visitor requests a page. GPT via the OpenAI API. Consumer chat apps (Gems, GPTs, Grok's app) are for public self-verification only, never for official runs, because they add hidden instructions and don't pin model versions.
 5. Pilot on ~10 statewide 2026 measures across several states and both directions of policy.

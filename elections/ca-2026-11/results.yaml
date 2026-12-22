@@ -1,0 +1,178 @@
+# Certified statewide results for California's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-21 from the California Secretary of State's Statement of Vote.
+# The Secretary of State certified the canvass on 2026-12-11.
+# A statewide measure is approved when Yes receives more votes than No.
+#
+# County sums in csv-ballot-measures.xlsx match the State Totals row in
+# 80-state-ballot-measures.xlsx for every proposition below. The Yes/No totals
+# and percents also match 06-sov-summary.xlsx and the official declaration PDF.
+#
+# The media.sos.ca.gov ballot-measures.json feed is stamped
+# "December 3, 2026, 5:07 p.m." and is not the certified count. It was not used.
+
+election_id: ca-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-12-11
+collected_on: 2026-12-21
+authority: California Secretary of State
+certification:
+  officer: Shirley N. Weber, Ph.D., Secretary of State
+  press_release: PR26-148
+  press_release_url: https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election
+  ballots_cast: 13532557
+  turnout_of_registered_voters: 0.5815
+scope: statewide propositions only; county and local measures are not included
+pass_rule: Yes votes greater than No votes
+sources:
+  statement_of_vote_page: https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/general-election-november-3-2026/statement-vote
+  qualified_measures_page: https://www.sos.ca.gov/elections/ballot-measures/qualified-ballot-measures
+  files:
+    - title: Official Declaration of the Vote Results for the State Ballot Measures
+      url: https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/92-official-dec-vote-results-bm.pdf
+      sha256: d65fb4c219679241821791673c8085d19b765c030c2c8d163c484789ec7776d7
+      last_modified: 2026-12-16T00:06:40Z
+    - title: State Ballot Measures by County
+      url: https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/80-state-ballot-measures.xlsx
+      sha256: 841c8ba2c5a540f7ad8979c30b99c624a1dddfe3c278098efe8ddee3e339bddc
+      last_modified: 2026-12-11T18:55:05Z
+    - title: CSV Files - Ballot Measures
+      url: https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/csv-ballot-measures.xlsx
+      sha256: 49e5a0151242fa6fa7de63e6e20c5814fc9a371b8b658b4ffa4c136b26c0b1cb
+      last_modified: 2026-12-11T18:55:05Z
+    - title: Statement of Vote Summary Pages
+      url: https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/06-sov-summary.xlsx
+      sha256: 817eddf05ad8f87bf0c5f7829857af850919cbf167093213aabcb9a37c70d771
+    - title: Certificate of the Secretary of State
+      url: https://elections.cdn.sos.ca.gov/statewide-elections/2026-general/sov/19-sov-certificate.pdf
+      sha256: b56edd8ce85689e9312547a0878a4e9d656c4c8d1cdbe35484d8f7d801dc4f9c
+measures:
+  - proposition: 1
+    ballot_title: Authorizes Bonds for Housing Affordability Programs. Legislative Statute.
+    yes_votes: 7918653
+    no_votes: 5016159
+    yes_percent: 61.2
+    no_percent: 38.8
+    outcome: approved
+    in_project_election: true
+    measure_id: CA-2026-P01
+  - proposition: 2
+    ballot_title: Increases State's Rainy Day Fund. Legislative Constitutional Amendment.
+    yes_votes: 7924690
+    no_votes: 4998136
+    yes_percent: 61.3
+    no_percent: 38.7
+    outcome: approved
+    in_project_election: true
+    measure_id: CA-2026-P02
+  - proposition: 3
+    ballot_title: Provides Permanent Funding for Schools and Health Care by Extending Existing Tax on High Incomes. Initiative Constitutional Amendment.
+    yes_votes: 7939714
+    no_votes: 5102664
+    yes_percent: 60.9
+    no_percent: 39.1
+    outcome: approved
+    in_project_election: true
+    measure_id: CA-2026-P03
+  - proposition: 4
+    ballot_title: Repeals Prohibition Against Public Funding of Election Campaigns. Legislative Statute.
+    yes_votes: 6359196
+    no_votes: 6403191
+    yes_percent: 49.8
+    no_percent: 50.2
+    outcome: defeated
+    in_project_election: true
+    measure_id: CA-2026-P04
+  - proposition: 5
+    ballot_title: Changes Recall Election Process for Statewide Officers. Legislative Constitutional Amendment.
+    yes_votes: 6515853
+    no_votes: 6025278
+    yes_percent: 52.0
+    no_percent: 48.0
+    outcome: approved
+    in_project_election: true
+    measure_id: CA-2026-P05
+  - proposition: 37
+    ballot_title: Creates Loan Program for Middle-Income Buyers of Qualified New Homes. Initiative Statute.
+    yes_votes: 8048229
+    no_votes: 4815025
+    yes_percent: 62.6
+    no_percent: 37.4
+    outcome: approved
+    in_project_election: true
+    measure_id: CA-2026-P37
+  - proposition: 38
+    ballot_title: Authorizes Bonds for Immunology Medical Research. Initiative Statute.
+    yes_votes: 6950843
+    no_votes: 5942625
+    yes_percent: 53.9
+    no_percent: 46.1
+    outcome: approved
+    in_project_election: true
+    measure_id: CA-2026-P38
+  - proposition: 39
+    ballot_title: Prohibits Citizens from Voting Unless They Present Government-Issued Identification. Initiative Constitutional Amendment.
+    yes_votes: 5176727
+    no_votes: 7943414
+    yes_percent: 39.5
+    no_percent: 60.5
+    outcome: defeated
+    in_project_election: true
+    measure_id: CA-2026-P39
+  - proposition: 40
+    ballot_title: Imposes One-Time Tax on Certain Taxpayers. Initiative Constitutional Amendment and Statute.
+    yes_votes: 6303853
+    no_votes: 6836153
+    yes_percent: 48.0
+    no_percent: 52.0
+    outcome: defeated
+    in_project_election: true
+    measure_id: CA-2026-P40
+  - proposition: 41
+    ballot_title: Prohibits New State Taxes That Exclude Revenues from State Spending Limit. Requires Audits for New State Special Taxes. Initiative Constitutional Amendment.
+    yes_votes: 5770329
+    no_votes: 7127228
+    yes_percent: 44.7
+    no_percent: 55.3
+    outcome: defeated
+    in_project_election: true
+    measure_id: CA-2026-P41
+  - proposition: 42
+    ballot_title: Prohibits New State Personal Property Taxes and Certain Retroactive State Taxes. Initiative Constitutional Amendment.
+    yes_votes: 6661449
+    no_votes: 6362092
+    yes_percent: 51.1
+    no_percent: 48.9
+    outcome: approved
+    in_project_election: true
+    measure_id: CA-2026-P42
+  - proposition: 43
+    ballot_title: Limits Voters' Ability to Raise Revenues for Local Government Services. Legislative Constitutional Amendment.
+    yes_votes: 5414007
+    no_votes: 7393963
+    yes_percent: 42.3
+    no_percent: 57.7
+    outcome: defeated
+    in_project_election: true
+    measure_id: CA-2026-P43
+  - proposition: 44
+    ballot_title: Requires Community Health Clinics Spend 90% of Revenue on Program Services. Initiative Statute.
+    yes_votes: 2300033
+    no_votes: 10482589
+    yes_percent: 18.0
+    no_percent: 82.0
+    outcome: defeated
+    in_project_election: true
+    measure_id: CA-2026-P44
+  - proposition: 45
+    ballot_title: Modifies Environmental Review for Certain Projects. Initiative Statute.
+    yes_votes: 5545780
+    no_votes: 7200393
+    yes_percent: 43.5
+    no_percent: 56.5
+    outcome: defeated
+    in_project_election: true
+    measure_id: CA-2026-P45
