@@ -1,0 +1,54 @@
+# Certified statewide results for Kansas's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Kansas Secretary of State official vote totals.
+# The State Board of Canvassers certified the November 3, 2026 general election
+# on 2026-12-01. The official vote totals PDF prints the amendment Yes and No
+# votes and percents. It does not print a combined total. Yes and No votes sum
+# to 1,077,104.
+#
+# Kansas Constitution Article 14, Section 1: if a majority of the electors
+# voting on the amendment vote for it, the amendment becomes part of the
+# constitution. Yes received more votes than No.
+
+election_id: ks-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-12-01
+collected_on: 2026-12-23
+authority: Kansas Secretary of State
+certification:
+  officer: Scott Schwab, Secretary of State
+  board: State Board of Canvassers
+  document_title: 2026 General Election Official Vote Totals
+  press_release_url: https://www.sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html
+  note: The certification release states that the State Board of Canvassers certified the November 3, 2026 general election on December 1, 2026. The amendment totals are printed in the official vote totals PDF, not in that release.
+scope: statewide constitutional amendment only; county and local questions are not included
+pass_rule: A majority of the electors voting on the amendment
+pass_rule_source: Kansas Constitution Article 14, Section 1
+sources:
+  results_page: https://www.kssos.org/elections/election-results.html
+  ballot_text_page: https://www.kssos.org/elections/proposed-constitutional-amendments.html
+  pass_rule_page: https://sos.ks.gov/publications/kansas-constitution/kansas-constitution-article-14.html
+  files:
+    - title: 2026 General Election Official Vote Totals
+      url: https://www.kssos.org/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf
+      sha256: 6cffb7f75c94fa090a0680c4ac1c324177542488c190d9bae9a19c558f674b5b
+      last_modified: 2026-12-01T20:59:16Z
+      archived: elections/ks-2026-11/sources/2026-general-election-official-vote-totals.pdf
+    - title: State Board of Canvassers Certify 2026 General Election Results
+      url: https://www.sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html
+      sha256: 0655667120352a1929054757a468ac6579c5cde0d822f97a697109703f4f46f3
+      archived: elections/ks-2026-11/sources/2026-12-01-state-board-of-canvassers-certify.html
+measures:
+  - code: Constitutional Amendment
+    ballot_title: Constitutional Amendment
+    yes_votes: 685147
+    no_votes: 391957
+    yes_percent: 63.61
+    no_percent: 36.39
+    total_votes: 1077104
+    outcome: approved
+    in_project_election: true
+    measure_id: KS-2026-A1
