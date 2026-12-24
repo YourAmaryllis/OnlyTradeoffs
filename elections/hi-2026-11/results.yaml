@@ -1,0 +1,128 @@
+# Certified statewide results for Hawaii's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Office of Elections certified statewide summary
+# and the certified statewide summary text file. The results page labels the
+# November 3, 2026 reports as Certified Reports and prints Last Updated:
+# November 24, 2026 7:37 am. The statewide summary PDF is headed SUMMARY REPORT
+# FINAL and is printed on 11/10/2026 at 08:00:08 pm.
+#
+# The summary prints YES, NO, Blank Votes, Over Votes, and a percent for each.
+# Those percents are shares of YES plus NO plus blank votes plus over votes.
+# For both questions that sum equals the printed TOTAL TURNOUT of 392,428.
+# yes_percent and no_percent below are the percents the summary prints.
+#
+# The certified text file prints the same YES and NO totals, and the same blank
+# and over totals when mail and in-person blank and over votes are added.
+# County summaries sum to the statewide YES, NO, blank, and over totals:
+# Question 1 YES 37,759 + 30,090 + 13,732 + 145,548 = 227,129.
+# Question 2 YES 41,506 + 29,488 + 15,509 + 155,752 = 242,255.
+# County TOTAL TURNOUT figures sum to 392,430, two more than the statewide
+# TOTAL TURNOUT of 392,428. The amendment vote rows still match the statewide
+# summary.
+#
+# The text file prints Total Precincts 494 and Counted Precincts 247 for both
+# questions. The summary PDF does not print a precinct count.
+#
+# Hawaii Constitution Article XVII, Section 2, applied to legislatively proposed
+# amendments by Section 3: a proposed amendment is effective only if approved
+# at a general election by a majority of all the votes tallied upon the
+# question, this majority constituting at least fifty per cent of the total
+# vote cast at the election. The Office of Elections page for these questions
+# states the same rule as two tests: YES must be a majority of votes tallied,
+# excluding blank and over votes, and YES must be at least fifty percent of
+# the total votes cast, including blank and over votes.
+#
+# Question 1: YES 227,129 is a majority of YES plus NO 360,378, and 227,129 is
+# more than half of 392,428. Question 2: YES 242,255 is a majority of YES plus
+# NO 360,013, and 242,255 is more than half of 392,428. Half of 392,428 is
+# 196,214.
+
+election_id: hi-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-24
+collected_on: 2026-12-23
+authority: Hawaii Office of Elections
+certification:
+  officer: Hawaii Office of Elections
+  document_title: GENERAL ELECTION 2026 - State of Hawaii - Statewide, SUMMARY REPORT, FINAL
+  press_release_url: https://elections.hawaii.gov/election-results/
+  note: The Office of Elections results page lists the November 3, 2026 statewide summary, county summaries, precinct detail, and statement of vote as Certified Reports, last updated November 24, 2026 7:37 am. The statewide summary is headed SUMMARY REPORT FINAL. The amendment totals are printed on that summary as ConAm 1 and ConAm 2. The certified text file labels the same contests Question #1 and Question #2.
+scope: statewide constitutional questions only; county charter questions printed on the same summary are not included
+pass_rule: A majority of all the votes tallied upon the question, this majority constituting at least fifty per cent of the total vote cast at the election
+pass_rule_source: Hawaii Constitution Article XVII, Section 2, as applied by Article XVII, Section 3
+sources:
+  results_page: https://elections.hawaii.gov/election-results/
+  ballot_text_page: https://data.capitol.hawaii.gov/sessions/session2025/bills/SB121_.HTM
+  ballot_language_page: https://elections.hawaii.gov/voting/2026-proposed-amendments-to-the-hawaii-state-constitution/
+  pass_rule_page: https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/05-Const/CONST_0017-0002.htm
+  files:
+    - title: 2026 General Election statewide summary, FINAL
+      url: https://elections.hawaii.gov/wp-content/results/2026%20General/histatewide.pdf
+      sha256: f59ac156768347faf26fa2ff71a02227b66625c3461058ddbc3e65647c276fec
+      archived: elections/hi-2026-11/sources/histatewide.pdf
+    - title: 2026 General Election certified statewide summary text file
+      url: https://elections.hawaii.gov/wp-content/results/2026%20General/summary.txt
+      sha256: b262fa9df3b4d828468dbb2ad2f28f2273455af190b79cb2948073265c835db4
+      archived: elections/hi-2026-11/sources/summary.txt
+    - title: 2026 General Election Statement of Vote
+      url: https://elections.hawaii.gov/wp-content/results/2026%20General/sov.pdf
+      sha256: e229512feedef2bc2b3fd80fa67d8aedd3339f3347bb09e839ba259234c4d526
+      archived: elections/hi-2026-11/sources/sov.pdf
+    - title: Office of Elections results page
+      url: https://elections.hawaii.gov/election-results/
+      sha256: 3b2cc6ce1272f8888976bb5c80ea7bd7db6606cf03054bbd6955d94d8a0f1ef2
+      archived: elections/hi-2026-11/sources/election-results.html
+    - title: 2026 Proposed Amendments to the Hawaii State Constitution
+      url: https://elections.hawaii.gov/voting/2026-proposed-amendments-to-the-hawaii-state-constitution/
+      sha256: 9bcaae75620b7a3e187315485eaaecad8611d512d5b24fdc242d6e1e6b8504d0
+      archived: elections/hi-2026-11/sources/2026-proposed-amendments.html
+    - title: Senate Bill 121
+      url: https://data.capitol.hawaii.gov/sessions/session2025/bills/SB121_.HTM
+      sha256: b7c0cab78794118316faab5a2c31a80f79996c0adc70c6d4ba39925d5ab9f071
+      archived: elections/hi-2026-11/sources/sb121.html
+    - title: Senate Bill 3219 CD1
+      url: https://data.capitol.hawaii.gov/sessions/session2026/bills/SB3219_CD1_.HTM
+      sha256: ae599c9fd35c4d11bc8ac9eba4dee78e35230701af41fecc0e2f6866c976b750
+      archived: elections/hi-2026-11/sources/sb3219-cd1.html
+    - title: Hawaii Constitution Article XVII, Section 2
+      url: https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/05-Const/CONST_0017-0002.htm
+      sha256: 51d53440c3dac9d1bea40ce8f52112bb4623013b961313e62621a67e39226cf2
+      archived: elections/hi-2026-11/sources/hawaii-constitution-article-xvii-section-2.html
+    - title: Hawaii Constitution Article XVII, Section 3
+      url: https://data.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/05-Const/CONST_0017-0003.htm
+      sha256: 6d223e02a952bbec1b6a61304373ba645be2741a778cf00ae8b91f923554ef0f
+      archived: elections/hi-2026-11/sources/hawaii-constitution-article-xvii-section-3.html
+measures:
+  - code: Question 1
+    ballot_title: "ConAm 1: Confirmation of Judicial Appointments"
+    ballot_question: "Shall the Constitution of the State of Hawaii be amended to allow the Senate more time to consider and act on the appointments of justices and judges, by increasing the timeframe from thirty days to sixty days for appointments made between April 1 and December 31 when the senate is not in regular session or is about to adjourn the regular session?"
+    yes_votes: 227129
+    no_votes: 133249
+    yes_percent: 57.9
+    no_percent: 34.0
+    total_votes: 360378
+    ballots_cast: 392428
+    blank_votes: 31645
+    over_votes: 405
+    outcome: approved
+    in_project_election: true
+    measure_id: HI-2026-Q1
+    note: The summary labels the choices YES and NO and prints YES 57.9 percent and NO 34.0 percent. Those percents use YES plus NO plus blank votes plus over votes as the base. total_votes is YES plus NO. ballots_cast is the printed TOTAL TURNOUT. Blank Votes 31,645 are 8.1 percent. Over Votes 405 are 0.1 percent. YES is a majority of the votes tallied on the question, and YES is at least fifty percent of the total votes cast.
+  - code: Question 2
+    ballot_title: "ConAm 2: Resilient Infrastructure for Shelter and Equity Bonds"
+    ballot_question: "Shall the Hawaii State Constitution be amended to direct the legislature to authorize the counties to issue resilient infrastructure for shelter and equity bonds to fund public improvements in designated districts, repaid solely by future growth in property tax revenues within those districts, not by increasing real property tax rates, where such bonds are excluded from the counties’ debt limit and are subject to accountability and oversight requirements as may be provided by law?"
+    yes_votes: 242255
+    no_votes: 117758
+    yes_percent: 61.7
+    no_percent: 30.0
+    total_votes: 360013
+    ballots_cast: 392428
+    blank_votes: 31970
+    over_votes: 445
+    outcome: approved
+    in_project_election: true
+    measure_id: HI-2026-Q2
+    note: The summary labels the choices YES and NO and prints YES 61.7 percent and NO 30.0 percent. Those percents use YES plus NO plus blank votes plus over votes as the base. total_votes is YES plus NO. ballots_cast is the printed TOTAL TURNOUT. Blank Votes 31,970 are 8.1 percent. Over Votes 445 are 0.1 percent. YES is a majority of the votes tallied on the question, and YES is at least fifty percent of the total votes cast.
