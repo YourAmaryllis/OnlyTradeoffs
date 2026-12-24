@@ -1,0 +1,21 @@
+Import log for ch-881-hb2100.pdf (sha256 f8e9e81753fefd68f1ede4db9e52ec15e5c6ce92ff31b91a83995352b272a2be)
+Source: https://mgaleg.maryland.gov/2026S1/Chapters_noln/CH_881_hb2100t.pdf
+Tool: manual extract from the archived chaptered Act. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Maryland chapter.
+Retrieval: downloaded on 2026-12-23 from the chapter PDF linked as Text - Chapter on the House Bill 2100 details page for the 2026 special session. The State Board of Elections ballot-questions page links House Bill 2100 as Ch. 881 of the 2026 Legislative Session.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/md-2026-11/sources/SBE_Proposed_Constitutional_Amendment_Text.pdf
+- elections/md-2026-11/sources/sbe-ballot-questions.html
+- elections/md-2026-11/sources/allegany-general-ballot.pdf
+- elections/md-2026-11/sources/hb2100-details.html
+- elections/md-2026-11/sources/gen-qtext-q3.html
+
+kept the chapter caption, title, code references, the preamble, Section 1, Article III, Sections 4 and 62, Sections 2 and 3, and the approval line
+the sample ballot question printed in Section 3(b)(2) kept out of the clauses; the certified ballot question is the ballot label in election.yaml, and models are not sent the ballot label
+page headers, running titles, and page numbers kept out of the clauses
+layout spacing collapsed to single spaces; line breaks in the PDF were joined
+the PDF prints an en dash in the title, in long–standing, and in Three–fifths; the clauses keep that character
+the PDF prints a curly apostrophe in Maryland's; the clause keeps that character
+capital-letter additions are kept as the chapter prints them
+Clauses follow the chapter's own order.
+The certified Allegany County ballot and the State Board ballot-questions page print the Question 3 wording ordered on September 3, 2026. Chapter 881 still prints an earlier sample question. The clauses keep the chapter text. The ballot label follows the certified ballot.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.

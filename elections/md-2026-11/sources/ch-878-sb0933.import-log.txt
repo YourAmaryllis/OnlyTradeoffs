@@ -1,0 +1,21 @@
+Import log for ch-878-sb0933.pdf (sha256 f932da40dc7b78bcf20290f18511465d974682b5763ae6743842bc92fc6c584a)
+Source: https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_878_sb0933t.pdf
+Tool: manual extract from the archived chaptered Act. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Maryland chapter.
+Retrieval: downloaded on 2026-12-23 from the chapter PDF linked as Text - Chapter on the Senate Bill 933 details page. The State Board of Elections ballot-questions page links that bill as Ch. 878 of the 2026 Legislative Session.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/md-2026-11/sources/SBE_Proposed_Constitutional_Amendment_Text.pdf
+- elections/md-2026-11/sources/sbe-ballot-questions.html
+- elections/md-2026-11/sources/allegany-general-ballot.pdf
+- elections/md-2026-11/sources/sb0933-details.html
+
+kept the chapter caption, title, code references, Sections 1 through 5, Article IV, Sections 4A and 4B as the chapter prints them, and the chapter-number line
+page headers, running titles, and page numbers kept out of the clauses
+layout spacing collapsed to single spaces; line breaks in the PDF were joined
+the PDF prints an en dash in the title, in four–year, and in Three–fifths; the clauses keep that character
+the PDF prints a curly apostrophe in member's, justice's, judge's, and orphans' court; the clauses keep that character
+the PDF prints curly quotation marks around For the Constitutional Amendment and Against the Constitutional Amendment; the clauses keep those characters
+bracketed deletions and capital-letter additions are kept as the chapter prints them
+the chapter prints §4B(A)(5) without spaces after the section sign; the clause keeps that spacing
+Clauses follow the chapter's own order.
+The ballot question is the ballot label in election.yaml and was not sent to a model. Chapter 878 does not print a sample question beyond the For and Against ballot words.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.

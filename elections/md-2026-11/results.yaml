@@ -1,0 +1,189 @@
+# Certified statewide results for Maryland's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Maryland State Board of Elections official
+# results pages. The statewide questions page is titled Official 2026
+# Gubernatorial General Election Results for All State Questions and prints
+# Last refreshed: 12/09/2026 05:01:49 PM. Each question prints 1979 of 1979
+# election day precincts reported.
+#
+# The page prints For the Constitutional Amendment, Against the Constitutional
+# Amendment, Early Voting, Election Day, Mail-In Ballot, Provisional, Total,
+# and Percentage. For plus Against equals the printed Total. The percents
+# below are the percents that page prints. A check mark denotes the winner.
+# Question 1: For 1,608,115 (76.28%), Against 500,180 (23.72%), Totals 2,108,295.
+# Question 2: For 1,449,651 (68.50%), Against 666,612 (31.50%), Totals 2,116,263.
+# Question 3: For 1,352,309 (62.13%), Against 824,320 (37.87%), Totals 2,176,629.
+# The 24 county rows on each county-breakdown page sum to those For and
+# Against totals.
+#
+# The Official Votes Accepted by County and Canvass report, Report Date
+# 12/3/2026, prints Statewide Total Votes Counted 2,291,460. The Official
+# County and Canvass turnout report of the same date prints Statewide Total
+# Voter Turnout 2,295,318. Question totals are smaller than votes counted
+# because some counted ballots have no vote on that question. The results
+# pages do not print a blank-vote or undervote count.
+#
+# The Board of State Canvassers press release dated December 3, 2026 says the
+# Board earlier that day certified the 2026 General Election results for
+# federal and statewide elected offices and presented the certified findings
+# to the State Board of Elections. The release does not print question vote
+# totals. Election Law § 11-503(a)(2) requires the Board of State Canvassers
+# to determine which questions have received a sufficient number of votes to
+# be adopted or approved. certified_on below is December 3, 2026, the date of
+# that certification release and of the official canvass reports.
+#
+# Passage: Maryland Constitution Article XIV, § 1. If it shall appear to the
+# Governor that a majority of the votes cast at said election on said
+# amendment or amendments, severally, were cast in favor thereof, the
+# Governor shall, by proclamation, declare the amendment adopted. For is a
+# majority of For plus Against on each question.
+# Question 1: For 1,608,115 of 2,108,295.
+# Question 2: For 1,449,651 of 2,116,263.
+# Question 3: For 1,352,309 of 2,176,629.
+# Chapter 155, Section 6 says Section 1 takes effect on the proclamation of
+# the Governor that the constitutional amendment has been adopted. A 2026
+# proclamation declaring these three amendments adopted was not found.
+#
+# Local questions on county and Baltimore City ballots are not included.
+# Chapter 156 of 2026, a proposed amendment later withdrawn by Chapter 882 of
+# the Special Session, was not on the November 3 ballot.
+
+election_id: md-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-12-03
+collected_on: 2026-12-23
+authority: Maryland State Board of Elections
+certification:
+  officer: Maryland Board of State Canvassers
+  board: Board of State Canvassers
+  document_title: Board of State Canvassers Certifies Federal and State General Election Results
+  press_release_url: https://elections.maryland.gov/press_room/documents/2026/GG2026-Board_of_State_Canvassers_Certifies_Results.pdf
+  note: The December 3, 2026 release says the Board of State Canvassers certified the 2026 General Election results and presented the certified findings to the State Board of Elections. The official questions page prints Official results, last refreshed 12/09/2026 05:01:49 PM, and marks For as the winner of each statewide question. The release names federal and statewide elected offices and does not print question totals.
+scope: statewide constitutional amendment questions only; local questions are not included
+pass_rule: A majority of the votes cast on the proposed amendment
+pass_rule_source: Maryland Constitution Article XIV, § 1
+sources:
+  results_page: https://elections.maryland.gov/elections/2026/general_Results/gen_qresults_2026_1_00_ALL_P.html
+  ballot_text_page: https://www.elections.maryland.gov/elections/2026/ballot_questions.html
+  canvass_page: https://elections.maryland.gov/press_room/documents/2026/GG2026-Board_of_State_Canvassers_Certifies_Results.pdf
+  pass_rule_page: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?archived=False&article=c14&enactments=False&section=1
+  files:
+    - title: Official 2026 Gubernatorial General Election Results for All State Questions
+      url: https://elections.maryland.gov/elections/2026/general_Results/gen_qresults_2026_1_00_ALL_P.html
+      sha256: e5dec11d5a4f9a92cccbf80c84d2575cdd60f61c181f51b244e080c10ec01b1a
+      archived: elections/md-2026-11/sources/gen-qresults-state-questions.html
+    - title: Question 1 county breakdown
+      url: https://elections.maryland.gov/elections/2026/general_Results/gen_detail_qresults_2026_1_1.html
+      sha256: dc462e8afd9212e511e4bbf35765860d789628916e3b122a4d5b482438a155c4
+      archived: elections/md-2026-11/sources/gen-detail-q1.html
+    - title: Question 2 county breakdown
+      url: https://elections.maryland.gov/elections/2026/general_Results/gen_detail_qresults_2026_2_1.html
+      sha256: 8ae7fc501c9b3c8826c63fe51efcb2d1975ec018aad80b18c661be5768fafd18
+      archived: elections/md-2026-11/sources/gen-detail-q2.html
+    - title: Question 3 county breakdown
+      url: https://elections.maryland.gov/elections/2026/general_Results/gen_detail_qresults_2026_3_1.html
+      sha256: 91b00d1e28a1b0d3d0bb5b01f03b2b76dde90e2019628f79a5d716af594664f2
+      archived: elections/md-2026-11/sources/gen-detail-q3.html
+    - title: Board of State Canvassers certifies federal and state general election results, December 3, 2026
+      url: https://elections.maryland.gov/press_room/documents/2026/GG2026-Board_of_State_Canvassers_Certifies_Results.pdf
+      sha256: a5b42b8ff10ac68933960132d53d053e2d975e9764ecda359b3e96779aa63d04
+      archived: elections/md-2026-11/sources/GG2026-Board_of_State_Canvassers_Certifies_Results.pdf
+    - title: 2026 Gubernatorial General Official County and Canvass turnout, Report Date 12/3/2026
+      url: https://elections.maryland.gov/press_room/2026_stats/GG26/Official%20County%20and%20Canvass.pdf
+      sha256: 161d44bf6201d51c17b8b9f0f248ae306445378b7fe08267ef5731b96c0d9206
+      archived: elections/md-2026-11/sources/official-county-and-canvass.pdf
+    - title: 2026 Gubernatorial General Official Votes Accepted by County and Canvass, Report Date 12/3/2026
+      url: https://elections.maryland.gov/press_room/2026_stats/GG26/Official%20Votes%20Accepted%20by%20County%20and%20Canvass.pdf
+      sha256: 5ff2ae92b4858a8faf9892717794afb20d834df4224b25ab30d01e1b2228e52a
+      archived: elections/md-2026-11/sources/official-votes-accepted-by-county-and-canvass.pdf
+    - title: Ballot questions for the November 3, 2026 election
+      url: https://www.elections.maryland.gov/elections/2026/ballot_questions.html
+      sha256: f1fbd66424e6e35ebd11662f070980fea8a25649ee9b33cd9ddfd2f5c7016d2c
+      archived: elections/md-2026-11/sources/sbe-ballot-questions.html
+    - title: State Board of Elections proposed constitutional amendment text
+      url: https://www.elections.maryland.gov/elections/2026/SBE_Proposed_Constitutional_Amendment_Text.pdf
+      sha256: 246cb0e745a95fe3e0834e587d889428e394b1d78b05570ff1d90a4808edc3c3
+      archived: elections/md-2026-11/sources/SBE_Proposed_Constitutional_Amendment_Text.pdf
+    - title: Department of Legislative Services state ballot question summaries letter
+      url: https://www.elections.maryland.gov/elections/2026/2026_Ballot_Question_SBE_Letter.pdf
+      sha256: 10d5a8110b8525559dd7bfc11bd6c8eb40fde2de0b2f004539b4878645419739
+      archived: elections/md-2026-11/sources/2026_Ballot_Question_SBE_Letter.pdf
+    - title: Chapter 155, House Bill 604
+      url: https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_155_hb0604t.pdf
+      sha256: 19076c07215af5ef619d046896f4f85a79684abfb9220c058e84addef6a7f479
+      archived: elections/md-2026-11/sources/ch-155-hb0604.pdf
+    - title: Chapter 878, Senate Bill 933
+      url: https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_878_sb0933t.pdf
+      sha256: f932da40dc7b78bcf20290f18511465d974682b5763ae6743842bc92fc6c584a
+      archived: elections/md-2026-11/sources/ch-878-sb0933.pdf
+    - title: Chapter 881, House Bill 2100
+      url: https://mgaleg.maryland.gov/2026S1/Chapters_noln/CH_881_hb2100t.pdf
+      sha256: f8e9e81753fefd68f1ede4db9e52ec15e5c6ce92ff31b91a83995352b272a2be
+      archived: elections/md-2026-11/sources/ch-881-hb2100.pdf
+    - title: Allegany County official general election ballot, November 3, 2026
+      url: https://www.elections.maryland.gov/elections/2026/general_ballots/Allegany.pdf
+      sha256: 42440748262311cb48c8ff83fb4c3a49c29d145006c3fa2468c97b2ccdc32fb6
+      archived: elections/md-2026-11/sources/allegany-general-ballot.pdf
+    - title: Maryland Constitution Article XIV, § 1
+      url: https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?archived=False&article=c14&enactments=False&section=1
+      sha256: bbb30b12d5b9b949780e9a9caa038623821756542902c0e91dbf41e3b0e1cfaa
+      archived: elections/md-2026-11/sources/md-const-article-xiv-section-1.html
+    - title: Election Law Article § 11-503
+      url: https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/11-503.pdf
+      sha256: b7a72aa4c611f63687fc759db1870d79c0dd2f07a20c824beb312cf8dc049e16
+      archived: elections/md-2026-11/sources/election-law-11-503.pdf
+    - title: Question 1 official question text
+      url: https://elections.maryland.gov/elections/2026/general_Results/gen_qtext_2026_S_1.html
+      sha256: 8991564e3872e0fee5328ad79e167a4f3f91bfbc21461be2d00efa7db5c7b06e
+      archived: elections/md-2026-11/sources/gen-qtext-q1.html
+    - title: Question 2 official question text
+      url: https://elections.maryland.gov/elections/2026/general_Results/gen_qtext_2026_S_2.html
+      sha256: f613caa15cb8a4d8735f9b702574083cc7d41367d8e1c6c787604b09c591ce5e
+      archived: elections/md-2026-11/sources/gen-qtext-q2.html
+    - title: Question 3 official question text
+      url: https://elections.maryland.gov/elections/2026/general_Results/gen_qtext_2026_S_3.html
+      sha256: a49b7599ac5cb13b4623312779c4f91e3bfd24b89d200822963e62eb3e90a469
+      archived: elections/md-2026-11/sources/gen-qtext-q3.html
+measures:
+  - code: Question 1
+    ballot_title: Arbitration Reform for State Employees Act of 2026
+    ballot_question: "Providing that each budget submitted by the Governor shall include proposed expenditures necessary to implement wages, hours, fringe benefits, health benefits, and other terms and conditions of employment in each collective bargaining memorandum of understanding with State employees, whether the State and State employees reached those terms and conditions by mutual agreement or through a neutral decider's order."
+    yes_votes: 1608115
+    no_votes: 500180
+    yes_percent: 76.28
+    no_percent: 23.72
+    total_votes: 2108295
+    ballots_cast: 2291460
+    outcome: passed
+    in_project_election: true
+    measure_id: MD-2026-Q1
+    note: The official questions page labels the choices For the Constitutional Amendment and Against the Constitutional Amendment and prints 76.28% and 23.72%. For plus Against is 2108295. For is a majority of the votes cast on the question. The page marks For with a winner check. Early voting 428594 For and 138699 Against; election day 742085 and 268987; mail-in 362666 and 79783; provisional 74770 and 12711.
+  - code: Question 2
+    ballot_title: Temporary Appointments on the Commission on Judicial Disabilities
+    ballot_question: "Authorizing temporary substitute appointments to the Commission on Judicial Disabilities when a member is recused or disqualified, or when a member's term expires. In these situations, the Commission Chair may recall a former member of the Commission, or the Governor, at the request of the Commission Chair, may appoint a temporary substitute member or extend the term of a current member until a permanent replacement is appointed. Only individuals who meet the constitutional eligibility requirements may be recalled or appointed to the Commission."
+    yes_votes: 1449651
+    no_votes: 666612
+    yes_percent: 68.50
+    no_percent: 31.50
+    total_votes: 2116263
+    ballots_cast: 2291460
+    outcome: passed
+    in_project_election: true
+    measure_id: MD-2026-Q2
+    note: The official questions page labels the choices For the Constitutional Amendment and Against the Constitutional Amendment and prints 68.50% and 31.50%. For plus Against is 2116263. For is a majority of the votes cast on the question. The page marks For with a winner check. Early voting 391708 For and 177360 Against; election day 645314 and 367521; mail-in 346206 and 100297; provisional 66423 and 21434.
+  - code: Question 3
+    ballot_title: Election Districts – General Assembly and Representatives in Congress
+    ballot_question: "FOR the purpose of clarifying that certain requirements apply only to districts for the election of members of the Senate of Maryland and the House of Delegates; authorizing the General Assembly to grant original jurisdiction to the Supreme Court of Maryland to review the congressional districting plan of the State; and providing that nothing in the Maryland Constitution provides applicable criteria for the boundaries of a congressional districting plan."
+    yes_votes: 1352309
+    no_votes: 824320
+    yes_percent: 62.13
+    no_percent: 37.87
+    total_votes: 2176629
+    ballots_cast: 2291460
+    outcome: passed
+    in_project_election: true
+    measure_id: MD-2026-Q3
+    note: The official questions page labels the choices For the Constitutional Amendment and Against the Constitutional Amendment and prints 62.13% and 37.87%. For plus Against is 2176629. For is a majority of the votes cast on the question. The page marks For with a winner check. The results title is Election Districts – General Assembly and Representatives in Congress. The State Board ballot-questions page titles the question Electoral Districts – General Assembly and Congressional Representatives. Early voting 367487 For and 216982 Against; election day 592536 and 458824; mail-in 325263 and 125171; provisional 67023 and 23343.
