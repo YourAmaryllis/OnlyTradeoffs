@@ -1,0 +1,181 @@
+# Certified statewide results for Virginia's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Virginia Department of Elections official
+# results system. The public results page is labeled OFFICIAL RESULTS and
+# prints Last Updated Monday, December 7, 2026 at 1:16:04 PM. The election
+# JSON sets isOfficialResults to true, asOf and publishDate to
+# 2026-12-07T18:16:04Z and 2026-12-07T18:16:05Z, and lastUpdated to
+# 2026-12-04T21:18:35Z. The Department states that offices and questions that
+# cross locality lines become official after the State Board of Elections
+# certifies the election. For November elections the State Board must certify
+# results on the first Monday of December, which in 2026 was December 7.
+# certified_on below is December 7, 2026.
+#
+# The official results page prints Yes, No, Percentage, and Votes for each
+# proposed constitutional amendment, and marks Yes as Winner. The percents
+# below are the percents that page prints. The ballot-item JSON prints Yes
+# and No vote counts and a voteTotal. It does not print a percent. Yes plus
+# No equals the printed voteTotal. Each question reports 133 of 133
+# localities. The 133 locality rows in each question JSON sum to those Yes
+# and No totals.
+# Question 1: Yes 2,260,197 (62.87%), No 1,335,082 (37.13%), total 3,595,279.
+# Question 2: Yes 2,100,170 (57.88%), No 1,528,111 (42.12%), total 3,628,281.
+# Question 3: Yes 2,061,817 (56.94%), No 1,559,115 (43.06%), total 3,620,932.
+#
+# The JSON also prints Early Voting, Election Day, Mailed Absentee,
+# Provisional, and Post-Election counts. Those method counts sum to the Yes
+# and No totals. underVoteCount and overVoteCount are null. The election JSON
+# prints totalVoters 6,514,124 and ballotsCast 0.0. The zero ballot count is
+# left as the official file prints it.
+#
+# Passage: Va. Const. art. XII, § 1. If a majority of those voting vote in
+# favor of any amendment, it shall become part of the Constitution on the
+# date prescribed by the General Assembly in submitting the amendment to the
+# voters. Each submitting act states that if a majority of those voting vote
+# in favor of the amendment, it shall become effective on January 1, 2027.
+# Yes is a majority of Yes plus No on each question.
+#
+# The Department of Elections November 2026 amendments list names these three
+# statewide questions. Local referenda on that list are not included. The
+# April 21, 2026 redistricting amendment was a different election.
+
+election_id: va-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-12-07
+collected_on: 2026-12-23
+authority: Virginia Department of Elections
+certification:
+  officer: Virginia State Board of Elections
+  board: State Board of Elections
+  document_title: 2026 November General official results
+  press_release_url: https://www.elections.virginia.gov/results/
+  note: The Department of Elections results page lists the November 3, 2026 General and Special Elections under Official Results. The official results system labels the election OFFICIAL RESULTS, last updated December 7, 2026 at 1:16:04 PM, and marks Yes as the winner of each of the three proposed constitutional amendments. A separate State Board certification PDF was not retrieved.
+scope: statewide constitutional amendments only; local referenda are not included
+pass_rule: A majority of those voting on the proposed amendment
+pass_rule_source: Va. Const. art. XII, § 1
+sources:
+  results_page: https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General
+  ballot_text_page: https://www.elections.virginia.gov/casting-a-ballot/candidate-list/november-2026-proposed-constitutional-amendments/
+  canvass_page: https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/ballot-items
+  pass_rule_page: https://law.lis.virginia.gov/constitution/article12/section1/
+  files:
+    - title: 2026 November General election JSON
+      url: https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General
+      sha256: f0c3b623394484eb3c297f30b14ae154602d1a7921912abad9b1332216d8493d
+      archived: elections/va-2026-11/sources/enr-election.json
+    - title: 2026 November General ballot items JSON
+      url: https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/ballot-items
+      sha256: 5dbb1f534cd3fcbe797084399def9f012c6b4dd446af3103f48ba922ca0cec50
+      archived: elections/va-2026-11/sources/enr-ballot-items.json
+    - title: Proposed Constitutional Amendment Question 1 official results JSON
+      url: https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/ballot-items/01000000-f030-c43d-2e5b-08df1fee534b
+      sha256: 12cb685ef45d571a48898bd122e94d115b7f8dc1008993e42e7fce3463cc406e
+      archived: elections/va-2026-11/sources/enr-question-1.json
+    - title: Proposed Constitutional Amendment Question 2 official results JSON
+      url: https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/ballot-items/01000000-f030-c43d-b8b3-08df1fee537b
+      sha256: 331861b7ecefefad53eb58144e6dc972c39c359fbe9f7b23f8cf04a2ba68ef8f
+      archived: elections/va-2026-11/sources/enr-question-2.json
+    - title: Proposed Constitutional Amendment Question 3 official results JSON
+      url: https://enr.elections.virginia.gov/results/public/api/elections/Virginia/2026-November-General/ballot-items/01000000-f030-c43d-591a-08df1fee53bd
+      sha256: fb7eb4a778e5923354b29cc47d4f7ba8ffa3614f1273125df40133743fe52e78
+      archived: elections/va-2026-11/sources/enr-question-3.json
+    - title: Official results page shell, 2026 November General
+      url: https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General
+      sha256: 98b1904644fc5f4717cf643d359a76997d2e7a732fe2cc1865d582406094b70d
+      archived: elections/va-2026-11/sources/enr-results-page.html
+    - title: Rendered official results text, 2026 November General
+      url: https://enr.elections.virginia.gov/results/public/virginia/elections/2026-November-General
+      sha256: a6114512659fe9694fa5f410224f6c2503a238c9fed2177e8c3f7eae1c5358f3
+      archived: elections/va-2026-11/sources/enr-results-rendered.txt
+    - title: Department of Elections results page
+      url: https://www.elections.virginia.gov/results/
+      sha256: 018327307edae4c3c2a7d5b6485a7782d5fc9cee39558695eb4df26f0d1918ba
+      archived: elections/va-2026-11/sources/elect-results.html
+    - title: November 2026 Proposed Constitutional Amendments and Local Referenda
+      url: https://www.elections.virginia.gov/casting-a-ballot/candidate-list/november-2026-proposed-constitutional-amendments/
+      sha256: a72db499325edd4a8b22b9ee84aa3402f1a06a8fd77c267cfdfa3f8c10d6c0e9
+      archived: elections/va-2026-11/sources/elect-november-2026-amendments-and-local-referenda.html
+    - title: Proposed Constitutional Amendment, Question 1
+      url: https://www.elections.virginia.gov/election-law/proposed-constitutional-amendment-question-1/
+      sha256: 2c820989458d2a0e78c848dd850c95e8302d84e809b778fa3669ca01b6ca1b2f
+      archived: elections/va-2026-11/sources/elect-question-1.html
+    - title: Proposed Constitutional Amendment, Question 2
+      url: https://www.elections.virginia.gov/election-law/proposed-constitutional-amendment-question-2/
+      sha256: 90d495cd81b38678d58d9ab5f0f39764ac741d7bd76825b57b0cabf1b1a27ca5
+      archived: elections/va-2026-11/sources/elect-question-2.html
+    - title: Proposed Constitutional Amendment, Question 3
+      url: https://www.elections.virginia.gov/election-law/proposed-constitutional-amendment-question-3/
+      sha256: 72f019bc0555c70a593b7081eb68ffa1d1bae56a9c3f050f6e15ecdb08b954cd
+      archived: elections/va-2026-11/sources/elect-question-3.html
+    - title: Chapter 2, House Bill 781, 2026 Acts of Assembly
+      url: https://lis.blob.core.windows.net/files/1169226.PDF
+      sha256: 00212c381470ede31c129f44e2a764722253fff1bf96fe44567c8a0ef926c1e9
+      archived: elections/va-2026-11/sources/chap0002-hb781.pdf
+    - title: Chapter 2 HTML, House Bill 781
+      url: https://lis.blob.core.windows.net/files/1169227.HTML
+      sha256: 4d2d05d6c6fa9ee3319c0caffa17584fa741110a1bcb3ceab40884f69f5c2be3
+      archived: elections/va-2026-11/sources/chap0002-hb781.html
+    - title: Chapter 1, House Bill 612, 2026 Acts of Assembly
+      url: https://lis.blob.core.windows.net/files/1169217.PDF
+      sha256: e60c182fd32afcd322e7620e477f7483fc0d3553b7002822638a5188896e5c36
+      archived: elections/va-2026-11/sources/chap0001-hb612.pdf
+    - title: Chapter 1 HTML, House Bill 612
+      url: https://lis.blob.core.windows.net/files/1169218.HTML
+      sha256: d2471ce83f6f92423b109faa198cdfaffbe0f517ad4966817dbe60da131ac11b
+      archived: elections/va-2026-11/sources/chap0001-hb612.html
+    - title: Chapter 4, House Bill 963, 2026 Acts of Assembly
+      url: https://lis.blob.core.windows.net/files/1169221.PDF
+      sha256: 7df038180f661a20efc36d0c84b237c20ee25eeb2b7d618206dbe945d2e457d0
+      archived: elections/va-2026-11/sources/chap0004-hb963.pdf
+    - title: Chapter 4 HTML, House Bill 963
+      url: https://lis.blob.core.windows.net/files/1169222.HTML
+      sha256: c10c94b4a1fb10072ee5ab1b499af2eb345587d6396081ee1e872f5a12d937f4
+      archived: elections/va-2026-11/sources/chap0004-hb963.html
+    - title: Constitution of Virginia, Article XII, Section 1
+      url: https://law.lis.virginia.gov/constitution/article12/section1/
+      sha256: 2d18c155e3dd26c90364e903fc8e0a3ef26c3f328c1357f9a01e5107a13e6eb6
+      archived: elections/va-2026-11/sources/va-const-article-12-section-1.html
+    - title: Code of Virginia § 24.2-684
+      url: https://law.lis.virginia.gov/vacode/title24.2/chapter6/section24.2-684/
+      sha256: 3514047bc2b3b118e973828dea2529cb8ef8bba1c70c74565e765ee11902fcb4
+      archived: elections/va-2026-11/sources/va-code-24.2-684.html
+measures:
+  - code: Proposed Constitutional Amendment Question 1
+    ballot_title: Proposed Constitutional Amendment Question 1
+    ballot_question: "Question: Should the Constitution of Virginia be amended to (i) protect the freedom to make personal decisions about prenatal care, childbirth, postpartum care, birth control, abortion, miscarriage management, and fertility care; (ii) protect doctors, nurses, and patients from being punished for these decisions; and (iii) allow for restrictions on access to abortion during the third trimester of pregnancy except when the patient's health is at risk or the pregnancy cannot survive?"
+    yes_votes: 2260197
+    no_votes: 1335082
+    yes_percent: 62.87
+    no_percent: 37.13
+    total_votes: 3595279
+    outcome: passed
+    in_project_election: true
+    measure_id: VA-2026-Q1
+    note: The official results page prints Yes 2,260,197 (62.87%) and No 1,335,082 (37.13%) and marks Yes as Winner. Yes plus No equals 3,595,279, the voteTotal in the question JSON. The 133 locality rows sum to those Yes and No totals. Method counts in the JSON are Early Voting 830,476 and 456,131; Election Day 1,103,998 and 801,208; Mailed Absentee 261,453 and 61,181; Provisional 42,326 and 11,885; Post-Election 21,944 and 4,677. Yes is a majority of the votes cast on the question. Chapter 2 makes the amendment effective on January 1, 2027.
+  - code: Proposed Constitutional Amendment Question 2
+    ballot_title: Proposed Constitutional Amendment Question 2
+    ballot_question: "Question: Should the Constitution of Virginia be amended to (i) remove the ban on same-sex marriage; (ii) affirm that two adults may marry regardless of sex, gender, or race; and (iii) require all legally valid marriages to be treated equally under the law?"
+    yes_votes: 2100170
+    no_votes: 1528111
+    yes_percent: 57.88
+    no_percent: 42.12
+    total_votes: 3628281
+    outcome: passed
+    in_project_election: true
+    measure_id: VA-2026-Q2
+    note: The official results page prints Yes 2,100,170 (57.88%) and No 1,528,111 (42.12%) and marks Yes as Winner. Yes plus No equals 3,628,281, the voteTotal in the question JSON. The 133 locality rows sum to those Yes and No totals. Method counts in the JSON are Early Voting 772,737 and 524,615; Election Day 1,027,682 and 895,345; Mailed Absentee 238,499 and 87,493; Provisional 39,987 and 14,845; Post-Election 21,265 and 5,813. Yes is a majority of the votes cast on the question. Chapter 1 makes the amendment effective on January 1, 2027.
+  - code: Proposed Constitutional Amendment Question 3
+    ballot_title: Proposed Constitutional Amendment Question 3
+    ballot_question: "Question: Should the Constitution of Virginia be amended (i) to provide for the fundamental right to vote in the Commonwealth, (ii) to revise the qualifications of voters so that a person convicted of a felony is not entitled to vote during his period of incarceration but is automatically invested with the right to vote upon release from incarceration, and (iii) to update the existing prohibition on voting by persons found to be mentally incompetent to instead apply to persons who have been found to lack the capacity to understand the act of voting?"
+    yes_votes: 2061817
+    no_votes: 1559115
+    yes_percent: 56.94
+    no_percent: 43.06
+    total_votes: 3620932
+    outcome: passed
+    in_project_election: true
+    measure_id: VA-2026-Q3
+    note: The official results page prints Yes 2,061,817 (56.94%) and No 1,559,115 (43.06%) and marks Yes as Winner. Yes plus No equals 3,620,932, the voteTotal in the question JSON. The 133 locality rows sum to those Yes and No totals. Method counts in the JSON are Early Voting 776,079 and 519,681; Election Day 989,157 and 930,214; Mailed Absentee 236,938 and 87,476; Provisional 39,600 and 14,866; Post-Election 20,043 and 6,878. Yes is a majority of the votes cast on the question. Chapter 4 makes the amendment effective on January 1, 2027.
