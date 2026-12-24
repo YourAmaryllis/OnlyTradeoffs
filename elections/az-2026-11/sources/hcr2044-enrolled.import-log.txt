@@ -1,0 +1,15 @@
+Import log for hcr2044-enrolled.pdf (sha256 96c1a784943789816cfd54204883e962c3feb0211a4b49ca51fa469a94311896)
+Source: https://www.azleg.gov/alispdfs/council/2026BallotMeasures/HCR2044%20-%2057TH%202nd.pdf
+Tool: manual extract from the enrolled concurrent-resolution PDF linked on the Arizona Legislature 2026 Ballot Measures Analyses page. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled concurrent resolution.
+Retrieval: downloaded on 2026-12-24 from the Arizona Legislature concurrent-resolution PDF. Live azsos.gov requests returned a Cloudflare challenge. The Secretary of State 2026 Publicity Pamphlet, saved from an Internet Archive copy of the official Secretary of State URL, reprints the same resolution text for this proposition.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/az-2026-11/sources/2026-AZ-Publicity-Pamphlet.pdf
+- elections/az-2026-11/sources/2026-Ballot-Language-English-2026-0819.pdf
+- elections/az-2026-11/sources/sos-ballot-measures.html
+The Secretary of State pamphlet lists this proposition on the November 3, 2026 ballot. Legislative Council analyses, ballot-language summaries, and campaign arguments in the pamphlet are not the legal text and were not used as clauses.
+kept the resolving clause, the proposed constitutional or statutory text, the submission clause, and the passage-and-filing lines
+page headers, page numbers, running bill numbers, and line numbers removed; layout spacing collapsed to single spaces; a hyphen at a line end was joined to the next line
+The official ballot title and the pamphlet Vote Yes / Vote No lines were kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+Clauses follow the enrolled resolution's own order.
+Clauses: 13. Words: 1208.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
