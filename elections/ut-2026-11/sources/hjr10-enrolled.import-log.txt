@@ -1,0 +1,24 @@
+Import log for hjr10-enrolled.pdf (sha256 32eb2e718edf3659685dd86ba5307bd31e8eb8d5c37a840bf00b3ecfc5679b88)
+Source: https://le.utah.gov/Session/2025/bills/enrolled/HJR010.pdf
+Tool: manual extract from the archived enrolled House Joint Resolution 10. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled joint resolution.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/ut-2026-11/sources/2026-voter-information-pamphlet.pdf (Lieutenant Governor 2026 Voter Information Pamphlet; prints the ballot title, analysis, arguments, and full text of Constitutional Amendment A)
+- elections/ut-2026-11/sources/2026-vip-ballot-questions-amendment-a.pdf (pamphlet extract for Constitutional Amendment A)
+- elections/ut-2026-11/sources/2026-proposed-constitutional-amendments.pdf (Legislature 2026 Proposed Constitutional Amendments; reprints H.J.R. 10 and S.J.R. 2)
+- elections/ut-2026-11/sources/2026-general-election-certification-amended-09-21.pdf (Lieutenant Governor amended certification, September 21, 2026; ballot titles, and the statement that no statewide ballot propositions qualified)
+- elections/ut-2026-11/sources/2026-general-election-state-canvass-certification.pdf (State Board of Canvassers certification, November 23, 2026; Constitutional Amendment A For 617,899 and Against 395,129)
+- elections/ut-2026-11/sources/hb481-enrolled.pdf (enrolled H.B. 481; contingent implementing statute named in the pamphlet, not part of the constitutional text)
+- elections/ut-2026-11/sources/utah-constitution-article-xxiii-section-1.pdf and .html (current Article XXIII, Section 1, including the version effective until 1/1/2027; not attached as current_law)
+- elections/ut-2026-11/sources/utah-constitution-article-xxiii.pdf (Article XXIII, including the ratification rule)
+
+kept the resolving clause, Section 1's proposing sentence, the Article XXIII Section 1 heading, both paragraphs of the proposed section, Section 2 on submittal to voters, and Section 3 on the contingent effective date
+the enrolled heading, sponsors, long title, highlighted provisions, and page furniture kept out of the clauses
+ballot title, impartial analysis, fiscal note, and arguments kept out of the clauses; the ballot title is the ballot label in election.yaml, and models are not sent the ballot label
+layout spacing inside the resolution collapsed to single spaces; line breaks kept between the resolving clause, Section 1, the heading, each paragraph, Section 2, and Section 3
+the enrolled PDF prints "Article XXIII, Section 1 ." with a space before the period; that spacing is kept
+the enrolled PDF prints the deleted newspaper clause in brackets: "published[ in at least one newspaper in every county of the state, where a newspaper is published, for two months] , in a manner provided by statute"; the brackets, the deleted words, and the space before the comma after the closing bracket are kept as printed
+the pamphlet full-text pages print the old newspaper words and the new statute words in one sentence without brackets; the clauses follow the enrolled resolution
+Clauses follow the enrolled resolution's own order: the resolving clause, Section 1, the heading, the publication paragraph, the revision paragraph, Section 2, and Section 3.
+Current law was not attached. The California, Kentucky, Kansas, West Virginia, Wyoming, Iowa, Minnesota, New Hampshire, and Ohio November 2026 measure files also leave current_law null.
+The Lieutenant Governor certification and the canvass call the measure Constitutional Amendment A. That is the code in election.yaml.
+The September 21, 2026 amended certification states that no statewide ballot propositions qualified for the 2026 general election ballot, and that Constitutional Amendment A and Constitutional Amendment B shall appear.

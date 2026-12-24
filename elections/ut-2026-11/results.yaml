@@ -1,0 +1,122 @@
+# Certified statewide results for Utah's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Lieutenant Governor 2026 General Election State
+# Canvass Certification, linked from vote.utah.gov. The State Board of Canvassers
+# met at noon on Monday, November 23, 2026, under Utah Code 20A-4-306. The
+# certification page is signed that day by Derek Brown, Attorney General;
+# Tina M. Cannon, State Auditor; and Marlo M. Oaks, State Treasurer. The text
+# layer of that page names only the State Treasurer; the other two names are
+# printed under handwritten signatures on the page image.
+#
+# The canvass prints For and Against for each constitutional amendment, a
+# percent of votes, and Total Votes Cast in Contest. For and Against sum to
+# those printed contest totals. Percents below are the percents the canvass
+# prints.
+#
+# County rows for the 29 counties sum to the printed statewide totals.
+# The canvass prints 1,784,470 active registered voters and 1,058,813 total
+# ballots cast (59.33%).
+#
+# The Lieutenant Governor news page dated November 23, 2026, states that the
+# state board of canvassers voted unanimously to certify the 2026 General
+# Election results. The archived canvass minutes PDF is marked DRAFT.
+# Those draft minutes say Constitutional Amendment A passed with a majority
+# of votes cast in favor and Constitutional Amendment B failed, receiving a
+# majority of votes against. They also say San Juan County narrowed a
+# reconciliation discrepancy to a single ballot.
+#
+# The State Auditor letter dated November 20, 2026, in the same canvass PDF,
+# reports no differences in statewide vote totals compared with county reports.
+# The one noted difference is Wasatch County active registered voters:
+# 21,953 on November 1, 2026, versus 21,985 on October 30, 2026, in the canvass.
+#
+# Utah Constitution Article XXIII, Section 1: if a majority of the electors
+# voting thereon shall approve the same, such amendment or amendments shall
+# become part of this Constitution. Each joint resolution's Section 3 uses
+# the same majority-of-those-voting rule. For Amendment A, For is a majority
+# of For plus Against. For Amendment B, Against is a majority of For plus
+# Against.
+
+election_id: ut-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-23
+collected_on: 2026-12-23
+authority: Utah Lieutenant Governor
+certification:
+  officer: Deidre M. Henderson, Lieutenant Governor
+  board: State Board of Canvassers
+  document_title: 2026 General Election State Canvass Certification
+  press_release_url: https://ltgovernor.utah.gov/uncategorized/2026-general-election-canvass/
+  note: The certification page states that the State Board of Canvassers met at noon on Monday, November 23, 2026, under Utah Code 20A-4-306, and that the attached report contains the official number of votes cast. The Lieutenant Governor news page states that the board voted unanimously to certify the results. The amendment totals are printed on the Constitutional Amendments page of the canvass.
+scope: statewide constitutional amendments only; county and local questions are not included; the September 21, 2026 amended certification states that no statewide ballot propositions qualified
+pass_rule: A majority of the electors voting on the amendment
+pass_rule_source: Utah Constitution Article XXIII, Section 1
+sources:
+  results_page: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+  ballot_text_page: https://le.utah.gov/Session/2025/bills/enrolled/HJR010.pdf
+  ballot_language_page: https://vote.utah.gov/wp-content/uploads/2026/09/2026-General-Election-Certification-Amended-09-21.pdf
+  pamphlet_page: https://vote.utah.gov/wp-content/uploads/2026/09/2026-Voter-Information-Pamphlet.pdf
+  pass_rule_page: https://le.utah.gov/xcode/ArticleXXIII/UC_AXXIII_S1_1800010118000101.html
+  files:
+    - title: 2026 General Election State Canvass Certification
+      url: https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf
+      sha256: d6a7f53fd7eb330b9b0b273548efc8cf7c722919db0df630bda036604c356d71
+      archived: elections/ut-2026-11/sources/2026-general-election-state-canvass-certification.pdf
+    - title: 2026 General Election Canvass, Lieutenant Governor news page
+      url: https://ltgovernor.utah.gov/uncategorized/2026-general-election-canvass/
+      sha256: 6df5d6b1452d65d25a4c86267bc5362ba4f87f56396326088f66c2d555bebda3
+      archived: elections/ut-2026-11/sources/ltgov-2026-general-election-canvass.html
+    - title: DRAFT minutes, State Board of Canvassers, November 23, 2026
+      url: https://www.utah.gov/pmn/files/1534741.pdf
+      sha256: 372ede299ea523268664692da2126b0462ee1cf65f15f318ed5391cf64437dcb
+      archived: elections/ut-2026-11/sources/2026-general-election-canvass-minutes-draft.pdf
+    - title: Amended 2026 General Election Certification, September 21, 2026
+      url: https://vote.utah.gov/wp-content/uploads/2026/09/2026-General-Election-Certification-Amended-09-21.pdf
+      sha256: 1d1a009e5754194c05b70666a1c7ee200c252f87f18c1fe6f1c00f65621a0956
+      archived: elections/ut-2026-11/sources/2026-general-election-certification-amended-09-21.pdf
+    - title: 2026 Voter Information Pamphlet
+      url: https://vote.utah.gov/wp-content/uploads/2026/09/2026-Voter-Information-Pamphlet.pdf
+      sha256: 5869a5a4052a20a67d248a12aa35e9cacdfc7f61e9938907a89da76f4c78a434
+      archived: elections/ut-2026-11/sources/2026-voter-information-pamphlet.pdf
+    - title: Enrolled House Joint Resolution 10
+      url: https://le.utah.gov/Session/2025/bills/enrolled/HJR010.pdf
+      sha256: 32eb2e718edf3659685dd86ba5307bd31e8eb8d5c37a840bf00b3ecfc5679b88
+      archived: elections/ut-2026-11/sources/hjr10-enrolled.pdf
+    - title: Enrolled Senate Joint Resolution 2
+      url: https://le.utah.gov/Session/2025/bills/enrolled/SJR002.pdf
+      sha256: 3a3aac2388b998fb7b6e2dfd88db7bee9245bcfb236657306dc2df2a5a7a2634
+      archived: elections/ut-2026-11/sources/sjr2-enrolled.pdf
+    - title: Utah Constitution Article XXIII, Section 1
+      url: https://le.utah.gov/xcode/ArticleXXIII/UC_AXXIII_S1_1800010118000101.html
+      sha256: e90c5d38c731737148f901e4bcf54f24e7973a63929ef43f366913a3e42b1995
+      archived: elections/ut-2026-11/sources/utah-constitution-article-xxiii-section-1.html
+measures:
+  - code: Constitutional Amendment A
+    ballot_title: "Constitutional Amendment A"
+    ballot_question: "Shall the Utah Constitution be amended to change how proposed constitutional amendments are published, requiring publication for 60 days immediately before the general election in a manner established by state law instead of in newspapers?"
+    yes_votes: 617899
+    no_votes: 395129
+    yes_percent: 61.00
+    no_percent: 39.00
+    total_votes: 1013028
+    ballots_cast: 1058813
+    outcome: approved
+    in_project_election: true
+    measure_id: UT-2026-A
+    note: The canvass labels the two choices For and Against. yes_votes and no_votes are For and Against. yes_percent and no_percent are the percents the canvass prints. total_votes is the printed Total Votes Cast in Contest. ballots_cast is the canvass statewide Total Ballots Cast. The canvass does not print under votes or over votes.
+  - code: Constitutional Amendment B
+    ballot_title: "Constitutional Amendment B"
+    ballot_question: "Shall the Utah Constitution be amended to require that citizen-proposed laws that increase taxes compared to existing law be approved by at least 60% of voters, instead of a simple majority?"
+    yes_votes: 394112
+    no_votes: 628133
+    yes_percent: 38.55
+    no_percent: 61.45
+    total_votes: 1022245
+    ballots_cast: 1058813
+    outcome: defeated
+    in_project_election: true
+    measure_id: UT-2026-B
+    note: The canvass labels the two choices For and Against. yes_votes and no_votes are For and Against. yes_percent and no_percent are the percents the canvass prints. total_votes is the printed Total Votes Cast in Contest. ballots_cast is the canvass statewide Total Ballots Cast. The canvass does not print under votes or over votes.
