@@ -1,0 +1,24 @@
+Import log for ch-155-hb0604.pdf (sha256 19076c07215af5ef619d046896f4f85a79684abfb9220c058e84addef6a7f479)
+Source: https://mgaleg.maryland.gov/2026RS/Chapters_noln/CH_155_hb0604t.pdf
+Tool: manual extract from the archived chaptered Act. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Maryland chapter.
+Retrieval: downloaded on 2026-12-23 from the chapter PDF linked as Text - Chapter on the House Bill 604 details page. The State Board of Elections ballot-questions page links that bill as Ch. 155 of the 2026 Legislative Session.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/md-2026-11/sources/SBE_Proposed_Constitutional_Amendment_Text.pdf
+- elections/md-2026-11/sources/sbe-ballot-questions.html
+- elections/md-2026-11/sources/allegany-general-ballot.pdf
+- elections/md-2026-11/sources/2026_Ballot_Question_SBE_Letter.pdf
+- elections/md-2026-11/sources/hb0604-details.html
+
+kept the chapter caption, title, code references, Section 1 and the amended statutes, Section 2 and Article III, Section 52 as the chapter prints it, Sections 3 through 6, and the approval line
+the sample ballot question printed in Section 4(b)(2) kept out of the clauses; the certified ballot question is the ballot label in election.yaml, and models are not sent the ballot label
+page headers, running titles, and page numbers kept out of the clauses
+layout spacing collapsed to single spaces; line breaks in the PDF were joined
+the PDF prints an en dash in Article – State Finance and Procurement, in section numbers such as 7–108, and in Three–fifths; the clauses keep that character
+the PDF prints a curly apostrophe in Governor's, Association's, Maryland's, and similar words; the clauses keep that character
+the PDF prints curly quotation marks around Budget Bill and around For the Constitutional Amendment; the clauses keep those characters
+bracketed deletions and capital-letter additions are kept as the chapter prints them
+Clauses follow the chapter's own order.
+Section 1 of the Act is contingent on ratification of the constitutional amendment in Section 2. The clauses keep Section 1 because that statutory text is part of the chaptered Act submitted with the amendment.
+The State Board amendment-text PDF prints a shorter Article III, Section 52 excerpt. That excerpt omits STATE INSTITUTIONS OF HIGHER EDUCATION and INCLUDING HIGHER EDUCATION. The clauses follow Chapter 155.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+Local questions on county and Baltimore City ballots are not included.
