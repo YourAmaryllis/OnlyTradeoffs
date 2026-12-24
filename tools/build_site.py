@@ -38,6 +38,9 @@ from quotes import spans as quote_spans, ws  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATES = ROOT / "site/templates"
 STATIC = ROOT / "site/static"
+# Cloudflare Workers rejects any published asset of 25 MiB or more.
+ASSET_LIMIT = 25 * 1024 * 1024
+PART_SIZE = 20 * 1024 * 1024
 
 
 def slug(s):
@@ -89,7 +92,7 @@ def views(rec):
     return shown, by_domain, by_clause, counts
 
 
-def zip_bundle(path, files):
+def zip_bytes(files):
     """files: {archive name: bytes}. Fixed timestamps so identical inputs give identical zips."""
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, "w", zipfile.ZIP_DEFLATED) as z:
@@ -97,8 +100,95 @@ def zip_bundle(path, files):
             zi = zipfile.ZipInfo(name, date_time=(2026, 1, 1, 0, 0, 0))
             zi.compress_type = zipfile.ZIP_DEFLATED
             z.writestr(zi, files[name])
-    path.write_bytes(buf.getvalue())
-    return hashlib.sha256(buf.getvalue()).hexdigest()
+    return buf.getvalue()
+
+
+def zip_bundle(path, files):
+    data = zip_bytes(files)
+    path.write_bytes(data)
+    return hashlib.sha256(data).hexdigest()
+
+
+def publish_bytes(dest, name, data):
+    """Write one published file, or numbered parts plus a reassembly note, each under the host limit.
+
+    Returns the filename a page should link and the part names (empty when the file is published whole).
+    The original bytes are unchanged: concatenating the parts restores them.
+    """
+    if len(data) < ASSET_LIMIT:
+        (dest / name).write_bytes(data)
+        return name, []
+    parts = []
+    for i in range(0, len(data), PART_SIZE):
+        chunk = data[i:i + PART_SIZE]
+        if len(chunk) >= ASSET_LIMIT:
+            raise SystemExit(f"{name} part is {len(chunk)} bytes; published files must be under {ASSET_LIMIT}")
+        part = f"{name}.part{len(parts) + 1}"
+        (dest / part).write_bytes(chunk)
+        parts.append(part)
+    digest = hashlib.sha256(data).hexdigest()
+    note = "\n".join([
+        f"The complete file {name} is {len(data)} bytes, at or above the 25 MiB publish limit ({ASSET_LIMIT} bytes).",
+        f"SHA-256 of the complete file: {digest}",
+        "These parts are the original bytes, in order. Concatenate them to restore the file:",
+        *[f"  {part}" for part in parts],
+        f"cat {' '.join(parts)} > {name}",
+        "No content is dropped or rewritten.",
+        "",
+    ])
+    linked = f"{name}.parts.txt"
+    (dest / linked).write_text(note)
+    restored = b"".join((dest / part).read_bytes() for part in parts)
+    if restored != data or hashlib.sha256(restored).hexdigest() != digest:
+        raise SystemExit(f"reassembly of {name} did not match the original bytes")
+    return linked, parts
+
+
+def archive_files(archived):
+    """Bundle entries for an archived source. Large files are stored as the same byte parts."""
+    if not archived:
+        return {}
+    path = ROOT / archived
+    name = Path(archived).name
+    data = path.read_bytes()
+    if len(data) < ASSET_LIMIT:
+        return {f"source/{name}": data}
+    entries = {}
+    parts = []
+    for i in range(0, len(data), PART_SIZE):
+        part = f"source/{name}.part{len(parts) + 1}"
+        entries[part] = data[i:i + PART_SIZE]
+        parts.append(Path(part).name)
+    digest = hashlib.sha256(data).hexdigest()
+    entries["source/README-reassembly.txt"] = (
+        f"The archived file {name} is {len(data)} bytes, at or above the 25 MiB publish limit.\n"
+        f"SHA-256 of the complete file: {digest}\n"
+        "Concatenate these parts, in order, to restore the original bytes:\n"
+        + "\n".join(parts) + "\n"
+        f"cat {' '.join(parts)} > {name}\n"
+    ).encode()
+    return entries
+
+
+def publish_zip(dest, name, data):
+    """Publish a zip, splitting it when the zip itself would be at or above the host limit.
+
+    Returns the linked filename, part names, and the SHA-256 of the complete zip.
+    """
+    digest = hashlib.sha256(data).hexdigest()
+    if len(data) >= ASSET_LIMIT and (dest / name).exists():
+        (dest / name).unlink()
+    linked, parts = publish_bytes(dest, name, data)
+    return linked, parts, digest
+
+
+def assert_published_sizes(root):
+    bad = []
+    for path in root.rglob("*"):
+        if path.is_file() and path.stat().st_size >= ASSET_LIMIT:
+            bad.append(f"{path.relative_to(root)} {path.stat().st_size} bytes")
+    if bad:
+        raise SystemExit("published files at or above 25 MiB:\n" + "\n".join(bad))
 
 
 BUNDLE_README = """Only Tradeoffs: verification bundle for {code} ({ballot_label}), {election}
@@ -139,10 +229,19 @@ def build_measure(election, m_entry, concerns, concerns_path, out_root, env, run
         # Publish our archived copy of the official source next to the page, and the import log.
         arch = ROOT / src["archived"]
         out.mkdir(parents=True, exist_ok=True)
-        meta["source_copy"] = "source" + arch.suffix
-        shutil.copyfile(arch, out / meta["source_copy"])
-        log = arch.with_suffix(".import-log.txt")
-        if log.exists():
+        linked, parts = publish_bytes(out, "source" + arch.suffix, arch.read_bytes())
+        meta["source_copy"] = linked
+        meta["source_parts"] = parts
+        meta["source_split"] = bool(parts)
+        # A shared source file can have one import log per measure. Use the log
+        # named on the measure when it is recorded; otherwise use the sibling log.
+        if src.get("import_log"):
+            log = arch.parent / src["import_log"]
+            if not log.is_file():
+                raise SystemExit(f"{measure['measure_id']}: missing import log {log}")
+        else:
+            log = arch.with_suffix(".import-log.txt")
+        if log.is_file():
             meta["source_log"] = "import-log.txt"
             shutil.copyfile(log, out / "import-log.txt")
     rec.update(meta=meta, election_id=election["id"], synthetic=election.get("synthetic", False))
@@ -159,8 +258,7 @@ def build_measure(election, m_entry, concerns, concerns_path, out_root, env, run
                                            concern_version=election["pins"]["concern_list_version"],
                                            prompt_version=election["pins"]["prompt_version"]).encode(),
         "measure.json": mpath.read_bytes(),
-        **({f"source/{Path(meta['source']['archived']).name}": (ROOT / meta["source"]["archived"]).read_bytes()}
-           if meta["source"].get("archived") else {}),
+        **archive_files(meta["source"].get("archived")),
         "values.yaml": Path(concerns_path).read_bytes(),
         "schema.json": (ROOT / f"schema/eval-output-{election['pins']['prompt_version']}.schema.json").read_bytes(),
         "prompt.txt": paste.encode(),
@@ -173,7 +271,12 @@ def build_measure(election, m_entry, concerns, concerns_path, out_root, env, run
         files[f"tools/{f}"] = (ROOT / "tools" / f).read_bytes()
     for f in sorted((runs_dir / measure["measure_id"]).rglob("*.json")):
         files[f"runs/{f.relative_to(runs_dir / measure['measure_id'])}"] = f.read_bytes()
-    rec["bundle_sha256"] = zip_bundle(out / "bundle.zip", files)
+    bundle = zip_bytes(files)
+    linked, parts, digest = publish_zip(out, "bundle.zip", bundle)
+    rec["bundle_sha256"] = digest
+    rec["bundle_file"] = linked
+    rec["bundle_parts"] = parts
+    rec["bundle_split"] = bool(parts)
     (out / "data.json").write_text(json.dumps(rec, indent=2, ensure_ascii=False))
 
     # quotes to highlight: evidence of every shown or disputed concern
@@ -275,7 +378,11 @@ def main():
     portable = ROOT / "dist/portable"
     if portable.exists():
         files = {str(p.relative_to(portable)): p.read_bytes() for p in portable.rglob("*") if p.is_file()}
-        zip_bundle(out_root / "verify/only-tradeoffs-packs.zip", files)
+        packs = zip_bytes(files)
+        linked, _, _ = publish_zip(out_root / "verify", "only-tradeoffs-packs.zip", packs)
+        if linked != "only-tradeoffs-packs.zip":
+            print(f"verify packs published as {linked} because the zip is at or above 25 MiB")
+    assert_published_sizes(out_root)
     print(f"site → {out_root} ({sum(1 for _ in out_root.rglob('*.html'))} pages)")
 
 

@@ -199,10 +199,14 @@
     <p>{{ meta.source_name or 'Official text' }}.</p>
     <ul>
       <li><a href="{{ meta.source.url }}">Official copy</a> <span class="small muted">({{ meta.source.url | host }}, fetched {{ meta.source.fetched_at }})</span></li>
-      {% if meta.source_copy %}<li><a href="{{ meta.source_copy }}">Our archived copy</a> <span class="small muted">SHA-256 <code>{{ meta.source.sha256[:16] }}…</code>, the same file as fetched</span></li>{% endif %}
+      {% if meta.source_parts %}
+      <li><a href="{{ meta.source_copy }}">Our archived copy, published in parts</a> <span class="small muted">SHA-256 <code>{{ meta.source.sha256[:16] }}…</code> is the complete fetched file. The host rejects a single file of 25 MiB or more, so the same bytes are split and can be concatenated in the order on that page.</span>
+        <ul>{% for part in meta.source_parts %}<li><a href="{{ part }}">{{ part }}</a></li>{% endfor %}</ul>
+      </li>
+      {% elif meta.source_copy %}<li><a href="{{ meta.source_copy }}">Our archived copy</a> <span class="small muted">SHA-256 <code>{{ meta.source.sha256[:16] }}…</code>, the same file as fetched</span></li>{% endif %}
       {% if meta.source_log %}<li><a href="{{ meta.source_log }}">Import log</a> <span class="small muted">every change made turning the file into the text above (layout only)</span></li>{% endif %}
     </ul>
-    {% if meta.source_copy and meta.source_copy.endswith('.pdf') %}<p class="small muted">This file is a scan. Its text was read by machine (OCR), so a few words above may differ from the scan. The scan is the authority.</p>{% endif %}
+    {% if meta.source_copy and (meta.source_copy.endswith('.pdf') or (meta.source_parts and meta.source_parts[0].startswith('source.pdf'))) %}<p class="small muted">This file is a scan. Its text was read by machine (OCR), so a few words above may differ from the scan. The scan is the authority.</p>{% endif %}
   </div>
   {% endif %}
 </section>
@@ -236,7 +240,13 @@
 <section id="verify" class="verify">
   <h2>Verify this</h2>
   <ul>
+    {% if m.bundle_parts %}
+    <li><a href="{{ m.bundle_file }}">Download the bundle parts</a>: the zip is at or above 25 MiB, so it is published in parts. Concatenate them to restore the bundle of text, value list, prompts, schema, every model reply, and the scripts. <span class="small muted">SHA-256 of the complete zip <code>{{ m.bundle_sha256[:16] }}…</code></span>
+      <ul>{% for part in m.bundle_parts %}<li><a href="{{ part }}" download>{{ part }}</a></li>{% endfor %}</ul>
+    </li>
+    {% else %}
     <li><a href="bundle.zip" download>Download the bundle</a>: text, value list, prompts, schema, every model reply, and the scripts. <span class="small muted">SHA-256 <code>{{ m.bundle_sha256[:16] }}…</code></span></li>
+    {% endif %}
     <li><button type="button" class="copy" data-src="prompt.txt">Copy the prompt</button> and paste it into any AI chat. Compare its results with the ones above.</li>
     <li>Or run it with your own API keys: <code>python3 tools/run_eval.py measure.json --provider &lt;vendor&gt; --model &lt;id&gt; --runs 3</code> (instructions in the bundle).</li>
   </ul>
