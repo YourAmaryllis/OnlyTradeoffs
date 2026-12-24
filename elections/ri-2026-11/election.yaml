@@ -1,0 +1,58 @@
+id: ri-2026-11
+name: Rhode Island, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: ri
+  name: Rhode Island
+  type: state
+# Each measure file holds the clauses the models read, imported from Article 5 of
+# Chapter 084 of the Public Laws of 2026, the capital development program bond
+# article. The Secretary of State handbook cites that chapter for Questions 1
+# through 5. The Board of Elections official results list those five statewide
+# questions and no other statewide question. City, town, and other local
+# questions on the same ballot are not included.
+# Voters approve or reject each project separately. Each measure file keeps the
+# article heading, the Section 1 submission language, that question's Section 1
+# project text, Sections 2 through 5, the general Section 6 proceeds rules, that
+# question's Section 6 proceeds text, and Sections 7 through 13. The other
+# questions' project descriptions stay in the archived Article 5 HTML and are
+# not clauses of this measure.
+# Ballot labels are the official results contest names and the project wording
+# printed in Article 5. They are never sent to a model. The handbook explanations
+# are summaries and were not used as clauses.
+measures:
+- file: elections/ri-2026-11/measures/RI-2026-Q1.json
+  code: Question 1
+  ballot_label: "1. HIGHER EDUCATION FACILITIES - $275,000,000. Approval of this question will allow the State to issue general obligation bonds, refunding bonds, and/or temporary notes in an amount not to exceed two hundred and seventy-five million dollars ($275,000,000) for capital improvements to higher education facilities, to be allocated as follows: (a) University of Rhode Island Integrated Health Building $165,000,000; (b) RIC Adams Library Renovations $50,000,000; (c) CCRI Workforce Innovation Center $60,000,000."
+  jurisdiction: ri
+  kind: bond
+  source_name: Chapter 084 of the Public Laws of 2026, Article 5, Question 1, Rhode Island General Assembly
+- file: elections/ri-2026-11/measures/RI-2026-Q2.json
+  code: Question 2
+  ballot_label: "2. HOUSING AND HOMEOWNERSHIP - $120,000,000. Approval of this question will allow the State to issue general obligation bonds, refunding bonds, and/or temporary notes in an amount not to exceed one hundred and twenty million dollars ($120,000,000) to increase and preserve the availability of affordable and accessible housing to meet the needs of all Rhode Islanders and support community revitalization through the redevelopment of existing structures, new construction, property acquisition, and infrastructure improvements. Of this amount, at least twenty-five million dollars ($25,000,000) shall be allocated towards increasing production of housing intended for homeownership and up to ten million dollars ($10,000,000) may be used to support a program for public housing development."
+  jurisdiction: ri
+  kind: bond
+  source_name: Chapter 084 of the Public Laws of 2026, Article 5, Question 2, Rhode Island General Assembly
+- file: elections/ri-2026-11/measures/RI-2026-Q3.json
+  code: Question 3
+  ballot_label: "3. ECONOMIC DEVELOPMENT - $100,000,000. Approval of this question will allow the State to issue general obligation bonds, refunding bonds, and/or temporary notes in an amount not to exceed one hundred million dollars ($100,000,000) to fund industrial facilities infrastructure improvements for economic development purposes to fund site development and growth industry infrastructure, to be allocated as follows: (a) Site Development $55,000,000; (b) Growth Industry Infrastructure $45,000,000."
+  jurisdiction: ri
+  kind: bond
+  source_name: Chapter 084 of the Public Laws of 2026, Article 5, Question 3, Rhode Island General Assembly
+- file: elections/ri-2026-11/measures/RI-2026-Q4.json
+  code: Question 4
+  ballot_label: "4. CULTURAL ECONOMY - $50,000,000. Approval of this question will allow the State to issue general obligation bonds, refunding bonds, and/or temporary notes in an amount not to exceed fifty million dollars ($50,000,000) to provide funding for cultural economy efforts to be allocated as follows: (a) State History Center $45,000,000; (b) State Preservation Grants Program $5,000,000."
+  jurisdiction: ri
+  kind: bond
+  source_name: Chapter 084 of the Public Laws of 2026, Article 5, Question 4, Rhode Island General Assembly
+- file: elections/ri-2026-11/measures/RI-2026-Q5.json
+  code: Question 5
+  ballot_label: "5. GREEN ECONOMY BONDS - $55,000,000. Approval of this question will allow the State to issue general obligation bonds, refunding bonds, and/or temporary notes in an amount not to exceed fifty-five million dollars ($55,000,000) for environmental and recreational purposes, to be allocated as follows: (a) Brownfields Remediation and Economic Development $3,000,000; (b) Facility Improvements $12,000,000; (c) Local Recreation Projects $1,000,000; (d) Marine Infrastructure Development $1,000,000; (e) Resilient Rhody Infrastructure Fund $25,000,000; (f) Narragansett Bay Watershed Restoration $7,000,000; (g) Agriculture Land Preservation Commission $3,000,000; (h) Open Space Program $3,000,000."
+  jurisdiction: ri
+  kind: bond
+  source_name: Chapter 084 of the Public Laws of 2026, Article 5, Question 5, Rhode Island General Assembly

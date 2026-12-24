@@ -1,0 +1,174 @@
+# Certified statewide results for Rhode Island's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-24 from the Rhode Island Board of Elections official results
+# site, electionresults.ri.gov, and from the Board of Elections precinct summary
+# and export files linked from the Board's previous-election-results page.
+#
+# The official results election record is marked isOfficialResults true. Its
+# asOf time is 2026-11-25T15:49:28.6342493Z, which is November 25, 2026,
+# 10:49 a.m. Eastern. The same record prints publishDate
+# 2026-11-25T15:49:46.9504664Z. Each statewide question reports 39 of 39
+# reporting units. certified_on below is November 25, 2026.
+#
+# The official results file prints Approve and Reject vote counts and a
+# voteTotal. Approve plus Reject equals voteTotal on each statewide question.
+# The file does not print a percent. Percents below are Approve and Reject as
+# shares of Approve plus Reject, rounded to two decimals.
+#
+# The Board of Elections export CSV, COUNTY TOTALS row, prints the same
+# Approve and Reject counts. The 458 precinct rows in that CSV sum to those
+# county totals. The precinct summary PDF, labeled OFFICIAL RESULTS and
+# footered November 30, 2026, prints Approve and Reject by precinct.
+#
+# The COUNTY TOTALS row prints Registered Voters 794,266 and Ballots Cast
+# 365,493. The official results election record prints totalVoters 794266.0
+# and ballotsCast 0.0. ballots_cast below is the COUNTY TOTALS figure from
+# the Board export, not the zero printed on the results API.
+#
+# Passage: Rhode Island Constitution Article VI, Section 16, requires the
+# express consent of the people before the general assembly incurs state debts
+# exceeding fifty thousand dollars, except in time of war or in case of
+# insurrection or invasion. Article 5, Section 3, of Chapter 084 states that
+# if a majority of the People voting on the proposition vote to approve any
+# project stated therein, that project is deemed approved. Article 5, Section
+# 13, states that the remaining sections take effect when the State Board of
+# Elections certifies that a majority of the qualified electors voting on the
+# proposition have indicated their approval of all or any projects.
+# Questions 1, 2, and 5 have more Approve votes than Reject votes.
+# Questions 3 and 4 have more Reject votes than Approve votes.
+#
+# No separately signed Board of Elections canvass certificate was found on
+# the pages opened for this collection. The certified source used here is the
+# official results publication marked official on November 25, 2026, checked
+# against the Board export and the precinct summary.
+
+election_id: ri-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-25
+collected_on: 2026-12-24
+authority: Rhode Island Board of Elections
+ballots_cast: 365493
+registered_voters: 794266
+certification:
+  officer: Rhode Island Board of Elections
+  board: Rhode Island Board of Elections
+  document_title: Official results, Statewide General Election, November 3, 2026
+  press_release_url: https://electionresults.ri.gov/
+  note: The official results election record is marked official as of November 25, 2026, 10:49 a.m. Eastern. Vote totals below are the Approve and Reject counts on that official results file. The Board export COUNTY TOTALS row prints the same Approve and Reject counts.
+scope: statewide bond questions only; city, town, and other local questions are not included
+pass_rule: A majority of the People voting on the proposition approve the project
+pass_rule_source: Chapter 084 of the Public Laws of 2026, Article 5, Section 3; R.I. Const. art. VI, § 16
+sources:
+  results_page: https://electionresults.ri.gov/
+  ballot_text_page: https://webserver.rilegislature.gov/PublicLaws/law26/law26084-05.htm
+  canvass_page: https://elections.ri.gov/elections/previous-election-results
+  pass_rule_page: https://rilegislature.gov/riconstitution/Constitution/C06.aspx
+  files:
+    - title: Official results election record, Statewide General Election, November 3, 2026
+      url: https://electionresults.ri.gov/results/public/api/elections/rhodeisland/2026StatewideGeneralElection
+      sha256: 279797117d2c17b9a4c8d2aefe93ea1e3a427503576cf0e3321d1301385333e3
+      archived: elections/ri-2026-11/sources/electionresults-2026-statewide-general.json
+    - title: Official results data, including statewide question Approve and Reject counts
+      url: https://electionresults.ri.gov/results/public/api/elections/rhodeisland/2026StatewideGeneralElection/data
+      sha256: a8652c10ce862b61d332e7d5ac35452e8ee0fd6ab3a66049d92dc6fa1ea8341a
+      archived: elections/ri-2026-11/sources/electionresults-2026-statewide-general-data.json
+    - title: Board of Elections previous election results page
+      url: https://elections.ri.gov/elections/previous-election-results
+      sha256: e747b280f7110f37dc51aa8797e0f62218c01c6c0f3c9a1a59537232f59caa0b
+      archived: elections/ri-2026-11/sources/boe-previous-election-results.html
+    - title: 2026 General Election precinct summary report, official results
+      url: https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/Gen26_PrecinctSummaryReport.pdf
+      sha256: ab8752479a3d0823f0ebb1ecda0ce1b3249e116b5bad26563d26316f5ef2cb47
+      archived: elections/ri-2026-11/sources/Gen26_PrecinctSummaryReport.pdf
+    - title: 2026 General Election export CSV
+      url: https://elections.ri.gov/sites/g/files/xkgbur756/files/2026-12/Gen26_EXPORT.CSV
+      sha256: 0def66245d1c6c6eda573f14d107c54851ad603d5f16158c41387a5df9c8c17f
+      archived: elections/ri-2026-11/sources/Gen26_EXPORT.CSV
+    - title: Chapter 084, Article 5, capital development program
+      url: https://webserver.rilegislature.gov/PublicLaws/law26/law26084-05.htm
+      sha256: 3efdd45023063b9785fa7254fd24218bd8d3941a326f69353f3bd26c08b5383d
+      archived: elections/ri-2026-11/sources/law26084-05.htm
+    - title: Chapter 084 cover, H 7127 Substitute A as amended, enacted June 12, 2026
+      url: https://webserver.rilegislature.gov/PublicLaws/law26/law26084.htm
+      sha256: 87351e53d84c2bc19b038229aabaa84f19956adfaadc6cd91709e28c3fccb069
+      archived: elections/ri-2026-11/sources/law26084.htm
+    - title: 2026 public laws numerical index
+      url: https://webserver.rilegislature.gov/Lawrevision/plshort/pl2026nu.htm
+      sha256: a0053637f79ab3e51e6dd8affa6fb0fc722c5a992b9f2a380f13c17cb1bef255
+      archived: elections/ri-2026-11/sources/pl2026nu.htm
+    - title: 2026 Voter Information Handbook
+      url: https://vote.sos.ri.gov/Forms/Elections/Guides/VoterRef26.pdf
+      sha256: dd0e6323965a2db1a694cf57a295a8764aa0092ab2366462a09214a299cab499
+      archived: elections/ri-2026-11/sources/VoterRef26.pdf
+    - title: Secretary of State notice that the 2026 handbook covers five statewide bond questions
+      url: https://www.sos.ri.gov/article?articleno=51487
+      sha256: 1d2e8f8dc4d0e93db0a10ba8533e4bbd5f7c99cd98a1b8cbafa35ec7d7bcbc0a
+      archived: elections/ri-2026-11/sources/sos-handbook-news.html
+    - title: Rhode Island Constitution, Article VI
+      url: https://rilegislature.gov/riconstitution/Constitution/C06.aspx
+      sha256: d9538dbd1f003a05a2d1f6a1459d36f2789f44f3f4ca57ca387b581fbd03c083
+      archived: elections/ri-2026-11/sources/ri-constitution-article-vi.html
+measures:
+  - code: Question 1
+    ballot_title: Higher Education Facilities
+    ballot_question: "1. HIGHER EDUCATION FACILITIES - $275,000,000"
+    yes_votes: 209110
+    no_votes: 139303
+    yes_percent: 60.02
+    no_percent: 39.98
+    total_votes: 348413
+    outcome: passed
+    in_project_election: true
+    measure_id: RI-2026-Q1
+    note: The official results file labels the choices Approve and Reject and prints Approve 209,110, Reject 139,303, and voteTotal 348,413. Approve plus Reject equals that voteTotal. The official file does not print a percent. Approve is a majority of the votes cast on the question. The Board export COUNTY TOTALS row prints the same Approve and Reject counts.
+  - code: Question 2
+    ballot_title: Housing and Homeownership
+    ballot_question: "2. HOUSING AND HOMEOWNERSHIP - $120,000,000"
+    yes_votes: 213183
+    no_votes: 134355
+    yes_percent: 61.34
+    no_percent: 38.66
+    total_votes: 347538
+    outcome: passed
+    in_project_election: true
+    measure_id: RI-2026-Q2
+    note: The official results file labels the choices Approve and Reject and prints Approve 213,183, Reject 134,355, and voteTotal 347,538. Approve plus Reject equals that voteTotal. The official file does not print a percent. Approve is a majority of the votes cast on the question. The Board export COUNTY TOTALS row prints the same Approve and Reject counts.
+  - code: Question 3
+    ballot_title: Economic Development
+    ballot_question: "3. ECONOMIC DEVELOPMENT - $100,000,000"
+    yes_votes: 162914
+    no_votes: 178645
+    yes_percent: 47.70
+    no_percent: 52.30
+    total_votes: 341559
+    outcome: failed
+    in_project_election: true
+    measure_id: RI-2026-Q3
+    note: The official results file labels the choices Approve and Reject and prints Approve 162,914, Reject 178,645, and voteTotal 341,559. Approve plus Reject equals that voteTotal. The official file does not print a percent. Approve is not a majority of the votes cast on the question. The Board export COUNTY TOTALS row prints the same Approve and Reject counts.
+  - code: Question 4
+    ballot_title: Cultural Economy
+    ballot_question: "4. CULTURAL ECONOMY - $50,000,000"
+    yes_votes: 170378
+    no_votes: 174510
+    yes_percent: 49.40
+    no_percent: 50.60
+    total_votes: 344888
+    outcome: failed
+    in_project_election: true
+    measure_id: RI-2026-Q4
+    note: The official results file labels the choices Approve and Reject and prints Approve 170,378, Reject 174,510, and voteTotal 344,888. Approve plus Reject equals that voteTotal. The official file does not print a percent. Approve is not a majority of the votes cast on the question. The Board export COUNTY TOTALS row prints the same Approve and Reject counts.
+  - code: Question 5
+    ballot_title: Green Economy Bonds
+    ballot_question: "5. GREEN ECONOMY BONDS - $55,000,000"
+    yes_votes: 232619
+    no_votes: 114027
+    yes_percent: 67.11
+    no_percent: 32.89
+    total_votes: 346646
+    outcome: passed
+    in_project_election: true
+    measure_id: RI-2026-Q5
+    note: The official results file labels the choices Approve and Reject and prints Approve 232,619, Reject 114,027, and voteTotal 346,646. Approve plus Reject equals that voteTotal. The official file does not print a percent. Approve is a majority of the votes cast on the question. The Board export COUNTY TOTALS row prints the same Approve and Reject counts.
