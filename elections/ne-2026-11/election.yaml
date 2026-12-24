@@ -1,0 +1,47 @@
+id: ne-2026-11
+name: Nebraska, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: ne
+  name: Nebraska
+  type: state
+# Each measure file holds the clauses the models read. Initiatives 440, 441,
+# and 442 are imported from the Secretary of State informational pamphlet,
+# which prints the full text of each initiative. Proposed Amendment No. 1 is
+# imported from the Legislature slip law of LR19CA. The Secretary of State
+# 2026 Elections page lists those three initiatives and LR19CA as the
+# statewide measures for the November 3, 2026 general election.
+# Ballot labels are the questions printed in the Board of State Canvassers
+# official report. They are never sent to a model.
+# Local questions are not included. An initiative petition on initiative and
+# referendum powers was not listed by the Secretary of State as on this ballot.
+measures:
+- file: elections/ne-2026-11/measures/NE-2026-I440.json
+  code: Initiative Measure 440
+  ballot_label: "Shall the Nebraska Constitution be amended to authorize the enactment of laws allowing persons located within Nebraska to place sports wagers through an Internet-based platform when offered by an authorized gaming operator conducting games of chance within a licensed racetrack enclosure in Nebraska?"
+  jurisdiction: ne
+  kind: amendment
+  source_name: Secretary of State informational pamphlet, Full Text of Proposed Initiative Measure 440
+- file: elections/ne-2026-11/measures/NE-2026-I441.json
+  code: Initiative Measure 441
+  ballot_label: "Shall statutes be enacted that: (1) Allow persons located within Nebraska to place sports wagers through an Internet-based platform when offered by an authorized gaming operator conducting games of chance within a licensed racetrack enclosure in Nebraska or the operator’s platform provider; and (2) Regulate such sports wagers?"
+  jurisdiction: ne
+  kind: initiative
+  source_name: Secretary of State informational pamphlet, Full Text of Proposed Initiative Measure 441
+- file: elections/ne-2026-11/measures/NE-2026-I442.json
+  code: Initiative Measure 442
+  ballot_label: "Shall the Nebraska Constitution be amended to provide: (1) Schools must expressly designate each athletic team or sport as one of the following based on biological sex: (a) Males, men, or boys; (b) females, women, or girls; or (c) coed or mixed; and (2) Athletic teams or sports designated for females, women, or girls shall not be open to students of the male sex? The amendment would apply to all athletic teams or sports sponsored by public schools or postsecondary educational institutions, and private schools or educational institutions whose athletic teams or sports compete against public schools or institutions."
+  jurisdiction: ne
+  kind: amendment
+  source_name: Secretary of State informational pamphlet, Full Text of Proposed Initiative Measure 442
+- file: elections/ne-2026-11/measures/NE-2026-A1.json
+  code: Proposed Amendment No. 1
+  ballot_label: "A constitutional amendment to change the limit on legislative terms from two consecutive terms to three consecutive terms."
+  jurisdiction: ne
+  kind: amendment
+  source_name: Legislative Resolution 19CA, slip law, Nebraska Legislature
