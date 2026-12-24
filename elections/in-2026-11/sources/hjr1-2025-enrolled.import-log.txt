@@ -1,0 +1,22 @@
+Import log for hjr1-2025-enrolled.pdf (sha256 152b0e4c41b3fb88055576d3213820ebd98b998a64a79c163d62567db201b224)
+Source: https://iga.in.gov/pdf-documents/124/2025/house/resolutions/HJ0001/HJ0001.04.ENRS.pdf
+Tool: manual extract from the archived House Enrolled Joint Resolution 1 (2025). The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled joint resolution.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/in-2026-11/sources/hjr6-2023-enrolled.pdf (first-passage House Enrolled Joint Resolution 6, 2023, Public Law 254-2023; the proposed Article 6, Section 6 text matches the 2025 enrolled resolution)
+- elections/in-2026-11/sources/hea1019-2026-enrolled.pdf (House Enrolled Act 1019; submits the amendment and printed the question as Public Question #1)
+- elections/in-2026-11/sources/sea80-2026-enrolled.pdf (Senate Enrolled Act 80 section 283; changes that ballot label to Public Question #2)
+- elections/in-2026-11/sources/2026-noncode.pdf (published noncode text; HEA 1019 still shows Public Question #1, and SEA 80 section 283 shows Public Question #2)
+- elections/in-2026-11/sources/2026-indiana-election-legislation-summary.pdf (Election Division summary; prints Public Question #2)
+- elections/in-2026-11/sources/clark-county-sample-ballots-november-2026.pdf (county sample ballots; print PUBLIC QUESTION 2)
+- elections/in-2026-11/sources/indiana-constitution-as-amended-2026.pdf (codified constitution after the November 3, 2026 election; Article 6, Section 6 prints the new subsection (b))
+
+kept the joint-resolution title, the resolving clause, SECTION 1, SECTION 2, and the proposed Article 6, Section 6 text
+the enrolled heading, printing-code legend, page numbers, signature block, and blank passage-date lines kept out of the clauses
+ballot language from HEA 1019 and SEA 80 kept out of the clauses; the SEA 80 wording is the ballot label in election.yaml, and models are not sent the ballot label
+layout spacing collapsed to single spaces; line breaks in the PDF were joined
+the enrolled PDF prints additions in bold; the clauses keep those words and do not add bold marks
+the 2023 first-passage resolution prints the same proposed Section 6 words
+Clauses follow the enrolled resolution's own order.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The Election Division results file labels the contest Public Question #2. The code in election.yaml is Public Question 2.
+The Election Division legislation summary says the General Assembly adopted the residency resolution in 2023 and 2025, which matches the enrolled 2023 and 2025 resolutions. The same summary says the bail resolution was adopted in 2023 and 2025; the enrolled second-passage bail resolution is Senate Joint Resolution 1 of 2026.
