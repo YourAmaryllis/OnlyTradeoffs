@@ -1,0 +1,114 @@
+id: co-2026-11
+name: Colorado, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: co
+  name: Colorado
+  type: state
+# Each measure file holds the clauses the models read. The Secretary of State
+# certified-measures page lists 14 statewide measures for the November 3, 2026
+# general election: Amendments 81-87, Proposition NN, and Propositions 132-137.
+# The 2026 Blue Book states the same count: six measures change only the
+# constitution, seven change only the statutes, and one changes both.
+# Amendments 81-87 and Propositions 132-137 are citizen initiatives.
+# Proposition NN was referred by the General Assembly in Senate Bill 26-135.
+# Front Range Passenger Rail District Ballot Issue 7A appears on the statewide
+# abstract. The Blue Book describes it as a local measure that applies only to
+# certain Front Range areas. It is not included. Earlier 2026 elections are
+# not included.
+# Clauses come from the Secretary of State Final Text PDFs linked on the
+# certified-measures page, and for Proposition NN from the Senate Bill 26-135
+# final act. Ballot labels are the short titles in the 2026 Blue Book quick
+# reference. They are never sent to a model. Blue Book analyses, fiscal
+# statements, and campaign arguments are not the legal text and were not used
+# as clauses.
+measures:
+- file: elections/co-2026-11/measures/CO-2026-A81.json
+  code: Amendment 81
+  ballot_label: Law Enforcement Communication with Federal Immigration Authorities
+  jurisdiction: co
+  kind: amendment
+  source_name: Secretary of State Final Text, Initiative 2025-2026 #95
+- file: elections/co-2026-11/measures/CO-2026-A82.json
+  code: Amendment 82
+  ballot_label: Constitutional Right to Purchase and Sell Natural Gas
+  jurisdiction: co
+  kind: amendment
+  source_name: Secretary of State Final Text, Initiative 2025-2026 #177
+- file: elections/co-2026-11/measures/CO-2026-A83.json
+  code: Amendment 83
+  ballot_label: Constitutional Right to Hunt and Fish
+  jurisdiction: co
+  kind: amendment
+  source_name: Secretary of State Final Text, Initiative 2025-2026 #302
+- file: elections/co-2026-11/measures/CO-2026-A84.json
+  code: Amendment 84
+  ballot_label: Mail Ballot Voter Identification
+  jurisdiction: co
+  kind: amendment
+  source_name: Secretary of State Final Text, Initiative 2025-2026 #362
+- file: elections/co-2026-11/measures/CO-2026-A85.json
+  code: Amendment 85
+  ballot_label: Plain Language Ballot Titles
+  jurisdiction: co
+  kind: amendment
+  source_name: Secretary of State Final Text, Initiative 2025-2026 #234
+- file: elections/co-2026-11/measures/CO-2026-A86.json
+  code: Amendment 86
+  ballot_label: Requirements for Off-Cycle Congressional Redistricting
+  jurisdiction: co
+  kind: amendment
+  source_name: Secretary of State Final Text, Initiative 2025-2026 #256
+- file: elections/co-2026-11/measures/CO-2026-A87.json
+  code: Amendment 87
+  ballot_label: Graduated Income Tax
+  jurisdiction: co
+  kind: amendment
+  source_name: Secretary of State Final Text, Initiative 2025-2026 #195
+- file: elections/co-2026-11/measures/CO-2026-NN.json
+  code: Proposition NN
+  ballot_label: Keep and Spend Money for Education and Other Purposes
+  jurisdiction: co
+  kind: referral
+  source_name: Senate Bill 26-135 final act, Colorado General Assembly
+- file: elections/co-2026-11/measures/CO-2026-P132.json
+  code: Proposition 132
+  ballot_label: Increase Penalties for Fentanyl Crimes
+  jurisdiction: co
+  kind: initiative
+  source_name: Secretary of State Final Text, Initiative 2025-2026 #85
+- file: elections/co-2026-11/measures/CO-2026-P133.json
+  code: Proposition 133
+  ballot_label: Penalties for Human Trafficking of a Minor
+  jurisdiction: co
+  kind: initiative
+  source_name: Secretary of State Final Text, Initiative 2025-2026 #108
+- file: elections/co-2026-11/measures/CO-2026-P134.json
+  code: Proposition 134
+  ballot_label: Male and Female Participation in School and Collegiate Sports
+  jurisdiction: co
+  kind: initiative
+  source_name: Secretary of State Final Text, Initiative 2025-2026 #109
+- file: elections/co-2026-11/measures/CO-2026-P135.json
+  code: Proposition 135
+  ballot_label: Prohibit Surgery on Minors in Response to Perception of Sex or Gender
+  jurisdiction: co
+  kind: initiative
+  source_name: Secretary of State Final Text, Initiative 2025-2026 #110
+- file: elections/co-2026-11/measures/CO-2026-P136.json
+  code: Proposition 136
+  ballot_label: Income Tax Rate Limit
+  jurisdiction: co
+  kind: initiative
+  source_name: Secretary of State Final Text, Initiative 2025-2026 #232 Corrected
+- file: elections/co-2026-11/measures/CO-2026-P137.json
+  code: Proposition 137
+  ballot_label: Direct Sporting Goods Sales Tax Revenue for Conservation
+  jurisdiction: co
+  kind: initiative
+  source_name: Secretary of State Final Text, Initiative 2025-2026 #308

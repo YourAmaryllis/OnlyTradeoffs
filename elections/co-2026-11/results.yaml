@@ -1,0 +1,279 @@
+# Certified statewide results for Colorado's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-24 from the Colorado Secretary of State 2026 General
+# Election statewide abstract of votes cast. The abstract is a scan. Page 1 is
+# a certificate signed by Jena Griswold, Secretary of State, dated the twenty
+# seventh day of November 2026. The certificate states that the county
+# abstracts have been compiled and totaled and that the attached list is the
+# statewide abstract of votes cast for the November 3, 2026 General Election.
+# Printed pages 46 and 47 list each ballot question with Yes and No vote totals
+# and a percentage. Those pages mark each measure FAILED or PASSED. Amendment
+# 85 is marked "FAILED - Did not meet 55% threshold".
+#
+# The Secretary of State news release dated November 27, 2026 states that the
+# Secretary certified the statewide 2026 General Election that day, making the
+# results official and final. It prints 4,106,918 total active voters,
+# 2,738,648 total ballots cast, and 66.68 percent turnout among active voters.
+# ballots_cast below is that certified ballot count. Yes plus No is smaller
+# than ballots cast on every statewide measure. The abstract pages collected
+# here do not print undervotes or overvotes, so those counts are not recorded.
+#
+# Percents below are the percents printed on the abstract, to two decimals.
+# They are Yes and No as shares of Yes plus No. Where the scan's percent sign
+# is hard to read, the printed digits match Yes and No divided by Yes plus No,
+# rounded to two decimals.
+#
+# Passage: Colo. Const. art. V, sec. 1(4)(a) states that measures initiated by
+# or referred to the people become law or part of the constitution when
+# approved by a majority of the votes cast thereon, or, if applicable, the
+# number of votes required by paragraph (b). Paragraph (b) states that an
+# initiated constitutional amendment shall not become part of the constitution
+# unless approved by at least fifty-five percent of the votes cast thereon,
+# except that the paragraph does not apply to an initiated constitutional
+# amendment limited to repealing, in whole or in part, any provision of the
+# constitution. The Secretary of State certified-measures page states that
+# Amendments 81 through 86 require 55 percent approval because each adds
+# language to the constitution. The same page states that Proposition NN and
+# Propositions 132 through 137 pass with a majority vote. The 2026 Blue Book
+# states that Amendment 87 passes with a majority vote, and that a
+# constitutional amendment limited to a repeal requires a simple majority.
+# The certified abstract marks Amendments 81 through 86 FAILED and Amendment
+# 87 PASSED. Amendment 85 received more Yes votes than No votes and is marked
+# failed for not meeting the 55 percent threshold.
+#
+# Front Range Passenger Rail District Ballot Issue 7A is printed on the same
+# abstract pages: Yes 640,105 (55.86 percent), No 505,725 (44.14 percent),
+# PASSED. The Blue Book describes that issue as a local measure. It is not a
+# statewide measure and is not included below.
+#
+# Live coloradosos.gov pages and PDFs returned a Cloudflare challenge from this
+# workspace. The abstract PDF, the certified-measures page, the certification
+# news release, and the results-archives page are Internet Archive captures of
+# the official Secretary of State URLs. The Blue Book and the constitution
+# printout downloaded from the Colorado General Assembly and Legislative
+# Council hosts.
+
+election_id: co-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-27
+collected_on: 2026-12-24
+authority: Colorado Secretary of State
+certification:
+  officer: Jena Griswold, Secretary of State
+  board: County canvass boards certified county results and submitted them to the Secretary of State.
+  document_title: 2026 General Election statewide abstract of votes cast
+  note: The abstract certificate is dated November 27, 2026. The Secretary of State news release of the same date states that the Secretary certified the statewide 2026 General Election and that the results are official and final. The vote totals below are the Yes and No totals printed on the abstract ballot-question pages.
+scope: statewide ballot measures only; Front Range Passenger Rail District Ballot Issue 7A and other local questions are not included
+pass_rule: An initiated or referred measure becomes law or part of the constitution when approved by a majority of the votes cast thereon, except that an initiated constitutional amendment needs at least fifty-five percent of the votes cast thereon unless it is limited to repealing a constitutional provision.
+pass_rule_source: Colo. Const. art. V, sec. 1(4)(a)-(b); Secretary of State certified-measures page; 2026 Blue Book
+sources:
+  results_page: https://www.coloradosos.gov/pubs/elections/Results/archives.html
+  ballot_text_page: https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html
+  blue_book_page: https://content.leg.colorado.gov/sites/default/files/2026-blue-book-en-accessible.pdf
+  pass_rule_page: https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-00.pdf
+  certification_page: https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+  files:
+    - title: 2026 General Election statewide abstract of votes cast, Internet Archive capture
+      url: https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+      sha256: c06d706ca799776278401abaefd15d20512bd8fa2f869ed5c005538801bc4549
+      archived: elections/co-2026-11/sources/2026GeneralStateAbstractofResultsCast.pdf
+      capture: https://web.archive.org/web/20261205143519id_/https://www.coloradosos.gov/pubs/elections/Results/2026/2026GeneralStateAbstractofResultsCast.pdf
+    - title: Amendments and Propositions on the 2026 Ballot, Internet Archive capture
+      url: https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html
+      sha256: 0129c90b317720c2cd7af3c5f869e18bf87e914e44bcf80b4a37c13006d6a5e7
+      archived: elections/co-2026-11/sources/sos-certified-measures-2026-wayback.html
+      capture: https://web.archive.org/web/20261221081213id_/https://www.coloradosos.gov/pubs/elections/Initiatives/ballot/contacts/2026.html
+    - title: Secretary of State certifies the 2026 General Election, Internet Archive capture
+      url: https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+      sha256: 2050370ed698e17b3b99bf2b5841ffa3530e03399cf056cfae9029050cb195ec
+      archived: elections/co-2026-11/sources/sos-certifies-2026-general-wayback.html
+      capture: https://web.archive.org/web/20261201071629id_/https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html
+    - title: Colorado election results archives, Internet Archive capture
+      url: https://www.coloradosos.gov/pubs/elections/Results/archives.html
+      sha256: 7ec1881c90cbe061fadf89091033d6dcdeb2d11cc9758b0e9aae44f31edfd8ad
+      archived: elections/co-2026-11/sources/sos-results-archives-wayback.html
+      capture: https://web.archive.org/web/20261214215848id_/https://www.coloradosos.gov/pubs/elections/Results/archives.html
+    - title: 2026 State Ballot Information Booklet (Blue Book), English accessible PDF
+      url: https://content.leg.colorado.gov/sites/default/files/2026-blue-book-en-accessible.pdf
+      sha256: 137ba55ce1c6880e871d67a077312072686e6aec9a475c387e482d9700164248
+      archived: elections/co-2026-11/sources/2026-blue-book-en-accessible.pdf
+    - title: Constitution of the State of Colorado, Colorado Revised Statutes 2024, Title 0
+      url: https://content.leg.colorado.gov/sites/default/files/images/olls/crs2024-title-00.pdf
+      sha256: 51146f1faccf0977edc961135fda6a280e8a528840c07be44b9c1b8912e64371
+      archived: elections/co-2026-11/sources/crs2024-title-00.pdf
+    - title: Senate Bill 26-135 final act
+      url: https://leg.colorado.gov/bill_files/116503/download
+      sha256: e59f8fda91bcfd8903bc98aa566e92b75b7a653111ef7f2feab5a45021451ba1
+      archived: elections/co-2026-11/sources/sb26-135-final-act.pdf
+measures:
+  - code: Amendment 81
+    ballot_title: Law Enforcement Communication with Federal Immigration Authorities
+    yes_votes: 1189668
+    no_votes: 1473804
+    yes_percent: 44.67
+    no_percent: 55.33
+    total_votes: 2663472
+    ballots_cast: 2738648
+    outcome: failed
+    in_project_election: true
+    measure_id: CO-2026-A81
+    note: The abstract prints Yes 1,189,668 (44.67 percent) and No 1,473,804 (55.33 percent) and marks Amendment 81 FAILED. This initiated constitutional amendment needed at least 55 percent of the votes cast thereon.
+  - code: Amendment 82
+    ballot_title: Constitutional Right to Purchase and Sell Natural Gas
+    yes_votes: 1219916
+    no_votes: 1416616
+    yes_percent: 46.27
+    no_percent: 53.73
+    total_votes: 2636532
+    ballots_cast: 2738648
+    outcome: failed
+    in_project_election: true
+    measure_id: CO-2026-A82
+    note: The abstract prints Yes 1,219,916 (46.27 percent) and No 1,416,616 (53.73 percent) and marks Amendment 82 FAILED. This initiated constitutional amendment needed at least 55 percent of the votes cast thereon.
+  - code: Amendment 83
+    ballot_title: Constitutional Right to Hunt and Fish
+    yes_votes: 1191765
+    no_votes: 1448343
+    yes_percent: 45.14
+    no_percent: 54.86
+    total_votes: 2640108
+    ballots_cast: 2738648
+    outcome: failed
+    in_project_election: true
+    measure_id: CO-2026-A83
+    note: The abstract prints Yes 1,191,765 (45.14 percent) and No 1,448,343 (54.86 percent) and marks Amendment 83 FAILED. This initiated constitutional amendment needed at least 55 percent of the votes cast thereon.
+  - code: Amendment 84
+    ballot_title: Mail Ballot Voter Identification
+    yes_votes: 976321
+    no_votes: 1690080
+    yes_percent: 36.62
+    no_percent: 63.38
+    total_votes: 2666401
+    ballots_cast: 2738648
+    outcome: failed
+    in_project_election: true
+    measure_id: CO-2026-A84
+    note: The abstract prints Yes 976,321 (36.62 percent) and No 1,690,080 (63.38 percent) and marks Amendment 84 FAILED. This initiated constitutional amendment needed at least 55 percent of the votes cast thereon.
+  - code: Amendment 85
+    ballot_title: Plain Language Ballot Titles
+    yes_votes: 1353305
+    no_votes: 1292486
+    yes_percent: 51.15
+    no_percent: 48.85
+    total_votes: 2645791
+    ballots_cast: 2738648
+    outcome: failed
+    in_project_election: true
+    measure_id: CO-2026-A85
+    note: The abstract prints Yes 1,353,305 (51.15 percent) and No 1,292,486 (48.85 percent) and marks Amendment 85 FAILED - Did not meet 55% threshold. Yes is a majority of Yes plus No, and Yes is below 55 percent.
+  - code: Amendment 86
+    ballot_title: Requirements for Off-Cycle Congressional Redistricting
+    yes_votes: 1215054
+    no_votes: 1376968
+    yes_percent: 46.88
+    no_percent: 53.12
+    total_votes: 2592022
+    ballots_cast: 2738648
+    outcome: failed
+    in_project_election: true
+    measure_id: CO-2026-A86
+    note: The abstract prints Yes 1,215,054 (46.88 percent) and No 1,376,968 (53.12 percent) and marks Amendment 86 FAILED. This initiated constitutional amendment needed at least 55 percent of the votes cast thereon.
+  - code: Amendment 87
+    ballot_title: Graduated Income Tax
+    yes_votes: 1372882
+    no_votes: 1281592
+    yes_percent: 51.72
+    no_percent: 48.28
+    total_votes: 2654474
+    ballots_cast: 2738648
+    outcome: passed
+    in_project_election: true
+    measure_id: CO-2026-A87
+    note: The abstract prints Yes 1,372,882 (51.72 percent) and No 1,281,592 (48.28 percent) and marks Amendment 87 PASSED. The Blue Book states that Amendment 87 passes with a majority vote. Yes is a majority of Yes plus No.
+  - code: Proposition NN
+    ballot_title: Keep and Spend Money for Education and Other Purposes
+    yes_votes: 1514453
+    no_votes: 1139300
+    yes_percent: 57.07
+    no_percent: 42.93
+    total_votes: 2653753
+    ballots_cast: 2738648
+    outcome: passed
+    in_project_election: true
+    measure_id: CO-2026-NN
+    note: The abstract prints Yes 1,514,453 (57.07 percent) and No 1,139,300 (42.93 percent) and marks Proposition NN PASSED. The Secretary of State page states that Proposition NN passes with a majority vote.
+  - code: Proposition 132
+    ballot_title: Increase Penalties for Fentanyl Crimes
+    yes_votes: 1391409
+    no_votes: 1251893
+    yes_percent: 52.64
+    no_percent: 47.36
+    total_votes: 2643302
+    ballots_cast: 2738648
+    outcome: passed
+    in_project_election: true
+    measure_id: CO-2026-P132
+    note: The abstract prints Yes 1,391,409 (52.64 percent) and No 1,251,893 (47.36 percent) and marks Proposition 132 PASSED. A statutory initiative needs a majority of the votes cast thereon.
+  - code: Proposition 133
+    ballot_title: Penalties for Human Trafficking of a Minor
+    yes_votes: 1641894
+    no_votes: 1000750
+    yes_percent: 62.13
+    no_percent: 37.87
+    total_votes: 2642644
+    ballots_cast: 2738648
+    outcome: passed
+    in_project_election: true
+    measure_id: CO-2026-P133
+    note: The abstract prints Yes 1,641,894 (62.13 percent) and No 1,000,750 (37.87 percent) and marks Proposition 133 PASSED. A statutory initiative needs a majority of the votes cast thereon.
+  - code: Proposition 134
+    ballot_title: Male and Female Participation in School and Collegiate Sports
+    yes_votes: 1379381
+    no_votes: 1265237
+    yes_percent: 52.16
+    no_percent: 47.84
+    total_votes: 2644618
+    ballots_cast: 2738648
+    outcome: passed
+    in_project_election: true
+    measure_id: CO-2026-P134
+    note: The abstract prints Yes 1,379,381 (52.16 percent) and No 1,265,237 (47.84 percent) and marks Proposition 134 PASSED. A statutory initiative needs a majority of the votes cast thereon.
+  - code: Proposition 135
+    ballot_title: Prohibit Surgery on Minors in Response to Perception of Sex or Gender
+    yes_votes: 1374010
+    no_votes: 1273662
+    yes_percent: 51.90
+    no_percent: 48.10
+    total_votes: 2647672
+    ballots_cast: 2738648
+    outcome: passed
+    in_project_election: true
+    measure_id: CO-2026-P135
+    note: The abstract prints Yes 1,374,010 (51.90 percent) and No 1,273,662 (48.10 percent) and marks Proposition 135 PASSED. A statutory initiative needs a majority of the votes cast thereon.
+  - code: Proposition 136
+    ballot_title: Income Tax Rate Limit
+    yes_votes: 1230966
+    no_votes: 1379271
+    yes_percent: 47.16
+    no_percent: 52.84
+    total_votes: 2610237
+    ballots_cast: 2738648
+    outcome: failed
+    in_project_election: true
+    measure_id: CO-2026-P136
+    note: The abstract prints Yes 1,230,966 (47.16 percent) and No 1,379,271 (52.84 percent) and marks Proposition 136 FAILED. Yes is not a majority of Yes plus No.
+  - code: Proposition 137
+    ballot_title: Direct Sporting Goods Sales Tax Revenue for Conservation
+    yes_votes: 1366147
+    no_votes: 1261052
+    yes_percent: 52.00
+    no_percent: 48.00
+    total_votes: 2627199
+    ballots_cast: 2738648
+    outcome: passed
+    in_project_election: true
+    measure_id: CO-2026-P137
+    note: The abstract prints Yes 1,366,147 (52.00 percent) and No 1,261,052 (48.00 percent) and marks Proposition 137 PASSED. A statutory initiative needs a majority of the votes cast thereon.
