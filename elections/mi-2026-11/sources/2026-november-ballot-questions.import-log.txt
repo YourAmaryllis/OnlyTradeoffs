@@ -1,0 +1,9 @@
+Import log for 2026-november-ballot-questions.pdf (sha256 e0fa010de925dc001a47515a55ada7c71047dc937f5f1cefa069b06aef568686)
+Source: https://www.michigan.gov/sos/-/media/Project/Websites/sos/Elections/Home/Documents/2026-November-ballot-questions.pdf
+Tool: manual extract from the archived Bureau of Elections PDF. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this ballot-questions PDF.
+Retrieval: downloaded 2026-12-23 from the official URL.
+
+Proposal 2026-1 is the automatic constitutional-convention question. The question itself is the measure text. Kept the printed title and the printed question. The Proposal 2026-1 heading, the date, the Yes and No checkbox lines, and the page footer were kept out of the clauses. The ballot label in election.yaml uses the same title and question, without the checkbox lines. Models are not sent the ballot label.
+Proposal 2026-2 ballot language on page 2 is the ballot label only. It is not the initiated statutory text and was not used as the Proposal 2026-2 clauses.
+Layout line breaks collapsed to single spaces.
+Current law was not attached. The other November 2026 measure files also leave current_law null.
