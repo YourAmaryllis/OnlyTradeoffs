@@ -45,9 +45,9 @@ def check(election, camp, ents):
             errs.append(f"entity {eid}: kind must be one of {KINDS}")
         for term, rx in blocked_terms():
             if rx.search(e["name"]):
-                # Site rule: no party or ideology labels anywhere. An entity whose official name
-                # contains one (e.g. a party committee) needs an owner decision before it can be shown.
-                errs.append(f"entity {eid}: name contains blocked term {term!r} (no rule yet for showing it)")
+                # Official filing names are shown as filed. Renaming or dropping them would
+                # misreport the record. The blocked-term list still applies to model-written text.
+                warn.append(f"entity {eid}: official name contains {term!r}; shown as filed")
     if camp is None:
         return errs, warn
     codes = {m["code"] for m in election["measures"]}
@@ -112,7 +112,10 @@ def measure_view(code, camp, ents, policy):
         sides[c["side"]]["endorsers"].append({**ents[c["entity"]], "source": c["source"]})
     for s in sides.values():
         s["funders"].sort(key=lambda f: -f["amount_usd"])
-        s["raised_usd"] = sum(c["raised_usd"] or 0 for c in s["committees"])
+        known = [c for c in s["committees"] if c.get("raised_usd") is not None]
+        s["raised_usd"] = sum(c["raised_usd"] or 0 for c in known)
+        s["raised_known"] = bool(known)
+        s["unallocated_committees"] = len(s["committees"]) - len(known)
     return {"as_of": camp.get("as_of"), "sources": camp.get("sources", {}), "sides": sides,
             "synthetic": camp.get("synthetic", False)}
 

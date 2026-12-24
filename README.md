@@ -1,6 +1,6 @@
 # Only Tradeoffs
 
-Evaluates the official text of US ballot measures clause by clause against a fixed, label-free list of concerns, and shows for every concern whether the text supports it, conflicts with it, or both, with the exact words. It also shows who funds, supports, and opposes each measure, kept apart from the text analysis. No verdicts, no scores, no recommendations. The same instructions run on several models, and everything needed to rerun them is published.
+Evaluates the official text of US ballot measures clause by clause against a fixed, label-free list of concerns, and shows for every concern whether the text supports it, conflicts with it, or both, with the exact words. It also shows who funds, supports, and opposes each measure, kept apart from the text analysis. Those funders come from official campaign-finance filings, collected separately from the model evaluation. The models never receive them. How to collect them is in `tools/CAMPAIGN_COLLECTION.md`. No verdicts, no scores, no recommendations. The same instructions run on several models, and everything needed to rerun them is published.
 
 Start with `DESIGN.md`.
 
