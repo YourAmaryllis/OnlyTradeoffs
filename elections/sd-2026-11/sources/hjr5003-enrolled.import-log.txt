@@ -1,0 +1,14 @@
+Import log for hjr5003-enrolled.pdf (sha256 48ec7a7740ba92be22c64ac090f44eebc9bf7a57fba7ab9841ff43e2f85d1d07)
+Source: https://mylrc.sdlegislature.gov/api/Documents/Bill/284377.pdf?Year=2025
+Tool: manual extract from the enrolled 2025 House Joint Resolution 5003 PDF. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled joint resolution.
+Retrieval: downloaded on 2026-12-24 from the South Dakota Legislature enrolled-resolution PDF. The Secretary of State 2026 ballot-questions page links HJR 5003 as the legislative sponsor of Constitutional Amendment L.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/sd-2026-11/sources/2026GeneralBQPamphletFINAL.pdf
+- elections/sd-2026-11/sources/hjr5003-ag-final.pdf
+- elections/sd-2026-11/sources/2026-ballot-questions.html
+The Secretary of State pamphlet lists this resolution as Constitutional Amendment L on the November 3, 2026 ballot. The pamphlet prints the Attorney General title, explanation, and campaign statements. Those statements are not the legal text and were not used as clauses.
+kept the resolution caption, enrolled heading, joint-resolution title, resolving clause, Section 1, Section 2 lead-in, the proposed Article XXIII, § 3 text, and the certification block
+page headers, page numbers, running footers, and line breaks joined; layout spacing collapsed to single spaces
+the Attorney General ballot title and the pamphlet Vote Yes / Vote No lines were kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+Clauses follow the enrolled resolution's own order.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
