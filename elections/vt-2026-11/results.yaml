@@ -1,0 +1,197 @@
+# Certified statewide results for Vermont's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Vermont Secretary of State election-results
+# page. That page lists the 2026 General Election Results as Official and links
+# the canvassing-committee report, the voter-turnout report, the winner listing,
+# and the constitutional-amendment detailed-results workbook.
+#
+# The official report of the canvassing committee for Vermont statewide public
+# questions prints:
+# Registered Voters 506,830
+# Absentee votes counted 193,189
+# Total votes counted 311,510
+# Prop 3 - Adding Article 23 (Right to Collectively Bargain):
+# YES* 215,707 69.25%; NO 76,044 24.41%; OVERVOTES 587 0.19%;
+# BLANK VOTES 19,172 6.15%; Total Votes Counted 311,510 50.00%.
+# Prop 4 - Adding Article 23 (Equality of Rights):
+# YES* 230,396 73.96%; NO 62,737 20.14%; OVERVOTES 305 0.10%;
+# BLANK VOTES 18,072 5.80%; Total Votes Counted 311,510 50.00%.
+# The percents below are the percents that report prints. Those percents use
+# Total Votes Counted as the denominator, so YES plus NO percents do not equal
+# 100. YES plus NO plus overvotes plus blank votes equals 311,510 on each
+# question. The report marks YES with an asterisk. The same report prints
+# 50.00% beside each Total Votes Counted line.
+#
+# The detailed-results workbook prints Official Results and Updated
+# 11/10/2026 12:00 PM. Its statewide YES, NO, overvote, blank, and total
+# figures match the canvassing-committee report. The workbook prints those
+# shares as fractions of Total Votes Counted, not as the two-decimal percents
+# the PDF prints. The Town by Town sheet prints a Total Votes Counted row for
+# each proposal that matches those statewide figures. The 247 town rows on
+# that sheet sum to the same YES, NO, overvote, blank, and total figures.
+#
+# The voter-turnout report is dated 11/09/2026. It prints State Total
+# Registered Voters 506,830, Total Votes Cast 311,510, Turnout 61.46%,
+# Absentee Votes Cast 193,189, and Absentee 62.02%. Those figures match the
+# canvassing-committee voting statistics.
+#
+# 17 V.S.A. § 2592(g) requires the canvassing committee for statewide public
+# questions to meet at 10:00 a.m. one week after the election. One week after
+# November 3, 2026 is November 10, 2026. The canvassing-committee PDF does not
+# print a signature date. The winner listing is dated 11/12/2026 and lists
+# candidate contests, not the public questions. certified_on below is
+# November 10, 2026, the statutory meeting date and the workbook update stamp.
+#
+# On December 8, 2026, the Governor and Secretary of State opened and tabulated
+# the amendment returns under 17 V.S.A. § 1848 and enrolled the adopted
+# articles. Proclamation 26-120 recites Article of Amendment 3 and states that
+# Article 23 was added. Proclamation 26-121 recites Article of Amendment 4 and
+# states that Article 24 was added. Both proclamations state that the article
+# was ratified and adopted by a majority of the voters voting thereon. The
+# Secretary of State December 16, 2026 update says the two amendments were
+# enrolled as Articles 23 and 24.
+#
+# Passage: Vermont Constitution Chapter II, § 72. Any proposed amendment
+# submitted to the voters which is approved by a majority of the voters voting
+# thereon shall become part of the Constitution. 17 V.S.A. § 1848 uses the same
+# majority-of-the-voters-voting-thereon rule. YES is a majority of YES plus NO
+# on each proposal. Blank votes and overvotes are printed separately and are
+# not YES votes.
+# Proposal 3: YES 215,707 of YES plus NO 291,751.
+# Proposal 4: YES 230,396 of YES plus NO 293,133.
+# Those YES-plus-NO shares are not printed on the canvass report. The printed
+# percents are the percents of Total Votes Counted.
+#
+# The December 1, 2026 post-election audit covered seven towns and reported no
+# significant discrepancies between the audit and the Official Return of Votes.
+# A Caledonia County State Senate recount is listed on the results page. That
+# recount is not a public-question recount.
+#
+# Candidate contests and local questions are not included.
+
+election_id: vt-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-10
+collected_on: 2026-12-23
+authority: Vermont Secretary of State
+certification:
+  officer: Vermont canvassing committee
+  board: Secretary of State and the chair of the State committee of each major political party, or a designee
+  document_title: Official Report of the Canvassing Committee, Vermont Statewide Public Questions, 2026 General Election
+  press_release_url: https://sos.vermont.gov/elections/election-info-resources/elections-results-data
+  note: The Secretary of State results page lists the 2026 General Election Results as Official. The canvassing-committee report prints the public-question totals and marks the YES lines with an asterisk. The report does not print a signature date. 17 V.S.A. § 2592(g) sets the canvass meeting for one week after the election. The detailed-results workbook prints Official Results and Updated 11/10/2026 12:00 PM. The Governor and Secretary of State tabulated the amendment returns and enrolled the articles on December 8, 2026.
+scope: statewide constitutional amendment proposals only; candidate contests, the Caledonia County State Senate recount, and local questions are not included
+pass_rule: A majority of the voters voting on the proposed amendment
+pass_rule_source: Vermont Constitution Chapter II, § 72; 17 V.S.A. § 1848
+sources:
+  results_page: https://sos.vermont.gov/elections/election-info-resources/elections-results-data
+  ballot_text_page: https://legislature.vermont.gov/bill/status/2026/PR.3
+  canvass_page: https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_official_report_canvassing_committee_vermont_statewide_public_questions.pdf
+  pass_rule_page: https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont/
+  files:
+    - title: Official Report of the Canvassing Committee, Vermont Statewide Public Questions, 2026 General Election
+      url: https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_official_report_canvassing_committee_vermont_statewide_public_questions.pdf
+      sha256: 0b28ca2fe7d1d590568e68e82fed92d367902b1c93ceb56b9495dd74da6cfe18
+      archived: elections/vt-2026-11/sources/2026-general-election-canvass-public-questions.pdf
+    - title: 2026 General Election Constitutional Amendment Questions, Official Results
+      url: https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_constitutional_amendment_questions_results.xlsx
+      sha256: 363bc93304ac3ce35f55508ceb2edd90e9e480ed570da6afcb13764211a5dcc6
+      archived: elections/vt-2026-11/sources/2026-general-election-constitutional-amendment-questions-results.xlsx
+    - title: 2026 General Election voter turnout
+      url: https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_voter_turnout.pdf
+      sha256: 1a8826e99f2c263ed13940b4136c63f80af0e0dbe0c88502cd7d6bfcd8af4b5c
+      archived: elections/vt-2026-11/sources/2026-general-election-voter-turnout.pdf
+    - title: 2026 General Election winner listing
+      url: https://outside.vermont.gov/dept/sos/Elections_Division/election_info_resources/elections_results_data/2026_general_election_winner_listing.pdf
+      sha256: 21116e0b90d52ccc2fa2fb0212cb300c06a51693d0fdd3d57cf78728accae5b9
+      archived: elections/vt-2026-11/sources/2026-general-election-winner-listing.pdf
+    - title: Secretary of State election results page
+      url: https://sos.vermont.gov/elections/election-info-resources/elections-results-data
+      sha256: 51bff85ee98b1f30caed77330106e02fa3e466c3d7fc6301f78b6d3bfafb3c58
+      archived: elections/vt-2026-11/sources/sos-election-results.html
+    - title: Proposal 3, as adopted by the Senate, official
+      url: https://legislature.vermont.gov/Documents/2026/Docs/BILLS/PR0003/PR0003%20As%20adopted%20by%20the%20Senate%20Official.pdf
+      sha256: 5c0cf3c66b6014647eebd712385446355c923aac382dada66a5c606a2e0ca704
+      archived: elections/vt-2026-11/sources/pr3-as-adopted-by-the-senate-official.pdf
+    - title: Proposal 4, as adopted by the Senate, official
+      url: https://legislature.vermont.gov/Documents/2026/Docs/BILLS/PR0004/PR0004%20As%20adopted%20by%20the%20Senate%20Official.pdf
+      sha256: 07cd9f352872b54559e01e1c1548fa05ab6672340d1c2d187f759f58b6c5848a
+      archived: elections/vt-2026-11/sources/pr4-as-adopted-by-the-senate-official.pdf
+    - title: 2026 constitutional amendment publication notice
+      url: http://legislature.vt.gov/assets/All-Council-Documents/2026-Vt.-Const.-amendment-publication-notice-for-Leg.-website-ID-421676.pdf
+      sha256: 80f9b5d15c92c17485bb679b44135578921d06476489099a2fff5cdd1c6a9f07
+      archived: elections/vt-2026-11/sources/2026-const-amendment-publication-notice.pdf
+    - title: Plainfield sample ballot, November 3, 2026
+      url: https://www.plainfieldvt.gov/uploads/8/1/0/6/81063668/nov_3_2026_ge_sample_ballot.pdf
+      sha256: bacc5fd6917e51540dda759f7ae827d13b3d81f0a2481d143530bf32462d57b9
+      archived: elections/vt-2026-11/sources/plainfield-sample-ballot.pdf
+    - title: Proclamation 26-120, ratification and adoption of Proposition 3
+      url: https://governor.vermont.gov/sites/scott/files/documents/Ratification%20and%20Adoption%20of%20Proposition%203%20to%20the%20Constitution%20%28Proclamation%2026-120%29.pdf
+      sha256: c2f969efc0bda4ad7930a0e2455e1a6d2ae178edd1f7068d5791e2fe98800abd
+      archived: elections/vt-2026-11/sources/proclamation-26-120-proposition-3.pdf
+    - title: Proclamation 26-121, ratification and adoption of Proposition 4
+      url: https://governor.vermont.gov/sites/scott/files/documents/Ratification%20and%20Adoption%20of%20Proposition%204%20to%20the%20Constitution%20%28Proclamation%2026-121%29.pdf
+      sha256: b1115a297603b444270245a6d9d3f3ba1730b22cf99a778f6aa60fd32bd000c7
+      archived: elections/vt-2026-11/sources/proclamation-26-121-proposition-4.pdf
+    - title: Governor enrollment release, December 8, 2026
+      url: https://governor.vermont.gov/press-release/governor-phil-scott-secretary-state-sarah-copeland-hanzas-formally-enroll-proposition
+      sha256: 6b2f323b113b0099f6fad030a1fa52fab7c123cfed2d31b3de2c9635e06fbb7f
+      archived: elections/vt-2026-11/sources/governor-enroll-proposition-3-and-4.html
+    - title: Vermont Constitution
+      url: https://legislature.vermont.gov/statutes/constitution-of-the-state-of-vermont/
+      sha256: c73e38db5ecbecce8661db053d99e9a1b167638c4d36438fc158b26425a71921
+      archived: elections/vt-2026-11/sources/vermont-constitution.html
+    - title: 17 V.S.A. § 1848
+      url: https://legislature.vermont.gov/statutes/section/17/032/01848
+      sha256: 8fdbd5080da11baf0596791643eec4c473361c839d96eef51494ecf15ab332eb
+      archived: elections/vt-2026-11/sources/17-vsa-1848.html
+    - title: 17 V.S.A. § 1849
+      url: https://legislature.vermont.gov/statutes/section/17/032/01849
+      sha256: f4cd86c36cc8d9e41cfaed72777a8b953b2f7371fde0f2464fda5e6b9af3052b
+      archived: elections/vt-2026-11/sources/17-vsa-1849.html
+    - title: 17 V.S.A. § 2592
+      url: https://legislature.vermont.gov/statutes/section/17/051/02592
+      sha256: d8f2bc9d58ed259a879e3262b746b5050a989d1400e2dee52fd3556f4d34d0c8
+      archived: elections/vt-2026-11/sources/17-vsa-2592.html
+    - title: Secretary of State voter-guide announcement, October 16, 2026
+      url: https://sos.vermont.gov/commentary-press/2026-vermont-voter-guide
+      sha256: 6b01ce39df3b445e9604f9f7e721c07e5cf2d85337747f2b2e762766c34a0fda
+      archived: elections/vt-2026-11/sources/sos-2026-voter-guide-announcement.html
+    - title: Secretary of State December 2026 update
+      url: https://sos.vermont.gov/secretarys-desk/commentary-press/front-porch-forum-december-2026-update
+      sha256: 46a3416c43e04c7132c5624b02de1d0e0d1f728df8f50e3eca05eb7ce84a6ffc
+      archived: elections/vt-2026-11/sources/sos-december-2026-update.html
+    - title: Secretary of State 2026 General Election audit completion
+      url: https://sos.vermont.gov/secretarys-desk/commentary-press/2026-General-Election-Audit-Completion
+      sha256: 475818f280def3acb29b93b02c62bdd3322bf89b175a28932d2de1cb9bbad251
+      archived: elections/vt-2026-11/sources/sos-2026-general-election-audit-completion.html
+measures:
+  - code: Proposal 3
+    ballot_title: "Prop 3 - Adding Article 23 (Right to Collectively Bargain)"
+    ballot_question: "To see if the voters will amend the Vermont Constitution by adding Article 23 to read: Article 23. [Right to collectively bargain] That employees have a right to organize or join a labor organization for the purpose of collectively bargaining with their employer through an exclusive representative of their choosing for the purpose of negotiating wages, hours, and working conditions and to protect their economic welfare and safety in the workplace. Therefore, no law shall be adopted that interferes with, negates, or diminishes the right of employees to collectively bargain with respect to wages, hours, and other terms and conditions of employment and workplace safety, or that prohibits the application or execution of an agreement between an employer and a labor organization representing the employer’s employees that requires membership in the labor organization as a condition of employment."
+    yes_votes: 215707
+    no_votes: 76044
+    yes_percent: 69.25
+    no_percent: 24.41
+    total_votes: 311510
+    ballots_cast: 311510
+    outcome: passed
+    in_project_election: true
+    measure_id: VT-2026-P3
+    note: The canvassing-committee report labels the choices YES and NO and prints 69.25% and 24.41% of Total Votes Counted 311510. The report also prints OVERVOTES 587 (0.19%) and BLANK VOTES 19172 (6.15%). YES plus NO is 291751. YES is a majority of the voters voting on the question. The report marks YES with an asterisk. After ratification the article was enrolled as Article 23.
+  - code: Proposal 4
+    ballot_title: "Prop 4 - Adding Article 23 (Equality of Rights)"
+    ballot_question: "To see if the voters will amend the Vermont Constitution by adding Article 23 to read: Article 23. [Equality of rights] That the people are guaranteed equal protection under the law. The State shall not deny equal treatment under the law on account of a person’s race, ethnicity, sex, religion, disability, sexual orientation, gender identity, gender expression, or national origin. Nothing in this Article shall be interpreted or applied to prevent the adoption or implementation of measures intended to provide equality of treatment and opportunity for members of groups that have historically been subject to discrimination."
+    yes_votes: 230396
+    no_votes: 62737
+    yes_percent: 73.96
+    no_percent: 20.14
+    total_votes: 311510
+    ballots_cast: 311510
+    outcome: passed
+    in_project_election: true
+    measure_id: VT-2026-P4
+    note: The canvassing-committee report labels the choices YES and NO and prints 73.96% and 20.14% of Total Votes Counted 311510. The report also prints OVERVOTES 305 (0.10%) and BLANK VOTES 18072 (5.80%). YES plus NO is 293133. YES is a majority of the voters voting on the question. The report marks YES with an asterisk. The proposal submitted to the voters would have added Article 23. After ratification the article was enrolled as Article 24.

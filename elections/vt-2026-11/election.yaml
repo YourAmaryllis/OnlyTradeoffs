@@ -1,0 +1,38 @@
+id: vt-2026-11
+name: Vermont, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: vt
+  name: Vermont
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# official proposal text adopted by the Senate. Proposal 3 is the right to
+# collectively bargain. Proposal 4 is equality of rights.
+# The Proposal 3 Senate PDF prints the 2023 text and, after it, the replacement
+# text adopted after the dues sentence was removed. The clauses follow that
+# replacement text, which matches the publication notice, the sample ballots,
+# and the ratification proclamation.
+# Both proposals, as submitted to the voters, would add Article 23. After
+# ratification, Proposal 3 was enrolled as Article 23 and Proposal 4 as Article 24.
+# The clauses keep the article numbers printed in the proposals submitted to
+# the voters.
+# Ballot labels are the questions printed on the official state constitutional
+# amendment ballot and are never sent to a model.
+measures:
+- file: elections/vt-2026-11/measures/VT-2026-P3.json
+  code: Proposal 3
+  ballot_label: "To see if the voters will amend the Vermont Constitution by adding Article 23 to read: Article 23. [Right to collectively bargain] That employees have a right to organize or join a labor organization for the purpose of collectively bargaining with their employer through an exclusive representative of their choosing for the purpose of negotiating wages, hours, and working conditions and to protect their economic welfare and safety in the workplace. Therefore, no law shall be adopted that interferes with, negates, or diminishes the right of employees to collectively bargain with respect to wages, hours, and other terms and conditions of employment and workplace safety, or that prohibits the application or execution of an agreement between an employer and a labor organization representing the employer’s employees that requires membership in the labor organization as a condition of employment."
+  jurisdiction: vt
+  kind: amendment
+  source_name: Proposal 3, as adopted by the Senate, Vermont General Assembly
+- file: elections/vt-2026-11/measures/VT-2026-P4.json
+  code: Proposal 4
+  ballot_label: "To see if the voters will amend the Vermont Constitution by adding Article 23 to read: Article 23. [Equality of rights] That the people are guaranteed equal protection under the law. The State shall not deny equal treatment under the law on account of a person’s race, ethnicity, sex, religion, disability, sexual orientation, gender identity, gender expression, or national origin. Nothing in this Article shall be interpreted or applied to prevent the adoption or implementation of measures intended to provide equality of treatment and opportunity for members of groups that have historically been subject to discrimination."
+  jurisdiction: vt
+  kind: amendment
+  source_name: Proposal 4, as adopted by the Senate, Vermont General Assembly
