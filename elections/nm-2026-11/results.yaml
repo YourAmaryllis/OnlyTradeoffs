@@ -1,0 +1,223 @@
+# Certified statewide results for New Mexico's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-24 from the Secretary of State official results site and
+# the signed State Canvassing Board certificate. The results page is headed
+# Official Results, GENERAL 2026, November 3, 2026, and prints
+# "Results last updated: 11/24/2026 2:58 PM MT". It reports 2,204 of 2,204
+# precincts fully reported. The Secretary of State release dated November 24,
+# 2026, states that the State Canvassing Board unanimously certified the
+# results that day and signed the Certificate of Canvass. The archived
+# certificate is dated November 24, 2026. It is the signature page. It does
+# not print the measure vote totals. Those totals are taken from the official
+# results page.
+#
+# The official results page labels the choices Yes and No and prints a total.
+# It does not print a percent. Percents below are Yes and No as shares of
+# Yes plus No, rounded to two decimals. Yes plus No equals the printed total
+# on each measure.
+#
+# Turnout printed on the official results page and in the certification
+# release: 1,469,718 eligible registered voters and 731,602 ballots cast
+# (49.78%).
+#
+# Passage: N.M. Const. art. XIX, sec. 1, states that an amendment ratified by
+# a majority of the electors voting on the amendment becomes part of the
+# constitution. A three-fourths vote is required only for an amendment that
+# restricts the rights created by Article VII, Sections 1 and 3, or Article
+# XII, Sections 8 and 10. The Secretary of State voter guide states that this
+# year's proposed amendments do not affect one of those sections and need only
+# a simple majority. N.M. Const. art. IX, sec. 8, states that a law creating
+# state debt shall not take effect until it has been submitted to the qualified
+# electors and has received a majority of all the votes cast thereon at a
+# general election. House Bill 248, Section 11, states that bonds take effect
+# if they receive a majority of all the votes cast thereon, and that each
+# question is submitted separately. Each of the seven measures received more
+# Yes votes than No votes.
+#
+# Judicial retention questions appear on the same official results page. They
+# are not statewide ballot measures of the kind listed in the voter guide and
+# are not included. Local questions are not included.
+
+election_id: nm-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-24
+collected_on: 2026-12-24
+authority: New Mexico Secretary of State; State Canvassing Board
+certification:
+  officer: Secretary of State Maggie Toulouse Oliver
+  board: State Canvassing Board, consisting of the Governor, the Secretary of State, and the Chief Justice of the New Mexico Supreme Court
+  document_title: Certification of the Statewide 2026 General Election Results
+  press_release_url: https://www.sos.nm.gov/2026/11/24/state-canvassing-board-certifies-2026-general-election-results/
+  note: The State Canvassing Board certified the November 3, 2026 general election on November 24, 2026. The signed certificate archived here is the signature page dated that day. The official results page was last updated November 24, 2026, at 2:58 p.m. Mountain Time, and prints the Yes, No, and total votes used below.
+scope: statewide constitutional amendments and general-obligation bond questions only; judicial retention questions and local questions on the same election are not included
+pass_rule: A majority of the electors voting on a constitutional amendment, and a majority of all the votes cast on a bond question
+pass_rule_source: N.M. Const. art. XIX, sec. 1; N.M. Const. art. IX, sec. 8; 2026 Capital Projects General Obligation Bond Act, Section 11
+sources:
+  results_page: https://nmresults.azurewebsites.us/resultsSW.aspx?type=SW&map=CTY
+  ballot_text_page: https://www.sos.nm.gov/wp-content/uploads/2026/09/IT-0976-1A06E285BD1-1EA01218E0D402F2F5-2026-CA-and-GOB-Questions-final.pdf
+  ballot_question_page: https://www.sos.nm.gov/2026-general-election-day-november-3rd-2026/
+  pass_rule_page: https://www.sos.nm.gov/wp-content/uploads/2025/01/NM_Constitution_-2025-for-SOS.pdf
+  files:
+    - title: 2026 General Election official results, statewide offices and questions
+      url: https://nmresults.azurewebsites.us/resultsSW.aspx?type=SW&map=CTY
+      sha256: f53af446311c741b228285cb5dd725074780b0c2cddc4a691c3e15238c5af6dc
+      archived: elections/nm-2026-11/sources/nmresults-statewide.html
+    - title: Signed State Canvassing Board certificate, November 24, 2026
+      url: https://www.sos.nm.gov/wp-content/uploads/2026/12/Signed-Canvassing-Board-Certification.pdf
+      sha256: 850b19956e5461c2e3d1cbf47b364e8dd79f1c3070cfc483f284f89564c369c1
+      archived: elections/nm-2026-11/sources/signed-canvass.pdf
+    - title: State Canvassing Board Certifies 2026 General Election Results
+      url: https://www.sos.nm.gov/2026/11/24/state-canvassing-board-certifies-2026-general-election-results/
+      sha256: 9e9acc2ef59426359d99bc3a106e4330c2d92d9d256d138f8ac9c51b18c4e4f1
+      archived: elections/nm-2026-11/sources/canvass-release.html
+    - title: Secretary of State 2026 election results page
+      url: https://www.sos.nm.gov/voting-and-elections/election-results/2026-election-results/
+      sha256: b7808d011c4c9b629b5e7034ad0434ad8a13a58e01609a3409790c2dab02de25
+      archived: elections/nm-2026-11/sources/sos-2026-results.html
+    - title: Secretary of State election-results host linked from the results page
+      url: https://electionresults.sos.nm.gov/?eid=2917
+      sha256: e438050f435239cf0ae2ca430d2f5aca7980fc3992b5e9031acee5d604654af7
+      archived: elections/nm-2026-11/sources/electionresults-sos.html
+    - title: 2026 General Election Voter Guide, English
+      url: https://www.sos.nm.gov/wp-content/uploads/2026/09/IT-1079-1A0D47D3F87-37A01435D0EC12C0C6-2026-Voter-Guide-English.pdf
+      sha256: eaef55e594e579f4e71b28575936ea5f8b99ab3d3f7107b7620faad50f87259c
+      archived: elections/nm-2026-11/sources/voter-guide-en.pdf
+    - title: 2026 General Election statewide constitutional amendments and general obligation bonds
+      url: https://www.sos.nm.gov/wp-content/uploads/2026/09/IT-0976-1A06E285BD1-1EA01218E0D402F2F5-2026-CA-and-GOB-Questions-final.pdf
+      sha256: a38ab903e8f0c21bf4115a28f24bff764189cad322f1b9e19da954de3c133619
+      archived: elections/nm-2026-11/sources/ca-and-gob-questions.pdf
+    - title: Legislative Council Service, Constitutional Amendments 2026
+      url: https://www.nmlegis.gov/Publications/New_Mexico_State_Government/Constitutional_Amendment/Constitutional_Amendments_2026.pdf
+      sha256: f2fd72946208a4262484d3107bea76577e1b9afb5514ee43907012e2d5ba39bb
+      archived: elections/nm-2026-11/sources/constitutional-amendments-2026.pdf
+    - title: House Joint Resolution 2, 2025, final version
+      url: https://www.nmlegis.gov/Sessions/25%20Regular/final/HJR02.pdf
+      sha256: 4abe58f07be06ec42bf194eafb2095338b1bd2da2fa6816b3cf4cf1871a7f256
+      archived: elections/nm-2026-11/sources/hjr02-2025-final.pdf
+    - title: Senate Joint Resolution 1, 2026, final version
+      url: https://www.nmlegis.gov/Sessions/26%20Regular/final/SJR01.pdf
+      sha256: 5c1cd143273a6a01857d1ead41ffc4e0d0720ac8e03e4e97f580de72d84be530
+      archived: elections/nm-2026-11/sources/sjr01-2026-final.pdf
+    - title: House Joint Resolution 1, 2026, final version
+      url: https://www.nmlegis.gov/Sessions/26%20Regular/final/HJR01.pdf
+      sha256: 63e101ac09033fb243feb3d6e20d42db4bc0aa45eeaf6c0617cc3617b753132b
+      archived: elections/nm-2026-11/sources/hjr01-2026-final.pdf
+    - title: House Joint Resolution 5, 2026, final version
+      url: https://www.nmlegis.gov/Sessions/26%20Regular/final/HJR05.pdf
+      sha256: 5da399937935dbb7f7af56e1ea6a9ebf2508d138c8e5eb0cfe8a8b35b29eafa6
+      archived: elections/nm-2026-11/sources/hjr05-2026-final.pdf
+    - title: House Bill 248, 2026, final version
+      url: https://www.nmlegis.gov/Sessions/26%20Regular/final/HB0248.pdf
+      sha256: 7195df2e5a95e460cb3392fcedd23cf8ebfc68bf720ed6403a06de9e4cf5ff34
+      archived: elections/nm-2026-11/sources/hb0248-final.pdf
+    - title: House Bill 248 funded-projects chart
+      url: https://www.nmlegis.gov/Publications/Capital_Outlay/HB248%20Chart%20Funded%20Projects%20by%20Agency%203A%20GOB.pdf
+      sha256: d6d54799ee555f08a99204cb12310d88b845865fb72966c6c1b2fe12f69077c7
+      archived: elections/nm-2026-11/sources/hb248-gob-projects.pdf
+    - title: House Bill 248 legislation page, Chapter 65
+      url: https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legNo=248&legType=B&year=26
+      sha256: 93ba692542abd38f9da50ad9ad562a341049882e039abe88a1b4e006ee3f3643
+      archived: elections/nm-2026-11/sources/hb248-legislation.html
+    - title: New Mexico Constitution, 2025 Secretary of State edition
+      url: https://www.sos.nm.gov/wp-content/uploads/2025/01/NM_Constitution_-2025-for-SOS.pdf
+      sha256: 50690f40faf8be5faca51c9436e69cdf46cefbebeef8fc068ea5948e44cca0ff
+      archived: elections/nm-2026-11/sources/nm-constitution-2025.pdf
+    - title: 2026 General Election Day page
+      url: https://www.sos.nm.gov/2026-general-election-day-november-3rd-2026/
+      sha256: 70b30bdf18d9965c2e2a1ee4ecb77651fa5c4b0d4a4f4e27145252355f40f5c9
+      archived: elections/nm-2026-11/sources/election-day.html
+measures:
+  - code: Constitutional Amendment 1
+    ballot_title: Require veto messages and provide that bills not acted on become law
+    ballot_question: "Proposing an amendment to Article 4, Section 22 of the Constitution of New Mexico to require the governor to provide veto messages on all bills vetoed in whole or in part and to provide that all bills passed by the legislature and not acted on by the governor will become law."
+    yes_votes: 497988
+    no_votes: 165293
+    yes_percent: 75.08
+    no_percent: 24.92
+    total_votes: 663281
+    ballots_cast: 731602
+    outcome: passed
+    in_project_election: true
+    measure_id: NM-2026-CA1
+    note: The official results page labels the choices Yes and No. Yes plus No is 663,281. The page does not print a percent. Percents are Yes and No as shares of that total. Yes is a majority of the votes cast on the amendment.
+  - code: Constitutional Amendment 2
+    ballot_title: Remove the requirement that school elections be separate from partisan elections
+    ballot_question: "Proposing to amend Article 7, Section 1 of the Constitution of New Mexico to remove the requirement that school elections be separate from partisan elections."
+    yes_votes: 426932
+    no_votes: 231712
+    yes_percent: 64.82
+    no_percent: 35.18
+    total_votes: 658644
+    ballots_cast: 731602
+    outcome: passed
+    in_project_election: true
+    measure_id: NM-2026-CA2
+    note: The official results page labels the choices Yes and No. Yes plus No is 658,644. Percents are calculated. Yes is a majority of the votes cast on the amendment. The voter guide states that this amendment needs only a simple majority. The three-fourths rule in Article XIX, Section 1, applies to an amendment that restricts the named elective-franchise or education rights.
+  - code: Constitutional Amendment 3
+    ballot_title: Nominating committees for boards of regents
+    ballot_question: "Proposing an amendment to Article 12, Section 13 of the Constitution of New Mexico to establish nominating committees to provide lists of nominees to the governor for appointment of nonstudent members to the boards of regents of state educational institutions; providing that student members of boards of regents shall be appointed from a list provided by an elected student governing body of the institution; providing that, except for a student member, members of the boards of regents shall not have changed their political party registration in the twelve months preceding appointment."
+    yes_votes: 445181
+    no_votes: 191159
+    yes_percent: 69.96
+    no_percent: 30.04
+    total_votes: 636340
+    ballots_cast: 731602
+    outcome: passed
+    in_project_election: true
+    measure_id: NM-2026-CA3
+    note: The official results page labels the choices Yes and No. Yes plus No is 636,340. Percents are calculated. Yes is a majority of the votes cast on the amendment.
+  - code: Constitutional Amendment 4
+    ballot_title: Legislative compensation limited to median household income
+    ballot_question: "Proposing to amend Article 4, Section 10 of the Constitution of New Mexico to allow legislative compensation that is limited to the median household income for New Mexico, to require legislative compensation to be reduced if the median household income for New Mexico falls, to allow legislative compensation to be increased only if the median household income for New Mexico rises and to provide for delayed implementation."
+    yes_votes: 418613
+    no_votes: 241025
+    yes_percent: 63.46
+    no_percent: 36.54
+    total_votes: 659638
+    ballots_cast: 731602
+    outcome: passed
+    in_project_election: true
+    measure_id: NM-2026-CA4
+    note: The official results page labels the choices Yes and No. Yes plus No is 659,638. Percents are calculated. Yes is a majority of the votes cast on the amendment. The enrolled resolution submits the amendment at the next general election. The voter guide full-text reprint prints 2028 and was not used for the clause text.
+  - code: Bond Question 1
+    ballot_title: Senior citizen facility improvement, construction and equipment acquisition bonds
+    ballot_question: "The 2026 Capital Projects General Obligation Bond Act authorizes the issuance and sale of senior citizen facility improvement, construction and equipment acquisition bonds. Shall the state be authorized to issue general obligation bonds in an amount not to exceed twenty-one million five hundred eighty-two thousand two hundred thirteen dollars ($21,582,213) to make capital expenditures for certain senior citizen facility improvement, construction and equipment acquisition projects and provide for a general property tax imposition and levy for the payment of principal of, interest on and expenses incurred in connection with the issuance of the bonds and the collection of the tax as permitted by law?"
+    yes_votes: 453977
+    no_votes: 197995
+    yes_percent: 69.63
+    no_percent: 30.37
+    total_votes: 651972
+    ballots_cast: 731602
+    outcome: passed
+    in_project_election: true
+    measure_id: NM-2026-BQ1
+    note: The official results page labels the choices Yes and No. The bond act prints For and Against on the ballot form. Yes plus No is 651,972. Percents are calculated. Yes is a majority of the votes cast on the question. The ballot cap is $21,582,213. The Section 10 project amounts for this question sum to $21,256,250.
+  - code: Bond Question 2
+    ballot_title: Library acquisition bonds
+    ballot_question: "The 2026 Capital Projects General Obligation Bond Act authorizes the issuance and sale of library acquisition bonds. Shall the state be authorized to issue general obligation bonds in an amount not to exceed nineteen million three hundred twenty-four thousand one hundred eighty-eight dollars ($19,324,188) to make capital expenditures for academic, public school, public and tribal library resource acquisitions and provide for a general property tax imposition and levy for the payment of principal of, interest on and expenses incurred in connection with the issuance of the bonds and the collection of the tax as permitted by law?"
+    yes_votes: 427725
+    no_votes: 220428
+    yes_percent: 65.99
+    no_percent: 34.01
+    total_votes: 648153
+    ballots_cast: 731602
+    outcome: passed
+    in_project_election: true
+    measure_id: NM-2026-BQ2
+    note: The official results page labels the choices Yes and No. Yes plus No is 648,153. Percents are calculated. Yes is a majority of the votes cast on the question. The ballot cap is $19,324,188. The Section 10 project amounts for this question sum to $19,000,000.
+  - code: Bond Question 3
+    ballot_title: Higher education, special schools and tribal schools capital improvement and acquisition bonds
+    ballot_question: "The 2026 Capital Projects General Obligation Bond Act authorizes the issuance and sale of higher education, special schools and tribal schools capital improvement and acquisition bonds. Shall the state be authorized to issue general obligation bonds in an amount not to exceed three hundred fifty-two million two hundred twenty five thousand three hundred seventy-nine dollars ($352,225,379) to make capital expenditures for certain higher education, special schools and tribal schools capital improvements and acquisitions and provide for a general property tax imposition and levy for the payment of principal of, interest on and expenses incurred in connection with the issuance of the bonds and the collection of the tax as permitted by law?"
+    yes_votes: 416129
+    no_votes: 231063
+    yes_percent: 64.30
+    no_percent: 35.70
+    total_votes: 647192
+    ballots_cast: 731602
+    outcome: passed
+    in_project_election: true
+    measure_id: NM-2026-BQ3
+    note: The official results page labels the choices Yes and No. Yes plus No is 647,192. Percents are calculated. Yes is a majority of the votes cast on the question. The ballot cap is $352,225,379. The Section 10 project amounts for this question sum to $351,575,000. The Secretary of State questions publication prints "twenty five" without a hyphen. The enrolled act prints "twenty-five" after a line-end hyphen is joined.
