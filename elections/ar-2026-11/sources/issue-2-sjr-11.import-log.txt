@@ -1,0 +1,8 @@
+Import log for issue-2-sjr-11.pdf (sha256 e466c5ebd03fe5e6b4b9ee18397e3725cd6452d9685b59c696361b546e38905e)
+Source: https://sos.arkansas.gov/uploads/elections/Issue_No._2_SJR_11_of_2026_.pdf
+Tool: manual extract from the Secretary of State Issue No. 2 PDF. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this notice.
+Retrieval: downloaded on 2026-12-24 from the Secretary of State Initiatives and Referenda page.
+The PDF prints stricken language and underlined language. The clauses put stricken words in square brackets and leave insertions unmarked. The printed changes are "[,]" after "arms" and "[their] Their".
+The notice heading, popular name, and ballot title were kept out of the clauses. That wording is the ballot label in election.yaml.
+The engrossed SJR 11 PDF is archived as sjr11-engrossed.pdf and matches the proposed constitutional text.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
