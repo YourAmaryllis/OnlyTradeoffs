@@ -1,0 +1,811 @@
+{
+  "manifest": {
+    "measure_id": "WA-2026-IP645",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 3,
+    "concern_order": [
+      "C73",
+      "C81",
+      "C76",
+      "C22",
+      "C34",
+      "C30",
+      "C39",
+      "C41",
+      "C05",
+      "C29",
+      "C13",
+      "C51",
+      "C68",
+      "C54",
+      "C14",
+      "C45",
+      "C74",
+      "C36",
+      "C71",
+      "C40",
+      "C10",
+      "C17",
+      "C11",
+      "C83",
+      "C38",
+      "C50",
+      "C75",
+      "C46",
+      "C27",
+      "C19",
+      "C67",
+      "C12",
+      "C26",
+      "C80",
+      "C53",
+      "C06",
+      "C20",
+      "C64",
+      "C78",
+      "C31",
+      "C77",
+      "C23",
+      "C48",
+      "C33",
+      "C65",
+      "C16",
+      "C61",
+      "C52",
+      "C03",
+      "C32",
+      "C43",
+      "C09",
+      "C04",
+      "C79",
+      "C37",
+      "C01",
+      "C70",
+      "C56",
+      "C59",
+      "C49",
+      "C47",
+      "C08",
+      "C35",
+      "C63",
+      "C18",
+      "C44",
+      "C55",
+      "C60",
+      "C21",
+      "C24",
+      "C58",
+      "C28",
+      "C69",
+      "C02",
+      "C07",
+      "C72",
+      "C66",
+      "C82",
+      "C42",
+      "C15",
+      "C57",
+      "C62",
+      "C25"
+    ],
+    "sha256": {
+      "measure": "428e83809e77b1bc6d6335267b9e39fec35f079b51f4fbd087ba36e49796b658",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "48878c4e8f66c27f4f9d63e0f138f3e43e6009d268522ff77f638ed2c331bcd2"
+    }
+  },
+  "prompt_file": "WA-2026-IP645.run3.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T08:21:54.913355+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"WA-2026-IP645\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"IP645 Title\",\n      \"text\": \"The caption describes repeal of chapter 238, Laws of 2026, a prohibition on taxes on individual income, and a new Title 82 RCW chapter.\"\n    },\n    {\n      \"clause_id\": \"IP645 Enacting clause\",\n      \"text\": \"The enacting words state that the people of the state adopt the act.\"\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 1\",\n      \"text\": \"The findings assert that income is property that cannot be taxed unless property-tax limits are met, and they describe repeal of a state tax on receipt of individual income plus a prohibition on taxes on or measured by individual income.\"\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 2\",\n      \"text\": \"The section lists the 2026 c 238 provisions that are repealed.\"\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 3\",\n      \"text\": \"Two definitions apply throughout Title 82 RCW: income, and individual as a natural person.\"\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 4\",\n      \"text\": \"The operative ban covers taxes on individual income, receipt of that income, or measured by that income, and it binds the state and local governments.\"\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 5\",\n      \"text\": \"The definitions and the prohibition form a new chapter in Title 82 RCW.\"\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 6\",\n      \"text\": \"A construction clause says sections 3 and 4 are to be read to prohibit any form of individual income tax.\"\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 7\",\n      \"text\": \"A severability clause preserves the rest of the act if part of it is held invalid.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IP645 Sec. 2\",\n          \"quote\": \"The following acts or parts of acts are each repealed:\",\n          \"effect\": \"supports\",\n          \"why\": \"Repealing the listed tax provisions removes a tax that the act title describes as a tax on individual income.\",\n          \"certainty\": \"likely\"\n        },\n        {\n          \"clause_id\": \"IP645 Sec. 4\",\n          \"quote\": \"No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause bars taxes paid on or measured by an individual's income.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"IP645 Title\",\n          \"quote\": \"prohibiting taxes on individual income\",\n          \"effect\": \"supports\",\n          \"why\": \"The title states a prohibition on taxes on individual income.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IP645 Sec. 2\",\n          \"quote\": \"The following acts or parts of acts are each repealed:\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Repealing the listed tax provisions removes a tax source. Whether replacement revenue appears is not stated in the text.\",\n          \"certainty\": \"likely\"\n        },\n        {\n          \"clause_id\": \"IP645 Sec. 4\",\n          \"quote\": \"No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"A ban on this class of tax removes a possible source of public revenue.\",\n          \"certainty\": \"likely\"\n        },\n        {\n          \"clause_id\": \"IP645 Title\",\n          \"quote\": \"repealing chapter 238, Laws of 2026\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Repealing that chapter removes the tax law the title identifies.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IP645 Sec. 4\",\n          \"quote\": \"No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Barring taxes measured by individual income removes a tax whose base is individual income, so a larger share from higher incomes is not advanced by this clause.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IP645 Sec. 4\",\n          \"quote\": \"No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.\",\n          \"effect\": \"supports\",\n          \"why\": \"The same ban removes income-based rate differences for this tax base.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IP645 Sec. 3\",\n          \"quote\": \"\\\"Income\\\" means any gain or benefit measured in money derived from an individual's capital, labor, property, or other source.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The definition reaches any money gain or benefit from capital, labor, property, or another source, which is a wide base for the prohibition.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IP645 Sec. 4\",\n          \"quote\": \"No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The prohibition locks in a limit on a class of taxes.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"IP645 Sec. 6\",\n          \"quote\": \"to be liberally construed to prohibit any form of individual income tax\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The construction rule reinforces a locked-in limit on this tax.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IP645 Sec. 3\",\n          \"quote\": \"\\\"Individual\\\" means a natural person.\",\n          \"effect\": \"supports\",\n          \"why\": \"Defining individual as a natural person limits the income-tax ban to natural persons rather than extending that definition to other entities.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IP645 Sec. 4\",\n          \"quote\": \"No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause removes authority to impose this class of tax.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IP645 Sec. 4\",\n          \"quote\": \"No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The same clause reduces government taxing authority.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IP645 Sec. 4\",\n          \"quote\": \"The prohibition in this section applies to the state, counties, cities, and all other local jurisdictions in the state of Washington.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Local jurisdictions lose authority to impose the covered taxes.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"IP645 Sec. 3\",\n          \"quote\": \"The definitions in this section apply throughout Title 82 RCW unless the context clearly requires otherwise.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Statewide tax-title definitions limit local variation in the meaning of the covered terms.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IP645 Sec. 4\",\n          \"quote\": \"The prohibition in this section applies to the state, counties, cities, and all other local jurisdictions in the state of Washington.\",\n          \"effect\": \"supports\",\n          \"why\": \"The same sentence applies one statewide prohibition to local jurisdictions.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"IP645 Sec. 3\",\n          \"quote\": \"The definitions in this section apply throughout Title 82 RCW unless the context clearly requires otherwise.\",\n          \"effect\": \"supports\",\n          \"why\": \"The definitions apply throughout the state tax title.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"IP645 Sec. 2\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided as a separate text. Section 2 repeals the listed 2026 c 238 provisions, and Section 4 adds the prohibition.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 4\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. The clause states a prohibition on taxes on individual income, receipt of that income, or measured by that income, covering the state and local jurisdictions.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 2\",\n      \"question_id\": \"Q2\",\n      \"answer\": \"The clause repeals tax provisions and does not state a replacement revenue source or an administrative cost figure.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 4\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"Individuals whose income would have been taxed under the repealed or prohibited rules would no longer face that tax. Public budgets that used that revenue would have less of that source unless other revenue changes.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 4\",\n      \"question_id\": \"Q4\",\n      \"answer\": \"State and local governments could not impose a tax on or measured by individual income. They might rely more on other taxes or charges. That response is not stated in the text.\",\n      \"disputed\": true\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 1\",\n      \"question_id\": \"Q5\",\n      \"answer\": \"The findings assert that an income tax conflicts with property-tax limits. The operative sections repeal a listed tax law and prohibit the covered taxes. Whether those steps resolve the stated constitutional claim is a legal question the text does not itself decide.\",\n      \"disputed\": true\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 4\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"The clause removes tax authority from the state and from local jurisdictions. It does not assign that authority to another body.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 4\",\n      \"question_id\": \"Q7\",\n      \"answer\": \"Researchers disagree about how income-tax limits affect revenue, migration, and public services. The text does not settle those effects.\",\n      \"disputed\": true\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 6\",\n      \"question_id\": \"Q8\",\n      \"answer\": \"A broad construction rule can increase disputes over whether a charge is measured by individual income. The text sets no enforcement budget.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 4\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The prohibition is statutory. A later statute or initiative could change it. The text sets no sunset.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"IP645 Sec. 3\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"any gain or benefit measured in money derived from an individual's capital, labor, property, or other source\",\n      \"note\": \"Income is defined broadly as any money gain or benefit from capital, labor, property, or another source.\"\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 7\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"the remainder of the act or the application of the provision to other persons or circumstances is not affected\",\n      \"note\": \"The act includes a severability clause.\"\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 6\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"prohibit any form of individual income tax\",\n      \"note\": \"The construction clause uses the open phrase any form of individual income tax.\"\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 2\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"The following acts or parts of acts are each repealed:\",\n      \"note\": \"The repeal takes the form of an immediate list. The act states no separate phase-in date.\"\n    },\n    {\n      \"clause_id\": \"IP645 Sec. 4\",\n      \"flag_id\": \"F8\",\n      \"quote\": \"No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.\",\n      \"note\": \"The act both repeals a listed tax chapter and adds a broader prohibition on taxes measured by individual income.\"\n    }\n  ]\n}",
+  "parsed": {
+    "measure_id": "WA-2026-IP645",
+    "restatements": [
+      {
+        "clause_id": "IP645 Title",
+        "text": "The caption describes repeal of chapter 238, Laws of 2026, a prohibition on taxes on individual income, and a new Title 82 RCW chapter."
+      },
+      {
+        "clause_id": "IP645 Enacting clause",
+        "text": "The enacting words state that the people of the state adopt the act."
+      },
+      {
+        "clause_id": "IP645 Sec. 1",
+        "text": "The findings assert that income is property that cannot be taxed unless property-tax limits are met, and they describe repeal of a state tax on receipt of individual income plus a prohibition on taxes on or measured by individual income."
+      },
+      {
+        "clause_id": "IP645 Sec. 2",
+        "text": "The section lists the 2026 c 238 provisions that are repealed."
+      },
+      {
+        "clause_id": "IP645 Sec. 3",
+        "text": "Two definitions apply throughout Title 82 RCW: income, and individual as a natural person."
+      },
+      {
+        "clause_id": "IP645 Sec. 4",
+        "text": "The operative ban covers taxes on individual income, receipt of that income, or measured by that income, and it binds the state and local governments."
+      },
+      {
+        "clause_id": "IP645 Sec. 5",
+        "text": "The definitions and the prohibition form a new chapter in Title 82 RCW."
+      },
+      {
+        "clause_id": "IP645 Sec. 6",
+        "text": "A construction clause says sections 3 and 4 are to be read to prohibit any form of individual income tax."
+      },
+      {
+        "clause_id": "IP645 Sec. 7",
+        "text": "A severability clause preserves the rest of the act if part of it is held invalid."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "IP645 Sec. 2",
+            "quote": "The following acts or parts of acts are each repealed:",
+            "effect": "supports",
+            "why": "Repealing the listed tax provisions removes a tax that the act title describes as a tax on individual income.",
+            "certainty": "likely"
+          },
+          {
+            "clause_id": "IP645 Sec. 4",
+            "quote": "No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.",
+            "effect": "supports",
+            "why": "The clause bars taxes paid on or measured by an individual's income.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "IP645 Title",
+            "quote": "prohibiting taxes on individual income",
+            "effect": "supports",
+            "why": "The title states a prohibition on taxes on individual income.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C02",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "IP645 Sec. 2",
+            "quote": "The following acts or parts of acts are each repealed:",
+            "effect": "conflicts",
+            "why": "Repealing the listed tax provisions removes a tax source. Whether replacement revenue appears is not stated in the text.",
+            "certainty": "likely"
+          },
+          {
+            "clause_id": "IP645 Sec. 4",
+            "quote": "No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.",
+            "effect": "conflicts",
+            "why": "A ban on this class of tax removes a possible source of public revenue.",
+            "certainty": "likely"
+          },
+          {
+            "clause_id": "IP645 Title",
+            "quote": "repealing chapter 238, Laws of 2026",
+            "effect": "conflicts",
+            "why": "Repealing that chapter removes the tax law the title identifies.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C03",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "IP645 Sec. 4",
+            "quote": "No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.",
+            "effect": "conflicts",
+            "why": "Barring taxes measured by individual income removes a tax whose base is individual income, so a larger share from higher incomes is not advanced by this clause.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C73",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "IP645 Sec. 4",
+            "quote": "No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.",
+            "effect": "supports",
+            "why": "The same ban removes income-based rate differences for this tax base.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C04",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "IP645 Sec. 3",
+            "quote": "\"Income\" means any gain or benefit measured in money derived from an individual's capital, labor, property, or other source.",
+            "effect": "conflicts",
+            "why": "The definition reaches any money gain or benefit from capital, labor, property, or another source, which is a wide base for the prohibition.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "IP645 Sec. 4",
+            "quote": "No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.",
+            "effect": "conflicts",
+            "why": "The prohibition locks in a limit on a class of taxes.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "IP645 Sec. 6",
+            "quote": "to be liberally construed to prohibit any form of individual income tax",
+            "effect": "conflicts",
+            "why": "The construction rule reinforces a locked-in limit on this tax.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "IP645 Sec. 3",
+            "quote": "\"Individual\" means a natural person.",
+            "effect": "supports",
+            "why": "Defining individual as a natural person limits the income-tax ban to natural persons rather than extending that definition to other entities.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "IP645 Sec. 4",
+            "quote": "No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.",
+            "effect": "supports",
+            "why": "The clause removes authority to impose this class of tax.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C75",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "IP645 Sec. 4",
+            "quote": "No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.",
+            "effect": "conflicts",
+            "why": "The same clause reduces government taxing authority.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C19",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C76",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C20",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C21",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "IP645 Sec. 4",
+            "quote": "The prohibition in this section applies to the state, counties, cities, and all other local jurisdictions in the state of Washington.",
+            "effect": "conflicts",
+            "why": "Local jurisdictions lose authority to impose the covered taxes.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "IP645 Sec. 3",
+            "quote": "The definitions in this section apply throughout Title 82 RCW unless the context clearly requires otherwise.",
+            "effect": "conflicts",
+            "why": "Statewide tax-title definitions limit local variation in the meaning of the covered terms.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C77",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "IP645 Sec. 4",
+            "quote": "The prohibition in this section applies to the state, counties, cities, and all other local jurisdictions in the state of Washington.",
+            "effect": "supports",
+            "why": "The same sentence applies one statewide prohibition to local jurisdictions.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "IP645 Sec. 3",
+            "quote": "The definitions in this section apply throughout Title 82 RCW unless the context clearly requires otherwise.",
+            "effect": "supports",
+            "why": "The definitions apply throughout the state tax title.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C78",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "IP645 Sec. 2",
+        "question_id": "Q1",
+        "answer": "Current law was not provided as a separate text. Section 2 repeals the listed 2026 c 238 provisions, and Section 4 adds the prohibition.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IP645 Sec. 4",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The clause states a prohibition on taxes on individual income, receipt of that income, or measured by that income, covering the state and local jurisdictions.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IP645 Sec. 2",
+        "question_id": "Q2",
+        "answer": "The clause repeals tax provisions and does not state a replacement revenue source or an administrative cost figure.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IP645 Sec. 4",
+        "question_id": "Q3",
+        "answer": "Individuals whose income would have been taxed under the repealed or prohibited rules would no longer face that tax. Public budgets that used that revenue would have less of that source unless other revenue changes.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IP645 Sec. 4",
+        "question_id": "Q4",
+        "answer": "State and local governments could not impose a tax on or measured by individual income. They might rely more on other taxes or charges. That response is not stated in the text.",
+        "disputed": true
+      },
+      {
+        "clause_id": "IP645 Sec. 1",
+        "question_id": "Q5",
+        "answer": "The findings assert that an income tax conflicts with property-tax limits. The operative sections repeal a listed tax law and prohibit the covered taxes. Whether those steps resolve the stated constitutional claim is a legal question the text does not itself decide.",
+        "disputed": true
+      },
+      {
+        "clause_id": "IP645 Sec. 4",
+        "question_id": "Q6",
+        "answer": "The clause removes tax authority from the state and from local jurisdictions. It does not assign that authority to another body.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IP645 Sec. 4",
+        "question_id": "Q7",
+        "answer": "Researchers disagree about how income-tax limits affect revenue, migration, and public services. The text does not settle those effects.",
+        "disputed": true
+      },
+      {
+        "clause_id": "IP645 Sec. 6",
+        "question_id": "Q8",
+        "answer": "A broad construction rule can increase disputes over whether a charge is measured by individual income. The text sets no enforcement budget.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IP645 Sec. 4",
+        "question_id": "Q9",
+        "answer": "The prohibition is statutory. A later statute or initiative could change it. The text sets no sunset.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "IP645 Sec. 3",
+        "flag_id": "F1",
+        "quote": "any gain or benefit measured in money derived from an individual's capital, labor, property, or other source",
+        "note": "Income is defined broadly as any money gain or benefit from capital, labor, property, or another source."
+      },
+      {
+        "clause_id": "IP645 Sec. 7",
+        "flag_id": "F5",
+        "quote": "the remainder of the act or the application of the provision to other persons or circumstances is not affected",
+        "note": "The act includes a severability clause."
+      },
+      {
+        "clause_id": "IP645 Sec. 6",
+        "flag_id": "F1",
+        "quote": "prohibit any form of individual income tax",
+        "note": "The construction clause uses the open phrase any form of individual income tax."
+      },
+      {
+        "clause_id": "IP645 Sec. 2",
+        "flag_id": "F6",
+        "quote": "The following acts or parts of acts are each repealed:",
+        "note": "The repeal takes the form of an immediate list. The act states no separate phase-in date."
+      },
+      {
+        "clause_id": "IP645 Sec. 4",
+        "flag_id": "F8",
+        "quote": "No tax may be imposed on individual income, the receipt of individual income, or measured by an individual's income, regardless of the source.",
+        "note": "The act both repeals a listed tax chapter and adds a broader prohibition on taxes measured by individual income."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}

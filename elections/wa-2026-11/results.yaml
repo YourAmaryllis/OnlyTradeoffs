@@ -1,0 +1,190 @@
+# Certified statewide results for Washington's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-24 from the Washington Secretary of State.
+# The Official Canvass of the Returns, signed by Secretary of State Steve Hobbs
+# on December 3, 2026, certifies 3,258,747 votes cast and prints Yes and No for
+# Initiative Measure No. IP26-645, Initiative Measure No. IL26-001, and
+# Initiative Measure No. IL26-638. The canvass does not print a percent.
+# The Secretary of State news release of December 3, 2026 states that statewide
+# results were certified that day and that results are final.
+#
+# The official results site, labeled FINAL RESULTS and marked official in the
+# election JSON (isOfficialResults true, asOf December 4, 2026, 5:00:13 PM UTC),
+# prints the same Yes and No counts and prints a percent for each choice.
+# The percents below are the percents that results page prints.
+# Yes plus No equals the printed voteTotal on the ballot-item JSON.
+# The 39 county Yes and No rows in each measure JSON sum to those statewide
+# Yes and No totals.
+#
+# The 2026 General Reconciliation spreadsheet, updated December 3, 2026, prints
+# a statewide Total of 3,258,747 Ballots Counted, matching the canvass count of
+# votes cast.
+#
+# An Official Amended Canvass dated December 10, 2026 covers only Legislative
+# District 25 State Representative Position 2 and Legislative District 35 State
+# Senator. It does not change the initiative totals.
+#
+# Governor proclamations dated December 3, 2026 state that IL26-001 and
+# IP26-645 failed to receive a majority of the votes cast thereon, and that a
+# majority of the votes cast on IL26-638 were in favor of its adoption.
+#
+# Passage: Wash. Const. art. II, § 1. Any measure initiated by the people or
+# referred to the people takes effect and becomes law if approved by a majority
+# of the votes cast thereon, provided that the vote cast upon the measure equals
+# one-third of the total votes cast at the election. An approved measure is in
+# operation on and after the thirtieth day after the election.
+# One-third of 3,258,747 is 1,086,249. Each measure's Yes-plus-No total is more
+# than that one-third.
+#
+# The Secretary of State certification of measures, dated August 21, 2026, lists
+# these three statewide initiatives and no other statewide measure. Local
+# measures are not included.
+
+election_id: wa-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-12-03
+collected_on: 2026-12-24
+authority: Washington Secretary of State
+certification:
+  officer: Steve Hobbs, Secretary of State
+  board: Secretary of State
+  document_title: Canvass of the Returns of the General Election Held on November 3, 2026
+  press_release_url: https://www.sos.wa.gov/about-office/news/2026/secretary-state-certifies-nov-3-general-election-results
+  note: The official canvass is signed December 3, 2026 and prints 3,258,747 votes cast. The Secretary of State news release of the same date states that statewide results were certified and are final. The official results site last updated December 4, 2026 prints the same initiative totals and is marked official.
+scope: statewide initiatives only; local measures on the same election are not included
+pass_rule: A majority of the votes cast on the measure, and votes cast on the measure equal to at least one-third of the total votes cast at the election
+pass_rule_source: Washington Constitution Article II, Section 1
+turnout:
+  votes_cast: 3258747
+  one_third_of_votes_cast: 1086249
+  source_note: Official canvass of December 3, 2026, and the 2026 General Reconciliation spreadsheet Total Ballots Counted.
+sources:
+  results_page: https://results.votewa.gov/results/public/Washington/elections/20261103
+  ballot_text_page: https://www.sos.wa.gov/elections/voters/proposed-ballot-measure-information
+  canvass_page: https://www.sos.wa.gov/elections/data-research/election-data-and-maps/election-results-and-voters-pamphlets/2026-general-election
+  pass_rule_page: https://lawfilesext.leg.wa.gov/law/Constitution/Articles/Article%20%202/Article%20%202.01.htm
+  files:
+    - title: Official Canvass of the Returns, November 3, 2026, certified December 3, 2026
+      url: https://www.sos.wa.gov/sites/default/files/2026-12/Official%20canvass%20of%20returns%20G2026_Certification%2012%2003%202026.pdf
+      sha256: 71882b10f79b4b3c0caad72519d8a960c4dfd7a799254b659e7f01e287b7c730
+      archived: elections/wa-2026-11/sources/official-canvass-2026-12-03.pdf
+    - title: Official Amended Canvass of Returns, December 10, 2026
+      url: https://www.sos.wa.gov/sites/default/files/2026-12/Official%20Amended%20Canvass%20of%20Returns%20G2026_Certification%2012%2010%202026.pdf
+      sha256: 160becac45c5cdbcc74116f7bb4bec3a19b2ca59ef4c90714f389eebbda63119
+      archived: elections/wa-2026-11/sources/official-amended-canvass-2026-12-10.pdf
+    - title: 2026 Measure proclamations by the Governor
+      url: https://www.sos.wa.gov/sites/default/files/2026-12/2026%20Measure%20proclamations%20sealed.pdf
+      sha256: 4a32d5efd795fd1717524953db54ab9496d9b94344214fbfa63d12ce5c3b2935
+      archived: elections/wa-2026-11/sources/measure-proclamations-sealed.pdf
+    - title: 2026 Certification of Measures to General Election
+      url: https://www.sos.wa.gov/sites/default/files/2026-08/2026%20Certification%20of%20Measures%20to%20General%20Election.pdf
+      sha256: e12656e98101fd123c82b80605cb92102857178b477c87e2508e51350bf3475e
+      archived: elections/wa-2026-11/sources/2026-certification-of-measures.pdf
+    - title: 2026 General Reconciliation spreadsheet
+      url: https://www.sos.wa.gov/sites/default/files/2026-12/2026%20General%20Reconciliation.xlsx
+      sha256: 4cf22e2612b27f10faccce0b22cb531e5e7f729bfbf1f22b2e9f89e81fde0249
+      archived: elections/wa-2026-11/sources/2026-general-reconciliation.xlsx
+    - title: Secretary of State 2026 general election page
+      url: https://www.sos.wa.gov/elections/data-research/election-data-and-maps/election-results-and-voters-pamphlets/2026-general-election
+      sha256: 058266a4cfd34310134ca5f03aa3d1ad5e1463401e446c186048402dfb79776a
+      archived: elections/wa-2026-11/sources/2026-general-election.html
+    - title: Secretary of State certification news release, December 3, 2026
+      url: https://www.sos.wa.gov/about-office/news/2026/secretary-state-certifies-nov-3-general-election-results
+      sha256: 9efb7be67ef7ec59e4394886e92109d9e94382506241fc1812960aa115e18677
+      archived: elections/wa-2026-11/sources/sos-certifies-news.html
+    - title: Proposed ballot measure information
+      url: https://www.sos.wa.gov/elections/voters/proposed-ballot-measure-information
+      sha256: d8f90433daeaf8453c341dac73fd9e0e4d5bc50acf9df9e8bf67edaaeebb5a5f
+      archived: elections/wa-2026-11/sources/proposed-ballot-measure-information.html
+    - title: Official results election JSON
+      url: https://results.votewa.gov/results/public/api/elections/Washington/20261103
+      sha256: 6beb4fdb3a50c12e95d872d063716b2b94d3c5c24ce055190392b395e91a181a
+      archived: elections/wa-2026-11/sources/results-election.json
+    - title: Official results ballot-items JSON
+      url: https://results.votewa.gov/results/public/api/elections/Washington/20261103/ballot-items
+      sha256: ea3dec64c5dd6e1feba4620775e9fd87429af13de809775c826543ecc6465de2
+      archived: elections/wa-2026-11/sources/results-ballot-items.json
+    - title: Official results JSON, Initiative Measure No. IP26-645
+      url: https://results.votewa.gov/results/public/api/elections/Washington/20261103/ballot-items/01000000-c099-693d-d4e5-08df1b1fe635
+      sha256: 6c45da229d6a74786d2a02bdabc516835c8eaf69508ffe9dc61ce55cd2ff291f
+      archived: elections/wa-2026-11/sources/results-IP26-645.json
+    - title: Official results JSON, Initiative Measure No. IL26-001
+      url: https://results.votewa.gov/results/public/api/elections/Washington/20261103/ballot-items/01000000-c099-693d-09a5-08df1b200333
+      sha256: 6609a1250f2d64e36a3295c02341b24b47f52ed33c0470f30f2ced9f881e6b00
+      archived: elections/wa-2026-11/sources/results-IL26-001.json
+    - title: Official results JSON, Initiative Measure No. IL26-638
+      url: https://results.votewa.gov/results/public/api/elections/Washington/20261103/ballot-items/01000000-c099-693d-23aa-08df1b202331
+      sha256: 83556b0f69c58cd213c74da416cb7a63a0e6949b363d81db9c0028d4c6d32a43
+      archived: elections/wa-2026-11/sources/results-IL26-638.json
+    - title: Rendered official results page text
+      url: https://results.votewa.gov/results/public/Washington/elections/20261103
+      sha256: ca484316bad52c7a60dc151b8be45c8315f3d83ff06b06e9c78e88fa729e7e8c
+      archived: elections/wa-2026-11/sources/results-page-rendered.txt
+    - title: Initiative Measure No. IP26-645, full text
+      url: https://www.sos.wa.gov/sites/default/files/2026-07/Finaltext_IP26-645_fulltext.pdf
+      sha256: 9bcde60de354e1f52de84b93fb76d766c0f30c144a82b90937e94a7724bbef5d
+      archived: elections/wa-2026-11/sources/IP26-645-fulltext.pdf
+    - title: Initiative Measure No. IL26-001, full text
+      url: https://www.sos.wa.gov/sites/default/files/2026-03/INITIATIVE%20IL26-001%20fulltext.pdf
+      sha256: 7f5b248dd58f7d7fd48f6807ffb5816d5c7919d67203d95f1c2f8e18f1865be3
+      archived: elections/wa-2026-11/sources/IL26-001-fulltext.pdf
+    - title: Initiative Measure No. IL26-638, full text
+      url: https://www.sos.wa.gov/sites/default/files/2026-03/INITIATIVE%20IL26-638%20fulltext.pdf
+      sha256: a0a13e0d07074cd4ff9ee52e4ddeb319df7a2ea2de120a741c857713c0c46e24
+      archived: elections/wa-2026-11/sources/IL26-638-fulltext.pdf
+    - title: Attorney General ballot title, Initiative Measure No. IP26-645
+      url: https://www.sos.wa.gov/sites/default/files/2026-07/IP26-645%20Ballot%20title%20%26%20Summary.pdf
+      sha256: 4574d375e875922d335c3fd52f174e010a19abd876b2910d04f230f79ccb2908
+      archived: elections/wa-2026-11/sources/IP26-645-ballottitle.pdf
+    - title: Attorney General ballot title letter, Initiative Measure No. IL26-001
+      url: https://www.sos.wa.gov/sites/default/files/2026-03/INITIATIVE%20IL26-001%20ballottitleletter.pdf
+      sha256: cfd5fd9542be7a1c9bb83c464712ff63ed97f5e13767f694728f1403cb4597e4
+      archived: elections/wa-2026-11/sources/IL26-001-ballottitleletter.pdf
+    - title: Attorney General ballot title letter, Initiative Measure No. IL26-638
+      url: https://www.sos.wa.gov/sites/default/files/2026-03/INITIATIVE%20IL26-638%20ballottitleletter.pdf
+      sha256: 6a8206a781aa8731ae60b7541a601184af16d2d7f9d23b300fd5b4d89591aaeb
+      archived: elections/wa-2026-11/sources/IL26-638-ballottitleletter.pdf
+    - title: Washington Constitution, Article II, Section 1
+      url: https://lawfilesext.leg.wa.gov/law/Constitution/Articles/Article%20%202/Article%20%202.01.htm
+      sha256: 9d7a5558c4452608b96b64f1d820c6722885885770917138dcfdcb5548b7d955
+      archived: elections/wa-2026-11/sources/constitution-article-2-section-1.htm
+measures:
+  - code: Initiative Measure No. IP26-645
+    ballot_title: Initiative Measure No. IP26-645
+    ballot_question: "Initiative Measure No. IP26-645 concerns state and local taxes. This measure would repeal a 9.9% tax on annual individual income over $1,000,000; prohibit taxes measured by individual income and taxes on individual income or the receipt of individual income; and define “income.” This measure would decrease funding for public K-12 education, higher education (including universities and community colleges), and human services (primarily healthcare). Should this measure be enacted into law?"
+    yes_votes: 1348772
+    no_votes: 1864302
+    yes_percent: 41.98
+    no_percent: 58.02
+    total_votes: 3213074
+    outcome: failed
+    in_project_election: true
+    measure_id: WA-2026-IP645
+    note: The December 3, 2026 canvass prints Yes 1,348,772 and No 1,864,302 and does not print a percent. The official results page prints 41.98% and 58.02%. Yes plus No is 3,213,074, the ballot-item voteTotal. The 39 county rows sum to the same Yes and No totals. Yes is less than No. The Governor proclaimed that the voters did not approve the measure. The vote cast on the measure is more than one-third of the 3,258,747 votes cast at the election.
+  - code: Initiative Measure No. IL26-001
+    ballot_title: Initiative Measure No. IL26-001
+    ballot_question: "Initiative Measure No. IL26-001 concerns parental rights relating to their children in public school. This measure would repeal amendments to a statute listing certain rights of parents and guardians of public-school children and re-enact the law as it was originally enacted by Initiative to the Legislature 2081. Should this measure be enacted into law?"
+    yes_votes: 1486018
+    no_votes: 1637994
+    yes_percent: 47.57
+    no_percent: 52.43
+    total_votes: 3124012
+    outcome: failed
+    in_project_election: true
+    measure_id: WA-2026-IL001
+    note: The December 3, 2026 canvass prints Yes 1,486,018 and No 1,637,994 and does not print a percent. The official results page prints 47.57% and 52.43%. Yes plus No is 3,124,012, the ballot-item voteTotal. The 39 county rows sum to the same Yes and No totals. Yes is less than No. The Governor proclaimed that the voters did not approve the measure. The vote cast on the measure is more than one-third of the 3,258,747 votes cast at the election.
+  - code: Initiative Measure No. IL26-638
+    ballot_title: Initiative Measure No. IL26-638
+    ballot_question: "Initiative Measure No. IL26-638 concerns participation in athletics at K-12 schools. This measure would prohibit students it defines as “biologically male” from competing in certain school athletic activities intended for female students only. It would require verification of biological sex by students’ healthcare providers. Should this measure be enacted into law?"
+    yes_votes: 1784160
+    no_votes: 1407284
+    yes_percent: 55.90
+    no_percent: 44.10
+    total_votes: 3191444
+    outcome: passed
+    in_project_election: true
+    measure_id: WA-2026-IL638
+    note: The December 3, 2026 canvass prints Yes 1,784,160 and No 1,407,284 and does not print a percent. The official results page prints 55.90% and 44.10%. Yes plus No is 3,191,444, the ballot-item voteTotal. The 39 county rows sum to the same Yes and No totals. Yes is more than No. The Governor proclaimed that the measure was approved. The vote cast on the measure is more than one-third of the 3,258,747 votes cast at the election. The Secretary of State news release states that initiatives approved by voters are enacted into law 30 days after Election Day, pending litigation.

@@ -1,0 +1,12 @@
+Import log for IL26-638-fulltext.pdf (sha256 a0a13e0d07074cd4ff9ee52e4ddeb319df7a2ea2de120a741c857713c0c46e24)
+Source: https://www.sos.wa.gov/sites/default/files/2026-03/INITIATIVE%20IL26-638%20fulltext.pdf
+Tool: manual extract from the Secretary of State full-text PDF linked as "Full text of the Initiative" on https://www.sos.wa.gov/elections/voters/proposed-ballot-measure-information. tools/import_measure.py was not used.
+Retrieval: downloaded on 2026-12-24. The PDF has a text layer. The page image of the first page was checked against the extracted title, findings, and section 2 lead-in.
+
+kept the act title, enacting clause, findings, amended sections, the new athletic-participation section, the short title, and the severability section
+bill line numbers, page headers, and page numbers kept out of the clauses
+layout spacing collapsed to single spaces; line breaks were joined
+deleted words are kept in the clause text inside double parentheses, matching the bill draft markers in the PDF text layer
+the ballot title, explanatory statement, fiscal statement, and arguments kept out of the clauses; the ballot title is the ballot label in election.yaml and is never sent to a model
+Clauses follow the initiative's own section and subsection order.
+Current law was not attached separately. The amended sections reprint the surrounding statute text. The other November 2026 state measure files also leave current_law null.
