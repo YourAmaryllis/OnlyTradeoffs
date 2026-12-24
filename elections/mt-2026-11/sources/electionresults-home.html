@@ -1,0 +1,513 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head><title>
+	Montana Secretary of State
+</title><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" /><meta content="text/html; charset=windows-1252" http-equiv="Content-Type" /><meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0" /><link href="/Styles/styles.css" rel="stylesheet" /><link href="/Styles/stylesmobile.css" rel="stylesheet" /><link href="/Styles/sidemenu.css" rel="stylesheet" /><link href="/Styles/font_PT_Sans.css" rel="stylesheet" />
+    
+    <script src="/Scripts/jquery/jquery-3.6.0.min.js"></script>
+
+    <script src="/Scripts/Chart.min.js"></script>
+    <script src="/Scripts/utils.js"></script>
+    <!-- Twitter Widget -->
+    
+    <script>
+        (function (i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function ()
+            { (i[r].q = i[r].q || []).push(arguments) }
+
+            , i[r].l = 1 * new Date(); a = s.createElement(o),
+            m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m)
+        })(window, document, 'script', 'https://www.google-analytics.com/analytics.js', 'ga');
+
+        ga('create', 'UA-31899828-1', 'auto');
+        ga('send', 'pageview');
+
+    </script>
+    <script>
+        var ServiceRoot = 'https://esersws.mt.gov/';
+        var Maps = {};
+        var Bound = {};
+        var mapBuilt = [];
+
+        window.onload = function () {
+            //WatchList = document.getElementById("hidWatchedRaces");
+            //var temp = document.cookie;
+            var WatchList = getCookie("MTTracked");
+            if (WatchList === undefined) { WatchList = ""; }
+
+            var checked = WatchList.split("_");
+            for (var i = 0; i < checked.length; i++) {
+                var checkbox = document.getElementById("chk-" + checked[i]);
+                if (checkbox !== null) { checkbox.checked = true; }
+            };
+        };
+    </script>
+    
+    <!--Maps-->
+    <link href="/maps/static/css/0_7_7_leaflet.css" rel="stylesheet" />
+    <script src="/maps/static/js/0_7_7_leaflet.js"></script>
+    
+    <link href="/maps/static/css/mt-maps.css" rel="stylesheet" />
+    <script src="/maps/static/js/underscore-umd-min.js"></script>
+    <!-- Leaflet Label -->
+    <script src="/Maps/static/js/Leaflet.Label/BaseMarkerMethods.min.js"></script>
+    <script src="/Maps/static/js/Leaflet.Label/Label.min.js"></script>
+    <script src="/Maps/static/js/Leaflet.Label/Map.Label.js"></script>
+    <script src="/Maps/static/js/Leaflet.Label/Marker.Label.min.js"></script>
+    <link href="/Maps/static/js/Leaflet.Zoom/L.Control.ZoomMin.css" rel="stylesheet" />
+    <script src="/Maps/static/js/Leaflet.Zoom/L.Control.ZoomMin.js"></script>
+    <!--[if lte IE 9]>
+        <script src="maps/static/js/es5-shim.min.js"></script>
+    <![endif]-->
+    <!--[if lte IE 8]>
+        <link rel="stylesheet" href="http://cdn.leafletjs.com/leaflet-0.6.4/leaflet.ie.css" />
+    <![endif]-->
+    <!--Maps-->
+    <script src="Scripts/imageMapResizer.min.js"></script>
+</head>
+<body>
+    <form method="post" action="./" id="ctl01">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="CA0B0334" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="PP2XKoAJB21brgep66bh3JNIU/Kb3n4eFa5paJlmNE2U3FK9G+bbHwoPSak2FMMmBEha44YRqjhrCOVtUA80gEpNPPTc8qw2b8H6AMLoyIHzzFzP0QN4hAcpApWUo0/HIVIu8EV/Td3QiCZv4jQ7q6UUi4mt3rG+ytAlGryMe/s=" />
+</div>
+        
+        <input type="hidden" name="ctl00$hidElectionType" id="hidElectionType" value="General" />
+        <input type="hidden" name="ctl00$hidElectionDate" id="hidElectionDate" value="11/3/2026" />
+        <div id="fader"><h1>Preparing Export...</h1></div>
+        <div class="outside-wrapper">
+            <div class="top-bluebar">
+                <div>
+                    
+                    
+                </div>
+                <div>
+                    
+                </div>
+                <div class="last-updated">
+                    Results last updated: 12/10/2026 12:06:14 PM MT
+                </div>
+            </div>
+            <!--End Top Blue Bar-->
+            <div class="top-header">
+                <div id="pnlHeader" class="section group">
+	
+                    <div class="col desktop" style="padding: 3px 0 0 8px;">
+                        <img alt="Montana State Seal" src="/Images/State-Seal.png" style="height: 78px;" title="Montana State Seal"/>
+                    </div>
+                    <div class="col mobile" style="padding: 3px 0 0 8px;">
+                        <img alt="Montana State Seal" src="/Images/State-Seal.png" style="height: 59px;" title="Montana State Seal"/>
+                    </div>
+                    <div class="header-banner">TEST</div>
+                    <div class="col top-header-box2">
+                        
+    <div class="dropdown mtc-icon-position">
+        <img class="share-icon dropbtn" alt="" title="Share" src="Images/share-icon.png">
+        <div class="dropdown-content">
+            <div class="share-header">SHARE ON</div>
+            <div class="facebook">
+                <a href="https://www.facebook.com/sharer/sharer.php?u=https://electionresults.mt.gov/default.aspx" target="_blank"><img alt="Share on Facebook" title="Facebook" src="Images/facebook-icon.png"/></a>
+            </div>
+            <div class="twitter">
+                <a href="https://twitter.com/intent/tweet?text=https://electionresults.mt.gov/default.aspx&hashtags=Vote" target="_blank" ><img alt="Share on Twitter" title="Twitter" src="Images/twitter-icon.png" /></a>
+            </div>
+        </div>
+    </div>
+    <h4>
+        <a id="NavLinks_lnkTracked" href="MyTrackedContests.aspx">My Tracked Contests</a>
+    </h4>
+    <h5>
+        <a id="NavLinks_lnkHome" href="http://sosmt.gov/" target="_blank">SOS Home</a>
+    </h5>
+
+                    </div>
+                    <!--End top-header-box2-->
+                
+</div>
+                <!--End Section Group-->
+            </div>
+            <!--End Top Header-->
+            <div class="header-box-wrapper">
+                <div class="section group">
+                    <div class="col header-box1">
+                        <h1>2026</h1>
+                        <h2>General Election - November 3, 2026</h2>
+                    </div>
+                    <!--End Header Box 1-->
+                    <div class="col header-box2">
+                        <div class="header-box-content-top">
+                            <h1>
+                                <a id="lnkVoterTurnout" class="button" href="VoterTurnoutDetails.aspx?map=TURN">Statewide Voter Turnout</a>
+                            </h1>
+                        </div>
+                        <!--End header-box2-content-top-->
+                        <div class="header-box-content-bottom">
+                            
+                            <div class="animate-position desktop">
+                                <div style="height: 150px"><canvas id="voter-turnout" voterturnout='494042' votertotal='314897'></canvas><div class="dough-percent"><span class="int">61</span><span class="dec">.07%</span></div></div>
+                            </div>
+                            <!--End Animate Position-->
+                            <div class="animate-position mobile" style="margin-top: -6px;">
+                                <div><canvas id="voter-turnout-mobile" voterturnout='494042' votertotal='314897'></canvas><div class="dough-percent"><span class="int">61</span><span class="dec">.07%</span></div></div>
+                            </div>
+                            <!--End Animate Position-->
+                        </div>
+                        <!--End header-box-content-bottom-->
+                        <div class="header-box-content-reg">
+                            <h2>Total Turnout <span>494,042</span><br />Registered Voters <span style='color: white;'>808,939</span></h2>
+                        </div>
+                    </div>
+                    <!--End Header Box 2-->
+                    <div class="col header-box3">
+                        <div class="header-box-content-top">
+                            <h1>
+                                <a id="lnkPrecinctsReporting" class="button" href="VoterTurnoutDetails.aspx?map=PREC">Precincts Fully Reported</a>
+                            </h1>
+                        </div>
+                        <!--End header-box2-content-top-->
+                        <div class="header-box-content-bottom">
+                            
+                            <div class="animate-position desktop">
+                                <div style="height: 150px"><canvas id="precinct-reported" precinctsreported='728' precinctspartial='0' precinctsnotreported='0'></canvas><div class="dough-percent"><span class="int">100</span><span class="dec">.0%</span></div></div>
+                            </div>
+                            <!--End Animate Position-->
+                            <div class="animate-position mobile">
+                                <div><canvas id="precinct-reported-mobile" precinctsreported='728' precinctspartial='0' precinctsnotreported='0'></canvas><div class="dough-percent"><span class="int">100</span><span class="dec">.0%</span></div></div>
+                            </div>
+                            <!--End Animate Position-->
+                        </div>
+                        <!--End header-box-content-bottom-->
+                        <div class="header-box-content-reg header-box-content-prec">
+                            <h2><div class='colordisc-yellow'></div>Partially <span style='color: #FFFF00;'>0</span><br/><div class='colordisc-orange'></div>Fully <span>728</span></h2>
+                        </div>
+                    </div>
+                    <div id="chartjs-tooltip"></div>
+                    <!--End Header Box 3-->
+                </div>
+                <!--End Section Group-->
+                
+            </div>
+            <!--End Header Box Wrapper-->
+            <!--Main Content-->
+            
+    <link rel="stylesheet" href="Styles/jquery-ui.css" />
+    
+    <script src="/Scripts/jquery/jquery-ui.js"></script>
+    <div class="outside-wrapper-body">
+        <div class="section group">
+            <div class="col-elec-search-box election-results-box">
+                <div class="elec-results-header">
+                    <h1>Election Results</h1>
+                </div>
+                <!--End Elec Results Header-->
+                
+                <div id="MainContent_pnlLinkGridWrapper" class="elec-results-grid-wrapper">
+	<span class="results-gridbox-links"><div class="col-elec-results-grid elec-results-grid"><a href="/resultsSW.aspx?type=FED&amp;map=CTY"><h1>FED</h1><h2>Federal</h2></a></div><div class="col-elec-results-grid elec-results-grid"><a href="/resultsSW.aspx?type=PSC&amp;map=CTY"><h1>PSC</h1><h2>Public Service Commissioner</h2></a></div><div class="col-elec-results-grid elec-results-grid"><a href="/resultsSW.aspx?type=SCJ&amp;map=CTY"><h1>SCJ</h1><h2>State Supreme Court</h2></a></div><div class="col-elec-results-grid elec-results-grid"><a href="/resultsSW.aspx?type=JUD&amp;map=CTY"><h1>JUD</h1><h2>District Court Judge</h2></a></div><div class="col-elec-results-grid elec-results-grid"><a href="/resultsSW.aspx?type=SENATE&amp;map=DIST"><h1>SENATE</h1><h2>State Senate</h2></a></div><div class="col-elec-results-grid elec-results-grid"><a href="/resultsSW.aspx?type=HOUSE&amp;map=DIST"><h1>HOUSE</h1><h2>State House</h2></a></div><div class="col-elec-results-grid elec-results-grid"><a href="/resultsSW.aspx?type=BQ&amp;map=CTY"><h1>BQ</h1><h2>Ballot Issues</h2></a></div></span>
+</div>
+            </div>
+            <!--End Election Results Box-->
+            <div class="col-elec-search-box search-results-box">
+                <div class="quick-search-box-wrapper">
+                    <div class="section group">
+                        <div class="col quick-search-box1">
+                            <h1>Quick Search</h1>
+                        </div>
+                        <!--End quick-search-box1-->
+                        <div class="col quick-search-box2"></div>
+                        <!--End quick-search-box2-->
+                        <div class="col quick-search-box3">
+                            <input name="ctl00$MainContent$txtQuickSearch" type="text" id="txtQuickSearch" class="textboxSmallTransparent" title="Search for Race or Candidate" />
+
+                            <button class="close-icon" type="reset" onclick="ClearSearch()"></button>
+                        </div>
+                        <!--End quick-search-box3-->
+                    </div>
+                    <!--End Section Group-->
+                </div>
+                <!--End Search Box Wrapper-->
+                <div class="results-county-header">
+                    <h1>Results By County and Local Results</h1>
+                </div>
+                <div class="mt-map">
+                    <map id="ImgMap0" name="ImgMap0">
+                        <area shape="poly" id="27" href="#" target="_self" alt="Lincoln County Results Page" coords="3, 2, 56, 2, 59, 18, 53, 19, 50, 40, 44, 42, 45, 49, 37, 51, 36, 56, 24, 56, 17, 38, 3, 42">
+                        <area shape="poly" id="15" href="#" target="_self" alt="Flathead County Results Page" coords="55, 1, 60, 17, 46, 44, 46, 57, 61, 57, 61, 62, 65, 62, 65, 54, 83, 53, 85, 50, 93, 52, 101, 72, 121, 71, 130, 47, 97, 20, 94, 9, 87, 10, 82, 0">
+                        <area shape="poly" id="18" href="#" target="_self" alt="Glacier County Results Page" coords="160, 29, 147, 29, 146, 37, 118, 37, 96, 17, 96, 10, 89, 10, 82, 0, 158, 0">
+                        <area shape="poly" id="51" href="#" target="_self" alt="Toole County Results Page" coords="198, 1, 197, 28, 197, 37, 185, 41, 179, 31, 162, 28, 159, 0">
+                        <area shape="rect" id="26" href="#" target="_self" alt="Liberty County Results Page" coords="196, 0, 220, 46">
+                        <area shape="poly" id="21" href="#" target="_self" alt="Hill County Results Page" coords="268, 46, 262, 47, 255, 37, 223, 36, 219, 0, 269, 0">
+                        <area shape="poly" id="03" href="#" target="_self" alt="Blaine County Results Page" coords="323, 2, 313, 51, 296, 56, 295, 63, 269, 64, 271, 0, 326, 0">
+                        <area shape="poly" id="36" href="#" target="_self" alt="Phillips County Results Page" coords="336, 81, 332, 73, 316, 73, 297, 65, 297, 57, 313, 51, 327, 0, 363, 0, 355, 68">
+                        <area shape="poly" id="53" href="#" target="_self" alt="Valley County Results Page" coords="407, 0, 415, 22, 422, 23, 423, 48, 401, 47, 401, 52, 379, 66, 358, 67, 364, 1">
+                        <area shape="poly" id="10" href="#" target="_self" alt="Daniels County Results Page" coords="451, 2, 460, 19, 417, 23, 408, 0">
+                        <area shape="poly" id="46" href="#" target="_self" alt="Sheridan County Results Page" coords="493, 30, 475, 31, 451, 1, 494, 0">
+                        <area shape="poly" id="43" href="#" target="_self" alt="Roosevelt County Results Page" coords="493, 52, 461, 44, 423, 49, 426, 22, 462, 20, 474, 34, 493, 32">
+                        <area shape="poly" id="42" href="#" target="_self" alt="Richland County Results Page" coords="493, 81, 489, 84, 481, 83, 473, 69, 463, 69, 448, 68, 447, 60, 452, 57, 450, 46, 473, 48, 494, 52">
+                        <area shape="poly" id="55" href="#" target="_self" alt="Wibaux County Results Page" coords="473, 122, 494, 125, 494, 82, 484, 86, 485, 102, 476, 110">
+                        <area shape="poly" id="11" href="#" target="_self" alt="Dawson County Results Page" coords="440, 95, 442, 103, 455, 111, 478, 110, 485, 92, 474, 69, 452, 69, 444, 61, 441, 64">
+                        <area shape="poly" id="40" href="#" target="_self" alt="Prairie County Results Page" coords="411, 94, 412, 110, 431, 116, 442, 125, 472, 123, 476, 112, 452, 111, 441, 100, 441, 94, 438, 93">
+                        <area shape="poly" id="29" href="#" target="_self" alt="McCone County Results Page" coords="403, 71, 401, 49, 449, 47, 449, 59, 439, 67, 436, 94, 411, 93">
+                        <area shape="poly" id="13" href="#" target="_self" alt="Fallon County Results Page" coords="460, 148, 460, 130, 472, 122, 494, 124, 494, 165">
+                        <area shape="poly" id="06" href="#" target="_self" alt="Carter County Results Page" coords="454, 207, 461, 150, 494, 164, 494, 206">
+                        <area shape="poly" id="38" href="#" target="_self" alt="Powder River County Results Page" coords="404, 206, 410, 164, 458, 166, 453, 207">
+                        <area shape="poly" id="09" href="#" target="_self" alt="Custer County Results Page" coords="408, 127, 409, 163, 459, 164, 462, 124, 437, 122, 414, 108">
+                        <area shape="poly" id="44" href="#" target="_self" alt="Rosebud County Results Page" coords="406, 198, 384, 199, 374, 138, 365, 132, 340, 129, 339, 110, 410, 111">
+                        <area shape="poly" id="17" href="#" target="_self" alt="Garfield County Results Page" coords="336, 82, 337, 111, 411, 111, 401, 53, 379, 66, 361, 67">
+                        <area shape="poly" id="02" href="#" target="_self" alt="Big Horn County Results Page" coords="319, 208, 405, 207, 403, 200, 384, 199, 377, 164, 358, 158, 356, 153, 347, 155, 333, 162, 330, 179, 303, 184, 305, 193, 326, 195">
+                        <area shape="poly" id="52" href="#" target="_self" alt="Treasure County Results Page" coords="342, 130, 354, 145, 353, 153, 377, 164, 376, 141, 361, 130">
+                        <area shape="poly" id="56" href="#" target="_self" alt="Yellowstone County Results Page" coords="294, 151, 294, 173, 302, 183, 329, 178, 335, 163, 353, 153, 345, 131, 319, 143, 315, 147">
+                        <area shape="poly" id="33" href="#" target="_self" alt="Musselshell County Results Page" coords="291, 117, 303, 138, 301, 149, 316, 146, 342, 131, 339, 117">
+                        <area shape="poly" id="35" href="#" target="_self" alt="Petroleum County Results Page" coords="303, 91, 306, 117, 339, 116, 334, 73, 319, 72, 318, 86">
+                        <area shape="poly" id="14" href="#" target="_self" alt="Fergus County Results Page" coords="240, 85, 259, 94, 259, 120, 272, 120, 274, 116, 305, 114, 302, 90, 317, 87, 318, 76, 293, 64, 257, 65, 258, 75">
+                        <area shape="poly" id="08" href="#" target="_self" alt="Chouteau County Results Page" coords="192, 67, 208, 66, 222, 80, 244, 82, 257, 74, 256, 66, 269, 65, 269, 46, 260, 46, 255, 36, 222, 36, 218, 45, 192, 47">
+                        <area shape="poly" id="23" href="#" target="_self" alt="Judith Basin County Results Page" coords="218, 99, 223, 99, 223, 115, 234, 125, 239, 121, 258, 120, 258, 94, 240, 83, 224, 81">
+                        <area shape="poly" id="19" href="#" target="_self" alt="Golden Valley County Results Page" coords="262, 145, 273, 144, 274, 117, 290, 115, 299, 134, 301, 148, 276, 149, 275, 155, 264, 153">
+                        <area shape="rect" id="54" href="#" target="_self" alt="Wheatland County Results Page" coords="239, 121, 273, 145">
+                        <area shape="poly" id="05" href="#" target="_self" alt="Carbon County Results Page" coords="257, 208, 323, 207, 326, 197, 304, 194, 296, 174, 278, 179, 263, 196, 259, 198">
+                        <area shape="poly" id="48" href="#" target="_self" alt="Stillwater County Results Page" coords="247, 198, 260, 198, 293, 171, 295, 148, 277, 149, 266, 172, 254, 181">
+                        <area shape="poly" id="49" href="#" target="_self" alt="Sweet_Grass County Results Page" coords="235, 149, 241, 198, 249, 196, 258, 174, 267, 168, 270, 157, 263, 155, 262, 144, 239, 144">
+                        <area shape="poly" id="34" href="#" target="_self" alt="Park County Results Page" coords="205, 206, 216, 170, 217, 146, 235, 145, 243, 198, 257, 199, 256, 204">
+                        <area shape="poly" id="37" href="#" target="_self" alt="Pondera County Results Page" coords="190, 53, 170, 54, 159, 49, 129, 46, 119, 37, 146, 36, 146, 30, 179, 29, 185, 39, 194, 39, 195, 46">
+                        <area shape="poly" id="50" href="#" target="_self" alt="Teton County Results Page" coords="135, 71, 165, 78, 192, 67, 189, 54, 135, 46, 132, 47">
+                        <area shape="poly" id="07" href="#" target="_self" alt="Cascade County Results Page" coords="165, 96, 174, 99, 176, 110, 187, 109, 187, 105, 205, 102, 222, 114, 220, 79, 207, 67, 187, 69, 164, 78">
+                        <area shape="poly" id="30" href="#" target="_self" alt="Meagher County Results Page" coords="207, 146, 206, 133, 187, 113, 187, 108, 206, 103, 241, 127, 238, 145">
+                        <area shape="poly" id="04" href="#" target="_self" alt="Broadwater County Results Page" coords="180, 163, 176, 128, 186, 113, 204, 130, 207, 146, 196, 146">
+                        <area shape="poly" id="16" href="#" target="_self" alt="Gallatin County Results Page" coords="204, 232, 194, 219, 193, 175, 181, 164, 200, 142, 217, 147, 213, 171, 204, 206">
+                        <area shape="poly" id="28" href="#" target="_self" alt="Madison County Results Page" coords="186, 224, 158, 214, 146, 187, 140, 181, 140, 173, 153, 163, 179, 165, 194, 176, 193, 218">
+                        <area shape="poly" id="01" href="#" target="_self" alt="Beaverhead County Results Page" coords="187, 232, 134, 234, 107, 209, 91, 171, 104, 161, 111, 167, 123, 162, 140, 172, 158, 215, 185, 224">
+                        <area shape="poly" id="47" href="#" target="_self" alt="Silver Bow County Results Page" coords="146, 148, 118, 164, 141, 172, 153, 167">
+                        <area shape="poly" id="12" href="#" target="_self" alt="Deer Lodge County Results Page" coords="143, 143, 144, 147, 115, 166, 107, 159, 120, 141">
+                        <area shape="poly" id="22" href="#" target="_self" alt="Jefferson County Results Page" coords="161, 132, 144, 140, 153, 164, 181, 163, 175, 128, 167, 128">
+                        <area shape="poly" id="25" href="#" target="_self" alt="Lewis and Clark County Results Page" coords="121, 73, 126, 83, 126, 93, 134, 95, 137, 111, 149, 112, 157, 134, 167, 124, 176, 129, 184, 111, 178, 111, 173, 98, 165, 96, 163, 80, 137, 71, 131, 50">
+                        <area shape="poly" id="39" href="#" target="_self" alt="Powell County Results Page" coords="108, 75, 107, 93, 113, 95, 114, 110, 120, 119, 124, 116, 128, 142, 146, 142, 158, 132, 149, 112, 136, 113, 134, 96, 126, 96, 124, 79, 118, 72">
+                        <area shape="poly" id="32" href="#" target="_self" alt="Missoula County Results Page" coords="87, 73, 94, 92, 86, 95, 71, 97, 58, 89, 56, 94, 67, 102, 61, 120, 100, 121, 108, 113, 112, 113, 112, 95, 108, 94, 107, 73">
+                        <area shape="poly" id="41" href="#" target="_self" alt="Ravalli County Results Page" coords="62, 178, 68, 159, 65, 146, 72, 118, 94, 120, 98, 153, 105, 160, 70, 182">
+                        <area shape="poly" id="31" href="#" target="_self" alt="Mineral County Results Page" coords="13, 83, 21, 80, 53, 89, 66, 103, 60, 121">
+                        <area shape="poly" id="24" href="#" target="_self" alt="Lake County Results Page" coords="61, 64, 63, 72, 71, 73, 78, 96, 92, 93, 86, 73, 99, 73, 92, 51, 68, 55">
+                        <area shape="poly" id="45" href="#" target="_self" alt="Sanders County Results Page" coords="0, 57, 16, 79, 77, 97, 70, 75, 63, 73, 61, 60, 47, 60, 44, 51, 37, 55, 25, 57, 18, 41, 3, 43">
+                        <area shape="poly" id="20" href="#" target="_self" alt="Granite Counte Results Page" coords="105, 158, 98, 137, 96, 123, 117, 112, 125, 124, 125, 138, 115, 143, 114, 150">
+                    </map>
+                    <img usemap="#ImgMap0" src="Images/mt-map.png" alt="State of Montana County Results Link Map" style="width: 99.5%">
+                </div>
+            </div>
+            <!--End Search Results Box-->
+        </div>
+        <!--End Section Group-->
+    </div>
+    <!--Quick search auto complete code-->
+    <script>
+        function ClearSearch() {
+            document.getElementById("txtQuickSearch").value = "";
+        }
+    </script>
+    <script>
+        $(document).ready(function () {
+            var results;
+            var electionType = document.getElementById("hidElectionType").value;
+            var eid = getUrlVars()["eid"];
+            if (eid !== undefined && !isNaN(eid) && eid != "") {
+                results = getValues(ServiceRoot + "ResultsAjax.svc/GetCandidates?ElectionType=" + electionType + "&ElectionID=" + eid);
+                eid = "&eid=" + eid;
+            } else {
+                results = getValues(ServiceRoot + "ResultsAjax.svc/GetCandidates?ElectionType=" + electionType + "&ElectionID=0");
+                eid = "";
+            }
+
+            var objListTest = results["d"];
+
+            $("#txtQuickSearch").autocomplete({
+                source: objListTest,
+                focus: function (event, ui) {
+                    $("#txtQuickSearch").val(ui.item.desc + ' - ' + ui.item.name);
+                    return false;
+                },
+                select: function (event, ui) {
+                    $("#txtQuickSearch").val(ui.item.desc + ' - ' + ui.item.name);
+                    window.location.assign("SearchResults.aspx?ID=" + ui.item.ID + eid);
+                    return false;
+                }
+            })
+            .data("ui-autocomplete")._renderItem = function (ul, item) {
+                return $("<li>")
+                    .append("<a href='SearchResults.aspx?ID=" + item.ID + eid + "'><span class='" + item.Party + "'>" + item.name + "</span><br><span class='search-description'>" + item.desc + "</span></a>")
+                    .appendTo(ul);
+            };
+        });
+    </script>
+    <script>
+        var countymap = $('#ImgMap0')
+        countymap.imageMapResize();
+        var electionID = getUrlVars()["eid"];
+
+        $.each(countymap[0].areas, function (key, county) {
+            county.href = "/ResultsSW.aspx?type=CTYALL&cty=" + county.id + "&map=CTY";
+            if (electionID !== undefined && !isNaN(electionID) && electionID != "") {
+                county.href += "&eid=" + electionID;
+            }
+        });
+    </script>
+
+            
+            <input type="button" class="button" value="Election Resources" onclick="Show_Div(Div_1)" />
+            <div id="Div_1" style="display: none;" class="slidingDiv">
+                <ul style="margin: 16px 15% 16px 15%; padding: 0;">
+                    <li>
+                        <a id="lnkCountyList" href="ResultsList.aspx">Results By County</a>
+                    </li>
+                    <li>
+                        <a id="lnkERVoterTurnout" href="VoterTurnoutDetails.aspx">Voter Turnout</a>
+                    </li>
+                    <li>
+                        <a id="lnkRecount" href="ResultsSW.aspx?type=RECOUNT">Potential Recount Races</a>
+                    </li>
+                    <li>
+                        <a id="lnkResultsExport" href="ResultsExport.aspx">Statewide and County Exports</a>
+                    </li>
+                </ul>
+                <div class="disclaimer">
+                    Write-in results are not reported on this site. Unofficial write-in results for statewide or state district offices may be obtained from <a href="mailto:soselections@mt.gov" style="font-weight:bold;">soselections@mt.gov</a> after election day as counties finalize write-in totals. Unofficial write-in results for county and precinct offices may be obtained from the county election office.  Please note write-in votes are not considered in whether a precinct is marked as complete.                      
+                </div>
+                <div class="disclaimer">
+                    Election Night Results Reporting is a free service provided by the Office of Montana Secretary of State Christi Jacobsen in cooperation with Montana's Clerks & Recorders and Election Administrators.
+                </div>
+                <div class="contact-info">Montana Secretary of State<br />P.O. Box 202801<br />Helena, MT 59620-2801<br /><div class="contact-phone-number">406-444-9608 | <a href="http://sosmt.gov" style="font-weight:bold;">sosmt.gov</a> | Fax 406-444-2023</div></div>
+                <div class="resource-links">
+                    <a href="http://sosmt.gov/" target="_blank">Montana Secretary of State</a> | <a href="http://sosmt.gov/Elections/index.asp" target="_blank">Elections & Government Services</a> | <a href="http://mt.gov/1240-X06.pdf" target="_blank">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+        
+        <!--End Bottom Bluebar-->
+        
+        <!--End Outside Wrapper-->
+        <nav>
+            <a href="" id="menuToggle" title="show menu"><span class="navClosed"><em>show menu</em></span></a><h1>Election Results</h1><a href="/Default.aspx" title="Home">Home</a><a href="/resultsSW.aspx?type=FED&map=CTY" title="Federal">Federal</a><a href="/resultsSW.aspx?type=PSC&map=CTY" title="Public Service Commissioner">Public Service Commissioner</a><a href="/resultsSW.aspx?type=SCJ&map=CTY" title="State Supreme Court">State Supreme Court</a><a href="/resultsSW.aspx?type=JUD&map=CTY" title="District Court Judge">District Court Judge</a><a href="/resultsSW.aspx?type=SENATE&map=DIST" title="State Senate">State Senate</a><a href="/resultsSW.aspx?type=HOUSE&map=DIST" title="State House">State House</a><a href="/resultsSW.aspx?type=BQ&map=CTY" title="Ballot Issues">Ballot Issues</a><a href="/VoterTurnoutDetails.aspx?map=TURN" title="Voter Turnout">Voter Turnout</a><a href="/VoterTurnoutDetails.aspx?map=PREC" title="Precincts Reporting">Precincts Reporting</a><a href="/ResultsSW.aspx?type=RECOUNT" title="Potential Recount Races">Potential Recount Races</a><a href="/ResultsList.aspx" title="Results By County">Results By County</a><a href="/ResultsExport.aspx" title="Statewide and County Exports">Statewide and County Exports</a>
+        </nav>
+    </form>
+    <script type="text/javascript">
+        function Show_Div(Div_id) {
+            if (false == $(Div_id).is(':visible')) {
+                $(Div_id).show(650);
+            }
+            else {
+                $(Div_id).hide(650);
+            }
+            return false;
+        }
+    </script>
+    <script>
+        (function ($) {
+            $(document).ready(function () {
+                $('#menuToggle').click(function (e) {
+                    var $parent = $(this).parent('nav');
+                    $parent.toggleClass('open');
+                    var navState = $parent.hasClass('open') ? 'hide' : 'show';
+                    $(this).attr('title', navState + ' navigation');
+                    setTimeout(function () {
+                        console.log('timeout set');
+                        $('#menuToggle > span').toggleClass('navClosed').toggleClass('navOpen');
+                    }, 200);
+                    e.preventDefault();
+                });
+            });
+        }(jQuery));
+        //@ sourceURL=pen.js
+    </script>
+    <script>
+        Chart.defaults.responsive = false;
+        //Chart.defaults.Doughnut.segmentShowStroke = false;
+        var chOptions = {
+            plugins: {
+                legend: {
+                    display: false
+                }
+            },
+            layout: {
+                padding: {
+                    top: 0,
+                    right: 0,
+                    left: 0,
+                    bottom: 0
+                }
+            }
+        };
+
+        var turnout = document.getElementById("voter-turnout");
+        const turnoutChart = turnout.getContext("2d");
+
+        var voterTurnout = turnout.attributes["voterturnout"].value;
+        var totalVoters = turnout.attributes["votertotal"].value;
+        turnoutChart.canvas.width = 125;
+        turnoutChart.canvas.height = 150;
+
+        var turnoutdata = {
+            labels: ['Votes Cast', 'Votes Not Cast'],
+            datasets: [{
+                data: [voterTurnout, totalVoters],
+                backgroundColor: ['#FAA437', '#F2F2F2'],
+                cutout: '80%',
+                borderWidth: 0
+            }]
+        };
+
+        var turnoutDough = new Chart(turnoutChart, {
+            type: 'doughnut',
+            data: turnoutdata,
+            options: chOptions
+        });
+
+        var mobileTurnout = document.getElementById("voter-turnout-mobile");
+        const mobileTurnoutChart = mobileTurnout.getContext("2d");
+        mobileTurnoutChart.canvas.width = 55;
+        mobileTurnoutChart.canvas.height = 75;
+
+        var mobileTurnoutDough = new Chart(mobileTurnoutChart, {
+            type: 'doughnut',
+            data: turnoutdata,
+            options: chOptions
+        });
+
+        var prec = document.getElementById("precinct-reported"); //$('#precinct-reported');
+        var precinctsReported = prec.attributes["precinctsreported"].value;
+        var precinctsPartial = prec.attributes["precinctspartial"].value;
+        var precinctsTotal = prec.attributes["precinctsnotreported"].value;
+        const precChart = prec.getContext("2d");
+        precChart.canvas.width = 125;
+        precChart.canvas.height = 150;
+
+        var precinctData = {
+            labels: ["Precincts Reported", "Precincts Partially Reported", "Precincts Not Reported"],
+            datasets: [{
+                data: [precinctsReported, precinctsPartial, precinctsTotal],
+                backgroundColor: ["#FAA437", "#FFFF00", "#F2F2F2"],
+                cutout: '80%',
+                borderWidth: 0
+            }]
+        };           
+
+        var precDough = new Chart(precChart, {
+            type: 'doughnut',
+            data: precinctData,
+            options: chOptions
+        });
+
+        var mobilePrec = document.getElementById("precinct-reported-mobile");
+        const mobilePrecChart = mobilePrec.getContext("2d");
+        mobilePrecChart.canvas.width = 55;
+        mobilePrecChart.canvas.height = 75;
+
+        var mobilePrecDough = new Chart(mobilePrecChart, {
+            type: 'doughnut',
+            data: precinctData,
+            options: chOptions
+        });
+    </script>
+</body>
+</html>

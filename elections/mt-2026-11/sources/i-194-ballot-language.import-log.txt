@@ -1,0 +1,17 @@
+Import log for i-194-ballot-language.pdf (sha256 ddc232c3ae1ca964a9ad328cbdec24ba6bd8e4b80fbc0a8d7f41fa97ed5bd197)
+Source: https://sosmt.gov/wp-content/uploads/wpfd/preview_files/I-194(d4249530242056d948420c5212f6f750).pdf
+Tool: manual extract from the archived Secretary of State PDF. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Secretary of State ballot-language PDF.
+Retrieval: on 2026-12-23 a direct download from sosmt.gov returned a Cloudflare challenge. The archived PDF is an Internet Archive capture of that official URL. Internet Archive CDX lists status 200 captures of the same URL from 2026-03-19 through 2026-12-05, all with digest N3TTE74HVCLPXVXOR3LFA5F4QWX4KW36. The complete text was checked against the COMPLETE TEXT printed in the 2026 Voter Information Pamphlet at https://sosmt.gov/wp-content/uploads/wpfd/preview_files/2026-Voter-Information-Pamphlet(4da3e0648bb79f45284a2c4d162c51cf).pdf, read from the official pamphlet URL. The pamphlet PDF bytes were not archived because the live download was blocked and no Internet Archive capture of that pamphlet URL was found.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/mt-2026-11/sources/2026-general-election-state-canvass.pdf
+- elections/mt-2026-11/sources/electionresults-ballot-questions.html
+- elections/mt-2026-11/sources/mca-13-27-503.html
+- elections/mt-2026-11/sources/mca-13-27-105.html
+
+kept the enacting clause and Sections 1 through 14, with numbered subsections as separate clauses
+ballot language, the YES and NO lines, and the page heading kept out of the clauses; the ballot language is the ballot label in election.yaml, and models are not sent the ballot label
+layout spacing collapsed to single spaces; curly quotation marks and apostrophes kept as printed
+Section 11 is kept as printed, including the unmatched brackets in "before [the effective date of [this act]." and "after [the effective date of [this act]."
+Clauses follow the initiative's own numbering.
+Current law was not attached. The other November 2026 measure files also leave current_law null.
+The clauses follow the complete text printed on the Secretary of State ballot-language PDF.
