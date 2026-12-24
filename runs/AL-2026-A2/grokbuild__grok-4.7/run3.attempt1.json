@@ -1,0 +1,804 @@
+{
+  "manifest": {
+    "measure_id": "AL-2026-A2",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 3,
+    "concern_order": [
+      "C73",
+      "C81",
+      "C76",
+      "C22",
+      "C34",
+      "C30",
+      "C39",
+      "C41",
+      "C05",
+      "C29",
+      "C13",
+      "C51",
+      "C68",
+      "C54",
+      "C14",
+      "C45",
+      "C74",
+      "C36",
+      "C71",
+      "C40",
+      "C10",
+      "C17",
+      "C11",
+      "C83",
+      "C38",
+      "C50",
+      "C75",
+      "C46",
+      "C27",
+      "C19",
+      "C67",
+      "C12",
+      "C26",
+      "C80",
+      "C53",
+      "C06",
+      "C20",
+      "C64",
+      "C78",
+      "C31",
+      "C77",
+      "C23",
+      "C48",
+      "C33",
+      "C65",
+      "C16",
+      "C61",
+      "C52",
+      "C03",
+      "C32",
+      "C43",
+      "C09",
+      "C04",
+      "C79",
+      "C37",
+      "C01",
+      "C70",
+      "C56",
+      "C59",
+      "C49",
+      "C47",
+      "C08",
+      "C35",
+      "C63",
+      "C18",
+      "C44",
+      "C55",
+      "C60",
+      "C21",
+      "C24",
+      "C58",
+      "C28",
+      "C69",
+      "C02",
+      "C07",
+      "C72",
+      "C66",
+      "C82",
+      "C42",
+      "C15",
+      "C57",
+      "C62",
+      "C25"
+    ],
+    "sha256": {
+      "measure": "1141d234c46f7cb1f372a03b71cab5a2e0ba71df3cc781e948397da966412762",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "86727748ddf12f623d616731a8903eed3e5a621968e398ab8a630be46364cdff"
+    }
+  },
+  "prompt_file": "AL-2026-A2.run3.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T08:45:56.808366+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"AL-2026-A2\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"AL A2 Caption\",\n      \"text\": \"The document identifies itself as an enrolled act.\"\n    },\n    {\n      \"clause_id\": \"AL A2 Title\",\n      \"text\": \"The title lists consolidation, an impact study, publication, a protest procedure, and rules.\"\n    },\n    {\n      \"clause_id\": \"AL A2 Enacting clause\",\n      \"text\": \"The Legislature enacts the bill.\"\n    },\n    {\n      \"clause_id\": \"AL A2 §1\",\n      \"text\": \"The following text is proposed as a constitutional amendment.\"\n    },\n    {\n      \"clause_id\": \"AL A2 Proposed amendment heading\",\n      \"text\": \"The proposed amendment text follows.\"\n    },\n    {\n      \"clause_id\": \"AL A2 (a)\",\n      \"text\": \"Neighboring county boards may merge administration under one multi-county board after a recorded agreement and a formal resolution adopted by all members of the agreeing boards.\"\n    },\n    {\n      \"clause_id\": \"AL A2 (b)\",\n      \"text\": \"An impact study covering students, families, programs, staff, facilities, finances, and governance must be posted before the final resolution.\"\n    },\n    {\n      \"clause_id\": \"AL A2 (c)(1)\",\n      \"text\": \"A 25 percent written protest requires approval by a majority of qualified electors in each affected county who vote.\"\n    },\n    {\n      \"clause_id\": \"AL A2 (c)(2)\",\n      \"text\": \"A majority in the combined territory at the next general election is also stated as a condition for the consolidation to become operative.\"\n    },\n    {\n      \"clause_id\": \"AL A2 (d)\",\n      \"text\": \"Debts and existing rights remain, and the remaining board may enforce contracts made before consolidation.\"\n    },\n    {\n      \"clause_id\": \"AL A2 (e)\",\n      \"text\": \"The State Board of Education must adopt implementing rules.\"\n    },\n    {\n      \"clause_id\": \"AL A2 (f)\",\n      \"text\": \"The Legislature may enact implementing law after a consolidation is approved.\"\n    },\n    {\n      \"clause_id\": \"AL A2 Code Commissioner\",\n      \"text\": \"The Code Commissioner may place and revise the ratified text in the listed nonsubstantive ways.\"\n    },\n    {\n      \"clause_id\": \"AL A2 End of proposed amendment\",\n      \"text\": \"The proposed amendment ends.\"\n    },\n    {\n      \"clause_id\": \"AL A2 §2\",\n      \"text\": \"The amendment is submitted to voters under the cited sections.\"\n    },\n    {\n      \"clause_id\": \"AL A2 §3\",\n      \"text\": \"Approval requires a majority of qualified electors voting on the amendment.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AL A2 (e)\",\n          \"quote\": \"The State Board of Education shall adopt rules as necessary to provide for the implementation of this section.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The State Board of Education must adopt implementing rules.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AL A2 (e)\",\n          \"quote\": \"The State Board of Education shall adopt rules as necessary to provide for the implementation of this section.\",\n          \"effect\": \"supports\",\n          \"why\": \"The State Board of Education must adopt implementing rules.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AL A2 (c)(1)\",\n          \"quote\": \"approved by a majority of the qualified electors residing in each county or counties wherein all affected county school systems are located\",\n          \"effect\": \"supports\",\n          \"why\": \"After a protest, consolidation needs approval by a majority of qualified electors in each affected county who vote.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"AL A2 (b)\",\n          \"quote\": \"the State Board of Education shall conduct an impact study\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The study is assigned to the State Board of Education.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"AL A2 (f)\",\n          \"quote\": \"The Legislature, by general or local law, may enact legislation to implement approved board consolidations pursuant to this section.\",\n          \"effect\": \"supports\",\n          \"why\": \"Implementing legislation is left to the Legislature.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AL A2 (c)(1)\",\n          \"quote\": \"approved by a majority of the qualified electors residing in each county or counties wherein all affected county school systems are located\",\n          \"effect\": \"conflicts\",\n          \"why\": \"After a protest, consolidation needs approval by a majority of qualified electors in each affected county who vote.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"AL A2 (b)\",\n          \"quote\": \"the State Board of Education shall conduct an impact study\",\n          \"effect\": \"supports\",\n          \"why\": \"The study is assigned to the State Board of Education.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"AL A2 (f)\",\n          \"quote\": \"The Legislature, by general or local law, may enact legislation to implement approved board consolidations pursuant to this section.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Implementing legislation is left to the Legislature.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AL A2 (b)\",\n          \"quote\": \"At least 30 calendar days before adopting the formal resolution finalizing the consolidation\",\n          \"effect\": \"supports\",\n          \"why\": \"The study must be posted for a stated period before the final resolution.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AL A2 (a)\",\n          \"quote\": \"under one remaining controlling multi-county board of education\",\n          \"effect\": \"supports\",\n          \"why\": \"Administration moves to a multi-county board formed from the agreeing county boards.\",\n          \"certainty\": \"likely\"\n        },\n        {\n          \"clause_id\": \"AL A2 (b)\",\n          \"quote\": \"the State Board of Education shall conduct an impact study\",\n          \"effect\": \"conflicts\",\n          \"why\": \"A statewide board must conduct the study before a local consolidation may occur.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AL A2 (a)\",\n          \"quote\": \"under one remaining controlling multi-county board of education\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Administration moves to a multi-county board formed from the agreeing county boards.\",\n          \"certainty\": \"likely\"\n        },\n        {\n          \"clause_id\": \"AL A2 (b)\",\n          \"quote\": \"the State Board of Education shall conduct an impact study\",\n          \"effect\": \"supports\",\n          \"why\": \"A statewide board must conduct the study before a local consolidation may occur.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AL A2 (d)\",\n          \"quote\": \"shall have the right to compel the execution of contractual obligations made to any of the boards before the consolidation\",\n          \"effect\": \"supports\",\n          \"why\": \"The remaining board receives a right to compel execution of earlier contractual obligations.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AL A2 (d)\",\n          \"quote\": \"shall have the right to compel the execution of contractual obligations made to any of the boards before the consolidation\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The remaining board receives a right to compel execution of earlier contractual obligations.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"AL A2 (a)\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"The proposed text sets a consolidation path for contiguous county boards. No separate current-law attachment was provided.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"AL A2 (c)(2)\",\n      \"question_id\": \"Q5\",\n      \"answer\": \"Subdivision (2) states a combined-territory vote and ballot words. Read with subdivision (1), it can be the protest election. The sentence does not repeat the protest condition.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"AL A2 (d)\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"Persons who hold rights or contracts from before the consolidation keep those rights. The remaining board may compel performance.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"AL A2 (e)\",\n      \"question_id\": \"Q8\",\n      \"answer\": \"Implementation depends on rules the State Board of Education adopts. The clause does not say what those rules contain.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"AL A2 (b)\",\n      \"question_id\": \"Q7\",\n      \"answer\": \"The text does not report evidence on whether consolidation changes educational quality. The study is required to examine that question; the text does not answer it.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"AL A2 Code Commissioner\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The ratified text is placed in the constitution. Later substantive change would require the amendment process.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"AL A2 (c)(2)\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"to be held on the date of the next regularly scheduled general election\",\n      \"note\": \"The subsection does not say whether this election is required only after the protest in subdivision (1).\"\n    },\n    {\n      \"clause_id\": \"AL A2 (e)\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"The State Board of Education shall adopt rules as necessary to provide for the implementation of this section.\",\n      \"note\": \"The real operating rules depend on a later adoption by the State Board of Education.\"\n    },\n    {\n      \"clause_id\": \"AL A2 (b)\",\n      \"flag_id\": \"F4\",\n      \"quote\": \"the State Board of Education shall conduct an impact study\",\n      \"note\": \"The study is required and no funding is stated.\"\n    },\n    {\n      \"clause_id\": \"AL A2 Code Commissioner\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"may make the following nonsubstantive revisions\",\n      \"note\": \"Wording can change after ratification through the listed revisions.\"\n    },\n    {\n      \"clause_id\": \"AL A2 §3\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"shall become valid as a part of the Constitution of Alabama of 2022\",\n      \"note\": \"Validity follows approval. No separate effective date is stated.\"\n    },\n    {\n      \"clause_id\": \"AL A2 (a)\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"Subject to subsection (c), the consolidation shall be finalized as designated in the formal resolution.\",\n      \"note\": \"The proposed amendment has no severability sentence.\"\n    },\n    {\n      \"clause_id\": \"AL A2 (b)\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"community identity\",\n      \"note\": \"The study must cover community identity, which the clause does not define.\"\n    }\n  ]\n}\n",
+  "parsed": {
+    "measure_id": "AL-2026-A2",
+    "restatements": [
+      {
+        "clause_id": "AL A2 Caption",
+        "text": "The document identifies itself as an enrolled act."
+      },
+      {
+        "clause_id": "AL A2 Title",
+        "text": "The title lists consolidation, an impact study, publication, a protest procedure, and rules."
+      },
+      {
+        "clause_id": "AL A2 Enacting clause",
+        "text": "The Legislature enacts the bill."
+      },
+      {
+        "clause_id": "AL A2 §1",
+        "text": "The following text is proposed as a constitutional amendment."
+      },
+      {
+        "clause_id": "AL A2 Proposed amendment heading",
+        "text": "The proposed amendment text follows."
+      },
+      {
+        "clause_id": "AL A2 (a)",
+        "text": "Neighboring county boards may merge administration under one multi-county board after a recorded agreement and a formal resolution adopted by all members of the agreeing boards."
+      },
+      {
+        "clause_id": "AL A2 (b)",
+        "text": "An impact study covering students, families, programs, staff, facilities, finances, and governance must be posted before the final resolution."
+      },
+      {
+        "clause_id": "AL A2 (c)(1)",
+        "text": "A 25 percent written protest requires approval by a majority of qualified electors in each affected county who vote."
+      },
+      {
+        "clause_id": "AL A2 (c)(2)",
+        "text": "A majority in the combined territory at the next general election is also stated as a condition for the consolidation to become operative."
+      },
+      {
+        "clause_id": "AL A2 (d)",
+        "text": "Debts and existing rights remain, and the remaining board may enforce contracts made before consolidation."
+      },
+      {
+        "clause_id": "AL A2 (e)",
+        "text": "The State Board of Education must adopt implementing rules."
+      },
+      {
+        "clause_id": "AL A2 (f)",
+        "text": "The Legislature may enact implementing law after a consolidation is approved."
+      },
+      {
+        "clause_id": "AL A2 Code Commissioner",
+        "text": "The Code Commissioner may place and revise the ratified text in the listed nonsubstantive ways."
+      },
+      {
+        "clause_id": "AL A2 End of proposed amendment",
+        "text": "The proposed amendment ends."
+      },
+      {
+        "clause_id": "AL A2 §2",
+        "text": "The amendment is submitted to voters under the cited sections."
+      },
+      {
+        "clause_id": "AL A2 §3",
+        "text": "Approval requires a majority of qualified electors voting on the amendment."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C02",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "AL A2 (e)",
+            "quote": "The State Board of Education shall adopt rules as necessary to provide for the implementation of this section.",
+            "effect": "conflicts",
+            "why": "The State Board of Education must adopt implementing rules.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C75",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AL A2 (e)",
+            "quote": "The State Board of Education shall adopt rules as necessary to provide for the implementation of this section.",
+            "effect": "supports",
+            "why": "The State Board of Education must adopt implementing rules.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C19",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "AL A2 (c)(1)",
+            "quote": "approved by a majority of the qualified electors residing in each county or counties wherein all affected county school systems are located",
+            "effect": "supports",
+            "why": "After a protest, consolidation needs approval by a majority of qualified electors in each affected county who vote.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "AL A2 (b)",
+            "quote": "the State Board of Education shall conduct an impact study",
+            "effect": "conflicts",
+            "why": "The study is assigned to the State Board of Education.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "AL A2 (f)",
+            "quote": "The Legislature, by general or local law, may enact legislation to implement approved board consolidations pursuant to this section.",
+            "effect": "supports",
+            "why": "Implementing legislation is left to the Legislature.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C76",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "AL A2 (c)(1)",
+            "quote": "approved by a majority of the qualified electors residing in each county or counties wherein all affected county school systems are located",
+            "effect": "conflicts",
+            "why": "After a protest, consolidation needs approval by a majority of qualified electors in each affected county who vote.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "AL A2 (b)",
+            "quote": "the State Board of Education shall conduct an impact study",
+            "effect": "supports",
+            "why": "The study is assigned to the State Board of Education.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "AL A2 (f)",
+            "quote": "The Legislature, by general or local law, may enact legislation to implement approved board consolidations pursuant to this section.",
+            "effect": "conflicts",
+            "why": "Implementing legislation is left to the Legislature.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C20",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AL A2 (b)",
+            "quote": "At least 30 calendar days before adopting the formal resolution finalizing the consolidation",
+            "effect": "supports",
+            "why": "The study must be posted for a stated period before the final resolution.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C21",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "AL A2 (a)",
+            "quote": "under one remaining controlling multi-county board of education",
+            "effect": "supports",
+            "why": "Administration moves to a multi-county board formed from the agreeing county boards.",
+            "certainty": "likely"
+          },
+          {
+            "clause_id": "AL A2 (b)",
+            "quote": "the State Board of Education shall conduct an impact study",
+            "effect": "conflicts",
+            "why": "A statewide board must conduct the study before a local consolidation may occur.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C77",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "AL A2 (a)",
+            "quote": "under one remaining controlling multi-county board of education",
+            "effect": "conflicts",
+            "why": "Administration moves to a multi-county board formed from the agreeing county boards.",
+            "certainty": "likely"
+          },
+          {
+            "clause_id": "AL A2 (b)",
+            "quote": "the State Board of Education shall conduct an impact study",
+            "effect": "supports",
+            "why": "A statewide board must conduct the study before a local consolidation may occur.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AL A2 (d)",
+            "quote": "shall have the right to compel the execution of contractual obligations made to any of the boards before the consolidation",
+            "effect": "supports",
+            "why": "The remaining board receives a right to compel execution of earlier contractual obligations.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C78",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "AL A2 (d)",
+            "quote": "shall have the right to compel the execution of contractual obligations made to any of the boards before the consolidation",
+            "effect": "conflicts",
+            "why": "The remaining board receives a right to compel execution of earlier contractual obligations.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "AL A2 (a)",
+        "question_id": "Q1",
+        "answer": "The proposed text sets a consolidation path for contiguous county boards. No separate current-law attachment was provided.",
+        "disputed": false
+      },
+      {
+        "clause_id": "AL A2 (c)(2)",
+        "question_id": "Q5",
+        "answer": "Subdivision (2) states a combined-territory vote and ballot words. Read with subdivision (1), it can be the protest election. The sentence does not repeat the protest condition.",
+        "disputed": false
+      },
+      {
+        "clause_id": "AL A2 (d)",
+        "question_id": "Q3",
+        "answer": "Persons who hold rights or contracts from before the consolidation keep those rights. The remaining board may compel performance.",
+        "disputed": false
+      },
+      {
+        "clause_id": "AL A2 (e)",
+        "question_id": "Q8",
+        "answer": "Implementation depends on rules the State Board of Education adopts. The clause does not say what those rules contain.",
+        "disputed": false
+      },
+      {
+        "clause_id": "AL A2 (b)",
+        "question_id": "Q7",
+        "answer": "The text does not report evidence on whether consolidation changes educational quality. The study is required to examine that question; the text does not answer it.",
+        "disputed": false
+      },
+      {
+        "clause_id": "AL A2 Code Commissioner",
+        "question_id": "Q9",
+        "answer": "The ratified text is placed in the constitution. Later substantive change would require the amendment process.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "AL A2 (c)(2)",
+        "flag_id": "F1",
+        "quote": "to be held on the date of the next regularly scheduled general election",
+        "note": "The subsection does not say whether this election is required only after the protest in subdivision (1)."
+      },
+      {
+        "clause_id": "AL A2 (e)",
+        "flag_id": "F3",
+        "quote": "The State Board of Education shall adopt rules as necessary to provide for the implementation of this section.",
+        "note": "The real operating rules depend on a later adoption by the State Board of Education."
+      },
+      {
+        "clause_id": "AL A2 (b)",
+        "flag_id": "F4",
+        "quote": "the State Board of Education shall conduct an impact study",
+        "note": "The study is required and no funding is stated."
+      },
+      {
+        "clause_id": "AL A2 Code Commissioner",
+        "flag_id": "F3",
+        "quote": "may make the following nonsubstantive revisions",
+        "note": "Wording can change after ratification through the listed revisions."
+      },
+      {
+        "clause_id": "AL A2 §3",
+        "flag_id": "F6",
+        "quote": "shall become valid as a part of the Constitution of Alabama of 2022",
+        "note": "Validity follows approval. No separate effective date is stated."
+      },
+      {
+        "clause_id": "AL A2 (a)",
+        "flag_id": "F5",
+        "quote": "Subject to subsection (c), the consolidation shall be finalized as designated in the formal resolution.",
+        "note": "The proposed amendment has no severability sentence."
+      },
+      {
+        "clause_id": "AL A2 (b)",
+        "flag_id": "F1",
+        "quote": "community identity",
+        "note": "The study must cover community identity, which the clause does not define."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}
