@@ -1,0 +1,247 @@
+# Certified statewide results for Arizona's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-24 from the Arizona Secretary of State signed canvass and
+# from the Secretary of State official results site.
+#
+# The signed canvass is titled STATE OF ARIZONA OFFICIAL CANVASS, 2026 General
+# Election - November 3, 2026. Page 19 is signed by Adrian Fontes, Secretary of
+# State, on November 23, 2026. Page 18 carries a separate certification for
+# federal and state offices. The canvass page header prints Report Date/Time
+# 11/20/2026 4:10:04 PM. The certification date below is November 23, 2026.
+# The archived canvass PDF is a scan with no text layer. Vote totals below are
+# the TOTAL column on canvass pages 16 and 17. Those TOTAL figures match the
+# YES and NO counts on the official results data file.
+#
+# The official results election record is marked isOfficialResults true. Its
+# asOf time is 2026-11-23T22:14:34.3980651Z, which is November 23, 2026,
+# 3:14 p.m. Mountain Standard Time. Each statewide proposition reports 15 of 15
+# reporting units. The official results file prints YES and NO vote counts and
+# a voteTotal. YES plus NO equals voteTotal on each statewide proposition.
+# The canvass and the results data file do not print a percent. Percents below
+# are YES and NO as shares of YES plus NO, rounded to two decimals. The official
+# results site prints a percentage for contests on that site.
+#
+# The canvass prints Total Eligible Registration 4,374,827 and Total Ballots
+# Cast 2,608,915. The official results election record prints totalVoters
+# 4374827.0 and ballotsCast 0.0. ballots_cast below is the canvass figure, not
+# the zero printed on the results API.
+#
+# Passage: Arizona Constitution Article XXI, Section 1, provides that a proposed
+# constitutional amendment becomes part of the constitution if a majority of the
+# qualified electors voting thereon approve and ratify it, except that an
+# amendment to approve a tax requires sixty percent. Article IV, Part 1,
+# Section 1(5) and Section 1(13), and A.R.S. 16-651, provide that a referred
+# measure becomes law when approved by a majority of the votes cast thereon and
+# upon proclamation of the governor, except that a referendum to approve a tax
+# requires sixty percent. None of these eight measures approves a tax.
+# Propositions 141, 316, 317, 318, and 319 have more YES votes than NO votes.
+# Propositions 142, 144, and 320 have more NO votes than YES votes.
+#
+# The governor's Proclamation of Disapproved Ballot Measures, dated November 23,
+# 2026, prints the Proposition 142, 144, and 320 totals below and states that
+# those propositions were not approved by a majority of those voting thereon.
+# The Secretary of State 2026 election-information page lists an Approved Ballot
+# Measure Proclamations link. That PDF URL returned 404 on 2026-12-24.
+#
+# Live azsos.gov and apps.azsos.gov file requests returned a Cloudflare
+# challenge during collection. The publicity pamphlet, ballot-language PDF,
+# signed canvass, and ballot-measures HTML were saved from Internet Archive
+# copies of the official Secretary of State URLs. The live ballot-measures page
+# and the live 2026 election-information page were later readable and list the
+# same eight statewide propositions and the canvass signed November 23, 2026.
+
+election_id: az-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-23
+collected_on: 2026-12-24
+authority: Arizona Secretary of State
+ballots_cast: 2608915
+registered_voters: 4374827
+certification:
+  officer: Adrian Fontes, Secretary of State
+  board: Arizona Secretary of State
+  document_title: State of Arizona Official Canvass, 2026 General Election, November 3, 2026
+  press_release_url: https://azsos.gov/elections/election-information/2026-election-info
+  note: The signed canvass certification page is dated November 23, 2026. Vote totals below are the canvass TOTAL column, checked against the official results YES and NO counts. The canvass header prints Report Date/Time 11/20/2026 4:10:04 PM.
+scope: statewide propositions only; judicial retention questions and local questions are not included
+pass_rule: A majority of the qualified electors voting on the measure
+pass_rule_source: Ariz. Const. art. XXI, § 1; Ariz. Const. art. IV, pt. 1, § 1(5) and (13); A.R.S. § 16-651
+sources:
+  results_page: https://app.enhancedvoting.com/results/public/Arizona/elections/110326GeneralElection
+  ballot_text_page: https://www.azleg.gov/ballot-measures-2026-analyses/
+  canvass_page: https://azsos.gov/elections/election-information/2026-election-info
+  ballot_measures_page: https://azsos.gov/elections/ballot-measures
+  pass_rule_page: https://www.azleg.gov/const/21/1.htm
+  files:
+    - title: Signed official canvass, 2026 General Election, November 3, 2026
+      url: https://apps.azsos.gov/election/2026/canvass/2026-GE-Canvass-Signed.pdf
+      sha256: d2ac96dc75e8466f27125f6cb2f03e437591dfa7dc49d468f03aa143f74b6ff4
+      archived: elections/az-2026-11/sources/2026-GE-Canvass-Signed.pdf
+    - title: Official results election record, 2026 General Election
+      url: https://app.enhancedvoting.com/results/public/api/elections/Arizona/110326GeneralElection
+      sha256: 6517d4b0975482bf652b141bb74038b3b6316f0bf5c12d2e9cb6bac868c980af
+      archived: elections/az-2026-11/sources/electionresults-2026-general.json
+    - title: Official results data, including statewide proposition YES and NO counts
+      url: https://app.enhancedvoting.com/results/public/api/elections/Arizona/110326GeneralElection/data
+      sha256: 382877d84d283e94bca3c96d0f672e7e42833d4b4afdae2d408cbebf4a6888b1
+      archived: elections/az-2026-11/sources/electionresults-2026-general-data.json
+    - title: 2026 Publicity Pamphlet
+      url: https://apps.azsos.gov/election/BallotMeasures/2026/2026-AZ-Publicity-Pamphlet.pdf
+      sha256: ad57b8bbb4093a7b2a0cec558039149f3c28b63b7f9c5d8fd2b09215e54eb3b3
+      archived: elections/az-2026-11/sources/2026-AZ-Publicity-Pamphlet.pdf
+    - title: Official 2026 ballot measure language
+      url: https://azsos.gov/sites/default/files/docs/2026-Ballot-Language-English-2026-0819.pdf
+      sha256: 99fa4f37ca4ba60c02a3bb672aca24be688a3721cea95ad350117eca4b7b770e
+      archived: elections/az-2026-11/sources/2026-Ballot-Language-English-2026-0819.pdf
+    - title: Secretary of State ballot measures page
+      url: https://azsos.gov/elections/ballot-measures
+      sha256: 414f8f28b3eab687374d107771b338253da8648e35029fe76e3f60c1404c445b
+      archived: elections/az-2026-11/sources/sos-ballot-measures.html
+    - title: Arizona Legislature 2026 Ballot Measures Analyses
+      url: https://www.azleg.gov/ballot-measures-2026-analyses/
+      sha256: 3fd1fdc4d6bd8767f3a311082e2e17d349f7ed494f5327667102ab168238beaf
+      archived: elections/az-2026-11/sources/azleg-ballot-measures-2026-analyses.html
+    - title: Enrolled Senate Concurrent Resolution 1004, 2025, Proposition 141
+      url: https://www.azleg.gov/alispdfs/council/2026BallotMeasures/SCR1004%20-%2057th%201st.pdf
+      sha256: 781d978f7e74b9c3c86a00406c9c6b487eb916c83a60dc377298d954fd781b4c
+      archived: elections/az-2026-11/sources/scr1004-2025-enrolled.pdf
+    - title: Enrolled House Concurrent Resolution 2044, 2026, Proposition 142
+      url: https://www.azleg.gov/alispdfs/council/2026BallotMeasures/HCR2044%20-%2057TH%202nd.pdf
+      sha256: 96c1a784943789816cfd54204883e962c3feb0211a4b49ca51fa469a94311896
+      archived: elections/az-2026-11/sources/hcr2044-enrolled.pdf
+    - title: Enrolled House Concurrent Resolution 2001, 2026, Proposition 144
+      url: https://www.azleg.gov/alispdfs/council/2026BallotMeasures/HCR2001%20-%2057th%202nd.pdf
+      sha256: 0b61c29ba0325128f83d0430dc9d8be996be2bff2c71283d2041708713eadea0
+      archived: elections/az-2026-11/sources/hcr2001-enrolled.pdf
+    - title: Enrolled House Concurrent Resolution 2021, 2025, Proposition 316
+      url: https://www.azleg.gov/alispdfs/council/2026BallotMeasures/HCR2021%20-%2057th%201st.pdf
+      sha256: f6ab0d488bfec9a9daa5903bcb2811fa7158bdf64c02fb318cf1e0cd402041ff
+      archived: elections/az-2026-11/sources/hcr2021-enrolled.pdf
+    - title: Enrolled House Concurrent Resolution 2055, 2025, Proposition 317
+      url: https://www.azleg.gov/alispdfs/council/2026BallotMeasures/HCR2055%20-%2057th%201st.pdf
+      sha256: f65b16a6d8c13baa02cf6416a6464f36317ed678116ff8331a062ba26216799c
+      archived: elections/az-2026-11/sources/hcr2055-enrolled.pdf
+    - title: Enrolled House Concurrent Resolution 2003, 2026, Proposition 318
+      url: https://www.azleg.gov/alispdfs/council/2026BallotMeasures/HCR2003%20-%2057th%202nd.pdf
+      sha256: 7cd252bbb258b5a990e2117ebee3b1fb6a54a3d8f7c9f35dd728e8551f19bb0f
+      archived: elections/az-2026-11/sources/hcr2003-enrolled.pdf
+    - title: Enrolled Senate Concurrent Resolution 1004, 2026, Proposition 319
+      url: https://www.azleg.gov/alispdfs/council/2026BallotMeasures/SCR1004%20-%2057th%202nd.pdf
+      sha256: 50374cc048dff1a45a50a26ab47a62dec5d2fcff11e632b5285e3d6d54aa8808
+      archived: elections/az-2026-11/sources/scr1004-2026-enrolled.pdf
+    - title: Enrolled Senate Concurrent Resolution 1032, 2026, Proposition 320
+      url: https://www.azleg.gov/alispdfs/council/2026BallotMeasures/SCR1032%20-%2057th%202nd.pdf
+      sha256: 7dd4e454440d29207a958e92adbcca1473696bf6607df4adb9be6ca4325637a6
+      archived: elections/az-2026-11/sources/scr1032-enrolled.pdf
+    - title: Arizona Constitution, Article XXI, Section 1
+      url: https://www.azleg.gov/const/21/1.htm
+      sha256: 347d991db45723856438f2ed946350dea3569483783714200320c370f1ce2a6e
+      archived: elections/az-2026-11/sources/az-const-art21-sec1.html
+    - title: Arizona Constitution, Article IV, Part 1, Section 1
+      url: https://www.azleg.gov/const/4/1.p1.htm
+      sha256: 5b6711f85151dba4dab6d45252b448e648bfa8c7c25d5c019ebde00c0fc177a7
+      archived: elections/az-2026-11/sources/az-const-art4-part1-sec1.html
+    - title: A.R.S. 16-651, proclamation by governor
+      url: https://www.azleg.gov/ars/16/00651.htm
+      sha256: 51f8a276ee79f0f19063fc2592b37716483e7b86c5e909877342afb271b5fded
+      archived: elections/az-2026-11/sources/ars-16-651.html
+measures:
+  - code: Proposition 141
+    ballot_title: Taxation
+    ballot_question: "PROHIBITS TAXES OR FEES BASED ON VEHICLE MILES TRAVELED AND LAWS MONITORING OR LIMITING VEHICLE MILES TRAVELED WITHOUT CONSENT."
+    yes_votes: 1245550
+    no_votes: 1197059
+    yes_percent: 50.99
+    no_percent: 49.01
+    total_votes: 2442609
+    outcome: passed
+    in_project_election: true
+    measure_id: AZ-2026-P141
+    note: The canvass TOTAL column and the official results file print YES 1,245,550 and NO 1,197,059. YES plus NO equals voteTotal 2,442,609. The canvass marks YES as the winner. YES is a majority of the votes cast on the proposition. The proposition does not approve a tax.
+  - code: Proposition 142
+    ballot_title: Prohibition of Preferential Treatment and Discrimination
+    ballot_question: "ADDS FURTHER DETAILS TO THE CONSTITUTIONAL PROHIBITION AGAINST PREFERENTIAL TREATMENT OR DISCRIMINATION BY THE STATE BASED ON RACE, ETHNICITY, OR OTHER CLASSES."
+    yes_votes: 983216
+    no_votes: 1470755
+    yes_percent: 40.07
+    no_percent: 59.93
+    total_votes: 2453971
+    outcome: failed
+    in_project_election: true
+    measure_id: AZ-2026-P142
+    note: The canvass TOTAL column and the official results file print YES 983,216 and NO 1,470,755. YES plus NO equals voteTotal 2,453,971. The canvass marks NO as the winner. YES is not a majority of the votes cast on the proposition. The disapproved-measures proclamation prints the same YES and NO totals.
+  - code: Proposition 144
+    ballot_title: Election Requirements
+    ballot_question: "REQUIRES ALL VOTERS, INCLUDING VOTERS WHO VOTE BY MAIL, TO SHOW GOVERNMENT-ISSUED ID TO VOTE IN EACH ELECTION; MAKES OTHER CHANGES TO ELECTION ADMINISTRATION AND CAMPAIGN FINANCE PROHIBITIONS."
+    yes_votes: 1162297
+    no_votes: 1327018
+    yes_percent: 46.69
+    no_percent: 53.31
+    total_votes: 2489315
+    outcome: failed
+    in_project_election: true
+    measure_id: AZ-2026-P144
+    note: The canvass TOTAL column and the official results file print YES 1,162,297 and NO 1,327,018. YES plus NO equals voteTotal 2,489,315. The canvass marks NO as the winner. YES is not a majority of the votes cast on the proposition. The disapproved-measures proclamation prints the same YES and NO totals.
+  - code: Proposition 316
+    ballot_title: Municipal Transaction Privilege Tax
+    ballot_question: "RETROACTIVELY PROHIBITS LOCAL GOVERNMENTS FROM ADOPTING OR INCREASING A TAX ON GROCERIES WITHOUT VOTER APPROVAL AND SETS A MAXIMUM RATE OF 2%."
+    yes_votes: 1533417
+    no_votes: 936582
+    yes_percent: 62.08
+    no_percent: 37.92
+    total_votes: 2469999
+    outcome: passed
+    in_project_election: true
+    measure_id: AZ-2026-P316
+    note: The canvass TOTAL column and the official results file print YES 1,533,417 and NO 936,582. YES plus NO equals voteTotal 2,469,999. The canvass marks YES as the winner. YES is a majority of the votes cast on the proposition. The proposition limits a local tax; it does not approve a tax.
+  - code: Proposition 317
+    ballot_title: Arizona Department of Homeland Security
+    ballot_question: "DECLARES THAT DRUG CARTELS ARE TERRORIST ORGANIZATIONS; DIRECTS THE ARIZONA DEPARTMENT OF HOMELAND SECURITY TO DO EVERYTHING IN ITS AUTHORITY TO ADDRESS DRUG CARTELS."
+    yes_votes: 1404174
+    no_votes: 1073964
+    yes_percent: 56.66
+    no_percent: 43.34
+    total_votes: 2478138
+    outcome: passed
+    in_project_election: true
+    measure_id: AZ-2026-P317
+    note: The canvass TOTAL column and the official results file print YES 1,404,174 and NO 1,073,964. YES plus NO equals voteTotal 2,478,138. The canvass marks YES as the winner. YES is a majority of the votes cast on the proposition. The proposition does not approve a tax.
+  - code: Proposition 318
+    ballot_title: Student Athletics
+    ballot_question: "REQUIRES ALL SCHOOLS AND ATHLETIC ASSOCIATIONS TO DESIGNATE ATHLETIC TEAMS AS MALE, FEMALE, OR COED BASED ON THE BIOLOGICAL SEX OF THE ATHLETES AS DEFINED AT BIRTH; PROHIBITS THESE ENTITIES FROM AUTHORIZING USE OF PRIVATE SPACES NOT DESIGNATED FOR A PERSON’S SEX."
+    yes_votes: 1459944
+    no_votes: 1025836
+    yes_percent: 58.73
+    no_percent: 41.27
+    total_votes: 2485780
+    outcome: passed
+    in_project_election: true
+    measure_id: AZ-2026-P318
+    note: The canvass TOTAL column and the official results file print YES 1,459,944 and NO 1,025,836. YES plus NO equals voteTotal 2,485,780. The canvass marks YES as the winner. YES is a majority of the votes cast on the proposition. The proposition does not approve a tax.
+  - code: Proposition 319
+    ballot_title: Photo Enforcement Systems
+    ballot_question: "PROHIBITS STATE AGENCIES AND LOCAL GOVERNMENTS FROM USING PHOTO ENFORCEMENT SYSTEMS FOR TRAFFIC ENFORCEMENT UNLESS PROVIDED BY CONTRACT AS OF DECEMBER 31, 2026; REQUIRES LOCAL GOVERNMENTS TO OBTAIN VOTER APPROVAL TO CONTINUE THEIR USE."
+    yes_votes: 1543597
+    no_votes: 928371
+    yes_percent: 62.44
+    no_percent: 37.56
+    total_votes: 2471968
+    outcome: passed
+    in_project_election: true
+    measure_id: AZ-2026-P319
+    note: The canvass TOTAL column and the official results file print YES 1,543,597 and NO 928,371. YES plus NO equals voteTotal 2,471,968. The canvass marks YES as the winner. YES is a majority of the votes cast on the proposition. The proposition does not approve a tax.
+  - code: Proposition 320
+    ballot_title: School District Budgets
+    ballot_question: "REQUIRES CERTAIN SCHOOL DISTRICTS TO SPEND AT LEAST SIXTY PERCENT OF THEIR OPERATIONAL SPENDING ON DIRECT INSTRUCTIONAL EXPENSES AS DEFINED BY THE AUDITOR GENERAL; REDUCES CERTAIN STATE FUNDING FOR NON-COMPLIANT DISTRICTS."
+    yes_votes: 1169808
+    no_votes: 1262089
+    yes_percent: 48.10
+    no_percent: 51.90
+    total_votes: 2431897
+    outcome: failed
+    in_project_election: true
+    measure_id: AZ-2026-P320
+    note: The canvass TOTAL column and the official results file print YES 1,169,808 and NO 1,262,089. YES plus NO equals voteTotal 2,431,897. The canvass marks NO as the winner. YES is not a majority of the votes cast on the proposition. The disapproved-measures proclamation prints the same YES and NO totals. The proposition does not approve a tax.

@@ -1,0 +1,793 @@
+{
+  "manifest": {
+    "measure_id": "AZ-2026-P320",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 1,
+    "concern_order": [
+      "C05",
+      "C34",
+      "C32",
+      "C65",
+      "C63",
+      "C04",
+      "C72",
+      "C03",
+      "C35",
+      "C31",
+      "C58",
+      "C40",
+      "C56",
+      "C46",
+      "C18",
+      "C64",
+      "C45",
+      "C70",
+      "C83",
+      "C50",
+      "C08",
+      "C81",
+      "C19",
+      "C77",
+      "C68",
+      "C15",
+      "C37",
+      "C25",
+      "C44",
+      "C09",
+      "C20",
+      "C74",
+      "C33",
+      "C10",
+      "C06",
+      "C39",
+      "C61",
+      "C57",
+      "C17",
+      "C52",
+      "C59",
+      "C80",
+      "C76",
+      "C42",
+      "C30",
+      "C26",
+      "C78",
+      "C13",
+      "C28",
+      "C67",
+      "C41",
+      "C23",
+      "C82",
+      "C38",
+      "C21",
+      "C55",
+      "C53",
+      "C36",
+      "C49",
+      "C62",
+      "C02",
+      "C75",
+      "C54",
+      "C12",
+      "C24",
+      "C29",
+      "C69",
+      "C01",
+      "C47",
+      "C79",
+      "C73",
+      "C51",
+      "C11",
+      "C22",
+      "C43",
+      "C66",
+      "C48",
+      "C71",
+      "C14",
+      "C27",
+      "C07",
+      "C60",
+      "C16"
+    ],
+    "sha256": {
+      "measure": "0f402de60ffc177f85fed3ae74a39efa8f1ac5c4627b803a1e820b03168bac86",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "d95d2746e9a57dcf24fbcbfaa4d6f7849e4e5b31493bf934f9fd6a8d6065741b"
+    }
+  },
+  "prompt_file": "AZ-2026-P320.run1.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T10:53:25.965602+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"AZ-2026-P320\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"AZ P320 01\",\n      \"text\": \"The Senate and the House adopt the resolution.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 02\",\n      \"text\": \"The legislature refers the school-district budget measure to the voters.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 03\",\n      \"text\": \"The act adds a section on school district budgets.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 04\",\n      \"text\": \"The legislature enacts the act.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 05\",\n      \"text\": \"The named article is amended by adding section 15-917.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 06\",\n      \"text\": \"The section heading names operational spending, instructional expenses, enforcement, and waivers.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 07\",\n      \"text\": \"Covered districts must spend at least sixty percent of operational spending on direct instructional expenses, with a yearly catch-up rule.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 08\",\n      \"text\": \"If a district misses the requirement, its classroom site fund allocation is reduced on a rising scale.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 09\",\n      \"text\": \"Monies not distributed because of the reductions stay in the carryforward.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 10\",\n      \"text\": \"The superintendent may waive the funding reduction for up to one year, with limits on repeated waivers.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 11\",\n      \"text\": \"The section does not require the state to maintain or fund the classroom site fund except as other laws provide.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 12\",\n      \"text\": \"The auditor general shall define direct instructional expenses and operational spending.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 13\",\n      \"text\": \"The Secretary of State shall submit the proposition to the voters at the next general election.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 14\",\n      \"text\": \"The clause records passage by both chambers and filing with the Secretary of State.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P320 08\",\n          \"quote\": \"THE DEPARTMENT SHALL REDUCE THE SCHOOL DISTRICT'S ALLOCATION PURSUANT TO SECTION 15-977, SUBSECTION G\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Noncompliance reduces money allocated to the district.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P320 07\",\n          \"quote\": \"SHALL INCREASE THE PORTION OF THE SCHOOL DISTRICT'S OPERATIONAL SPENDING THAT IS SPENT ON DIRECT INSTRUCTIONAL EXPENSES EACH YEAR BY AT LEAST ONE-HALF OF ONE PERCENT\",\n          \"effect\": \"conflicts\",\n          \"why\": \"A district below the share must raise that share each year by a set amount.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P320 07\",\n          \"quote\": \"SHALL SPEND AT LEAST SIXTY PERCENT OF THE SCHOOL DISTRICT'S OPERATIONAL SPENDING ON DIRECT INSTRUCTIONAL EXPENSES\",\n          \"effect\": \"supports\",\n          \"why\": \"A stated share of operational spending is reserved for direct instruction.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P320 08\",\n          \"quote\": \"IF THE AUDITOR GENERAL DETERMINES THAT A SCHOOL DISTRICT DID NOT COMPLY\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The auditor general and the department receive an enforcement role.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P320 08\",\n          \"quote\": \"IF THE AUDITOR GENERAL DETERMINES THAT A SCHOOL DISTRICT DID NOT COMPLY\",\n          \"effect\": \"supports\",\n          \"why\": \"The auditor general and the department receive an enforcement role.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P320 10\",\n          \"quote\": \"THE SUPERINTENDENT OF PUBLIC INSTRUCTION MAY WAIVE THE REQUIREMENTS\",\n          \"effect\": \"supports\",\n          \"why\": \"The elected superintendent may waive the funding reduction within the stated limits.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"AZ P320 12\",\n          \"quote\": \"THE AUDITOR GENERAL SHALL DEFINE \\\"DIRECT INSTRUCTIONAL EXPENSES\\\" AND \\\"OPERATIONAL SPENDING\\\"\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The auditor general defines the two spending terms.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P320 12\",\n          \"quote\": \"THE AUDITOR GENERAL SHALL DEFINE \\\"DIRECT INSTRUCTIONAL EXPENSES\\\" AND \\\"OPERATIONAL SPENDING\\\"\",\n          \"effect\": \"supports\",\n          \"why\": \"The auditor general defines the two spending terms.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"AZ P320 10\",\n          \"quote\": \"THE SUPERINTENDENT OF PUBLIC INSTRUCTION MAY WAIVE THE REQUIREMENTS\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The elected superintendent may waive the funding reduction within the stated limits.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P320 08\",\n          \"quote\": \"THE AUDITOR GENERAL DETERMINES THAT A SCHOOL DISTRICT DID NOT COMPLY WITH THE REQUIREMENTS\",\n          \"effect\": \"supports\",\n          \"why\": \"Compliance is determined by the auditor general.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P320 07\",\n          \"quote\": \"EACH SCHOOL DISTRICT THAT HAS A STUDENT COUNT OF AT LEAST SEVEN THOUSAND FIVE HUNDRED OR THAT OPERATES A SCHOOL IN A COUNTY WITH A POPULATION OF AT LEAST FIVE HUNDRED THOUSAND PERSONS\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The statewide rule binds the covered school districts.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P320 07\",\n          \"quote\": \"EACH SCHOOL DISTRICT THAT HAS A STUDENT COUNT OF AT LEAST SEVEN THOUSAND FIVE HUNDRED OR THAT OPERATES A SCHOOL IN A COUNTY WITH A POPULATION OF AT LEAST FIVE HUNDRED THOUSAND PERSONS\",\n          \"effect\": \"supports\",\n          \"why\": \"The statewide rule binds the covered school districts.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P320 07\",\n          \"quote\": \"SHALL SPEND AT LEAST SIXTY PERCENT OF THE SCHOOL DISTRICT'S OPERATIONAL SPENDING ON DIRECT INSTRUCTIONAL EXPENSES\",\n          \"effect\": \"supports\",\n          \"why\": \"Covered districts must put at least sixty percent of operational spending into direct instruction.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"AZ P320 08\",\n          \"quote\": \"THE DEPARTMENT SHALL REDUCE THE SCHOOL DISTRICT'S ALLOCATION\",\n          \"effect\": \"conflicts\",\n          \"why\": \"A noncompliant district loses part or all of the stated allocation.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P320 07\",\n          \"quote\": \"DIRECT INSTRUCTIONAL EXPENSES\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause requires a minimum share of spending on direct instructional expenses, which can include classroom instruction costs.\",\n          \"certainty\": \"depends-on-implementation\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"AZ P320 07\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. The clause sets a sixty percent instructional spending share for covered districts.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"AZ P320 08\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"Covered districts that miss the share lose classroom site fund money. Students in those districts are affected by the cut. Other districts are outside the coverage rule if they are below both thresholds.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"AZ P320 12\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"The auditor general gains power to define the two spending terms and to determine compliance.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"AZ P320 07\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The measure is a referred statute. The catch-up rule begins in fiscal year 2027-2028.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"AZ P320 07\",\n      \"question_id\": \"Q7\",\n      \"answer\": \"Researchers disagree about whether a required instructional spending share improves student results. The clause states the share and does not settle that dispute.\",\n      \"disputed\": true\n    },\n    {\n      \"clause_id\": \"AZ P320 10\",\n      \"question_id\": \"Q8\",\n      \"answer\": \"Waivers are limited in length and number. Enforcement still requires an auditor general determination and a department reduction.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"AZ P320 12\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"THE AUDITOR GENERAL SHALL DEFINE \\\"DIRECT INSTRUCTIONAL EXPENSES\\\" AND \\\"OPERATIONAL SPENDING\\\"\",\n      \"note\": \"The real spending test depends on later definitions.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 07\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"BEGINNING IN FISCAL YEAR 2027-2028\",\n      \"note\": \"The catch-up duty begins in the stated fiscal year.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 10\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"THE SUPERINTENDENT OF PUBLIC INSTRUCTION MAY WAIVE THE REQUIREMENTS\",\n      \"note\": \"A funding cut can be waived by a later decision.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 08\",\n      \"flag_id\": \"F4\",\n      \"quote\": \"THE DEPARTMENT SHALL REDUCE THE SCHOOL DISTRICT'S ALLOCATION\",\n      \"note\": \"The section enforces the spending rule by cutting an existing allocation.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 14\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"FILED IN THE OFFICE OF THE SECRETARY OF STATE JUNE 15, 2026.\",\n      \"note\": \"The printed clauses do not include a severability sentence.\"\n    },\n    {\n      \"clause_id\": \"AZ P320 07\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"DIRECT INSTRUCTIONAL EXPENSES\",\n      \"note\": \"The key spending terms are not defined in the section itself.\"\n    }\n  ]\n}",
+  "parsed": {
+    "measure_id": "AZ-2026-P320",
+    "restatements": [
+      {
+        "clause_id": "AZ P320 01",
+        "text": "The Senate and the House adopt the resolution."
+      },
+      {
+        "clause_id": "AZ P320 02",
+        "text": "The legislature refers the school-district budget measure to the voters."
+      },
+      {
+        "clause_id": "AZ P320 03",
+        "text": "The act adds a section on school district budgets."
+      },
+      {
+        "clause_id": "AZ P320 04",
+        "text": "The legislature enacts the act."
+      },
+      {
+        "clause_id": "AZ P320 05",
+        "text": "The named article is amended by adding section 15-917."
+      },
+      {
+        "clause_id": "AZ P320 06",
+        "text": "The section heading names operational spending, instructional expenses, enforcement, and waivers."
+      },
+      {
+        "clause_id": "AZ P320 07",
+        "text": "Covered districts must spend at least sixty percent of operational spending on direct instructional expenses, with a yearly catch-up rule."
+      },
+      {
+        "clause_id": "AZ P320 08",
+        "text": "If a district misses the requirement, its classroom site fund allocation is reduced on a rising scale."
+      },
+      {
+        "clause_id": "AZ P320 09",
+        "text": "Monies not distributed because of the reductions stay in the carryforward."
+      },
+      {
+        "clause_id": "AZ P320 10",
+        "text": "The superintendent may waive the funding reduction for up to one year, with limits on repeated waivers."
+      },
+      {
+        "clause_id": "AZ P320 11",
+        "text": "The section does not require the state to maintain or fund the classroom site fund except as other laws provide."
+      },
+      {
+        "clause_id": "AZ P320 12",
+        "text": "The auditor general shall define direct instructional expenses and operational spending."
+      },
+      {
+        "clause_id": "AZ P320 13",
+        "text": "The Secretary of State shall submit the proposition to the voters at the next general election."
+      },
+      {
+        "clause_id": "AZ P320 14",
+        "text": "The clause records passage by both chambers and filing with the Secretary of State."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C02",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "AZ P320 08",
+            "quote": "THE DEPARTMENT SHALL REDUCE THE SCHOOL DISTRICT'S ALLOCATION PURSUANT TO SECTION 15-977, SUBSECTION G",
+            "effect": "conflicts",
+            "why": "Noncompliance reduces money allocated to the district.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "AZ P320 07",
+            "quote": "SHALL INCREASE THE PORTION OF THE SCHOOL DISTRICT'S OPERATIONAL SPENDING THAT IS SPENT ON DIRECT INSTRUCTIONAL EXPENSES EACH YEAR BY AT LEAST ONE-HALF OF ONE PERCENT",
+            "effect": "conflicts",
+            "why": "A district below the share must raise that share each year by a set amount.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C74",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AZ P320 07",
+            "quote": "SHALL SPEND AT LEAST SIXTY PERCENT OF THE SCHOOL DISTRICT'S OPERATIONAL SPENDING ON DIRECT INSTRUCTIONAL EXPENSES",
+            "effect": "supports",
+            "why": "A stated share of operational spending is reserved for direct instruction.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "AZ P320 08",
+            "quote": "IF THE AUDITOR GENERAL DETERMINES THAT A SCHOOL DISTRICT DID NOT COMPLY",
+            "effect": "conflicts",
+            "why": "The auditor general and the department receive an enforcement role.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C75",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AZ P320 08",
+            "quote": "IF THE AUDITOR GENERAL DETERMINES THAT A SCHOOL DISTRICT DID NOT COMPLY",
+            "effect": "supports",
+            "why": "The auditor general and the department receive an enforcement role.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C19",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "AZ P320 10",
+            "quote": "THE SUPERINTENDENT OF PUBLIC INSTRUCTION MAY WAIVE THE REQUIREMENTS",
+            "effect": "supports",
+            "why": "The elected superintendent may waive the funding reduction within the stated limits.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "AZ P320 12",
+            "quote": "THE AUDITOR GENERAL SHALL DEFINE \"DIRECT INSTRUCTIONAL EXPENSES\" AND \"OPERATIONAL SPENDING\"",
+            "effect": "conflicts",
+            "why": "The auditor general defines the two spending terms.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C76",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "AZ P320 12",
+            "quote": "THE AUDITOR GENERAL SHALL DEFINE \"DIRECT INSTRUCTIONAL EXPENSES\" AND \"OPERATIONAL SPENDING\"",
+            "effect": "supports",
+            "why": "The auditor general defines the two spending terms.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "AZ P320 10",
+            "quote": "THE SUPERINTENDENT OF PUBLIC INSTRUCTION MAY WAIVE THE REQUIREMENTS",
+            "effect": "conflicts",
+            "why": "The elected superintendent may waive the funding reduction within the stated limits.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C20",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AZ P320 08",
+            "quote": "THE AUDITOR GENERAL DETERMINES THAT A SCHOOL DISTRICT DID NOT COMPLY WITH THE REQUIREMENTS",
+            "effect": "supports",
+            "why": "Compliance is determined by the auditor general.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C21",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "AZ P320 07",
+            "quote": "EACH SCHOOL DISTRICT THAT HAS A STUDENT COUNT OF AT LEAST SEVEN THOUSAND FIVE HUNDRED OR THAT OPERATES A SCHOOL IN A COUNTY WITH A POPULATION OF AT LEAST FIVE HUNDRED THOUSAND PERSONS",
+            "effect": "conflicts",
+            "why": "The statewide rule binds the covered school districts.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C77",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AZ P320 07",
+            "quote": "EACH SCHOOL DISTRICT THAT HAS A STUDENT COUNT OF AT LEAST SEVEN THOUSAND FIVE HUNDRED OR THAT OPERATES A SCHOOL IN A COUNTY WITH A POPULATION OF AT LEAST FIVE HUNDRED THOUSAND PERSONS",
+            "effect": "supports",
+            "why": "The statewide rule binds the covered school districts.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C78",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "AZ P320 07",
+            "quote": "SHALL SPEND AT LEAST SIXTY PERCENT OF THE SCHOOL DISTRICT'S OPERATIONAL SPENDING ON DIRECT INSTRUCTIONAL EXPENSES",
+            "effect": "supports",
+            "why": "Covered districts must put at least sixty percent of operational spending into direct instruction.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "AZ P320 08",
+            "quote": "THE DEPARTMENT SHALL REDUCE THE SCHOOL DISTRICT'S ALLOCATION",
+            "effect": "conflicts",
+            "why": "A noncompliant district loses part or all of the stated allocation.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C43",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AZ P320 07",
+            "quote": "DIRECT INSTRUCTIONAL EXPENSES",
+            "effect": "supports",
+            "why": "The clause requires a minimum share of spending on direct instructional expenses, which can include classroom instruction costs.",
+            "certainty": "depends-on-implementation"
+          }
+        ]
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "AZ P320 07",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The clause sets a sixty percent instructional spending share for covered districts.",
+        "disputed": false
+      },
+      {
+        "clause_id": "AZ P320 08",
+        "question_id": "Q3",
+        "answer": "Covered districts that miss the share lose classroom site fund money. Students in those districts are affected by the cut. Other districts are outside the coverage rule if they are below both thresholds.",
+        "disputed": false
+      },
+      {
+        "clause_id": "AZ P320 12",
+        "question_id": "Q6",
+        "answer": "The auditor general gains power to define the two spending terms and to determine compliance.",
+        "disputed": false
+      },
+      {
+        "clause_id": "AZ P320 07",
+        "question_id": "Q9",
+        "answer": "The measure is a referred statute. The catch-up rule begins in fiscal year 2027-2028.",
+        "disputed": false
+      },
+      {
+        "clause_id": "AZ P320 07",
+        "question_id": "Q7",
+        "answer": "Researchers disagree about whether a required instructional spending share improves student results. The clause states the share and does not settle that dispute.",
+        "disputed": true
+      },
+      {
+        "clause_id": "AZ P320 10",
+        "question_id": "Q8",
+        "answer": "Waivers are limited in length and number. Enforcement still requires an auditor general determination and a department reduction.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "AZ P320 12",
+        "flag_id": "F3",
+        "quote": "THE AUDITOR GENERAL SHALL DEFINE \"DIRECT INSTRUCTIONAL EXPENSES\" AND \"OPERATIONAL SPENDING\"",
+        "note": "The real spending test depends on later definitions."
+      },
+      {
+        "clause_id": "AZ P320 07",
+        "flag_id": "F6",
+        "quote": "BEGINNING IN FISCAL YEAR 2027-2028",
+        "note": "The catch-up duty begins in the stated fiscal year."
+      },
+      {
+        "clause_id": "AZ P320 10",
+        "flag_id": "F3",
+        "quote": "THE SUPERINTENDENT OF PUBLIC INSTRUCTION MAY WAIVE THE REQUIREMENTS",
+        "note": "A funding cut can be waived by a later decision."
+      },
+      {
+        "clause_id": "AZ P320 08",
+        "flag_id": "F4",
+        "quote": "THE DEPARTMENT SHALL REDUCE THE SCHOOL DISTRICT'S ALLOCATION",
+        "note": "The section enforces the spending rule by cutting an existing allocation."
+      },
+      {
+        "clause_id": "AZ P320 14",
+        "flag_id": "F5",
+        "quote": "FILED IN THE OFFICE OF THE SECRETARY OF STATE JUNE 15, 2026.",
+        "note": "The printed clauses do not include a severability sentence."
+      },
+      {
+        "clause_id": "AZ P320 07",
+        "flag_id": "F1",
+        "quote": "DIRECT INSTRUCTIONAL EXPENSES",
+        "note": "The key spending terms are not defined in the section itself."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}
