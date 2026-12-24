@@ -1,0 +1,739 @@
+{
+  "manifest": {
+    "measure_id": "WV-2026-A1",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 3,
+    "concern_order": [
+      "C73",
+      "C81",
+      "C76",
+      "C22",
+      "C34",
+      "C30",
+      "C39",
+      "C41",
+      "C05",
+      "C29",
+      "C13",
+      "C51",
+      "C68",
+      "C54",
+      "C14",
+      "C45",
+      "C74",
+      "C36",
+      "C71",
+      "C40",
+      "C10",
+      "C17",
+      "C11",
+      "C83",
+      "C38",
+      "C50",
+      "C75",
+      "C46",
+      "C27",
+      "C19",
+      "C67",
+      "C12",
+      "C26",
+      "C80",
+      "C53",
+      "C06",
+      "C20",
+      "C64",
+      "C78",
+      "C31",
+      "C77",
+      "C23",
+      "C48",
+      "C33",
+      "C65",
+      "C16",
+      "C61",
+      "C52",
+      "C03",
+      "C32",
+      "C43",
+      "C09",
+      "C04",
+      "C79",
+      "C37",
+      "C01",
+      "C70",
+      "C56",
+      "C59",
+      "C49",
+      "C47",
+      "C08",
+      "C35",
+      "C63",
+      "C18",
+      "C44",
+      "C55",
+      "C60",
+      "C21",
+      "C24",
+      "C58",
+      "C28",
+      "C69",
+      "C02",
+      "C07",
+      "C72",
+      "C66",
+      "C82",
+      "C42",
+      "C15",
+      "C57",
+      "C62",
+      "C25"
+    ],
+    "sha256": {
+      "measure": "ae262e769602fb248d1e9acfbc447c464549997d728c2a8aa0e0e87ef593bfd8",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "47bf49af0dcc08b30bb60747a623295f3f35d66440a1885ae78fc28ecb659e12"
+    }
+  },
+  "prompt_file": "WV-2026-A1.run3.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T02:00:40.699469+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"WV-2026-A1\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"WV Amend 1 Preamble\",\n      \"text\": \"This line gives the section number 4-1 and does not itself set a voting rule.\"\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"text\": \"This clause entitles only citizens of the United States who are citizens of this state to vote at elections held in the counties where they reside. A person who is a minor, who has been declared mentally incompetent by a court of competent jurisdiction, who is under conviction of treason, felony or bribery in an election, or who has not been a resident of the state and of the county for 30 days before offering to vote, shall not be permitted to vote while that disability continues. A person in the military, naval, or marine service of the United States is not deemed a resident of this state by reason of being stationed therein.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WV Amend 1 §4-1\",\n          \"quote\": \"Only citizens of the United States who are citizens of this state shall be entitled to vote\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause makes entitlement to vote turn on citizenship of the United States and of this state. Government treatment of who may vote therefore considers that status.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"WV Amend 1 §4-1\",\n          \"quote\": \"a person who is a minor\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause bars a person who is a minor from voting while that status continues. The voting rule therefore considers age as a group status.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"WV Amend 1 §4-1\",\n          \"quote\": \"who has been declared mentally incompetent by a court of competent jurisdiction\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause bars a person declared mentally incompetent from voting while that status continues. The voting rule therefore considers that declared status.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WV Amend 1 §4-1\",\n          \"quote\": \"Only citizens of the United States who are citizens of this state shall be entitled to vote\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause limits entitlement to vote to citizens of the United States who are also citizens of this state. A person who is not a citizen of the United States is not entitled to vote under this text.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WV Amend 1 §4-1\",\n          \"quote\": \"who has been declared mentally incompetent by a court of competent jurisdiction\",\n          \"effect\": \"supports\",\n          \"why\": \"The voting bar for mental incompetence applies only after a declaration by a court of competent jurisdiction. An informal finding is not enough under this text.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"WV Amend 1 §4-1\",\n          \"quote\": \"who is under conviction of treason, felony or bribery in an election\",\n          \"effect\": \"supports\",\n          \"why\": \"The voting bar for those offenses applies when the person is under conviction, not on accusation alone. The text ties the bar to a completed conviction.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WV Amend 1 §4-1\",\n          \"quote\": \"Only citizens of the United States who are citizens of this state shall be entitled to vote\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause entitles only citizens of the United States who are citizens of this state to vote. A person who lacks that status cannot vote under this text, so the path to voting is closed to that person.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"WV Amend 1 §4-1\",\n          \"quote\": \"a person who is a minor, or who has been declared mentally incompetent by a court of competent jurisdiction, or who is under conviction of treason, felony or bribery in an election\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause bars a minor, a person declared mentally incompetent, and a person under the listed convictions from voting while that disability continues. Those conditions add limits on who may vote.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"WV Amend 1 §4-1\",\n          \"quote\": \"who has not been a resident of the state and of the county in which he or she offers to vote, for 30 days next preceding such offer\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause bars a person who has not been a resident of the state and of the county for 30 days before offering to vote. That residence period is a further condition on voting.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"WV Amend 1 §4-1\",\n          \"quote\": \"a person in the military, naval, or marine service of the United States shall not be deemed a resident of this state by reason of being stationed therein\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause says stationing in this state does not by itself make a person in that service a resident. That person cannot use stationing alone to meet the residence condition for voting.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"WV Amend 1 §4-1\",\n          \"quote\": \"shall not be permitted to vote while such disability continues\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause withholds the vote only while the listed disability continues. When that disability ends, the bar in this sentence no longer applies.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"WV Amend 1 Preamble\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. This line only gives the section number 4-1. It does not itself grant or withhold the vote.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. Read alone, this clause entitles only citizens of the United States who are citizens of this state to vote in the counties where they reside. It bars a minor, a person declared mentally incompetent by a court of competent jurisdiction, a person under conviction of treason, felony or bribery in an election, and a person who has not resided in the state and county for 30 days, while that disability continues. It also says service stationing in this state does not by itself create residence.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"question_id\": \"Q2\",\n      \"answer\": \"The clause sets no tax and appropriates no money. Any cost would be the work of applying the citizenship, age, competency, conviction, and residence conditions when a person seeks to vote. The clause does not say who performs that work or what it costs.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"A citizen of the United States who is a citizen of this state, resides in the county, and is not under a listed disability can be entitled to vote. A person who is not a citizen of the United States, or who is under a listed disability, cannot vote while that condition holds. A person stationed in this state in the named service cannot claim residence from stationing alone. The clause does not say who pays to apply these rules.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"question_id\": \"Q4\",\n      \"answer\": \"A person who seeks to vote would need to meet the citizenship, residence, and disability rules in this clause. Offices that keep voter lists would need to apply those rules. The clause does not describe the records or steps used to apply them, so later practice would depend on rules this text does not contain.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"question_id\": \"Q5\",\n      \"answer\": \"The clause states who may vote and who may not. It does not state a problem those limits address, and it does not describe a check that shows whether a person meets the stated conditions.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"The clause sets the voting conditions in the text itself. A court of competent jurisdiction decides a declaration of mental incompetence that then bars voting. Whoever applies the other conditions would decide whether a given person meets them, and the clause does not name that office.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"question_id\": \"Q7\",\n      \"answer\": \"Researchers disagree about how citizenship, age, competency, conviction, and residence limits change who votes. Some findings report lower participation among people who do not meet such conditions. Other findings report little change among people who remain eligible, or treat the limits as sorting who is counted as a voter. This text does not settle that disagreement.\",\n      \"disputed\": true\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"question_id\": \"Q8\",\n      \"answer\": \"The clause sets conditions and does not describe enforcement, penalties, or an appeal. Any administration cost would come from checking citizenship, age, a court declaration, a conviction, and 30-day residence, and the text does not fund or describe that check.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The text states no sunset and no threshold for changing the rule later. Current law was not provided, so the path to undo the rule cannot be read from a comparison with current law.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"a person who is a minor\",\n      \"note\": \"The clause uses minor as a voting bar and does not state the age that counts as a minor.\"\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"declared mentally incompetent\",\n      \"note\": \"The clause uses mentally incompetent as a voting bar and does not define that term.\"\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"citizens of this state\",\n      \"note\": \"The clause uses citizens of this state as a voting condition and does not define how that status is shown.\"\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"by a court of competent jurisdiction\",\n      \"note\": \"The voting bar for mental incompetence depends on a court declaration. This text does not set the procedure for that declaration.\"\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"resident of the state and of the county\",\n      \"note\": \"The 30-day residence rule depends on how residence is determined. This text does not set that method.\"\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"Only citizens of the United States who are citizens of this state shall be entitled to vote\",\n      \"note\": \"The proposed text has no severability clause. If a court held one condition invalid, this text does not say whether the rest remains.\"\n    },\n    {\n      \"clause_id\": \"WV Amend 1 §4-1\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"for 30 days next preceding such offer\",\n      \"note\": \"The clause states a 30-day residence period and does not state the date the rule takes effect or any phase-in.\"\n    }\n  ]\n}\n",
+  "parsed": {
+    "measure_id": "WV-2026-A1",
+    "restatements": [
+      {
+        "clause_id": "WV Amend 1 Preamble",
+        "text": "This line gives the section number 4-1 and does not itself set a voting rule."
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "text": "This clause entitles only citizens of the United States who are citizens of this state to vote at elections held in the counties where they reside. A person who is a minor, who has been declared mentally incompetent by a court of competent jurisdiction, who is under conviction of treason, felony or bribery in an election, or who has not been a resident of the state and of the county for 30 days before offering to vote, shall not be permitted to vote while that disability continues. A person in the military, naval, or marine service of the United States is not deemed a resident of this state by reason of being stationed therein."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C76",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "WV Amend 1 §4-1",
+            "quote": "Only citizens of the United States who are citizens of this state shall be entitled to vote",
+            "effect": "conflicts",
+            "why": "The clause makes entitlement to vote turn on citizenship of the United States and of this state. Government treatment of who may vote therefore considers that status.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "WV Amend 1 §4-1",
+            "quote": "a person who is a minor",
+            "effect": "conflicts",
+            "why": "The clause bars a person who is a minor from voting while that status continues. The voting rule therefore considers age as a group status.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "WV Amend 1 §4-1",
+            "quote": "who has been declared mentally incompetent by a court of competent jurisdiction",
+            "effect": "conflicts",
+            "why": "The clause bars a person declared mentally incompetent from voting while that status continues. The voting rule therefore considers that declared status.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C75",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C19",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "WV Amend 1 §4-1",
+            "quote": "Only citizens of the United States who are citizens of this state shall be entitled to vote",
+            "effect": "conflicts",
+            "why": "The clause limits entitlement to vote to citizens of the United States who are also citizens of this state. A person who is not a citizen of the United States is not entitled to vote under this text.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C06",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C20",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C78",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C77",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "WV Amend 1 §4-1",
+            "quote": "who has been declared mentally incompetent by a court of competent jurisdiction",
+            "effect": "supports",
+            "why": "The voting bar for mental incompetence applies only after a declaration by a court of competent jurisdiction. An informal finding is not enough under this text.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "WV Amend 1 §4-1",
+            "quote": "who is under conviction of treason, felony or bribery in an election",
+            "effect": "supports",
+            "why": "The voting bar for those offenses applies when the person is under conviction, not on accusation alone. The text ties the bar to a completed conviction.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C01",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C21",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "WV Amend 1 §4-1",
+            "quote": "Only citizens of the United States who are citizens of this state shall be entitled to vote",
+            "effect": "conflicts",
+            "why": "The clause entitles only citizens of the United States who are citizens of this state to vote. A person who lacks that status cannot vote under this text, so the path to voting is closed to that person.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "WV Amend 1 §4-1",
+            "quote": "a person who is a minor, or who has been declared mentally incompetent by a court of competent jurisdiction, or who is under conviction of treason, felony or bribery in an election",
+            "effect": "conflicts",
+            "why": "The clause bars a minor, a person declared mentally incompetent, and a person under the listed convictions from voting while that disability continues. Those conditions add limits on who may vote.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "WV Amend 1 §4-1",
+            "quote": "who has not been a resident of the state and of the county in which he or she offers to vote, for 30 days next preceding such offer",
+            "effect": "conflicts",
+            "why": "The clause bars a person who has not been a resident of the state and of the county for 30 days before offering to vote. That residence period is a further condition on voting.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "WV Amend 1 §4-1",
+            "quote": "a person in the military, naval, or marine service of the United States shall not be deemed a resident of this state by reason of being stationed therein",
+            "effect": "conflicts",
+            "why": "The clause says stationing in this state does not by itself make a person in that service a resident. That person cannot use stationing alone to meet the residence condition for voting.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "WV Amend 1 §4-1",
+            "quote": "shall not be permitted to vote while such disability continues",
+            "effect": "supports",
+            "why": "The clause withholds the vote only while the listed disability continues. When that disability ends, the bar in this sentence no longer applies.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C02",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "WV Amend 1 Preamble",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. This line only gives the section number 4-1. It does not itself grant or withhold the vote.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. Read alone, this clause entitles only citizens of the United States who are citizens of this state to vote in the counties where they reside. It bars a minor, a person declared mentally incompetent by a court of competent jurisdiction, a person under conviction of treason, felony or bribery in an election, and a person who has not resided in the state and county for 30 days, while that disability continues. It also says service stationing in this state does not by itself create residence.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "question_id": "Q2",
+        "answer": "The clause sets no tax and appropriates no money. Any cost would be the work of applying the citizenship, age, competency, conviction, and residence conditions when a person seeks to vote. The clause does not say who performs that work or what it costs.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "question_id": "Q3",
+        "answer": "A citizen of the United States who is a citizen of this state, resides in the county, and is not under a listed disability can be entitled to vote. A person who is not a citizen of the United States, or who is under a listed disability, cannot vote while that condition holds. A person stationed in this state in the named service cannot claim residence from stationing alone. The clause does not say who pays to apply these rules.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "question_id": "Q4",
+        "answer": "A person who seeks to vote would need to meet the citizenship, residence, and disability rules in this clause. Offices that keep voter lists would need to apply those rules. The clause does not describe the records or steps used to apply them, so later practice would depend on rules this text does not contain.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "question_id": "Q5",
+        "answer": "The clause states who may vote and who may not. It does not state a problem those limits address, and it does not describe a check that shows whether a person meets the stated conditions.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "question_id": "Q6",
+        "answer": "The clause sets the voting conditions in the text itself. A court of competent jurisdiction decides a declaration of mental incompetence that then bars voting. Whoever applies the other conditions would decide whether a given person meets them, and the clause does not name that office.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "question_id": "Q7",
+        "answer": "Researchers disagree about how citizenship, age, competency, conviction, and residence limits change who votes. Some findings report lower participation among people who do not meet such conditions. Other findings report little change among people who remain eligible, or treat the limits as sorting who is counted as a voter. This text does not settle that disagreement.",
+        "disputed": true
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "question_id": "Q8",
+        "answer": "The clause sets conditions and does not describe enforcement, penalties, or an appeal. Any administration cost would come from checking citizenship, age, a court declaration, a conviction, and 30-day residence, and the text does not fund or describe that check.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "question_id": "Q9",
+        "answer": "The text states no sunset and no threshold for changing the rule later. Current law was not provided, so the path to undo the rule cannot be read from a comparison with current law.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "flag_id": "F1",
+        "quote": "a person who is a minor",
+        "note": "The clause uses minor as a voting bar and does not state the age that counts as a minor."
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "flag_id": "F1",
+        "quote": "declared mentally incompetent",
+        "note": "The clause uses mentally incompetent as a voting bar and does not define that term."
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "flag_id": "F1",
+        "quote": "citizens of this state",
+        "note": "The clause uses citizens of this state as a voting condition and does not define how that status is shown."
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "flag_id": "F3",
+        "quote": "by a court of competent jurisdiction",
+        "note": "The voting bar for mental incompetence depends on a court declaration. This text does not set the procedure for that declaration."
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "flag_id": "F3",
+        "quote": "resident of the state and of the county",
+        "note": "The 30-day residence rule depends on how residence is determined. This text does not set that method."
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "flag_id": "F5",
+        "quote": "Only citizens of the United States who are citizens of this state shall be entitled to vote",
+        "note": "The proposed text has no severability clause. If a court held one condition invalid, this text does not say whether the rest remains."
+      },
+      {
+        "clause_id": "WV Amend 1 §4-1",
+        "flag_id": "F6",
+        "quote": "for 30 days next preceding such offer",
+        "note": "The clause states a 30-day residence period and does not state the date the rule takes effect or any phase-in."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}
