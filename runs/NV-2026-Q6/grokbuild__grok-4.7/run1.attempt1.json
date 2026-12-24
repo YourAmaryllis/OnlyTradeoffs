@@ -1,0 +1,778 @@
+{
+  "manifest": {
+    "measure_id": "NV-2026-Q6",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 1,
+    "concern_order": [
+      "C05",
+      "C34",
+      "C32",
+      "C65",
+      "C63",
+      "C04",
+      "C72",
+      "C03",
+      "C35",
+      "C31",
+      "C58",
+      "C40",
+      "C56",
+      "C46",
+      "C18",
+      "C64",
+      "C45",
+      "C70",
+      "C83",
+      "C50",
+      "C08",
+      "C81",
+      "C19",
+      "C77",
+      "C68",
+      "C15",
+      "C37",
+      "C25",
+      "C44",
+      "C09",
+      "C20",
+      "C74",
+      "C33",
+      "C10",
+      "C06",
+      "C39",
+      "C61",
+      "C57",
+      "C17",
+      "C52",
+      "C59",
+      "C80",
+      "C76",
+      "C42",
+      "C30",
+      "C26",
+      "C78",
+      "C13",
+      "C28",
+      "C67",
+      "C41",
+      "C23",
+      "C82",
+      "C38",
+      "C21",
+      "C55",
+      "C53",
+      "C36",
+      "C49",
+      "C62",
+      "C02",
+      "C75",
+      "C54",
+      "C12",
+      "C24",
+      "C29",
+      "C69",
+      "C01",
+      "C47",
+      "C79",
+      "C73",
+      "C51",
+      "C11",
+      "C22",
+      "C43",
+      "C66",
+      "C48",
+      "C71",
+      "C14",
+      "C27",
+      "C07",
+      "C60",
+      "C16"
+    ],
+    "sha256": {
+      "measure": "9289d4df8168c941c29edd7d4efe63a1e4c961362e3ae77c1baebb8184a51cf2",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "e0f0b788cadb53f12595c281f5be36e3104ee912667ce3a6b4e5dc10d6b79c60"
+    }
+  },
+  "prompt_file": "NV-2026-Q6.run1.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T03:58:41.154224+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"NV-2026-Q6\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"NV Q6 Preamble\",\n      \"text\": \"The people of the state enact the measure that follows.\"\n    },\n    {\n      \"clause_id\": \"NV Q6 Sec. 1\",\n      \"text\": \"A new Section 25 is added to Article 1 of the state constitution.\"\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n      \"text\": \"Every individual has a fundamental right to abortion by a qualified health care practitioner until fetal viability, or when needed to protect the life or health of the pregnant patient, without interference by the state or its political subdivisions. The right may not be denied, burdened, or infringed unless a compelling state interest is achieved by the least restrictive means.\"\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.2\",\n      \"text\": \"A compelling state interest is limited to protecting, maintaining, or improving the health of the individual seeking abortion care consistent with accepted clinical standards. Fetal viability is the point when, in the treating practitioner's professional judgment, sustained survival outside the uterus is significantly likely without extraordinary medical measures.\"\n    },\n    {\n      \"clause_id\": \"NV Q6 Sec. 2 Severability\",\n      \"text\": \"If part of the act is held invalid, the rest that can take effect without that part remains, and the section is read broadly to keep the act's purpose.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n          \"quote\": \"unless justified by a compelling state interest that is achieved by the least restrictive means\",\n          \"effect\": \"supports\",\n          \"why\": \"The state may burden the right only when a compelling state interest is achieved by the least restrictive means. That is a stated limit on how the state may proceed against the right.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n          \"quote\": \"All individuals shall have a fundamental right to abortion performed or administered by a qualified health care practitioner until fetal viability, or when needed to protect the life or health of the pregnant patient, without interference from the state or its political subdivisions.\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause states a fundamental right to abortion until fetal viability, and whenever needed to protect the life or health of the pregnant patient. That grants legal access rather than leaving abortion unprotected.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n          \"quote\": \"The right established by this section shall not be denied, burdened, or infringed upon unless justified by a compelling state interest that is achieved by the least restrictive means.\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause bars denial, burden, or infringement of that right unless a compelling state interest is achieved by the least restrictive means. That limits how far the state may cut the access the first sentence grants.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n          \"quote\": \"without interference from the state or its political subdivisions\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause says the right holds without interference from the state or its political subdivisions. That removes room for those governments to interfere with the abortion the clause covers.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n          \"quote\": \"The right established by this section shall not be denied, burdened, or infringed upon unless justified by a compelling state interest that is achieved by the least restrictive means.\",\n          \"effect\": \"supports\",\n          \"why\": \"A denial, burden, or infringement is allowed only for a compelling state interest achieved by the least restrictive means. That narrows the regulatory power the state may use against the right.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n          \"quote\": \"All individuals shall have a fundamental right to abortion performed or administered by a qualified health care practitioner until fetal viability, or when needed to protect the life or health of the pregnant patient, without interference from the state or its political subdivisions.\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause grants a right to abortion performed or administered by a qualified health care practitioner until fetal viability, or when needed for life or health. That is a legal right of access to that care.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.2\",\n          \"quote\": \"in the professional judgment of the patient's treating health care practitioner\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Fetal viability is fixed by the professional judgment of the patient's treating health care practitioner, not by a vote of elected officials or of the voters.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n          \"quote\": \"without interference from the state or its political subdivisions\",\n          \"effect\": \"supports\",\n          \"why\": \"Political subdivisions may not interfere with the right the clause states. The rule is statewide, and local governments may not depart from it.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.2\",\n          \"quote\": \"in the professional judgment of the patient's treating health care practitioner\",\n          \"effect\": \"supports\",\n          \"why\": \"Fetal viability is fixed by the professional judgment of the patient's treating health care practitioner. That places the decision with the treating clinician.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n          \"quote\": \"without interference from the state or its political subdivisions\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Political subdivisions may not interfere with the right the clause states. Local governments lose authority to set a conflicting local rule on that abortion.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n          \"quote\": \"All individuals shall have a fundamental right to abortion performed or administered by a qualified health care practitioner until fetal viability, or when needed to protect the life or health of the pregnant patient, without interference from the state or its political subdivisions.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause states a fundamental right to abortion until fetal viability, and whenever needed to protect the life or health of the pregnant patient. That right is the opposite of adding legal protection for the fetus.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n          \"quote\": \"The right established by this section shall not be denied, burdened, or infringed upon unless justified by a compelling state interest that is achieved by the least restrictive means.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause allows a burden on the abortion right only for a compelling state interest achieved by the least restrictive means. That raises the bar for a restriction that would protect prenatal life.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n          \"quote\": \"without interference from the state or its political subdivisions\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause says the right holds without interference from the state or its political subdivisions. That cuts government power to interfere, rather than creating a new program or mandate.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n          \"quote\": \"The right established by this section shall not be denied, burdened, or infringed upon unless justified by a compelling state interest that is achieved by the least restrictive means.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"A denial, burden, or infringement is allowed only for a compelling state interest achieved by the least restrictive means. That limits regulatory power instead of expanding it.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. On its own terms, the clause adds a fundamental right to the stated abortion care and bars interference except under the compelling-interest and least-restrictive-means test.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n      \"question_id\": \"Q5\",\n      \"answer\": \"The clause states a right and a limit on state interference. It does not describe a measured gap in care or say what happens if a government interferes.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"The clause limits the state and its political subdivisions. It leaves the treating practitioner's role to the definition clause. It does not name an agency that will write further rules.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The clause is proposed constitutional text and states no sunset. A later change would require a further constitutional change. The clause does not state that later vote.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.2\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. The clause defines compelling state interest and fetal viability for the new section. Viability turns on the treating practitioner's professional judgment.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.2\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"The treating health care practitioner decides fetal viability under this definition. The clause does not give that decision to an elected body.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.2\",\n      \"question_id\": \"Q7\",\n      \"answer\": \"The clause sets a legal definition. It does not report research findings. Whether clinical judgments of viability agree in hard cases is not stated in the text.\",\n      \"disputed\": true\n    },\n    {\n      \"clause_id\": \"NV Q6 Sec. 2 Severability\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"If one part is held invalid, the clause keeps the remaining provisions that can operate without it. The clause does not say how the constitution is amended later.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q6 Sec. 1\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The clause places the new section in the constitution. It states no sunset and no date on which the addition starts.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"performed or administered by a qualified health care practitioner\",\n      \"note\": \"The clause does not define qualified health care practitioner.\"\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"life or health of the pregnant patient\",\n      \"note\": \"The clause does not define health, or say whose reading of health controls.\"\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.2\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"accepted clinical standards of practice\",\n      \"note\": \"The clause does not say which standards count as accepted, or who decides that.\"\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"unless justified by a compelling state interest that is achieved by the least restrictive means\",\n      \"note\": \"Whether a later burden meets the compelling-interest and least-restrictive-means test depends on future statutes, rules, and court readings.\"\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.2\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"in the professional judgment of the patient's treating health care practitioner\",\n      \"note\": \"The viability line depends on the treating practitioner's professional judgment in the case.\"\n    },\n    {\n      \"clause_id\": \"NV Q6 Sec. 2 Severability\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"such invalidity shall not affect the remaining provisions or application of this Act which can be given effect without the invalid provision or application\",\n      \"note\": \"The act states that an invalid part does not affect the remaining provisions that can still operate.\"\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.1\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"All individuals shall have a fundamental right to abortion\",\n      \"note\": \"The clause states no effective date and no phase-in.\"\n    },\n    {\n      \"clause_id\": \"NV Q6 Art. 1 §25.2\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"As used in this section\",\n      \"note\": \"The definitions state no effective date and no phase-in.\"\n    }\n  ]\n}\n",
+  "parsed": {
+    "measure_id": "NV-2026-Q6",
+    "restatements": [
+      {
+        "clause_id": "NV Q6 Preamble",
+        "text": "The people of the state enact the measure that follows."
+      },
+      {
+        "clause_id": "NV Q6 Sec. 1",
+        "text": "A new Section 25 is added to Article 1 of the state constitution."
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.1",
+        "text": "Every individual has a fundamental right to abortion by a qualified health care practitioner until fetal viability, or when needed to protect the life or health of the pregnant patient, without interference by the state or its political subdivisions. The right may not be denied, burdened, or infringed unless a compelling state interest is achieved by the least restrictive means."
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.2",
+        "text": "A compelling state interest is limited to protecting, maintaining, or improving the health of the individual seeking abortion care consistent with accepted clinical standards. Fetal viability is the point when, in the treating practitioner's professional judgment, sustained survival outside the uterus is significantly likely without extraordinary medical measures."
+      },
+      {
+        "clause_id": "NV Q6 Sec. 2 Severability",
+        "text": "If part of the act is held invalid, the rest that can take effect without that part remains, and the section is read broadly to keep the act's purpose."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "NV Q6 Art. 1 §25.1",
+            "quote": "unless justified by a compelling state interest that is achieved by the least restrictive means",
+            "effect": "supports",
+            "why": "The state may burden the right only when a compelling state interest is achieved by the least restrictive means. That is a stated limit on how the state may proceed against the right.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "NV Q6 Art. 1 §25.1",
+            "quote": "All individuals shall have a fundamental right to abortion performed or administered by a qualified health care practitioner until fetal viability, or when needed to protect the life or health of the pregnant patient, without interference from the state or its political subdivisions.",
+            "effect": "supports",
+            "why": "The clause states a fundamental right to abortion until fetal viability, and whenever needed to protect the life or health of the pregnant patient. That grants legal access rather than leaving abortion unprotected.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "NV Q6 Art. 1 §25.1",
+            "quote": "The right established by this section shall not be denied, burdened, or infringed upon unless justified by a compelling state interest that is achieved by the least restrictive means.",
+            "effect": "supports",
+            "why": "The clause bars denial, burden, or infringement of that right unless a compelling state interest is achieved by the least restrictive means. That limits how far the state may cut the access the first sentence grants.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "NV Q6 Art. 1 §25.1",
+            "quote": "without interference from the state or its political subdivisions",
+            "effect": "supports",
+            "why": "The clause says the right holds without interference from the state or its political subdivisions. That removes room for those governments to interfere with the abortion the clause covers.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "NV Q6 Art. 1 §25.1",
+            "quote": "The right established by this section shall not be denied, burdened, or infringed upon unless justified by a compelling state interest that is achieved by the least restrictive means.",
+            "effect": "supports",
+            "why": "A denial, burden, or infringement is allowed only for a compelling state interest achieved by the least restrictive means. That narrows the regulatory power the state may use against the right.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "NV Q6 Art. 1 §25.1",
+            "quote": "All individuals shall have a fundamental right to abortion performed or administered by a qualified health care practitioner until fetal viability, or when needed to protect the life or health of the pregnant patient, without interference from the state or its political subdivisions.",
+            "effect": "supports",
+            "why": "The clause grants a right to abortion performed or administered by a qualified health care practitioner until fetal viability, or when needed for life or health. That is a legal right of access to that care.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C19",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "NV Q6 Art. 1 §25.2",
+            "quote": "in the professional judgment of the patient's treating health care practitioner",
+            "effect": "conflicts",
+            "why": "Fetal viability is fixed by the professional judgment of the patient's treating health care practitioner, not by a vote of elected officials or of the voters.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C77",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "NV Q6 Art. 1 §25.1",
+            "quote": "without interference from the state or its political subdivisions",
+            "effect": "supports",
+            "why": "Political subdivisions may not interfere with the right the clause states. The rule is statewide, and local governments may not depart from it.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C20",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C76",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "NV Q6 Art. 1 §25.2",
+            "quote": "in the professional judgment of the patient's treating health care practitioner",
+            "effect": "supports",
+            "why": "Fetal viability is fixed by the professional judgment of the patient's treating health care practitioner. That places the decision with the treating clinician.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C78",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C21",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "NV Q6 Art. 1 §25.1",
+            "quote": "without interference from the state or its political subdivisions",
+            "effect": "conflicts",
+            "why": "Political subdivisions may not interfere with the right the clause states. Local governments lose authority to set a conflicting local rule on that abortion.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "NV Q6 Art. 1 §25.1",
+            "quote": "All individuals shall have a fundamental right to abortion performed or administered by a qualified health care practitioner until fetal viability, or when needed to protect the life or health of the pregnant patient, without interference from the state or its political subdivisions.",
+            "effect": "conflicts",
+            "why": "The clause states a fundamental right to abortion until fetal viability, and whenever needed to protect the life or health of the pregnant patient. That right is the opposite of adding legal protection for the fetus.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "NV Q6 Art. 1 §25.1",
+            "quote": "The right established by this section shall not be denied, burdened, or infringed upon unless justified by a compelling state interest that is achieved by the least restrictive means.",
+            "effect": "conflicts",
+            "why": "The clause allows a burden on the abortion right only for a compelling state interest achieved by the least restrictive means. That raises the bar for a restriction that would protect prenatal life.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C02",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C75",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "NV Q6 Art. 1 §25.1",
+            "quote": "without interference from the state or its political subdivisions",
+            "effect": "conflicts",
+            "why": "The clause says the right holds without interference from the state or its political subdivisions. That cuts government power to interfere, rather than creating a new program or mandate.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "NV Q6 Art. 1 §25.1",
+            "quote": "The right established by this section shall not be denied, burdened, or infringed upon unless justified by a compelling state interest that is achieved by the least restrictive means.",
+            "effect": "conflicts",
+            "why": "A denial, burden, or infringement is allowed only for a compelling state interest achieved by the least restrictive means. That limits regulatory power instead of expanding it.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C01",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "NV Q6 Art. 1 §25.1",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. On its own terms, the clause adds a fundamental right to the stated abortion care and bars interference except under the compelling-interest and least-restrictive-means test.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.1",
+        "question_id": "Q5",
+        "answer": "The clause states a right and a limit on state interference. It does not describe a measured gap in care or say what happens if a government interferes.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.1",
+        "question_id": "Q6",
+        "answer": "The clause limits the state and its political subdivisions. It leaves the treating practitioner's role to the definition clause. It does not name an agency that will write further rules.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.1",
+        "question_id": "Q9",
+        "answer": "The clause is proposed constitutional text and states no sunset. A later change would require a further constitutional change. The clause does not state that later vote.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.2",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The clause defines compelling state interest and fetal viability for the new section. Viability turns on the treating practitioner's professional judgment.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.2",
+        "question_id": "Q6",
+        "answer": "The treating health care practitioner decides fetal viability under this definition. The clause does not give that decision to an elected body.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.2",
+        "question_id": "Q7",
+        "answer": "The clause sets a legal definition. It does not report research findings. Whether clinical judgments of viability agree in hard cases is not stated in the text.",
+        "disputed": true
+      },
+      {
+        "clause_id": "NV Q6 Sec. 2 Severability",
+        "question_id": "Q9",
+        "answer": "If one part is held invalid, the clause keeps the remaining provisions that can operate without it. The clause does not say how the constitution is amended later.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q6 Sec. 1",
+        "question_id": "Q9",
+        "answer": "The clause places the new section in the constitution. It states no sunset and no date on which the addition starts.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "NV Q6 Art. 1 §25.1",
+        "flag_id": "F1",
+        "quote": "performed or administered by a qualified health care practitioner",
+        "note": "The clause does not define qualified health care practitioner."
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.1",
+        "flag_id": "F1",
+        "quote": "life or health of the pregnant patient",
+        "note": "The clause does not define health, or say whose reading of health controls."
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.2",
+        "flag_id": "F1",
+        "quote": "accepted clinical standards of practice",
+        "note": "The clause does not say which standards count as accepted, or who decides that."
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.1",
+        "flag_id": "F3",
+        "quote": "unless justified by a compelling state interest that is achieved by the least restrictive means",
+        "note": "Whether a later burden meets the compelling-interest and least-restrictive-means test depends on future statutes, rules, and court readings."
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.2",
+        "flag_id": "F3",
+        "quote": "in the professional judgment of the patient's treating health care practitioner",
+        "note": "The viability line depends on the treating practitioner's professional judgment in the case."
+      },
+      {
+        "clause_id": "NV Q6 Sec. 2 Severability",
+        "flag_id": "F5",
+        "quote": "such invalidity shall not affect the remaining provisions or application of this Act which can be given effect without the invalid provision or application",
+        "note": "The act states that an invalid part does not affect the remaining provisions that can still operate."
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.1",
+        "flag_id": "F6",
+        "quote": "All individuals shall have a fundamental right to abortion",
+        "note": "The clause states no effective date and no phase-in."
+      },
+      {
+        "clause_id": "NV Q6 Art. 1 §25.2",
+        "flag_id": "F6",
+        "quote": "As used in this section",
+        "note": "The definitions state no effective date and no phase-in."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}

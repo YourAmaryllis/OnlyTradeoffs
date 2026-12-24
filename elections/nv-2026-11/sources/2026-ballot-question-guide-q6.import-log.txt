@@ -1,0 +1,22 @@
+Import log for 2026-ballot-question-guide.pdf (sha256 710b9fbe075963bfd05cd800a0c21f0252d6d56906465e6f8a489e836de7ba99)
+Source: https://www.nvsos.gov/home/showpublisheddocument/20519/639233354596030000
+Tool: manual extract from the archived Secretary of State 2026 Ballot Question Guide. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this guide.
+The guide was saved from the official Secretary of State URL on 2026-12-23. A Eureka County copy of the same guide is byte-identical. A Washoe County copy differs and was not used.
+Related official files archived beside this guide, not used as the clause text:
+- elections/nv-2026-11/sources/2026-election-information.html (Secretary of State 2026 Election Information page; links the Ballot Question Guide and the Official 2026 General Election Canvass)
+- elections/nv-2026-11/sources/sos-news.html (Secretary of State news index; the September 29, 2026 release says the guide covers two statewide questions and that Questions 1-5 are not on the ballot)
+- elections/nv-2026-11/sources/2026-official-general-election-returns.pdf (official abstract canvassed November 24, 2026)
+- elections/nv-2026-11/sources/silverstateelection-2026-general.html (results page marked Official results, last updated Dec 17, 6:57 PM UTC; Question 6 and Question 7 totals match the canvass)
+- elections/nv-2026-11/sources/2026-election-summary-unofficial-nov4.html (election summary still marked Unofficial results, prepared November 4, 2026; lower Question 6 and Question 7 totals; not used for certified results)
+- elections/nv-2026-11/sources/nv-constitution.html (codified Constitution, including Article 19 Section 2(4) and the proposed sections marked effective November 24, 2026 if approved; not attached as current_law)
+
+kept the enacting sentence, the sentence adding Section 25 to Article 1, the text of proposed Section 25, the definitions, and the severability section, from the Full Text of the Measure on guide page 17
+the heading "NEW TEXT — TO BE ADDED TO THE NEVADA CONSTITUTION IF APPROVED", the italics explanation, the condensation, the explanation and digest, arguments, rebuttals, and the fiscal note were kept out of the clauses
+ballot question kept out of the clauses; it is the ballot label in election.yaml, taken from the Condensation (Ballot Question) on guide page 6
+layout line breaks collapsed to single spaces; printed quotation marks and apostrophes kept
+the guide prints two sections numbered Sec. 2: the definitions inside proposed Section 25, and a severability section of the initiative
+Clauses follow the guide's printed order.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The guide and the canvass call the measure Question 6. That is the code in election.yaml.
+The guide lists no statewide Questions 1 through 5. County and city questions are not in this election.
+nvsos.gov returned an interstitial to scripted fetches on 2026-12-23. The official PDF was saved from a headed browser session the same day.
