@@ -1,0 +1,31 @@
+Import log for chapter-114-revisor.html (sha256 e0fe5fec3a5a9f505367f3c289a63404eab26c8a00277965641111dc1262dbfb)
+Source: https://www.revisor.mn.gov/laws/2026/0/Session%2BLaw/Chapter/114/
+Tool: manual extract from the archived Revisor of Statutes session-law page. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Minnesota session law.
+Related official files archived beside this page, not used as the clause text:
+- elections/mn-2026-11/sources/chapter-114-revisor.pdf (same Chapter 114 from the Revisor; a plain text extract of the PDF joins struck and inserted words, so the HTML markup was used instead)
+- elections/mn-2026-11/sources/ballotquestions.txt (Secretary of State ballot-question file; the only statewide question is Constitutional Amendment 1, title "Increasing funding to school districts")
+- elections/mn-2026-11/sources/ag-letter-proposed-2026-constitutional-amendment.pdf (Attorney General letter of July 28, 2026, stating the purpose and effect and reprinting article XI, section 8, as it would read)
+- elections/mn-2026-11/sources/2026-example-ballots.pdf (Secretary of State example ballots; constitutional-amendment instructions, including that failure to vote on an amendment has the same effect as voting no)
+- elections/mn-2026-11/sources/constitution.html (Minnesota Constitution; article XI, section 8, as amended November 3, 2026, and article IX, section 1, the ratification rule; not attached as current_law)
+- elections/mn-2026-11/sources/constamend.txt (Secretary of State statewide constitutional-amendment results file)
+- elections/mn-2026-11/sources/allracesbycounty.txt (Secretary of State county results file; 87 counties)
+- elections/mn-2026-11/sources/amendment-results-statewide.html (Secretary of State constitutional-amendment results page; Yes 2,069,087, No 666,712, estimated blanks 115,816)
+- elections/mn-2026-11/sources/electionresults-home.html (Secretary of State election-results home for the November 3, 2026 state general election)
+- elections/mn-2026-11/sources/2026-11-19-state-canvassing-board-certifies.html (Secretary of State release, November 19, 2026; the State Canvassing Board certified the constitutional amendment ballot question)
+- elections/mn-2026-11/sources/2026-state-canvassing-board-general.html (Secretary of State canvassing-board page; certified November 19, 2026)
+- elections/mn-2026-11/sources/2026-state-canvassing-board-certificate-document.html (Official Documents record of the November 19, 2026 State Canvassing Board Certificate)
+- elections/mn-2026-11/sources/lrl-constitutional-amendments.html (Legislative Reference Library table of constitutional amendments)
+- elections/mn-2026-11/sources/mn-statutes-3.21.html, mn-statutes-204C.33.html, mn-statutes-204D.15.html (statutes on the Attorney General statement, the canvass, and the ballot title)
+- elections/mn-2026-11/sources/sos-news-room.html (Secretary of State news-room index listing the certification release)
+
+kept the proposing sentence and the full text of article XI, section 8, as the session law says that section will read if the amendment is adopted
+struck words on the session-law page were left out; inserted words were kept; the adopted wording matches the constitution page's article XI, section 8
+the act title, the enacting clause, Section 1's heading, Section 2 on submission to the voters, Sections 3 through 5 amending statutes, and Section 6 on the effective date kept out of the clauses; those sections are not the proposed constitutional text
+ballot title and ballot question kept out of the clauses; they are the ballot label in election.yaml, and models are not sent the ballot label
+screen-reader markers "deleted text begin", "deleted text end", "new text begin", and "new text end" omitted
+layout spacing inside the section collapsed to single spaces; the section is split at its own sentences
+the apostrophe in "issuer's agent" kept as printed
+Clauses follow the proposed section's own order: the proposing sentence, the sources of the fund, the public-sale rule, the credit of proceeds, the investment and purpose sentence, the management sentence, the administrative-cost sentence, the distribution-policy sentence, the apportionment sentence, and the board-of-investment paragraph.
+Current law was not attached. The California, Kentucky, Kansas, West Virginia, Wyoming, and Iowa November 2026 measure files also leave current_law null.
+The Secretary of State ballot-question file and the results files call the measure Constitutional Amendment 1. That is the code in election.yaml.
+The ballot-question file lists one statewide constitutional amendment. Township, city, and county questions in the same file are local and are not in this election.

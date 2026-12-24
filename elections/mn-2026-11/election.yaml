@@ -1,0 +1,22 @@
+id: mn-2026-11
+name: Minnesota, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: mn
+  name: Minnesota
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# official source in sources/ (2026 Laws of Minnesota Chapter 114, which prints the
+# proposed constitutional text submitted to the voters).
+measures:
+- file: elections/mn-2026-11/measures/MN-2026-A1.json
+  code: Constitutional Amendment 1
+  ballot_label: "Increasing funding to school districts. Shall the Minnesota Constitution be amended to increase the funding going to all school districts from the permanent school fund, which is a fund that supports school districts without raising individual income or property taxes, effective July 1, 2027?"
+  jurisdiction: mn
+  kind: amendment
+  source_name: 2026 Laws of Minnesota Chapter 114, Office of the Revisor of Statutes
