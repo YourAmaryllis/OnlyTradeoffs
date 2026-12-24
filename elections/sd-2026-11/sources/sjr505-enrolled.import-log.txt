@@ -1,0 +1,15 @@
+Import log for sjr505-enrolled.pdf (sha256 28f74802bf9fb5773623c61f15c1b8cb507dbc9b71cce615f8596938a18370a5)
+Source: https://mylrc.sdlegislature.gov/api/Documents/Bill/284191.pdf?Year=2025
+Tool: manual extract from the enrolled 2025 Senate Joint Resolution 505 PDF. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled joint resolution.
+Retrieval: downloaded on 2026-12-24 from the South Dakota Legislature enrolled-resolution PDF. The Secretary of State 2026 ballot-questions page links SJR 505 as the legislative sponsor of Constitutional Amendment K.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/sd-2026-11/sources/2026GeneralBQPamphletFINAL.pdf
+- elections/sd-2026-11/sources/sjr505-ag-final.pdf
+- elections/sd-2026-11/sources/2026-ballot-questions.html
+The Secretary of State pamphlet lists this resolution as Constitutional Amendment K on the November 3, 2026 ballot. The pamphlet prints the Attorney General title, explanation, and campaign statements. Those statements are not the legal text and were not used as clauses.
+kept the resolution caption, enrolled heading, joint-resolution title, resolving clause, Section 1, Section 2 lead-in, the proposed new Article XII section in four clauses, and the certification block
+the diversion paragraph and its three numbered exceptions are one clause, because the exceptions complete that sentence
+page headers, page numbers, running footers, and line breaks joined; layout spacing collapsed to single spaces
+the Attorney General ballot title and the pamphlet Vote Yes / Vote No lines were kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+Clauses follow the enrolled resolution's own order.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
