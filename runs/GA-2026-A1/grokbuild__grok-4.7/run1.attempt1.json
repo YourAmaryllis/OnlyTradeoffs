@@ -1,0 +1,882 @@
+{
+  "manifest": {
+    "measure_id": "GA-2026-A1",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 1,
+    "concern_order": [
+      "C05",
+      "C34",
+      "C32",
+      "C65",
+      "C63",
+      "C04",
+      "C72",
+      "C03",
+      "C35",
+      "C31",
+      "C58",
+      "C40",
+      "C56",
+      "C46",
+      "C18",
+      "C64",
+      "C45",
+      "C70",
+      "C83",
+      "C50",
+      "C08",
+      "C81",
+      "C19",
+      "C77",
+      "C68",
+      "C15",
+      "C37",
+      "C25",
+      "C44",
+      "C09",
+      "C20",
+      "C74",
+      "C33",
+      "C10",
+      "C06",
+      "C39",
+      "C61",
+      "C57",
+      "C17",
+      "C52",
+      "C59",
+      "C80",
+      "C76",
+      "C42",
+      "C30",
+      "C26",
+      "C78",
+      "C13",
+      "C28",
+      "C67",
+      "C41",
+      "C23",
+      "C82",
+      "C38",
+      "C21",
+      "C55",
+      "C53",
+      "C36",
+      "C49",
+      "C62",
+      "C02",
+      "C75",
+      "C54",
+      "C12",
+      "C24",
+      "C29",
+      "C69",
+      "C01",
+      "C47",
+      "C79",
+      "C73",
+      "C51",
+      "C11",
+      "C22",
+      "C43",
+      "C66",
+      "C48",
+      "C71",
+      "C14",
+      "C27",
+      "C07",
+      "C60",
+      "C16"
+    ],
+    "sha256": {
+      "measure": "7eaba8571afe285897bda62e47b16ea1dac186fc4dbe4554bba3d5eea13650dd",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "68e7a63a31de7cc13f2c459e2e672f3d7f563c8849c0dcbb87cf4f2f84628fbb"
+    }
+  },
+  "prompt_file": "GA-2026-A1.run1.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T07:00:05.896231+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"GA-2026-A1\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"GA A1 Caption\",\n      \"text\": \"The caption is House Resolution No. 32 Ga. L. 2025, p. 1081.\"\n    },\n    {\n      \"clause_id\": \"GA A1 Title\",\n      \"text\": \"The title states that the resolution proposes an amendment to the Constitution so as to increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property, to provide for related matters, to provide for the submission of this amendment for ratification or rejection, and for other purposes.\"\n    },\n    {\n      \"clause_id\": \"GA A1 Resolving clause\",\n      \"text\": \"The resolving clause states: BE IT RESOLVED BY THE GENERAL ASSEMBLY OF GEORGIA.\"\n    },\n    {\n      \"clause_id\": \"GA A1 §1\",\n      \"text\": \"Section 1 states that Article VII, Section I, Paragraph III of the Constitution is amended by revising subparagraph (e)(1) as follows.\"\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"text\": \"The General Assembly shall provide by general law for the definition and methods of assessment and taxation of bona fide conservation use property, to include bona fide agricultural and timber land not to exceed 4,000 acres of a single owner, and of bona fide residential transitional property, to include private single-family residential owner occupied property located in transitional developing areas not to exceed five acres of any single owner. Such methods include a formula based on current use, annual productivity, and real property sales data. A property owner desiring the benefit shall enter into a covenant to continue the property in bona fide conservation use or bona fide residential transitional use. A breach of such covenant within ten years shall result in a recapture of the tax savings and may result in other appropriate penalties.\"\n    },\n    {\n      \"clause_id\": \"GA A1 §2\",\n      \"text\": \"Section 2 states that the proposed amendment shall be published and submitted as provided in Article X, Section I, Paragraph II of the Constitution, and that the ballot shall have written or printed thereon the following.\"\n    },\n    {\n      \"clause_id\": \"GA A1 Ratification\",\n      \"text\": \"All persons desiring to vote in favor of ratifying the proposed amendment shall vote \\\"Yes.\\\" All persons desiring to vote against ratifying the proposed amendment shall vote \\\"No.\\\" If such amendment shall be ratified, it shall become a part of the Constitution of this state.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"recapture of the tax savings resulting from such methods of assessment and taxation\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause treats the assessment methods as producing tax savings for a qualifying property owner, so tax paid by that owner is lower than it would be without those methods.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"GA A1 Title\",\n          \"quote\": \"increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property\",\n          \"effect\": \"supports\",\n          \"why\": \"The title increases the maximum acreage that can qualify, so larger holdings can receive the conservation use assessment and the related tax savings.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"recapture of the tax savings resulting from such methods of assessment and taxation\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The tax savings for a qualifying owner are tax not collected under those methods, which reduces money available for public use unless other tax replaces it.\",\n          \"certainty\": \"likely\"\n        },\n        {\n          \"clause_id\": \"GA A1 Title\",\n          \"quote\": \"increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The title increases the maximum acreage that can qualify, which widens the set of holdings that can produce tax savings and lower collections.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"'bona fide conservation use property' to include bona fide agricultural and timber land not to exceed 4,000 acres of a single owner and 'bona fide residential transitional property'\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause sets a separate assessment method for these named property classes, so those uses are not taxed by the same rule that applies to other property.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"recapture of the tax savings resulting from such methods of assessment and taxation\",\n          \"effect\": \"supports\",\n          \"why\": \"The owner of bona fide agricultural and timber land who receives the assessment methods obtains tax savings, which lowers a cost of holding that land.\",\n          \"certainty\": \"likely\"\n        },\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"A property owner desiring the benefit of such methods of assessment and taxation shall be required to enter into a covenant to continue the property in bona fide conservation use or bona fide residential transitional use\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The owner who wants the tax benefit must enter and keep a use covenant, which adds a required condition to receiving the assessment.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"A breach of such covenant within ten years shall result in a recapture of the tax savings resulting from such methods of assessment and taxation and may result in other appropriate penalties\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The breach within ten years requires repayment of the tax savings and may add other penalties, which raises the cost of leaving the covenanted use.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"bona fide agricultural and timber land\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause limits the conservation use assessment to bona fide agricultural and timber land, a special rule for those land uses rather than a rule that applies to property in general.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"GA A1 Title\",\n          \"quote\": \"increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The title increases the maximum acreage, which extends that conservation use tax treatment to larger holdings of the qualifying land.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"A property owner desiring the benefit of such methods of assessment and taxation shall be required to enter into a covenant to continue the property in bona fide conservation use or bona fide residential transitional use\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The owner who takes the benefit must covenant to continue the stated use, which limits that owner from changing the use of the property.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"GA A1 Title\",\n          \"quote\": \"increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The title increases the maximum acreage, which expands the set of holdings that can enter the conservation use assessment.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"The General Assembly shall provide by general law\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause directs the General Assembly to provide by general law for the definition and methods of this assessment.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"GA A1 Title\",\n          \"quote\": \"increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property\",\n          \"effect\": \"supports\",\n          \"why\": \"The title increases the maximum acreage, which expands the set of holdings that can enter the conservation use assessment.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"The General Assembly shall provide by general law\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause directs the General Assembly to provide by general law for the definition and methods of this assessment.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"GA A1 Ratification\",\n          \"quote\": \"All persons desiring to vote in favor of ratifying the proposed amendment shall vote \\\"Yes.\\\"\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause places ratification of the proposed amendment with persons voting \\\"Yes\\\" or \\\"No,\\\" so those persons decide whether the amendment becomes part of the Constitution.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"The General Assembly shall provide by general law\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause assigns the definition and methods of assessment to the General Assembly by general law.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"GA A1 Ratification\",\n          \"quote\": \"All persons desiring to vote in favor of ratifying the proposed amendment shall vote \\\"Yes.\\\"\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause places ratification of the proposed amendment with persons voting \\\"Yes\\\" or \\\"No,\\\" so those persons decide whether the amendment becomes part of the Constitution.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"The General Assembly shall provide by general law\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause assigns the definition and methods of assessment to the General Assembly by general law.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"A breach of such covenant within ten years shall result in a recapture of the tax savings resulting from such methods of assessment and taxation and may result in other appropriate penalties\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause requires recapture of tax savings on a breach within ten years and allows other penalties, which adds enforcement consequences for breaking the covenant.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"A breach of such covenant within ten years shall result in a recapture of the tax savings resulting from such methods of assessment and taxation and may result in other appropriate penalties\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause requires recapture of tax savings on a breach within ten years and allows other penalties, which adds enforcement consequences for breaking the covenant.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n          \"quote\": \"covenant to continue the property in bona fide conservation use\",\n          \"effect\": \"supports\",\n          \"why\": \"The owner who takes the assessment benefit must covenant to continue bona fide conservation use, which keeps enrolled land in that classified use.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"GA A1 Title\",\n          \"quote\": \"increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property\",\n          \"effect\": \"supports\",\n          \"why\": \"The title increases the maximum acreage, so larger holdings can qualify for the conservation use classification that is tied to continuing that use.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"GA A1 Title\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"The current law was not provided, so the acreage limit in force today cannot be stated from the materials given. The title states that the amendment increases the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property. The revised text sets that maximum at 4,000 acres of a single owner. This answer is inference.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"GA A1 Title\",\n      \"question_id\": \"Q5\",\n      \"answer\": \"The title identifies the change as an increase in the maximum acreage that can qualify. The title does not state a problem such as spillover cost or shared use of land. The mechanism that matches the title is the acreage ceiling in the revised text. The current law was not provided, so whether that ceiling reaches any unstated problem cannot be checked. This answer is inference.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"The current law was not provided, so the prior wording of this subparagraph and the prior acreage limit cannot be stated from the materials given. The title states an increase in the maximum acreage for bona fide conservation use property. The revised text requires general law for definition and assessment of that property up to 4,000 acres of a single owner and of bona fide residential transitional property up to five acres, using a formula based on current use, annual productivity, and real property sales data, with a use covenant and recapture of tax savings on a breach within ten years. This answer is inference.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"question_id\": \"Q2\",\n      \"answer\": \"The text states no dollar cost. The tax savings for a qualifying owner are tax not collected under those methods. The owner who seeks the benefit must enter and keep the covenant and, on a breach within ten years, repay the tax savings and may face other penalties. The land kept in the covenanted use, and the public use of the tax not collected, are further costs. This answer is inference.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"The owner of qualifying agricultural and timber land up to 4,000 acres, and the owner of a qualifying single-family owner occupied home up to five acres, can benefit if the owner enters the covenant. The text does not name who bears the cost of the tax savings. The cost falls on users of what the tax funds or on other owners if other tax rises. The owner who breaches within ten years pays back the tax savings and may face other penalties. This answer is inference.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"question_id\": \"Q4\",\n      \"answer\": \"The owner who meets the acreage and use tests may enter the covenant to receive the assessment. The recapture rule gives a reason to keep the covenanted use for ten years. The owner may leave that use after ten years, when the stated recapture window ends. The general law would classify property, keep covenant records, and collect recapture. This answer is inference.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"question_id\": \"Q5\",\n      \"answer\": \"The text does not assert a named problem. The title states an acreage increase, and the revised text supplies a current use assessment, a covenant, and recapture. The mechanism can reach an owner whose holding sits above a prior ceiling, if that is the change, but current law was not provided. The tax savings can shift cost onto other owners or onto what the tax funds. The covenant can give a reason to hold land in the stated use for ten years rather than change that use. This answer is inference.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"The General Assembly is directed to provide the definition and methods by general law, so the General Assembly holds the implementing role. The qualifying owner gains the tax benefit if the owner covenants, while any tax not collected is spread across other owners or across what the tax funds. The text does not name another body as a decision maker. This answer is inference.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"question_id\": \"Q7\",\n      \"answer\": \"The measure text reports no findings on jobs, land use, tax paid by owners, or tax collected. The effects are not shown as settled by the text. This answer is inference.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"question_id\": \"Q8\",\n      \"answer\": \"The general law would need to define qualifying property, apply the formula, record covenants, check use during the ten year window, and recapture tax savings after a breach. The text does not state a dollar cost of that work, so the share lost in that work cannot be measured from the text. This answer is inference.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The revised subparagraph is proposed as text of the Constitution. If ratified, a later change would require another amendment to the Constitution. The text sets no end date. The ten year period limits recapture of tax savings and does not end the assessment rule. This answer is inference.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"GA A1 §2\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The clause requires publication and submission under Article X, Section I, Paragraph II of the Constitution. The clause does not itself set an end date or a path to repeal by general law. This answer is inference.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"GA A1 Ratification\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"All persons voting \\\"Yes\\\" or \\\"No\\\" decide whether the amendment is ratified. The clause places that decision with those persons. This answer is inference.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"GA A1 Ratification\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"If ratified, the amendment becomes a part of the Constitution of this state. The clause sets no end date and no repeal by general law. A later change would follow the amendment process of the Constitution. This answer is inference.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"For the definition and methods of assessment and taxation\",\n      \"note\": \"The clause leaves definition of the property classes to later general law rather than defining them in the text of the Constitution.\"\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"transitional developing areas\",\n      \"note\": \"The clause uses this phrase as a location test for bona fide residential transitional property and does not define the phrase.\"\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"other appropriate penalties\",\n      \"note\": \"The clause allows penalties beyond recapture and does not list what those penalties are.\"\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"The General Assembly shall provide by general law\",\n      \"note\": \"The definition and methods of assessment depend on later general law, so the operating rules are not fully set in this text.\"\n    },\n    {\n      \"clause_id\": \"GA A1 Ratification\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"it shall become a part of the Constitution of this state\",\n      \"note\": \"The measure states when the amendment becomes part of the Constitution and contains no clause on whether the rest stands if one part fails.\"\n    },\n    {\n      \"clause_id\": \"GA A1 Ratification\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"If such amendment shall be ratified as provided in said Paragraph of the Constitution, it shall become a part of the Constitution of this state.\",\n      \"note\": \"The clause ties effect to ratification and does not set a calendar date or a phased start.\"\n    },\n    {\n      \"clause_id\": \"GA A1 Title\",\n      \"flag_id\": \"F8\",\n      \"quote\": \"and for other purposes\",\n      \"note\": \"The title states a conservation use acreage change and also covers related matters and other purposes.\"\n    },\n    {\n      \"clause_id\": \"GA A1 Art. VII §I ¶III(e)(1)\",\n      \"flag_id\": \"F8\",\n      \"quote\": \"'bona fide conservation use property' to include bona fide agricultural and timber land not to exceed 4,000 acres of a single owner and 'bona fide residential transitional property'\",\n      \"note\": \"The revised text sets rules for both conservation use property and residential transitional property in the same subparagraph.\"\n    }\n  ]\n}",
+  "parsed": {
+    "measure_id": "GA-2026-A1",
+    "restatements": [
+      {
+        "clause_id": "GA A1 Caption",
+        "text": "The caption is House Resolution No. 32 Ga. L. 2025, p. 1081."
+      },
+      {
+        "clause_id": "GA A1 Title",
+        "text": "The title states that the resolution proposes an amendment to the Constitution so as to increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property, to provide for related matters, to provide for the submission of this amendment for ratification or rejection, and for other purposes."
+      },
+      {
+        "clause_id": "GA A1 Resolving clause",
+        "text": "The resolving clause states: BE IT RESOLVED BY THE GENERAL ASSEMBLY OF GEORGIA."
+      },
+      {
+        "clause_id": "GA A1 §1",
+        "text": "Section 1 states that Article VII, Section I, Paragraph III of the Constitution is amended by revising subparagraph (e)(1) as follows."
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "text": "The General Assembly shall provide by general law for the definition and methods of assessment and taxation of bona fide conservation use property, to include bona fide agricultural and timber land not to exceed 4,000 acres of a single owner, and of bona fide residential transitional property, to include private single-family residential owner occupied property located in transitional developing areas not to exceed five acres of any single owner. Such methods include a formula based on current use, annual productivity, and real property sales data. A property owner desiring the benefit shall enter into a covenant to continue the property in bona fide conservation use or bona fide residential transitional use. A breach of such covenant within ten years shall result in a recapture of the tax savings and may result in other appropriate penalties."
+      },
+      {
+        "clause_id": "GA A1 §2",
+        "text": "Section 2 states that the proposed amendment shall be published and submitted as provided in Article X, Section I, Paragraph II of the Constitution, and that the ballot shall have written or printed thereon the following."
+      },
+      {
+        "clause_id": "GA A1 Ratification",
+        "text": "All persons desiring to vote in favor of ratifying the proposed amendment shall vote \"Yes.\" All persons desiring to vote against ratifying the proposed amendment shall vote \"No.\" If such amendment shall be ratified, it shall become a part of the Constitution of this state."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "recapture of the tax savings resulting from such methods of assessment and taxation",
+            "effect": "supports",
+            "why": "The clause treats the assessment methods as producing tax savings for a qualifying property owner, so tax paid by that owner is lower than it would be without those methods.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "GA A1 Title",
+            "quote": "increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property",
+            "effect": "supports",
+            "why": "The title increases the maximum acreage that can qualify, so larger holdings can receive the conservation use assessment and the related tax savings.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C02",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "recapture of the tax savings resulting from such methods of assessment and taxation",
+            "effect": "conflicts",
+            "why": "The tax savings for a qualifying owner are tax not collected under those methods, which reduces money available for public use unless other tax replaces it.",
+            "certainty": "likely"
+          },
+          {
+            "clause_id": "GA A1 Title",
+            "quote": "increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property",
+            "effect": "conflicts",
+            "why": "The title increases the maximum acreage that can qualify, which widens the set of holdings that can produce tax savings and lower collections.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "'bona fide conservation use property' to include bona fide agricultural and timber land not to exceed 4,000 acres of a single owner and 'bona fide residential transitional property'",
+            "effect": "conflicts",
+            "why": "The clause sets a separate assessment method for these named property classes, so those uses are not taxed by the same rule that applies to other property.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "recapture of the tax savings resulting from such methods of assessment and taxation",
+            "effect": "supports",
+            "why": "The owner of bona fide agricultural and timber land who receives the assessment methods obtains tax savings, which lowers a cost of holding that land.",
+            "certainty": "likely"
+          },
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "A property owner desiring the benefit of such methods of assessment and taxation shall be required to enter into a covenant to continue the property in bona fide conservation use or bona fide residential transitional use",
+            "effect": "conflicts",
+            "why": "The owner who wants the tax benefit must enter and keep a use covenant, which adds a required condition to receiving the assessment.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "A breach of such covenant within ten years shall result in a recapture of the tax savings resulting from such methods of assessment and taxation and may result in other appropriate penalties",
+            "effect": "conflicts",
+            "why": "The breach within ten years requires repayment of the tax savings and may add other penalties, which raises the cost of leaving the covenanted use.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "bona fide agricultural and timber land",
+            "effect": "conflicts",
+            "why": "The clause limits the conservation use assessment to bona fide agricultural and timber land, a special rule for those land uses rather than a rule that applies to property in general.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "GA A1 Title",
+            "quote": "increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property",
+            "effect": "conflicts",
+            "why": "The title increases the maximum acreage, which extends that conservation use tax treatment to larger holdings of the qualifying land.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C15",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "A property owner desiring the benefit of such methods of assessment and taxation shall be required to enter into a covenant to continue the property in bona fide conservation use or bona fide residential transitional use",
+            "effect": "conflicts",
+            "why": "The owner who takes the benefit must covenant to continue the stated use, which limits that owner from changing the use of the property.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "GA A1 Title",
+            "quote": "increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property",
+            "effect": "conflicts",
+            "why": "The title increases the maximum acreage, which expands the set of holdings that can enter the conservation use assessment.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "The General Assembly shall provide by general law",
+            "effect": "conflicts",
+            "why": "The clause directs the General Assembly to provide by general law for the definition and methods of this assessment.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C75",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "GA A1 Title",
+            "quote": "increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property",
+            "effect": "supports",
+            "why": "The title increases the maximum acreage, which expands the set of holdings that can enter the conservation use assessment.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "The General Assembly shall provide by general law",
+            "effect": "supports",
+            "why": "The clause directs the General Assembly to provide by general law for the definition and methods of this assessment.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C19",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "GA A1 Ratification",
+            "quote": "All persons desiring to vote in favor of ratifying the proposed amendment shall vote \"Yes.\"",
+            "effect": "supports",
+            "why": "The clause places ratification of the proposed amendment with persons voting \"Yes\" or \"No,\" so those persons decide whether the amendment becomes part of the Constitution.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "The General Assembly shall provide by general law",
+            "effect": "supports",
+            "why": "The clause assigns the definition and methods of assessment to the General Assembly by general law.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C76",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "GA A1 Ratification",
+            "quote": "All persons desiring to vote in favor of ratifying the proposed amendment shall vote \"Yes.\"",
+            "effect": "conflicts",
+            "why": "The clause places ratification of the proposed amendment with persons voting \"Yes\" or \"No,\" so those persons decide whether the amendment becomes part of the Constitution.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "The General Assembly shall provide by general law",
+            "effect": "conflicts",
+            "why": "The clause assigns the definition and methods of assessment to the General Assembly by general law.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C20",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C21",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C77",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "A breach of such covenant within ten years shall result in a recapture of the tax savings resulting from such methods of assessment and taxation and may result in other appropriate penalties",
+            "effect": "supports",
+            "why": "The clause requires recapture of tax savings on a breach within ten years and allows other penalties, which adds enforcement consequences for breaking the covenant.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C78",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "A breach of such covenant within ten years shall result in a recapture of the tax savings resulting from such methods of assessment and taxation and may result in other appropriate penalties",
+            "effect": "conflicts",
+            "why": "The clause requires recapture of tax savings on a breach within ten years and allows other penalties, which adds enforcement consequences for breaking the covenant.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+            "quote": "covenant to continue the property in bona fide conservation use",
+            "effect": "supports",
+            "why": "The owner who takes the assessment benefit must covenant to continue bona fide conservation use, which keeps enrolled land in that classified use.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "GA A1 Title",
+            "quote": "increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property",
+            "effect": "supports",
+            "why": "The title increases the maximum acreage, so larger holdings can qualify for the conservation use classification that is tied to continuing that use.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "GA A1 Title",
+        "question_id": "Q1",
+        "answer": "The current law was not provided, so the acreage limit in force today cannot be stated from the materials given. The title states that the amendment increases the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property. The revised text sets that maximum at 4,000 acres of a single owner. This answer is inference.",
+        "disputed": false
+      },
+      {
+        "clause_id": "GA A1 Title",
+        "question_id": "Q5",
+        "answer": "The title identifies the change as an increase in the maximum acreage that can qualify. The title does not state a problem such as spillover cost or shared use of land. The mechanism that matches the title is the acreage ceiling in the revised text. The current law was not provided, so whether that ceiling reaches any unstated problem cannot be checked. This answer is inference.",
+        "disputed": false
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "question_id": "Q1",
+        "answer": "The current law was not provided, so the prior wording of this subparagraph and the prior acreage limit cannot be stated from the materials given. The title states an increase in the maximum acreage for bona fide conservation use property. The revised text requires general law for definition and assessment of that property up to 4,000 acres of a single owner and of bona fide residential transitional property up to five acres, using a formula based on current use, annual productivity, and real property sales data, with a use covenant and recapture of tax savings on a breach within ten years. This answer is inference.",
+        "disputed": false
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "question_id": "Q2",
+        "answer": "The text states no dollar cost. The tax savings for a qualifying owner are tax not collected under those methods. The owner who seeks the benefit must enter and keep the covenant and, on a breach within ten years, repay the tax savings and may face other penalties. The land kept in the covenanted use, and the public use of the tax not collected, are further costs. This answer is inference.",
+        "disputed": false
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "question_id": "Q3",
+        "answer": "The owner of qualifying agricultural and timber land up to 4,000 acres, and the owner of a qualifying single-family owner occupied home up to five acres, can benefit if the owner enters the covenant. The text does not name who bears the cost of the tax savings. The cost falls on users of what the tax funds or on other owners if other tax rises. The owner who breaches within ten years pays back the tax savings and may face other penalties. This answer is inference.",
+        "disputed": false
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "question_id": "Q4",
+        "answer": "The owner who meets the acreage and use tests may enter the covenant to receive the assessment. The recapture rule gives a reason to keep the covenanted use for ten years. The owner may leave that use after ten years, when the stated recapture window ends. The general law would classify property, keep covenant records, and collect recapture. This answer is inference.",
+        "disputed": false
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "question_id": "Q5",
+        "answer": "The text does not assert a named problem. The title states an acreage increase, and the revised text supplies a current use assessment, a covenant, and recapture. The mechanism can reach an owner whose holding sits above a prior ceiling, if that is the change, but current law was not provided. The tax savings can shift cost onto other owners or onto what the tax funds. The covenant can give a reason to hold land in the stated use for ten years rather than change that use. This answer is inference.",
+        "disputed": false
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "question_id": "Q6",
+        "answer": "The General Assembly is directed to provide the definition and methods by general law, so the General Assembly holds the implementing role. The qualifying owner gains the tax benefit if the owner covenants, while any tax not collected is spread across other owners or across what the tax funds. The text does not name another body as a decision maker. This answer is inference.",
+        "disputed": false
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "question_id": "Q7",
+        "answer": "The measure text reports no findings on jobs, land use, tax paid by owners, or tax collected. The effects are not shown as settled by the text. This answer is inference.",
+        "disputed": false
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "question_id": "Q8",
+        "answer": "The general law would need to define qualifying property, apply the formula, record covenants, check use during the ten year window, and recapture tax savings after a breach. The text does not state a dollar cost of that work, so the share lost in that work cannot be measured from the text. This answer is inference.",
+        "disputed": false
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "question_id": "Q9",
+        "answer": "The revised subparagraph is proposed as text of the Constitution. If ratified, a later change would require another amendment to the Constitution. The text sets no end date. The ten year period limits recapture of tax savings and does not end the assessment rule. This answer is inference.",
+        "disputed": false
+      },
+      {
+        "clause_id": "GA A1 §2",
+        "question_id": "Q9",
+        "answer": "The clause requires publication and submission under Article X, Section I, Paragraph II of the Constitution. The clause does not itself set an end date or a path to repeal by general law. This answer is inference.",
+        "disputed": false
+      },
+      {
+        "clause_id": "GA A1 Ratification",
+        "question_id": "Q6",
+        "answer": "All persons voting \"Yes\" or \"No\" decide whether the amendment is ratified. The clause places that decision with those persons. This answer is inference.",
+        "disputed": false
+      },
+      {
+        "clause_id": "GA A1 Ratification",
+        "question_id": "Q9",
+        "answer": "If ratified, the amendment becomes a part of the Constitution of this state. The clause sets no end date and no repeal by general law. A later change would follow the amendment process of the Constitution. This answer is inference.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "flag_id": "F1",
+        "quote": "For the definition and methods of assessment and taxation",
+        "note": "The clause leaves definition of the property classes to later general law rather than defining them in the text of the Constitution."
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "flag_id": "F1",
+        "quote": "transitional developing areas",
+        "note": "The clause uses this phrase as a location test for bona fide residential transitional property and does not define the phrase."
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "flag_id": "F1",
+        "quote": "other appropriate penalties",
+        "note": "The clause allows penalties beyond recapture and does not list what those penalties are."
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "flag_id": "F3",
+        "quote": "The General Assembly shall provide by general law",
+        "note": "The definition and methods of assessment depend on later general law, so the operating rules are not fully set in this text."
+      },
+      {
+        "clause_id": "GA A1 Ratification",
+        "flag_id": "F5",
+        "quote": "it shall become a part of the Constitution of this state",
+        "note": "The measure states when the amendment becomes part of the Constitution and contains no clause on whether the rest stands if one part fails."
+      },
+      {
+        "clause_id": "GA A1 Ratification",
+        "flag_id": "F6",
+        "quote": "If such amendment shall be ratified as provided in said Paragraph of the Constitution, it shall become a part of the Constitution of this state.",
+        "note": "The clause ties effect to ratification and does not set a calendar date or a phased start."
+      },
+      {
+        "clause_id": "GA A1 Title",
+        "flag_id": "F8",
+        "quote": "and for other purposes",
+        "note": "The title states a conservation use acreage change and also covers related matters and other purposes."
+      },
+      {
+        "clause_id": "GA A1 Art. VII §I ¶III(e)(1)",
+        "flag_id": "F8",
+        "quote": "'bona fide conservation use property' to include bona fide agricultural and timber land not to exceed 4,000 acres of a single owner and 'bona fide residential transitional property'",
+        "note": "The revised text sets rules for both conservation use property and residential transitional property in the same subparagraph."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}

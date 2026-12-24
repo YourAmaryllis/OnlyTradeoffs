@@ -1,0 +1,154 @@
+# Certified statewide results for Georgia's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Georgia Secretary of State results site.
+# The results page prints OFFICIAL RESULTS and Last Updated Friday,
+# November 20, 2026 at 10:50:56 AM. The election-data feed sets
+# isOfficialResults to true, asOf 2026-11-20T15:50:56.8414116Z, and
+# publishDate 2026-11-20T15:51:22.5503979Z.
+#
+# The results page prints Yes, No, a percentage, and votes for each proposed
+# constitutional amendment. The percents below are the percents that page
+# prints. Yes plus No equals the vote total on the page, in the ballot-items
+# feed, and in the Total Votes workbook. The page labels the choices under a
+# Candidate heading. The feeds label the same choices Yes and No.
+# Proposed Constitutional Amendment 1: Yes 2,163,712 (53.85%), No 1,854,433 (46.15%), votes 4,018,145.
+# Proposed Constitutional Amendment 2: Yes 2,752,872 (68.36%), No 1,274,297 (31.64%), votes 4,027,169.
+# Proposed Constitutional Amendment 3: Yes 3,135,317 (77.73%), No 898,237 (22.27%), votes 4,033,554.
+# Each contest reports 159 of 159 localities. The 159 county rows sum to the
+# statewide Yes and No totals. underVoteCount and overVoteCount are null.
+#
+# The Total Votes workbook prints the same Yes, No, and Total Votes figures.
+# It does not print percents. Its group sheet splits those totals into
+# Election Day, Advance Voting, Absentee by Mail, and Provisional. Those
+# four groups sum to the statewide totals.
+#
+# The election-data voterRegistration rows sum to 7,535,442 registered voters.
+# A ballots-cast total is not printed on the amendment results page.
+#
+# O.C.G.A. § 21-2-499(b) requires the Secretary of State to certify the votes
+# cast upon questions voted for by the electors of more than one county not
+# later than 5:00 P.M. on the seventeenth day following the election. The
+# seventeenth day after November 3, 2026 is November 20, 2026. certified_on
+# below is that date, which is also the official-results update stamp. A
+# separate certification press release was not retrieved. Direct requests to
+# sos.ga.gov from this workspace often returned HTTP 403.
+#
+# On December 3, 2026 the Secretary of State released a statewide ballot-image
+# audit of the November 3, 2026 general election. The release says the audit
+# confirmed the outcome of every federal, state, and local contest and that
+# all 1,155 election outcomes were confirmed. The December 1, 2026 runoff is a
+# different election and is not included.
+#
+# Passage: Ga. Const. Art. X, Sec. I, Para. II. If a proposal is ratified by a
+# majority of the electors qualified to vote for members of the General
+# Assembly voting thereon in such general election, the proposal becomes part
+# of the Constitution. Yes is a majority of Yes plus No on each amendment.
+# Para. VI: unless the amendment or the proposing resolution provides
+# otherwise, an amendment becomes effective on the first day of January
+# following its ratification. None of the three resolutions sets a different
+# effective date.
+#
+# Local questions on county ballots are not included. The statewide results
+# feed lists these three proposed constitutional amendments and no other
+# statewide question.
+
+election_id: ga-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-20
+collected_on: 2026-12-23
+authority: Georgia Secretary of State
+certification:
+  officer: Georgia Secretary of State
+  board: Secretary of State
+  document_title: Official Results, November 3, 2026 - General & Special Elections
+  press_release_url: https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection?st=Amendment
+  note: The results page prints OFFICIAL RESULTS and Last Updated Friday, November 20, 2026 at 10:50:56 AM. The election-data feed sets isOfficialResults to true. O.C.G.A. § 21-2-499(b) sets the certification deadline at 5:00 P.M. on the seventeenth day after the election, which is November 20, 2026. A separate certification filing was not retrieved.
+scope: statewide proposed constitutional amendments only; local questions on county ballots are not included
+pass_rule: A majority of the electors qualified to vote for members of the General Assembly voting thereon
+pass_rule_source: Ga. Const. Art. X, Sec. I, Para. II
+sources:
+  results_page: https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection?st=Amendment
+  ballot_text_page: https://sos.ga.gov/page/proposed-georgia-constitution-amendments
+  canvass_page: https://results.sos.ga.gov/results/public/Georgia/elections/11032026GeneralAndSpecialElection?st=Amendment
+  pass_rule_page: https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/2ga-const-(v2)-2016-pdf.pdf?sfvrsn=f5de823e_0
+  files:
+    - title: 2026 Proposed Constitutional Amendments and Statewide Referendum Questions booklet
+      url: https://sos.ga.gov/sites/default/files/2026-09/2026%20Constitutional%20Summaries%20booklet%20FINAL.pdf
+      sha256: 30ea8d29d64f646aaf9dde202c62ce0a5c5474567aab27a5b4970a841df0af6b
+      archived: elections/ga-2026-11/sources/2026-constitutional-summaries-booklet.pdf
+    - title: Secretary of State proposed amendments page, Internet Archive capture of October 27, 2026
+      url: https://sos.ga.gov/page/proposed-georgia-constitution-amendments
+      sha256: 648a166f6b5698f772f48d3a21d35946a68a6eb4e9263465445ac9abb6dca81f
+      archived: elections/ga-2026-11/sources/sos-proposed-amendments-wayback.html
+    - title: Secretary of State results ballot-items feed, November 3, 2026
+      url: https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/ballot-items/
+      sha256: 4e62f91c3ffa8d9b3f0017fff01c3e229883500d2263dbf6159905e0dd0097fb
+      archived: elections/ga-2026-11/sources/results-ballot-items.json
+    - title: Secretary of State results election data, November 3, 2026
+      url: https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/data
+      sha256: 24091fbe32dea1841de5d8db4d395d29d3df682708b668e8386dcee1503fd746
+      archived: elections/ga-2026-11/sources/results-election-data.json
+    - title: Proposed Constitutional Amendment 1 county results
+      url: https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-3447-08df23e5ff70
+      sha256: 75694cf23b92a6bbdc282a61fc38fde4828a0644a751531ef5263e919a3f7a96
+      archived: elections/ga-2026-11/sources/results-amendment-1-counties.json
+    - title: Proposed Constitutional Amendment 2 county results
+      url: https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-c8e6-08df23e5ff71
+      sha256: b73eaed53f58e65050f85a7cdbdffc850ef35c916efd94e1f3b9633369ab3a38
+      archived: elections/ga-2026-11/sources/results-amendment-2-counties.json
+    - title: Proposed Constitutional Amendment 3 county results
+      url: https://results.sos.ga.gov/results/public/api/elections/Georgia/11032026GeneralAndSpecialElection/ballot-items/01000000-3a82-a359-7ca3-08df23e5ff73
+      sha256: f928f728c4824610dc60db723e70db4df274568d6af84c5ecc101010e1a11262
+      archived: elections/ga-2026-11/sources/results-amendment-3-counties.json
+    - title: Total Votes Results workbook, November 3, 2026
+      url: https://results.sos.ga.gov/cdn/results/09378a07-e6cf-4f66-be7c-ca4aa534f99a/Total%20Votes%20Results_b4156d6b-fdd0-46b8-885a-2cb1b8c0349b.xlsx
+      sha256: d7e73f159766804fa0ea3848a592429f0e3e5f8f318c80170ef07879e35ec510
+      archived: elections/ga-2026-11/sources/total-votes-results.xlsx
+    - title: Constitution of the State of Georgia
+      url: https://www.legis.ga.gov/api/document/docs/default-source/joint-features-document-library/2ga-const-(v2)-2016-pdf.pdf?sfvrsn=f5de823e_0
+      sha256: 1b27199d86558151ef920aaa4e5c48f5b1e6ac88c604fade5ab3ffcae2164d35
+      archived: elections/ga-2026-11/sources/georgia-constitution.pdf
+    - title: O.C.G.A. § 21-2-499
+      url: https://georgiacommons.org/code/21-2-499
+      sha256: 6e7a8939c335fdba1daf9be4329a12a3c77ede82844382fb478fc95275222f7e
+      archived: elections/ga-2026-11/sources/ocga-21-2-499.html
+measures:
+  - code: Constitutional Amendment 1
+    ballot_title: Proposed Constitutional Amendment 1
+    ballot_question: "Shall the Constitution of Georgia, for the purpose of protecting family farmland, be amended so as to increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property from 2,000 acres to 4,000 acres?"
+    yes_votes: 2163712
+    no_votes: 1854433
+    yes_percent: 53.85
+    no_percent: 46.15
+    total_votes: 4018145
+    outcome: passed
+    in_project_election: true
+    measure_id: GA-2026-A1
+    note: The official results page prints Yes 2,163,712 (53.85%), No 1,854,433 (46.15%), and 159 of 159 localities reporting. Yes plus No equals 4,018,145. The ballot-items feed, the Total Votes workbook, and the 159 county rows match those totals. Yes is a majority of the electors voting thereon. The resolution does not set an effective date other than the constitutional default of January 1 following ratification.
+  - code: Constitutional Amendment 2
+    ballot_title: Proposed Constitutional Amendment 2
+    ballot_question: "Shall the Constitution of Georgia be amended so as to require that all probate court judges be elected in nonpartisan elections?"
+    yes_votes: 2752872
+    no_votes: 1274297
+    yes_percent: 68.36
+    no_percent: 31.64
+    total_votes: 4027169
+    outcome: passed
+    in_project_election: true
+    measure_id: GA-2026-A2
+    note: The official results page prints Yes 2,752,872 (68.36%), No 1,274,297 (31.64%), and 159 of 159 localities reporting. Yes plus No equals 4,027,169. The ballot-items feed, the Total Votes workbook, and the 159 county rows match those totals. Yes is a majority of the electors voting thereon. The resolution does not set an effective date other than the constitutional default of January 1 following ratification.
+  - code: Constitutional Amendment 3
+    ballot_title: Proposed Constitutional Amendment 3
+    ballot_question: "Shall the Constitution of Georgia be amended so as to authorize the General Assembly to dedicate certain existing revenues, including revenues reallocated by law, to a nonlapsing fund to be used exclusively for the expansion, maintenance, and operation of emergency 9-1-1 systems in this state?"
+    yes_votes: 3135317
+    no_votes: 898237
+    yes_percent: 77.73
+    no_percent: 22.27
+    total_votes: 4033554
+    outcome: passed
+    in_project_election: true
+    measure_id: GA-2026-A3
+    note: The official results page prints Yes 3,135,317 (77.73%), No 898,237 (22.27%), and 159 of 159 localities reporting. Yes plus No equals 4,033,554. The ballot-items feed, the Total Votes workbook, and the 159 county rows match those totals. Yes is a majority of the electors voting thereon. The resolution does not set an effective date other than the constitutional default of January 1 following ratification.
