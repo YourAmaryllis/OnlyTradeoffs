@@ -12,7 +12,7 @@ do-it-yourself packs (dist/portable as a zip).
 
 The output folder is plain static files. Any static host can serve it.
 
-Usage: python3 tools/build_site.py [--elections demo-synthetic,...] [--out build/site]
+Usage: python3 tools/build_site.py [--elections ca-2026-11,...] [--out build/site]
 """
 import argparse
 import hashlib
