@@ -1,0 +1,22 @@
+id: wv-2026-11
+name: West Virginia, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: wv
+  name: West Virginia
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# official source in sources/ (the Secretary of State public notice that prints the
+# amendment title, the summary of purpose, and the full proposed constitutional text).
+measures:
+- file: elections/wv-2026-11/measures/WV-2026-A1.json
+  code: Amendment No. 1
+  ballot_label: "Citizenship Requirement to Vote in West Virginia Elections Amendment. Summary of Purpose: This amendment provides that in all elections held in West Virginia only citizens of the United States who are citizens of this state are qualified to vote."
+  jurisdiction: wv
+  kind: amendment
+  source_name: Public Notice of Proposed Amendment, West Virginia Secretary of State
