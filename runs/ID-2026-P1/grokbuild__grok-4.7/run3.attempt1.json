@@ -1,0 +1,907 @@
+{
+  "manifest": {
+    "measure_id": "ID-2026-P1",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 3,
+    "concern_order": [
+      "C73",
+      "C81",
+      "C76",
+      "C22",
+      "C34",
+      "C30",
+      "C39",
+      "C41",
+      "C05",
+      "C29",
+      "C13",
+      "C51",
+      "C68",
+      "C54",
+      "C14",
+      "C45",
+      "C74",
+      "C36",
+      "C71",
+      "C40",
+      "C10",
+      "C17",
+      "C11",
+      "C83",
+      "C38",
+      "C50",
+      "C75",
+      "C46",
+      "C27",
+      "C19",
+      "C67",
+      "C12",
+      "C26",
+      "C80",
+      "C53",
+      "C06",
+      "C20",
+      "C64",
+      "C78",
+      "C31",
+      "C77",
+      "C23",
+      "C48",
+      "C33",
+      "C65",
+      "C16",
+      "C61",
+      "C52",
+      "C03",
+      "C32",
+      "C43",
+      "C09",
+      "C04",
+      "C79",
+      "C37",
+      "C01",
+      "C70",
+      "C56",
+      "C59",
+      "C49",
+      "C47",
+      "C08",
+      "C35",
+      "C63",
+      "C18",
+      "C44",
+      "C55",
+      "C60",
+      "C21",
+      "C24",
+      "C58",
+      "C28",
+      "C69",
+      "C02",
+      "C07",
+      "C72",
+      "C66",
+      "C82",
+      "C42",
+      "C15",
+      "C57",
+      "C62",
+      "C25"
+    ],
+    "sha256": {
+      "measure": "43a289af30f424fd236c2432bc0baba42403dbbb90e9511be976e97c015d0524",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "0acfb85edcdb1606fffff7f4bd94e4e4eb6833e07772cfa2b75b3592d1fe4ac1"
+    }
+  },
+  "prompt_file": "ID-2026-P1.run3.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T09:06:26.385387+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"ID-2026-P1\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"ID P1 Enacting clause\",\n      \"text\": \"The people of the state enact the following.\"\n    },\n    {\n      \"clause_id\": \"ID P1 §1\",\n      \"text\": \"Section 1 adds a new chapter, Chapter 8 of Title 39, Idaho Code, with the text that follows.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-801\",\n      \"text\": \"The short title is the Reproductive Freedom and Privacy Act.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-802\",\n      \"text\": \"The purpose statement says reproductive health care choices are private matters for a person in consultation with a health care provider, and that the measure supports decisions without government interference and protects the patient-provider relationship.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803 heading\",\n      \"text\": \"The heading repeats the name of the measure.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(1)\",\n      \"text\": \"The measure establishes a right to make private reproductive health care decisions, including abortion up to fetal viability and in medical emergencies.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)\",\n      \"text\": \"The following rules apply notwithstanding any other provision of law to the contrary.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)(a)\",\n      \"text\": \"Every person has a right to reproductive freedom and privacy over personal reproductive health care decisions that directly affect that person's own body.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)(a)(i)\",\n      \"text\": \"The listed decisions include abortion.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)(a)(ii)\",\n      \"text\": \"The listed decisions include childbirth care.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)(a)(iii)\",\n      \"text\": \"The listed decisions include contraception.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)(a)(iv)\",\n      \"text\": \"The listed decisions include fertility treatment.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)(a)(v)\",\n      \"text\": \"The listed decisions include miscarriage care.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)(a)(vi)\",\n      \"text\": \"The listed decisions include prenatal, pregnancy, and postpartum care.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)(b)\",\n      \"text\": \"The right includes privacy in making personal reproductive health care decisions in consultation with a health care provider.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)(c)\",\n      \"text\": \"The state may not burden, interfere with, discriminate against, deprive, or prohibit a person's voluntary exercise of the right, unless the state action is narrowly tailored to improve or maintain that person's health by the least restrictive means.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)(d)\",\n      \"text\": \"Any person or entity may voluntarily advise, assist, facilitate, inform, refer, or otherwise aid another person exercising the right, and the state may not burden those acts except under the same narrow health standard.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)(e)\",\n      \"text\": \"Reproductive health care consistent with the measure may not be a basis for professional discipline or civil or criminal liability of a health care provider solely because the provider knowingly aided a person exercising the right.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(3)\",\n      \"text\": \"The next rule applies specifically to abortion.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(3)(a)\",\n      \"text\": \"After fetal viability, state regulation of abortion is not a violation of the right, except in cases of medical emergency.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(4)\",\n      \"text\": \"The measure is to be broadly construed in favor of reproductive freedom and privacy and controls over any other section of Idaho Code, consistent with the following limits.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(4)(a)\",\n      \"text\": \"The measure is not to be read to limit any right or access to reproductive health care, including abortion, that already exists or is otherwise guaranteed by law.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(4)(b)\",\n      \"text\": \"The measure creates no financial obligation on the state, its agencies, or their programs to pay for, fund, or subsidize the protected care.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(4)(c)\",\n      \"text\": \"The measure does not bar a medical malpractice claim against a health care provider for failing to meet the applicable community standard of practice under Section 6-1012, Idaho Code.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(4)(d)\",\n      \"text\": \"The measure does not infringe protections and accommodations for a health care provider's freedom of conscience under Section 18-611, Idaho Code.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(4)(e)\",\n      \"text\": \"If any provision or application is invalid, the remaining portions that can be given effect stay valid, and the provisions are severable.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)\",\n      \"text\": \"The next clauses define terms used in the measure.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(a)\",\n      \"text\": \"Abortion means a medical treatment intended to terminate a pregnancy.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(b)\",\n      \"text\": \"Childbirth care means medical treatment by health care providers in labor and delivery, including related procedures, by vaginal birth or cesarean section.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(c)\",\n      \"text\": \"Contraception means any act of preventing pregnancy, including a device, drug, procedure, or biological product used for that purpose.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(d)\",\n      \"text\": \"Fetal viability means the point when, in a physician's good faith medical judgment on the facts known at the time and case by case, the fetus has a significant likelihood of sustained survival outside the uterus without extraordinary medical measures.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(e)\",\n      \"text\": \"Fertility treatment means treatment of infertility and related conditions, including assisted reproductive technology and in vitro fertilization.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(f)\",\n      \"text\": \"A health care provider is a licensed person or an entity that provides health care or medical treatment.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(g)\",\n      \"text\": \"A medical emergency is a physical condition that, in a physician's good faith judgment on the facts known at the time and case by case, complicates a pregnant patient's condition so as to warrant an abortion under the following tests.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(g)(i)\",\n      \"text\": \"One medical-emergency ground is protection of a pregnant patient's life.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(g)(ii)\",\n      \"text\": \"Another medical-emergency ground is a delay that may cause the harms listed next.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(g)(ii)(a)\",\n      \"text\": \"One listed harm is placing the health of a pregnant patient in serious jeopardy.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(g)(ii)(b)\",\n      \"text\": \"One listed harm is serious impairment of a bodily function of a pregnant patient.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(g)(ii)(c)\",\n      \"text\": \"One listed harm is serious dysfunction of any bodily organ or part of a pregnant patient's body.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(h)\",\n      \"text\": \"Miscarriage care means treatment and management of pregnancy loss.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(i)\",\n      \"text\": \"A physician is a person licensed to practice medicine or osteopathic medicine and surgery in this state under Chapter 18, Title 54, and a physician is a health care provider under the measure.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(j)\",\n      \"text\": \"Prenatal, pregnancy, and postpartum care means health care and other medical services before, during, and after childbirth, including exams, treatments, testing, recovery and support, and other care necessary for the patient's health.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(k)\",\n      \"text\": \"Reproductive health care means health care and other medical services related to reproductive processes, functions, and systems, including the listed kinds of care.\"\n    },\n    {\n      \"clause_id\": \"ID P1 §2\",\n      \"text\": \"The measure takes effect on and after January 1, 2027.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"ID P1 39-802\",\n          \"quote\": \"without government interference\",\n          \"effect\": \"supports\",\n          \"why\": \"The purpose statement says the act secures health care decisions without government interference.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"ID P1 39-802\",\n          \"quote\": \"without government interference\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The purpose statement describes a limit on government interference rather than a new government program.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"ID P1 39-803(4)(c)\",\n          \"quote\": \"Nothing in this act will be deemed to bar or otherwise apply to a claim of medical malpractice\",\n          \"effect\": \"supports\",\n          \"why\": \"Preserving malpractice claims keeps a route to sue a provider who fails to meet that standard.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"ID P1 39-803(2)(e)\",\n          \"quote\": \"In no case may reproductive health care provided consistent with this act by a health care provider be a basis for professional discipline, civil liability, or criminal liability\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The shield limits discipline and liability on that sole basis.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"ID P1 39-803(4)(c)\",\n          \"quote\": \"Nothing in this act will be deemed to bar or otherwise apply to a claim of medical malpractice\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The act does not bar a malpractice claim for failing to meet the community standard of practice, so that path to liability remains.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"ID P1 39-803(2)(e)\",\n          \"quote\": \"In no case may reproductive health care provided consistent with this act by a health care provider be a basis for professional discipline, civil liability, or criminal liability\",\n          \"effect\": \"supports\",\n          \"why\": \"The shield bars discipline and liability solely for aiding exercise of the right when care is consistent with the act.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"ID P1 39-803(4)(d)\",\n          \"quote\": \"Nothing in this act will infringe on the protections and accommodations regarding a health care provider's freedom of conscience, as set forth in Section 18-611, Idaho Code.\",\n          \"effect\": \"supports\",\n          \"why\": \"Conscience protections and accommodations in that code section are not infringed by the act.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"ID P1 39-802\",\n          \"quote\": \"protects the confidential nature of the patient-provider relationship, and secures a person's right to make their own health care decisions without government interference\",\n          \"effect\": \"supports\",\n          \"why\": \"The purpose statement protects confidentiality of the patient-provider relationship.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"ID P1 39-803(2)(c)\",\n          \"quote\": \"unless such state action is narrowly tailored to improve or maintain the health of the person seeking reproductive health care through the least restrictive means\",\n          \"effect\": \"supports\",\n          \"why\": \"State action that burdens the right must meet a narrow-tailoring and least-restrictive-means test tied to the person's health.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"ID P1 39-803(1)\",\n          \"quote\": \"This act establishes a right to make private reproductive health care decisions, including abortion up to fetal viability and in medical emergencies.\",\n          \"effect\": \"supports\",\n          \"why\": \"The act establishes a right that includes abortion up to fetal viability and in medical emergencies.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"ID P1 39-803(3)(a)\",\n          \"quote\": \"except in cases of medical emergency\",\n          \"effect\": \"conflicts\",\n          \"why\": \"After viability the state may regulate abortion except in a medical emergency, so access after that point is not fully protected.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"ID P1 39-803(1)\",\n          \"quote\": \"This act establishes a right to make private reproductive health care decisions, including abortion up to fetal viability and in medical emergencies.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Establishing that abortion right reduces legal limits on abortion up to viability and in medical emergencies.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"ID P1 39-803(3)(a)\",\n          \"quote\": \"except in cases of medical emergency\",\n          \"effect\": \"supports\",\n          \"why\": \"The exception for medical emergency still allows state regulation of abortion after viability in other cases.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"ID P1 39-803(2)(a)(vi)\",\n          \"quote\": \"Prenatal, pregnancy, and postpartum care.\",\n          \"effect\": \"supports\",\n          \"why\": \"The protected decisions include prenatal, pregnancy, and postpartum care.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"ID P1 39-803(2)(a)(iii)\",\n          \"quote\": \"iii. Contraception;\",\n          \"effect\": \"supports\",\n          \"why\": \"Decisions about contraception are included in the right.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"ID P1 39-803(5)(e)\",\n          \"quote\": \"assisted reproductive technology and in vitro fertilization\",\n          \"effect\": \"supports\",\n          \"why\": \"Fertility treatment is defined to include assisted reproductive technology and in vitro fertilization.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"ID P1 39-803(1)\",\n      \"question_id\": \"Q1\",\n      \"disputed\": false,\n      \"answer\": \"Current law was not included. The act establishes the stated decision right and names abortion up to fetal viability and in medical emergencies.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(3)(a)\",\n      \"question_id\": \"Q5\",\n      \"disputed\": true,\n      \"answer\": \"The viability line leaves room for state regulation after that point, with a medical-emergency exception. Evidence on the effects of such lines is disputed.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(4)(b)\",\n      \"question_id\": \"Q2\",\n      \"disputed\": false,\n      \"answer\": \"No public payment duty is created. The text does not state a budget amount.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)(e)\",\n      \"question_id\": \"Q6\",\n      \"disputed\": false,\n      \"answer\": \"The act limits state interference and provider liability on the stated sole basis, while leaving malpractice claims and conscience protections in place.\"\n    },\n    {\n      \"clause_id\": \"ID P1 §2\",\n      \"question_id\": \"Q9\",\n      \"disputed\": false,\n      \"answer\": \"The effective date is January 1, 2027, and the act states no end date.\"\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"ID P1 39-803(2)\",\n      \"flag_id\": \"F2\",\n      \"quote\": \"Notwithstanding any other provision of law to the contrary:\",\n      \"note\": \"The subsection uses notwithstanding language.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(4)(e)\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"the provisions of this act are severable\",\n      \"note\": \"Invalidity of one provision does not affect remaining portions that can be given effect.\"\n    },\n    {\n      \"clause_id\": \"ID P1 §2\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"on and after January 1, 2027\",\n      \"note\": \"Effectiveness begins on that date.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(5)(d)\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"a significant likelihood of sustained survival outside of the uterus without extraordinary medical measures\",\n      \"note\": \"Significant likelihood and extraordinary medical measures are not further defined.\"\n    },\n    {\n      \"clause_id\": \"ID P1 39-803(2)(c)\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"narrowly tailored to improve or maintain the health of the person seeking reproductive health care through the least restrictive means\",\n      \"note\": \"The real reach of the ban on state burdens depends on how this standard is applied.\"\n    }\n  ]\n}\n",
+  "parsed": {
+    "measure_id": "ID-2026-P1",
+    "restatements": [
+      {
+        "clause_id": "ID P1 Enacting clause",
+        "text": "The people of the state enact the following."
+      },
+      {
+        "clause_id": "ID P1 §1",
+        "text": "Section 1 adds a new chapter, Chapter 8 of Title 39, Idaho Code, with the text that follows."
+      },
+      {
+        "clause_id": "ID P1 39-801",
+        "text": "The short title is the Reproductive Freedom and Privacy Act."
+      },
+      {
+        "clause_id": "ID P1 39-802",
+        "text": "The purpose statement says reproductive health care choices are private matters for a person in consultation with a health care provider, and that the measure supports decisions without government interference and protects the patient-provider relationship."
+      },
+      {
+        "clause_id": "ID P1 39-803 heading",
+        "text": "The heading repeats the name of the measure."
+      },
+      {
+        "clause_id": "ID P1 39-803(1)",
+        "text": "The measure establishes a right to make private reproductive health care decisions, including abortion up to fetal viability and in medical emergencies."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)",
+        "text": "The following rules apply notwithstanding any other provision of law to the contrary."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)(a)",
+        "text": "Every person has a right to reproductive freedom and privacy over personal reproductive health care decisions that directly affect that person's own body."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)(a)(i)",
+        "text": "The listed decisions include abortion."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)(a)(ii)",
+        "text": "The listed decisions include childbirth care."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)(a)(iii)",
+        "text": "The listed decisions include contraception."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)(a)(iv)",
+        "text": "The listed decisions include fertility treatment."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)(a)(v)",
+        "text": "The listed decisions include miscarriage care."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)(a)(vi)",
+        "text": "The listed decisions include prenatal, pregnancy, and postpartum care."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)(b)",
+        "text": "The right includes privacy in making personal reproductive health care decisions in consultation with a health care provider."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)(c)",
+        "text": "The state may not burden, interfere with, discriminate against, deprive, or prohibit a person's voluntary exercise of the right, unless the state action is narrowly tailored to improve or maintain that person's health by the least restrictive means."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)(d)",
+        "text": "Any person or entity may voluntarily advise, assist, facilitate, inform, refer, or otherwise aid another person exercising the right, and the state may not burden those acts except under the same narrow health standard."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)(e)",
+        "text": "Reproductive health care consistent with the measure may not be a basis for professional discipline or civil or criminal liability of a health care provider solely because the provider knowingly aided a person exercising the right."
+      },
+      {
+        "clause_id": "ID P1 39-803(3)",
+        "text": "The next rule applies specifically to abortion."
+      },
+      {
+        "clause_id": "ID P1 39-803(3)(a)",
+        "text": "After fetal viability, state regulation of abortion is not a violation of the right, except in cases of medical emergency."
+      },
+      {
+        "clause_id": "ID P1 39-803(4)",
+        "text": "The measure is to be broadly construed in favor of reproductive freedom and privacy and controls over any other section of Idaho Code, consistent with the following limits."
+      },
+      {
+        "clause_id": "ID P1 39-803(4)(a)",
+        "text": "The measure is not to be read to limit any right or access to reproductive health care, including abortion, that already exists or is otherwise guaranteed by law."
+      },
+      {
+        "clause_id": "ID P1 39-803(4)(b)",
+        "text": "The measure creates no financial obligation on the state, its agencies, or their programs to pay for, fund, or subsidize the protected care."
+      },
+      {
+        "clause_id": "ID P1 39-803(4)(c)",
+        "text": "The measure does not bar a medical malpractice claim against a health care provider for failing to meet the applicable community standard of practice under Section 6-1012, Idaho Code."
+      },
+      {
+        "clause_id": "ID P1 39-803(4)(d)",
+        "text": "The measure does not infringe protections and accommodations for a health care provider's freedom of conscience under Section 18-611, Idaho Code."
+      },
+      {
+        "clause_id": "ID P1 39-803(4)(e)",
+        "text": "If any provision or application is invalid, the remaining portions that can be given effect stay valid, and the provisions are severable."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)",
+        "text": "The next clauses define terms used in the measure."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(a)",
+        "text": "Abortion means a medical treatment intended to terminate a pregnancy."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(b)",
+        "text": "Childbirth care means medical treatment by health care providers in labor and delivery, including related procedures, by vaginal birth or cesarean section."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(c)",
+        "text": "Contraception means any act of preventing pregnancy, including a device, drug, procedure, or biological product used for that purpose."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(d)",
+        "text": "Fetal viability means the point when, in a physician's good faith medical judgment on the facts known at the time and case by case, the fetus has a significant likelihood of sustained survival outside the uterus without extraordinary medical measures."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(e)",
+        "text": "Fertility treatment means treatment of infertility and related conditions, including assisted reproductive technology and in vitro fertilization."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(f)",
+        "text": "A health care provider is a licensed person or an entity that provides health care or medical treatment."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(g)",
+        "text": "A medical emergency is a physical condition that, in a physician's good faith judgment on the facts known at the time and case by case, complicates a pregnant patient's condition so as to warrant an abortion under the following tests."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(g)(i)",
+        "text": "One medical-emergency ground is protection of a pregnant patient's life."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(g)(ii)",
+        "text": "Another medical-emergency ground is a delay that may cause the harms listed next."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(g)(ii)(a)",
+        "text": "One listed harm is placing the health of a pregnant patient in serious jeopardy."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(g)(ii)(b)",
+        "text": "One listed harm is serious impairment of a bodily function of a pregnant patient."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(g)(ii)(c)",
+        "text": "One listed harm is serious dysfunction of any bodily organ or part of a pregnant patient's body."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(h)",
+        "text": "Miscarriage care means treatment and management of pregnancy loss."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(i)",
+        "text": "A physician is a person licensed to practice medicine or osteopathic medicine and surgery in this state under Chapter 18, Title 54, and a physician is a health care provider under the measure."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(j)",
+        "text": "Prenatal, pregnancy, and postpartum care means health care and other medical services before, during, and after childbirth, including exams, treatments, testing, recovery and support, and other care necessary for the patient's health."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(k)",
+        "text": "Reproductive health care means health care and other medical services related to reproductive processes, functions, and systems, including the listed kinds of care."
+      },
+      {
+        "clause_id": "ID P1 §2",
+        "text": "The measure takes effect on and after January 1, 2027."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C02",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "ID P1 39-802",
+            "quote": "without government interference",
+            "effect": "supports",
+            "why": "The purpose statement says the act secures health care decisions without government interference.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C75",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "ID P1 39-802",
+            "quote": "without government interference",
+            "effect": "conflicts",
+            "why": "The purpose statement describes a limit on government interference rather than a new government program.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C19",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C76",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C20",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C21",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C77",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "ID P1 39-803(4)(c)",
+            "quote": "Nothing in this act will be deemed to bar or otherwise apply to a claim of medical malpractice",
+            "effect": "supports",
+            "why": "Preserving malpractice claims keeps a route to sue a provider who fails to meet that standard.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "ID P1 39-803(2)(e)",
+            "quote": "In no case may reproductive health care provided consistent with this act by a health care provider be a basis for professional discipline, civil liability, or criminal liability",
+            "effect": "conflicts",
+            "why": "The shield limits discipline and liability on that sole basis.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C78",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "ID P1 39-803(4)(c)",
+            "quote": "Nothing in this act will be deemed to bar or otherwise apply to a claim of medical malpractice",
+            "effect": "conflicts",
+            "why": "The act does not bar a malpractice claim for failing to meet the community standard of practice, so that path to liability remains.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "ID P1 39-803(2)(e)",
+            "quote": "In no case may reproductive health care provided consistent with this act by a health care provider be a basis for professional discipline, civil liability, or criminal liability",
+            "effect": "supports",
+            "why": "The shield bars discipline and liability solely for aiding exercise of the right when care is consistent with the act.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "ID P1 39-803(4)(d)",
+            "quote": "Nothing in this act will infringe on the protections and accommodations regarding a health care provider's freedom of conscience, as set forth in Section 18-611, Idaho Code.",
+            "effect": "supports",
+            "why": "Conscience protections and accommodations in that code section are not infringed by the act.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "ID P1 39-802",
+            "quote": "protects the confidential nature of the patient-provider relationship, and secures a person's right to make their own health care decisions without government interference",
+            "effect": "supports",
+            "why": "The purpose statement protects confidentiality of the patient-provider relationship.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C32",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "ID P1 39-803(2)(c)",
+            "quote": "unless such state action is narrowly tailored to improve or maintain the health of the person seeking reproductive health care through the least restrictive means",
+            "effect": "supports",
+            "why": "State action that burdens the right must meet a narrow-tailoring and least-restrictive-means test tied to the person's health.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "ID P1 39-803(1)",
+            "quote": "This act establishes a right to make private reproductive health care decisions, including abortion up to fetal viability and in medical emergencies.",
+            "effect": "supports",
+            "why": "The act establishes a right that includes abortion up to fetal viability and in medical emergencies.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "ID P1 39-803(3)(a)",
+            "quote": "except in cases of medical emergency",
+            "effect": "conflicts",
+            "why": "After viability the state may regulate abortion except in a medical emergency, so access after that point is not fully protected.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C36",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "ID P1 39-803(1)",
+            "quote": "This act establishes a right to make private reproductive health care decisions, including abortion up to fetal viability and in medical emergencies.",
+            "effect": "conflicts",
+            "why": "Establishing that abortion right reduces legal limits on abortion up to viability and in medical emergencies.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "ID P1 39-803(3)(a)",
+            "quote": "except in cases of medical emergency",
+            "effect": "supports",
+            "why": "The exception for medical emergency still allows state regulation of abortion after viability in other cases.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "ID P1 39-803(2)(a)(vi)",
+            "quote": "Prenatal, pregnancy, and postpartum care.",
+            "effect": "supports",
+            "why": "The protected decisions include prenatal, pregnancy, and postpartum care.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "ID P1 39-803(2)(a)(iii)",
+            "quote": "iii. Contraception;",
+            "effect": "supports",
+            "why": "Decisions about contraception are included in the right.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "ID P1 39-803(5)(e)",
+            "quote": "assisted reproductive technology and in vitro fertilization",
+            "effect": "supports",
+            "why": "Fertility treatment is defined to include assisted reproductive technology and in vitro fertilization.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "ID P1 39-803(1)",
+        "question_id": "Q1",
+        "disputed": false,
+        "answer": "Current law was not included. The act establishes the stated decision right and names abortion up to fetal viability and in medical emergencies."
+      },
+      {
+        "clause_id": "ID P1 39-803(3)(a)",
+        "question_id": "Q5",
+        "disputed": true,
+        "answer": "The viability line leaves room for state regulation after that point, with a medical-emergency exception. Evidence on the effects of such lines is disputed."
+      },
+      {
+        "clause_id": "ID P1 39-803(4)(b)",
+        "question_id": "Q2",
+        "disputed": false,
+        "answer": "No public payment duty is created. The text does not state a budget amount."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)(e)",
+        "question_id": "Q6",
+        "disputed": false,
+        "answer": "The act limits state interference and provider liability on the stated sole basis, while leaving malpractice claims and conscience protections in place."
+      },
+      {
+        "clause_id": "ID P1 §2",
+        "question_id": "Q9",
+        "disputed": false,
+        "answer": "The effective date is January 1, 2027, and the act states no end date."
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "ID P1 39-803(2)",
+        "flag_id": "F2",
+        "quote": "Notwithstanding any other provision of law to the contrary:",
+        "note": "The subsection uses notwithstanding language."
+      },
+      {
+        "clause_id": "ID P1 39-803(4)(e)",
+        "flag_id": "F5",
+        "quote": "the provisions of this act are severable",
+        "note": "Invalidity of one provision does not affect remaining portions that can be given effect."
+      },
+      {
+        "clause_id": "ID P1 §2",
+        "flag_id": "F6",
+        "quote": "on and after January 1, 2027",
+        "note": "Effectiveness begins on that date."
+      },
+      {
+        "clause_id": "ID P1 39-803(5)(d)",
+        "flag_id": "F1",
+        "quote": "a significant likelihood of sustained survival outside of the uterus without extraordinary medical measures",
+        "note": "Significant likelihood and extraordinary medical measures are not further defined."
+      },
+      {
+        "clause_id": "ID P1 39-803(2)(c)",
+        "flag_id": "F3",
+        "quote": "narrowly tailored to improve or maintain the health of the person seeking reproductive health care through the least restrictive means",
+        "note": "The real reach of the ban on state burdens depends on how this standard is applied."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}
