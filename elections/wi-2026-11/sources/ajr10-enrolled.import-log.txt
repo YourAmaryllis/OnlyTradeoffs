@@ -1,0 +1,16 @@
+Import log for ajr10-enrolled.pdf (sha256 ed45b939d1ab79c96713126cccf0c5ca9bee0a4c2a5f9fa81b3d75a8870ecbac)
+Source: https://docs.legis.wisconsin.gov/2025/related/enrolled/ajr10.pdf
+Tool: manual extract from the enrolled 2025 Assembly Joint Resolution 10 PDF. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled joint resolution.
+Retrieval: downloaded on 2026-12-24 from the Wisconsin Legislature enrolled-resolution PDF. The matching HTML page https://docs.legis.wisconsin.gov/2025/related/enrolled/ajr10 was also archived and matches the proposed constitutional sentence.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/wi-2026-11/sources/ajr10-enrolled.html
+- elections/wi-2026-11/sources/type-c-notice-final.pdf
+- elections/wi-2026-11/sources/type-c-notice-question-3-update.pdf
+- elections/wi-2026-11/sources/type-a-notice.pdf
+The Wisconsin Elections Commission Type A and Type C notices list this resolution as statewide Question 2 on the November 3, 2026 ballot. The enrolled resolution itself labels its ballot question Question 1.
+The Type C notices print "Section 18 of article I of the constitution is created to read". The enrolled resolution and its HTML print "is amended to read". The clause follows the enrolled resolution.
+kept the resolution caption, enrolled heading, relating-to title, whereas clause, Section 1, the proposed constitutional text, the agreement and submission clauses, the ballot-statement lead-in, and the signature block
+the quoted ballot question kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+page headers, page numbers, and line breaks joined; layout spacing collapsed to single spaces
+Clauses follow the enrolled resolution's own order.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
