@@ -1,0 +1,89 @@
+# Certified statewide results for Ohio's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Secretary of State amended canvass of votes.
+# The Secretary of State certified the official results on December 5, 2026.
+# The archived canvass is titled AMENDED CANVASS OF VOTES, is signed
+# December 6, 2026, and each page footer reads "Certified on December 6, 2026".
+# Page 6 states that the statewide results are certified as reported by the
+# county boards, pending further reconciliation of records by the Lucas County
+# Board of Elections. The December 5 certification release says the Secretary
+# may file an amended certification if audits or recounts change totals,
+# especially in Lucas County.
+#
+# The canvass prints Yes and No for State Issue 3. It does not print a combined
+# Yes-and-No total or a percent. Yes and No sum to 4,570,637. Percents below
+# are calculated from those certified totals.
+#
+# The canvass prints Total Number of Electors Voting 4,745,071 and Total Number
+# of Registered Voters 8,018,054. The certification release prints 4,745,127
+# Ohioans cast ballots and the same registered-voter count. Those two ballot
+# counts are left as each official file prints them.
+#
+# The canvass header on the archived pages reads "Official Canvass of Votes for
+# the November 3, 2025 General Election". The body, the signature date, and the
+# certification release all name the November 3, 2026 election. That header
+# difference is left as the archived canvass prints it.
+#
+# No official county workbook for State Issue 3 was reachable on 2026-12-23.
+# Live ohiosos.gov requests returned a Cloudflare challenge. The canvass and
+# the Issue 3 report were saved from Internet Archive copies of the official
+# Secretary of State URLs.
+#
+# Ohio Constitution Article XVI, Section 1: if the majority of the electors
+# voting on the same shall adopt such amendments, the same shall become a part
+# of the constitution. The canvass states that a majority yes vote is necessary
+# for the adoption of Section 5. Yes received more votes than No.
+
+election_id: oh-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-12-06
+collected_on: 2026-12-23
+authority: Ohio Secretary of State
+certification:
+  officer: Frank LaRose, Secretary of State
+  board: Ohio Secretary of State
+  document_title: Amended canvass of votes, November 3, 2026 general election
+  press_release_url: https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04
+  note: The certification release dated 12/05/2026 states that the Secretary of State certified the official results of the November 3, 2026 General Election, including State Issue 3. The archived canvass is the amended canvass signed December 6, 2026. The amendment totals are printed in that canvass, not in the release.
+scope: statewide constitutional amendment only; county and local questions are not included
+pass_rule: A majority of the electors voting on the amendment
+pass_rule_source: Ohio Constitution Article XVI, Section 1
+sources:
+  results_page: https://www.ohiosos.gov/assets/2026-11-03-certified-election-results.pdf
+  ballot_text_page: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sjr10/05_EN/html/
+  ballot_language_page: https://www.ohiosos.gov/assets/2026-11-statewide-issue-3-report.pdf
+  pass_rule_page: https://codes.ohio.gov/ohio-constitution/section-16.1
+  files:
+    - title: Amended canvass of votes, November 3, 2026 general election
+      url: https://www.ohiosos.gov/assets/2026-11-03-certified-election-results.pdf
+      sha256: c71be8d453b7ec51f78385e5c09aba6530b6d6de328315ec20704b87b3652d56
+      archived: elections/oh-2026-11/sources/2026-11-03-amended-canvass.pdf
+    - title: Secretary LaRose Certifies Official Results of Ohio's 2026 General Election
+      url: https://www.ohiosos.gov/office/media-center/categories/press-releases/2026-12-04
+      sha256: e8b4c67ab01da49dd835b34e3205d754f82d4ed37fe963879f94ad6620f1209b
+      archived: elections/oh-2026-11/sources/sos-certifies-2026-general.html
+    - title: Proposed Amendment to the Ohio Constitution, State Issue 3
+      url: https://www.ohiosos.gov/assets/2026-11-statewide-issue-3-report.pdf
+      sha256: 638d8582d14bec302d925cf042c8bfad765c0dabb534d9fc93af16d6eb269925
+      archived: elections/oh-2026-11/sources/2026-11-statewide-issue-3-report.pdf
+    - title: Ohio Constitution Article XVI, Section 1
+      url: https://codes.ohio.gov/ohio-constitution/section-16.1
+      sha256: f87afa25f3946d4a8da7df241091156d2f382fe06e1edcd26087fd07211dcbdb
+      archived: elections/oh-2026-11/sources/ohio-constitution-article-xvi-section-1.html
+measures:
+  - code: State Issue 3
+    ballot_title: "TO REQUIRE VOTERS TO PRESENT PHOTO IDENTIFICATION IN ORDER TO VOTE"
+    ballot_question: "SHALL THE AMENDMENT BE APPROVED?"
+    yes_votes: 2984489
+    no_votes: 1586148
+    yes_percent: 65.30
+    no_percent: 34.70
+    total_votes: 4570637
+    ballots_cast: 4745071
+    outcome: approved
+    in_project_election: true
+    measure_id: OH-2026-I3
+    note: The canvass labels the two choices Yes and No. yes_percent and no_percent are Yes and No as shares of Yes plus No. ballots_cast is the canvass Total Number of Electors Voting. The canvass does not print under votes or over votes.
