@@ -1,0 +1,807 @@
+{
+  "manifest": {
+    "measure_id": "MN-2026-A1",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 3,
+    "concern_order": [
+      "C73",
+      "C81",
+      "C76",
+      "C22",
+      "C34",
+      "C30",
+      "C39",
+      "C41",
+      "C05",
+      "C29",
+      "C13",
+      "C51",
+      "C68",
+      "C54",
+      "C14",
+      "C45",
+      "C74",
+      "C36",
+      "C71",
+      "C40",
+      "C10",
+      "C17",
+      "C11",
+      "C83",
+      "C38",
+      "C50",
+      "C75",
+      "C46",
+      "C27",
+      "C19",
+      "C67",
+      "C12",
+      "C26",
+      "C80",
+      "C53",
+      "C06",
+      "C20",
+      "C64",
+      "C78",
+      "C31",
+      "C77",
+      "C23",
+      "C48",
+      "C33",
+      "C65",
+      "C16",
+      "C61",
+      "C52",
+      "C03",
+      "C32",
+      "C43",
+      "C09",
+      "C04",
+      "C79",
+      "C37",
+      "C01",
+      "C70",
+      "C56",
+      "C59",
+      "C49",
+      "C47",
+      "C08",
+      "C35",
+      "C63",
+      "C18",
+      "C44",
+      "C55",
+      "C60",
+      "C21",
+      "C24",
+      "C58",
+      "C28",
+      "C69",
+      "C02",
+      "C07",
+      "C72",
+      "C66",
+      "C82",
+      "C42",
+      "C15",
+      "C57",
+      "C62",
+      "C25"
+    ],
+    "sha256": {
+      "measure": "39d55095ded8a48f4962d6098d9646fb6a260541600e5ba2d872c08a7af0fa23",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "7cc8e0de0e767fbc8949fdabacb0d754003e1590004959b31f0a44f330e96409"
+    }
+  },
+  "prompt_file": "MN-2026-A1.run3.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T02:52:22.179030+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"MN-2026-A1\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"MN Amend 1 Preamble\",\n      \"text\": \"This clause proposes a constitutional amendment and says that adoption would make article XI, section 8, read as the text that follows.\"\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 sources\",\n      \"text\": \"The section defines the permanent school fund as township school-land proceeds, swamp-land proceeds, cash and investments of the permanent school fund and swamp land fund, and the internal improvement land fund's cash, investments, and lands.\"\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 sale\",\n      \"text\": \"These lands may be sold only at public sale and only in the manner provided by law.\"\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 credit\",\n      \"text\": \"Money from sale or other disposition of the lands, and income accruing before that, is credited to the permanent school fund.\"\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 purpose\",\n      \"text\": \"Within limits set by law, the fund is to be invested and managed as a perpetual financial resource used only to apportion money to school districts.\"\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 management\",\n      \"text\": \"Fund management is to provide annual distributions, preserve purchasing power over time, and balance current and future beneficiaries.\"\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 costs\",\n      \"text\": \"The fund may pay reasonable and necessary administrative costs of managing the fund or school trust lands, in the manner law prescribes.\"\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 policy\",\n      \"text\": \"The distribution policy is prescribed by law and must be consistent with the principles stated in the section.\"\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 apportionment\",\n      \"text\": \"Distributions are apportioned to the different school districts in a manner prescribed by law.\"\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 board\",\n      \"text\": \"The governor, state auditor, secretary of state, and attorney general form a board of investment for all state funds, and the board may not use state funds to underwrite or directly purchase municipal securities from the issuer or the issuer's agent.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MN Amend 1 §8 apportionment\",\n          \"quote\": \"Distributions from the fund shall be apportioned to the different school districts of the state\",\n          \"effect\": \"supports\",\n          \"why\": \"This sentence requires distributions from the fund to be apportioned to school districts, which puts fund money toward those public school services.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MN Amend 1 §8 purpose\",\n          \"quote\": \"for the sole purpose of apportioning money to the different school districts of the state\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause locks the fund to one stated purpose, so the money is not left free for other spending.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MN Amend 1 §8 policy\",\n          \"quote\": \"consistent with the aforementioned principles\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This sentence requires the distribution policy to follow the principles already stated in the section, which is a lock-in on how the fund may be paid out.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MN Amend 1 §8 purpose\",\n          \"quote\": \"for the sole purpose of apportioning money to the different school districts of the state\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause limits the fund to the sole purpose of apportioning money to school districts, which guarantees that the fund's money is held for that stated purpose.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MN Amend 1 §8 costs\",\n          \"quote\": \"may be paid from the fund in the manner prescribed by law\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This sentence allows administrative costs of managing the fund or school trust lands to be paid from the fund, which adds spending authority over that money.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MN Amend 1 §8 purpose\",\n          \"quote\": \"the fund shall be invested and managed as a perpetual financial resource\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause requires the fund to be invested and managed as a perpetual financial resource, which sets a continuing management duty.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MN Amend 1 §8 costs\",\n          \"quote\": \"may be paid from the fund in the manner prescribed by law\",\n          \"effect\": \"supports\",\n          \"why\": \"This sentence allows administrative costs of managing the fund or school trust lands to be paid from the fund, which adds spending authority over that money.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MN Amend 1 §8 purpose\",\n          \"quote\": \"the fund shall be invested and managed as a perpetual financial resource\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause requires the fund to be invested and managed as a perpetual financial resource, which sets a continuing management duty.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MN Amend 1 §8 policy\",\n          \"quote\": \"The distribution policy shall be prescribed by law\",\n          \"effect\": \"supports\",\n          \"why\": \"This sentence places the distribution policy in law, which is a decision made through the lawmaking process rather than by an appointed board.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MN Amend 1 §8 apportionment\",\n          \"quote\": \"in a manner prescribed by law\",\n          \"effect\": \"supports\",\n          \"why\": \"This sentence leaves the manner of apportionment to law, so that choice sits with the lawmaking process.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MN Amend 1 §8 policy\",\n          \"quote\": \"The distribution policy shall be prescribed by law\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This sentence places the distribution policy in law, which is a decision made through the lawmaking process rather than by an appointed board.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MN Amend 1 §8 apportionment\",\n          \"quote\": \"in a manner prescribed by law\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This sentence leaves the manner of apportionment to law, so that choice sits with the lawmaking process.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MN Amend 1 §8 sale\",\n          \"quote\": \"No portion of these lands shall be sold otherwise than at public sale\",\n          \"effect\": \"supports\",\n          \"why\": \"This sentence requires any sale of these lands to be a public sale, which keeps that sale in a public process.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MN Amend 1 §8 apportionment\",\n          \"quote\": \"in a manner prescribed by law\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This sentence has state law set the manner of apportionment to school districts, which places that choice at the state level.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MN Amend 1 §8 apportionment\",\n          \"quote\": \"in a manner prescribed by law\",\n          \"effect\": \"supports\",\n          \"why\": \"This sentence has state law set the manner of apportionment to school districts, which places that choice at the state level.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MN Amend 1 §8 apportionment\",\n          \"quote\": \"Distributions from the fund shall be apportioned to the different school districts of the state\",\n          \"effect\": \"supports\",\n          \"why\": \"This sentence sends distributions from the fund to school districts, which adds a stated resource for those district schools.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"MN Amend 1 Preamble\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. This clause only proposes the amendment and identifies the section that would change.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 purpose\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. The fund would be invested and managed as a perpetual financial resource for the sole purpose of apportioning money to school districts, within limits prescribed by law.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 purpose\",\n      \"question_id\": \"Q2\",\n      \"answer\": \"No dollar cost is stated. The sentence sets a management purpose and leaves limits to law.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 purpose\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"This is proposed constitutional text without a sunset. Changing the sole-purpose rule would take a later amendment.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 management\",\n      \"question_id\": \"Q4\",\n      \"answer\": \"Managers must provide yearly distributions while preserving purchasing power and balancing current and future beneficiaries. The sentence does not say which aim yields if they conflict.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 management\",\n      \"question_id\": \"Q5\",\n      \"answer\": \"The sentence lists management aims and does not define purchasing power or beneficiaries. It states no measured problem beyond those aims.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 costs\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"Administrative costs allowed by law are paid from the fund. That reduces what remains for distribution to school districts.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 policy\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. Law must prescribe the distribution policy, and the policy must follow the principles already stated.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 apportionment\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. Distributions are apportioned to school districts in a manner prescribed by law, with no share written here.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 board\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"The board of named officers directs investment of all state funds. School districts are not given that investment role.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 sale\",\n      \"question_id\": \"Q8\",\n      \"answer\": \"A sale must be public and follow the manner provided by law. The sentence does not name the officer who conducts the sale.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"MN Amend 1 §8 management\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"balancing the needs of current and future beneficiaries\",\n      \"note\": \"Beneficiaries and the balance between them are not defined.\"\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 costs\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"may be paid from the fund in the manner prescribed by law\",\n      \"note\": \"Whether and how costs are paid depends on later law.\"\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 apportionment\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"in a manner prescribed by law\",\n      \"note\": \"The apportionment method is left to later law.\"\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 purpose\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"Within limitations prescribed by law\",\n      \"note\": \"No severability clause appears in the proposed text.\"\n    },\n    {\n      \"clause_id\": \"MN Amend 1 §8 credit\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"shall be credited to the permanent school fund\",\n      \"note\": \"The proposed sentences do not state an effective date.\"\n    }\n  ]\n}",
+  "parsed": {
+    "measure_id": "MN-2026-A1",
+    "restatements": [
+      {
+        "clause_id": "MN Amend 1 Preamble",
+        "text": "This clause proposes a constitutional amendment and says that adoption would make article XI, section 8, read as the text that follows."
+      },
+      {
+        "clause_id": "MN Amend 1 §8 sources",
+        "text": "The section defines the permanent school fund as township school-land proceeds, swamp-land proceeds, cash and investments of the permanent school fund and swamp land fund, and the internal improvement land fund's cash, investments, and lands."
+      },
+      {
+        "clause_id": "MN Amend 1 §8 sale",
+        "text": "These lands may be sold only at public sale and only in the manner provided by law."
+      },
+      {
+        "clause_id": "MN Amend 1 §8 credit",
+        "text": "Money from sale or other disposition of the lands, and income accruing before that, is credited to the permanent school fund."
+      },
+      {
+        "clause_id": "MN Amend 1 §8 purpose",
+        "text": "Within limits set by law, the fund is to be invested and managed as a perpetual financial resource used only to apportion money to school districts."
+      },
+      {
+        "clause_id": "MN Amend 1 §8 management",
+        "text": "Fund management is to provide annual distributions, preserve purchasing power over time, and balance current and future beneficiaries."
+      },
+      {
+        "clause_id": "MN Amend 1 §8 costs",
+        "text": "The fund may pay reasonable and necessary administrative costs of managing the fund or school trust lands, in the manner law prescribes."
+      },
+      {
+        "clause_id": "MN Amend 1 §8 policy",
+        "text": "The distribution policy is prescribed by law and must be consistent with the principles stated in the section."
+      },
+      {
+        "clause_id": "MN Amend 1 §8 apportionment",
+        "text": "Distributions are apportioned to the different school districts in a manner prescribed by law."
+      },
+      {
+        "clause_id": "MN Amend 1 §8 board",
+        "text": "The governor, state auditor, secretary of state, and attorney general form a board of investment for all state funds, and the board may not use state funds to underwrite or directly purchase municipal securities from the issuer or the issuer's agent."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C02",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MN Amend 1 §8 apportionment",
+            "quote": "Distributions from the fund shall be apportioned to the different school districts of the state",
+            "effect": "supports",
+            "why": "This sentence requires distributions from the fund to be apportioned to school districts, which puts fund money toward those public school services.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "MN Amend 1 §8 purpose",
+            "quote": "for the sole purpose of apportioning money to the different school districts of the state",
+            "effect": "conflicts",
+            "why": "This clause locks the fund to one stated purpose, so the money is not left free for other spending.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MN Amend 1 §8 policy",
+            "quote": "consistent with the aforementioned principles",
+            "effect": "conflicts",
+            "why": "This sentence requires the distribution policy to follow the principles already stated in the section, which is a lock-in on how the fund may be paid out.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C74",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MN Amend 1 §8 purpose",
+            "quote": "for the sole purpose of apportioning money to the different school districts of the state",
+            "effect": "supports",
+            "why": "This clause limits the fund to the sole purpose of apportioning money to school districts, which guarantees that the fund's money is held for that stated purpose.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "MN Amend 1 §8 costs",
+            "quote": "may be paid from the fund in the manner prescribed by law",
+            "effect": "conflicts",
+            "why": "This sentence allows administrative costs of managing the fund or school trust lands to be paid from the fund, which adds spending authority over that money.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MN Amend 1 §8 purpose",
+            "quote": "the fund shall be invested and managed as a perpetual financial resource",
+            "effect": "conflicts",
+            "why": "This clause requires the fund to be invested and managed as a perpetual financial resource, which sets a continuing management duty.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C75",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MN Amend 1 §8 costs",
+            "quote": "may be paid from the fund in the manner prescribed by law",
+            "effect": "supports",
+            "why": "This sentence allows administrative costs of managing the fund or school trust lands to be paid from the fund, which adds spending authority over that money.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MN Amend 1 §8 purpose",
+            "quote": "the fund shall be invested and managed as a perpetual financial resource",
+            "effect": "supports",
+            "why": "This clause requires the fund to be invested and managed as a perpetual financial resource, which sets a continuing management duty.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C19",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MN Amend 1 §8 policy",
+            "quote": "The distribution policy shall be prescribed by law",
+            "effect": "supports",
+            "why": "This sentence places the distribution policy in law, which is a decision made through the lawmaking process rather than by an appointed board.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MN Amend 1 §8 apportionment",
+            "quote": "in a manner prescribed by law",
+            "effect": "supports",
+            "why": "This sentence leaves the manner of apportionment to law, so that choice sits with the lawmaking process.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C76",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "MN Amend 1 §8 policy",
+            "quote": "The distribution policy shall be prescribed by law",
+            "effect": "conflicts",
+            "why": "This sentence places the distribution policy in law, which is a decision made through the lawmaking process rather than by an appointed board.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MN Amend 1 §8 apportionment",
+            "quote": "in a manner prescribed by law",
+            "effect": "conflicts",
+            "why": "This sentence leaves the manner of apportionment to law, so that choice sits with the lawmaking process.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C20",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MN Amend 1 §8 sale",
+            "quote": "No portion of these lands shall be sold otherwise than at public sale",
+            "effect": "supports",
+            "why": "This sentence requires any sale of these lands to be a public sale, which keeps that sale in a public process.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C21",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "MN Amend 1 §8 apportionment",
+            "quote": "in a manner prescribed by law",
+            "effect": "conflicts",
+            "why": "This sentence has state law set the manner of apportionment to school districts, which places that choice at the state level.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C77",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MN Amend 1 §8 apportionment",
+            "quote": "in a manner prescribed by law",
+            "effect": "supports",
+            "why": "This sentence has state law set the manner of apportionment to school districts, which places that choice at the state level.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C78",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MN Amend 1 §8 apportionment",
+            "quote": "Distributions from the fund shall be apportioned to the different school districts of the state",
+            "effect": "supports",
+            "why": "This sentence sends distributions from the fund to school districts, which adds a stated resource for those district schools.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "MN Amend 1 Preamble",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. This clause only proposes the amendment and identifies the section that would change.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MN Amend 1 §8 purpose",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The fund would be invested and managed as a perpetual financial resource for the sole purpose of apportioning money to school districts, within limits prescribed by law.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MN Amend 1 §8 purpose",
+        "question_id": "Q2",
+        "answer": "No dollar cost is stated. The sentence sets a management purpose and leaves limits to law.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MN Amend 1 §8 purpose",
+        "question_id": "Q9",
+        "answer": "This is proposed constitutional text without a sunset. Changing the sole-purpose rule would take a later amendment.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MN Amend 1 §8 management",
+        "question_id": "Q4",
+        "answer": "Managers must provide yearly distributions while preserving purchasing power and balancing current and future beneficiaries. The sentence does not say which aim yields if they conflict.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MN Amend 1 §8 management",
+        "question_id": "Q5",
+        "answer": "The sentence lists management aims and does not define purchasing power or beneficiaries. It states no measured problem beyond those aims.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MN Amend 1 §8 costs",
+        "question_id": "Q3",
+        "answer": "Administrative costs allowed by law are paid from the fund. That reduces what remains for distribution to school districts.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MN Amend 1 §8 policy",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. Law must prescribe the distribution policy, and the policy must follow the principles already stated.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MN Amend 1 §8 apportionment",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. Distributions are apportioned to school districts in a manner prescribed by law, with no share written here.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MN Amend 1 §8 board",
+        "question_id": "Q6",
+        "answer": "The board of named officers directs investment of all state funds. School districts are not given that investment role.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MN Amend 1 §8 sale",
+        "question_id": "Q8",
+        "answer": "A sale must be public and follow the manner provided by law. The sentence does not name the officer who conducts the sale.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "MN Amend 1 §8 management",
+        "flag_id": "F1",
+        "quote": "balancing the needs of current and future beneficiaries",
+        "note": "Beneficiaries and the balance between them are not defined."
+      },
+      {
+        "clause_id": "MN Amend 1 §8 costs",
+        "flag_id": "F3",
+        "quote": "may be paid from the fund in the manner prescribed by law",
+        "note": "Whether and how costs are paid depends on later law."
+      },
+      {
+        "clause_id": "MN Amend 1 §8 apportionment",
+        "flag_id": "F3",
+        "quote": "in a manner prescribed by law",
+        "note": "The apportionment method is left to later law."
+      },
+      {
+        "clause_id": "MN Amend 1 §8 purpose",
+        "flag_id": "F5",
+        "quote": "Within limitations prescribed by law",
+        "note": "No severability clause appears in the proposed text."
+      },
+      {
+        "clause_id": "MN Amend 1 §8 credit",
+        "flag_id": "F6",
+        "quote": "shall be credited to the permanent school fund",
+        "note": "The proposed sentences do not state an effective date."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}

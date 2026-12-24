@@ -1,0 +1,86 @@
+# Certified statewide results for Minnesota's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Secretary of State constitutional-amendment
+# results file and the statewide results page. The State Canvassing Board
+# certified the 2026 General Election, including the constitutional amendment
+# ballot question, on 2026-11-19. The results file prints Yes, No, estimated
+# blanks, percents, and a total number of voters. Yes, No, and estimated blanks
+# sum to 2,851,615. Percents below are the percents printed in that file.
+#
+# County rows in the county results file sum to the printed statewide totals:
+# 87 counties, Yes 2,069,087, No 666,712, estimated blanks 115,816,
+# total 2,851,615.
+#
+# The statewide amendment results page still carries the banner "Unofficial
+# Results" and a last-updated time of 12/09/26 8:17 AM. The certification
+# release and the canvassing-board page state that the board certified the
+# official results on November 19, 2026. Those statements are left as each
+# official page prints them.
+#
+# Minnesota Constitution Article IX, Section 1: an amendment becomes part of
+# the constitution if a majority of all the electors voting at the election
+# vote to ratify it. Yes is 2,069,087 of 2,851,615, which is more than half.
+
+election_id: mn-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-19
+collected_on: 2026-12-23
+authority: Minnesota Secretary of State
+certification:
+  officer: Steve Simon, Secretary of State
+  board: Minnesota State Canvassing Board
+  document_title: State Canvassing Board Certifies Results of the 2026 General Election
+  press_release_url: https://www.sos.mn.gov/about-the-office/news-room/state-canvassing-board-certifies-results-of-the-2026-general-election/
+  note: The certification release states that on November 19, 2026, the State Canvassing Board certified the election results, including a constitutional amendment ballot question. The canvassing-board page states that the board certified the official results report on November 19, 2026 at 2 p.m. The amendment totals are printed in the results file and on the amendment results page, not in that release.
+scope: statewide constitutional amendment only; county, city, and township questions are not included
+pass_rule: A majority of all the electors voting at the election
+pass_rule_source: Minnesota Constitution Article IX, Section 1
+sources:
+  results_page: https://electionresults.sos.mn.gov/Results/AmendmentResultsStatewide?ersElectionId=201&scenario=state
+  ballot_text_page: https://www.revisor.mn.gov/laws/2026/0/Session%2BLaw/Chapter/114/
+  ballot_question_page: https://electionresultsfiles.sos.mn.gov/20261103/ballotquestions.txt
+  pass_rule_page: https://www.revisor.mn.gov/constitution/#article_9
+  files:
+    - title: Constitutional amendment results, 2026 state general election
+      url: https://electionresultsfiles.sos.mn.gov/20261103/ConstAmend.txt
+      sha256: 458d546d2827f361fd41114e787cede14a828f7d5f43e424793d72e4625c75f2
+      archived: elections/mn-2026-11/sources/constamend.txt
+    - title: Results for Constitutional Amendments, November 3, 2026
+      url: https://electionresults.sos.mn.gov/Results/AmendmentResultsStatewide?ersElectionId=201&scenario=state
+      sha256: b5dda29df2a3d8773f904d271fd71dbd7e31a40a4a736337a313143ebdacb1b4
+      archived: elections/mn-2026-11/sources/amendment-results-statewide.html
+    - title: County results, 2026 state general election
+      url: https://electionresultsfiles.sos.mn.gov/20261103/allracesbycounty.txt
+      sha256: 406f36363ce127992faa837bc3e417b41604d58cdbd60f002394b80b6bb66fe6
+      archived: elections/mn-2026-11/sources/allracesbycounty.txt
+    - title: State Canvassing Board Certifies Results of the 2026 General Election
+      url: https://www.sos.mn.gov/about-the-office/news-room/state-canvassing-board-certifies-results-of-the-2026-general-election/
+      sha256: a1de5f4b2b9abc68c6c59d29478dbf8e543ed15615dd7e418554ef022e525aa2
+      archived: elections/mn-2026-11/sources/2026-11-19-state-canvassing-board-certifies.html
+    - title: 2026 State Canvassing Board (General)
+      url: https://www.sos.mn.gov/elections-voting/election-results/2026/2026-general-election-results/2026-state-canvassing-board-general/
+      sha256: b092100be5c7ea8a2fbfa969ea5110db65a526b0e4cea9cb909158d979d0e9ac
+      archived: elections/mn-2026-11/sources/2026-state-canvassing-board-general.html
+    - title: 2026 State Canvassing Board Certificate
+      url: https://officialdocuments.sos.mn.gov/Document/Details/160996
+      sha256: 78345f1d7a4b1a89291031f727d598562dfa4805f60d33403f678fe9a4e89b03
+      archived: elections/mn-2026-11/sources/2026-state-canvassing-board-certificate-document.html
+measures:
+  - code: Constitutional Amendment 1
+    ballot_title: "Increasing funding to school districts"
+    ballot_question: "Shall the Minnesota Constitution be amended to increase the funding going to all school districts from the permanent school fund, which is a fund that supports school districts without raising individual income or property taxes, effective July 1, 2027?"
+    yes_votes: 2069087
+    no_votes: 666712
+    yes_percent: 72.56
+    no_percent: 23.38
+    estimated_blanks: 115816
+    blank_percent: 4.06
+    total_votes: 2735799
+    ballots_cast: 2851615
+    outcome: approved
+    in_project_election: true
+    measure_id: MN-2026-A1
+    note: The results file labels the choices YES, NO, and ESTIMATED BLANKS. yes_percent, no_percent, and blank_percent are shares of the printed total number of voters, 2,851,615. total_votes is Yes plus No. ballots_cast is the printed total number of voters. A blank on this question counts toward the electors voting at the election under the ratification rule.
