@@ -1,0 +1,17 @@
+Import log for 2026-alaska-general-oep-region-1.pdf (sha256 bb990dd4923c821d1b834e7b6eeca9ba5a639926bef07b3c033caff0703a0044)
+Source: https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf
+Tool: manual extract from the archived Division of Elections pamphlet. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Alaska pamphlet.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/ak-2026-11/sources/25USCV-bill-language.pdf (petition bill language)
+- elections/ak-2026-11/sources/25USCV-ballot-title-summary.pdf (ballot title and summary)
+- elections/ak-2026-11/sources/2026-general-election-summary-official.pdf (official results; not sent to a model)
+- elections/ak-2026-11/sources/petition-status.html (Division petition status; not sent to a model)
+
+kept the initiative caption, the bill title, the enacting clause, and *Section 1 with the proposed reading of AS 15.05.010, pamphlet page 102
+ballot language and the Legislative Affairs Agency summary kept out of the clauses; the ballot language is the ballot label in election.yaml, and models are not sent the ballot label
+the running header and the page number omitted as page furniture
+layout spacing collapsed to single spaces
+The pamphlet prints "*Section 1. AS 15.05.010 is amended to read:" and then "Sec. 15.05.010. Voter qualification. Only a person who" followed by paragraphs (1) through (4). The clauses keep that printed proposed reading, including the word "Only". Current AS 15.05.010 was not attached.
+Clauses follow the initiative's own numbering: the preamble, the section instruction, the section heading and lead-in, then paragraphs (1), (2), (3), and (4).
+The pamphlet heading on the full-text page reads "Ballot Measure No. 3 - 25USCV". The ballot-language page also prints "Ballot Measure No. 3 - USCV", without the 25. The election file uses Ballot Measure No. 3 and 25USCV.
+The August 18, 2026 primary Ballot Measure 1 is a different election and is not imported here.
