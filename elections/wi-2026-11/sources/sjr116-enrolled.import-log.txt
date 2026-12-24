@@ -1,0 +1,17 @@
+Import log for sjr116-enrolled.pdf (sha256 f9ed6afcfe6fd05e543d8587250599dbc042d810a62654a7026cd1a7a4dc1bbd)
+Source: https://docs.legis.wisconsin.gov/2025/related/enrolled/sjr116.pdf
+Tool: manual extract from the enrolled 2025 Senate Joint Resolution 116 PDF. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled joint resolution.
+Retrieval: downloaded on 2026-12-24 from the Wisconsin Legislature enrolled-resolution PDF. The matching HTML page https://docs.legis.wisconsin.gov/2025/related/enrolled/sjr116 was also archived and matches the proposed constitutional sentence.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/wi-2026-11/sources/sjr116-enrolled.html
+- elections/wi-2026-11/sources/type-c-notice-final.pdf
+- elections/wi-2026-11/sources/type-c-notice-question-3-update.pdf
+- elections/wi-2026-11/sources/type-a-notice.pdf
+The Wisconsin Elections Commission Type A and Type C notices list this resolution as statewide Question 1 on the November 3, 2026 ballot. The enrolled resolution itself labels its ballot question Question 1.
+kept the resolution caption, enrolled heading, relating-to title, whereas clause, Section 1, the proposed constitutional text, the agreement and submission clauses, the ballot-statement lead-in, and the signature block
+the quoted ballot question kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+page headers, page numbers, and line breaks joined; layout spacing collapsed to single spaces
+the enrolled PDF prints a curly opening quotation mark at the start of the ballot question; that question is not in the clauses
+Clauses follow the enrolled resolution's own order.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The Type C notices reprint this resolution and the proposed constitutional sentence. They are notices, not the clause source.
