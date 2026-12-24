@@ -1,0 +1,860 @@
+{
+  "manifest": {
+    "measure_id": "IA-2026-A1",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 2,
+    "concern_order": [
+      "C01",
+      "C26",
+      "C58",
+      "C06",
+      "C79",
+      "C36",
+      "C03",
+      "C55",
+      "C16",
+      "C12",
+      "C51",
+      "C08",
+      "C05",
+      "C48",
+      "C18",
+      "C77",
+      "C82",
+      "C17",
+      "C32",
+      "C70",
+      "C40",
+      "C45",
+      "C65",
+      "C15",
+      "C57",
+      "C59",
+      "C31",
+      "C54",
+      "C11",
+      "C50",
+      "C25",
+      "C46",
+      "C33",
+      "C35",
+      "C76",
+      "C37",
+      "C60",
+      "C22",
+      "C78",
+      "C71",
+      "C80",
+      "C38",
+      "C20",
+      "C39",
+      "C69",
+      "C07",
+      "C43",
+      "C66",
+      "C68",
+      "C02",
+      "C13",
+      "C14",
+      "C64",
+      "C30",
+      "C63",
+      "C28",
+      "C56",
+      "C62",
+      "C21",
+      "C67",
+      "C61",
+      "C49",
+      "C24",
+      "C83",
+      "C73",
+      "C72",
+      "C29",
+      "C52",
+      "C81",
+      "C42",
+      "C53",
+      "C44",
+      "C47",
+      "C75",
+      "C04",
+      "C23",
+      "C27",
+      "C34",
+      "C19",
+      "C41",
+      "C09",
+      "C10",
+      "C74"
+    ],
+    "sha256": {
+      "measure": "28487ca0e853965a4bad07c8ebe2e8b6c5ae19c6de06f6ccbb8c200c937f3e1a",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "076cdfef737afb6425725ea35b47919f8eb570b2b4d240470c17324c976a6801"
+    }
+  },
+  "prompt_file": "IA-2026-A1.run2.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T02:35:38.138601+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"IA-2026-A1\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"IA Amend 1 Preamble\",\n      \"text\": \"The constitution is amended by adding a new section to a new Article XIII.\"\n    },\n    {\n      \"clause_id\": \"IA Amend 1 Art. XIII\",\n      \"text\": \"The new article is Article XIII, titled Taxation Limitations.\"\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 heading\",\n      \"text\": \"Section 1 is titled as a two-thirds majority vote for state tax law changes.\"\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 rate\",\n      \"text\": \"A bill that increases the individual income tax rate, the corporate income tax rate, or the rate of another tax based upon income or legal and special reserves needs yes votes from at least two-thirds of the members elected to each house. Taxes imposed at the option of a local government are not covered.\"\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 new tax\",\n      \"text\": \"A bill that establishes a new state tax on any type of income or legal and special reserves needs the same two-thirds vote of the members elected to each house.\"\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 lawsuit\",\n      \"text\": \"A lawsuit that challenges proper enactment under this section must be filed within one year after enactment. If it is not filed in that time, the bill is considered properly enacted under this section.\"\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 bill statement\",\n      \"text\": \"Each covered bill must include a separate provision that describes the enactment requirements in this section.\"\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 implementation\",\n      \"text\": \"The general assembly must enact laws to implement this section.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IA Amend 1 §1 new tax\",\n          \"quote\": \"Passage of a bill that establishes a new tax on any type of income or legal and special reserves imposed by the state\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause adds a separate passage rule for a new covered state tax, which adds complexity to the tax rules.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"IA Amend 1 §1 bill statement\",\n          \"quote\": \"Each bill to which this section applies must include a separate provision describing the requirements for enactment prescribed by this section.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Each covered bill must carry an extra provision, which adds a drafting rule to those tax bills.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IA Amend 1 §1 heading\",\n          \"quote\": \"Two-thirds majority vote for state tax law changes\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The heading names a two-thirds vote for state tax law changes, and the following paragraphs lock that vote in for covered bills.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"IA Amend 1 §1 rate\",\n          \"quote\": \"shall require the affirmative votes of at least two-thirds of the members elected to each house of the general assembly\",\n          \"effect\": \"conflicts\",\n          \"why\": \"A covered rate-increase bill cannot pass without that two-thirds vote, which adds a supermajority limit.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"IA Amend 1 §1 new tax\",\n          \"quote\": \"at least two-thirds of the members elected to each house of the general assembly\",\n          \"effect\": \"conflicts\",\n          \"why\": \"A bill that establishes a new covered state tax cannot pass without that two-thirds vote, which adds a supermajority limit.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IA Amend 1 §1 rate\",\n          \"quote\": \"shall require the affirmative votes of at least two-thirds of the members elected to each house of the general assembly\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause reduces the ability of a simple majority to pass a covered rate increase, which limits that legislative power.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"IA Amend 1 §1 implementation\",\n          \"quote\": \"shall enact laws to implement this section\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This sentence requires implementing laws, which adds a government duty.\",\n          \"certainty\": \"depends-on-implementation\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IA Amend 1 §1 rate\",\n          \"quote\": \"shall require the affirmative votes of at least two-thirds of the members elected to each house of the general assembly\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause reduces the ability of a simple majority to pass a covered rate increase, which limits that legislative power.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"IA Amend 1 §1 implementation\",\n          \"quote\": \"shall enact laws to implement this section\",\n          \"effect\": \"supports\",\n          \"why\": \"This sentence requires implementing laws, which adds a government duty.\",\n          \"certainty\": \"depends-on-implementation\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IA Amend 1 §1 rate\",\n          \"quote\": \"the members elected to each house of the general assembly\",\n          \"effect\": \"supports\",\n          \"why\": \"The vote that the clause requires is a vote of members elected to each house, so the decision stays with elected members.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IA Amend 1 §1 rate\",\n          \"quote\": \"the members elected to each house of the general assembly\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The vote that the clause requires is a vote of members elected to each house, so the decision is not moved to an appointed board.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IA Amend 1 §1 bill statement\",\n          \"quote\": \"must include a separate provision describing the requirements for enactment prescribed by this section\",\n          \"effect\": \"supports\",\n          \"why\": \"A covered bill must describe the enactment requirements in a separate provision, which makes that rule visible in the bill.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IA Amend 1 §1 new tax\",\n          \"quote\": \"shall require the affirmative votes of at least two-thirds of the members elected to each house of the general assembly\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause limits passage of a bill that establishes a new covered state tax to a two-thirds vote in each house.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"IA Amend 1 §1 rate\",\n          \"quote\": \"at least two-thirds of the members elected to each house of the general assembly\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause limits passage of a covered rate-increase bill to a two-thirds vote in each house.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IA Amend 1 §1 lawsuit\",\n          \"quote\": \"A lawsuit challenging the proper enactment of a bill under this section must be filed no later than one year following the enactment.\",\n          \"effect\": \"supports\",\n          \"why\": \"The text names a lawsuit that challenges proper enactment and gives it a filing window of one year.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"IA Amend 1 §1 lawsuit\",\n          \"quote\": \"the bill shall be considered properly enacted under this section .\",\n          \"effect\": \"conflicts\",\n          \"why\": \"After the one-year limit, the bill is considered properly enacted under this section, so that challenge is closed.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"IA Amend 1 §1 lawsuit\",\n          \"quote\": \"A lawsuit challenging the proper enactment of a bill under this section must be filed no later than one year following the enactment.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The text names a lawsuit that challenges proper enactment and gives it a filing window of one year.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"IA Amend 1 §1 lawsuit\",\n          \"quote\": \"the bill shall be considered properly enacted under this section .\",\n          \"effect\": \"supports\",\n          \"why\": \"After the one-year limit, the bill is considered properly enacted under this section, so exposure to that challenge shrinks.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"IA Amend 1 §1 heading\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. The heading describes Section 1 as a two-thirds majority vote for state tax law changes. The paragraphs that follow state which bills that vote covers.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 rate\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. The paragraph sets a two-thirds vote of members elected to each house for a bill that increases a covered rate, and it leaves local option taxes outside that rule. It does not set a rate.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 rate\",\n      \"question_id\": \"Q2\",\n      \"answer\": \"No appropriation appears. Cost would sit in vote counting and in deciding whether a bill increases a covered rate. No dollar figure is stated.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 rate\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"The direct burden of the rule falls on the members who must assemble the two-thirds vote. Any later change in a household or firm payment depends on whether a covered bill still passes. Local option taxes are outside the rule.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 rate\",\n      \"question_id\": \"Q4\",\n      \"answer\": \"A bill that cannot reach two-thirds may be narrowed, delayed, or replaced with a local option tax. The text does not say how often that would happen.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 rate\",\n      \"question_id\": \"Q5\",\n      \"answer\": \"The text states the vote rule and does not state a problem the rule is meant to meet. Whether the rule reaches any later revenue or rate outcome is not settled by the clause.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 rate\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"Members who make up more than one-third of either house can withhold the votes a covered rate-increase bill needs. That is a larger blocking share than a simple majority rule would require.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 rate\",\n      \"question_id\": \"Q7\",\n      \"answer\": \"The clause cites no study. Findings on how vote thresholds change later tax rates and public revenue are disputed, and this answer does not pick one finding.\",\n      \"disputed\": true\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 rate\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The paragraph is proposed constitutional text and has no end date. A later change would need another constitutional amendment. The paragraph does not state that later threshold.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 new tax\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. A bill that establishes a new state tax on income or legal and special reserves needs the two-thirds vote. The paragraph does not itself establish that tax.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 new tax\",\n      \"question_id\": \"Q4\",\n      \"answer\": \"Sponsors of a new covered tax would need the larger vote. They might instead change a tax that is not based on income or legal and special reserves. The text does not measure that response.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 lawsuit\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. The paragraph creates a one-year filing limit for a challenge to proper enactment under this section, and it treats the bill as properly enacted under this section if that limit passes with no such filing.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 lawsuit\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"A challenger has one year. After that year the bill is considered properly enacted under this section, which shifts the position of anyone who would have challenged it later.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 lawsuit\",\n      \"question_id\": \"Q8\",\n      \"answer\": \"Courts and filers would have to apply the one-year limit. The paragraph does not name the court or the filing steps.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 bill statement\",\n      \"question_id\": \"Q4\",\n      \"answer\": \"Drafters of a covered bill must add the separate provision. A bill that omits it would not meet this sentence. The sentence does not state the consequence of an omission.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 implementation\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. The general assembly must enact implementing laws. The sentence does not list those laws.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 implementation\",\n      \"question_id\": \"Q8\",\n      \"answer\": \"Later laws carry the implementing work. No deadline and no funding are stated.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"IA Amend 1 Preamble\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The proposing sentence places the new section in the constitution. Removing it later would require another constitutional amendment.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"IA Amend 1 §1 rate\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"legal and special reserves\",\n      \"note\": \"The phrase legal and special reserves is not defined in the text.\"\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 rate\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"taxes imposed at the option of a local government\",\n      \"note\": \"The clause does not define which taxes count as imposed at the option of a local government.\"\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 implementation\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"The general assembly shall enact laws to implement this section .\",\n      \"note\": \"Implementation depends on later laws that this sentence does not specify.\"\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 new tax\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"Passage of a bill that establishes a new tax on any type of income or legal and special reserves imposed by the state\",\n      \"note\": \"No severability clause appears. The text does not say what remains if one paragraph is held invalid.\"\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 heading\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"Two-thirds majority vote for state tax law changes\",\n      \"note\": \"The section states the vote rule and gives no effective date for the new article.\"\n    },\n    {\n      \"clause_id\": \"IA Amend 1 §1 bill statement\",\n      \"flag_id\": \"F4\",\n      \"quote\": \"Each bill to which this section applies must include a separate provision describing the requirements for enactment prescribed by this section.\",\n      \"note\": \"The drafting duty is stated without any funding for the work of preparing that provision.\"\n    }\n  ]\n}",
+  "parsed": {
+    "measure_id": "IA-2026-A1",
+    "restatements": [
+      {
+        "clause_id": "IA Amend 1 Preamble",
+        "text": "The constitution is amended by adding a new section to a new Article XIII."
+      },
+      {
+        "clause_id": "IA Amend 1 Art. XIII",
+        "text": "The new article is Article XIII, titled Taxation Limitations."
+      },
+      {
+        "clause_id": "IA Amend 1 §1 heading",
+        "text": "Section 1 is titled as a two-thirds majority vote for state tax law changes."
+      },
+      {
+        "clause_id": "IA Amend 1 §1 rate",
+        "text": "A bill that increases the individual income tax rate, the corporate income tax rate, or the rate of another tax based upon income or legal and special reserves needs yes votes from at least two-thirds of the members elected to each house. Taxes imposed at the option of a local government are not covered."
+      },
+      {
+        "clause_id": "IA Amend 1 §1 new tax",
+        "text": "A bill that establishes a new state tax on any type of income or legal and special reserves needs the same two-thirds vote of the members elected to each house."
+      },
+      {
+        "clause_id": "IA Amend 1 §1 lawsuit",
+        "text": "A lawsuit that challenges proper enactment under this section must be filed within one year after enactment. If it is not filed in that time, the bill is considered properly enacted under this section."
+      },
+      {
+        "clause_id": "IA Amend 1 §1 bill statement",
+        "text": "Each covered bill must include a separate provision that describes the enactment requirements in this section."
+      },
+      {
+        "clause_id": "IA Amend 1 §1 implementation",
+        "text": "The general assembly must enact laws to implement this section."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C02",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "IA Amend 1 §1 new tax",
+            "quote": "Passage of a bill that establishes a new tax on any type of income or legal and special reserves imposed by the state",
+            "effect": "conflicts",
+            "why": "This clause adds a separate passage rule for a new covered state tax, which adds complexity to the tax rules.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "IA Amend 1 §1 bill statement",
+            "quote": "Each bill to which this section applies must include a separate provision describing the requirements for enactment prescribed by this section.",
+            "effect": "conflicts",
+            "why": "Each covered bill must carry an extra provision, which adds a drafting rule to those tax bills.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "IA Amend 1 §1 heading",
+            "quote": "Two-thirds majority vote for state tax law changes",
+            "effect": "conflicts",
+            "why": "The heading names a two-thirds vote for state tax law changes, and the following paragraphs lock that vote in for covered bills.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "IA Amend 1 §1 rate",
+            "quote": "shall require the affirmative votes of at least two-thirds of the members elected to each house of the general assembly",
+            "effect": "conflicts",
+            "why": "A covered rate-increase bill cannot pass without that two-thirds vote, which adds a supermajority limit.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "IA Amend 1 §1 new tax",
+            "quote": "at least two-thirds of the members elected to each house of the general assembly",
+            "effect": "conflicts",
+            "why": "A bill that establishes a new covered state tax cannot pass without that two-thirds vote, which adds a supermajority limit.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "IA Amend 1 §1 rate",
+            "quote": "shall require the affirmative votes of at least two-thirds of the members elected to each house of the general assembly",
+            "effect": "supports",
+            "why": "This clause reduces the ability of a simple majority to pass a covered rate increase, which limits that legislative power.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "IA Amend 1 §1 implementation",
+            "quote": "shall enact laws to implement this section",
+            "effect": "conflicts",
+            "why": "This sentence requires implementing laws, which adds a government duty.",
+            "certainty": "depends-on-implementation"
+          }
+        ]
+      },
+      {
+        "value_id": "C75",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "IA Amend 1 §1 rate",
+            "quote": "shall require the affirmative votes of at least two-thirds of the members elected to each house of the general assembly",
+            "effect": "conflicts",
+            "why": "This clause reduces the ability of a simple majority to pass a covered rate increase, which limits that legislative power.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "IA Amend 1 §1 implementation",
+            "quote": "shall enact laws to implement this section",
+            "effect": "supports",
+            "why": "This sentence requires implementing laws, which adds a government duty.",
+            "certainty": "depends-on-implementation"
+          }
+        ]
+      },
+      {
+        "value_id": "C19",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "IA Amend 1 §1 rate",
+            "quote": "the members elected to each house of the general assembly",
+            "effect": "supports",
+            "why": "The vote that the clause requires is a vote of members elected to each house, so the decision stays with elected members.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C76",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "IA Amend 1 §1 rate",
+            "quote": "the members elected to each house of the general assembly",
+            "effect": "conflicts",
+            "why": "The vote that the clause requires is a vote of members elected to each house, so the decision is not moved to an appointed board.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C20",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "IA Amend 1 §1 bill statement",
+            "quote": "must include a separate provision describing the requirements for enactment prescribed by this section",
+            "effect": "supports",
+            "why": "A covered bill must describe the enactment requirements in a separate provision, which makes that rule visible in the bill.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C21",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C77",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C22",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "IA Amend 1 §1 new tax",
+            "quote": "shall require the affirmative votes of at least two-thirds of the members elected to each house of the general assembly",
+            "effect": "supports",
+            "why": "This clause limits passage of a bill that establishes a new covered state tax to a two-thirds vote in each house.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "IA Amend 1 §1 rate",
+            "quote": "at least two-thirds of the members elected to each house of the general assembly",
+            "effect": "supports",
+            "why": "This clause limits passage of a covered rate-increase bill to a two-thirds vote in each house.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C23",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "IA Amend 1 §1 lawsuit",
+            "quote": "A lawsuit challenging the proper enactment of a bill under this section must be filed no later than one year following the enactment.",
+            "effect": "supports",
+            "why": "The text names a lawsuit that challenges proper enactment and gives it a filing window of one year.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "IA Amend 1 §1 lawsuit",
+            "quote": "the bill shall be considered properly enacted under this section .",
+            "effect": "conflicts",
+            "why": "After the one-year limit, the bill is considered properly enacted under this section, so that challenge is closed.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C78",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "IA Amend 1 §1 lawsuit",
+            "quote": "A lawsuit challenging the proper enactment of a bill under this section must be filed no later than one year following the enactment.",
+            "effect": "conflicts",
+            "why": "The text names a lawsuit that challenges proper enactment and gives it a filing window of one year.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "IA Amend 1 §1 lawsuit",
+            "quote": "the bill shall be considered properly enacted under this section .",
+            "effect": "supports",
+            "why": "After the one-year limit, the bill is considered properly enacted under this section, so exposure to that challenge shrinks.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "IA Amend 1 §1 heading",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The heading describes Section 1 as a two-thirds majority vote for state tax law changes. The paragraphs that follow state which bills that vote covers.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 rate",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The paragraph sets a two-thirds vote of members elected to each house for a bill that increases a covered rate, and it leaves local option taxes outside that rule. It does not set a rate.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 rate",
+        "question_id": "Q2",
+        "answer": "No appropriation appears. Cost would sit in vote counting and in deciding whether a bill increases a covered rate. No dollar figure is stated.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 rate",
+        "question_id": "Q3",
+        "answer": "The direct burden of the rule falls on the members who must assemble the two-thirds vote. Any later change in a household or firm payment depends on whether a covered bill still passes. Local option taxes are outside the rule.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 rate",
+        "question_id": "Q4",
+        "answer": "A bill that cannot reach two-thirds may be narrowed, delayed, or replaced with a local option tax. The text does not say how often that would happen.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 rate",
+        "question_id": "Q5",
+        "answer": "The text states the vote rule and does not state a problem the rule is meant to meet. Whether the rule reaches any later revenue or rate outcome is not settled by the clause.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 rate",
+        "question_id": "Q6",
+        "answer": "Members who make up more than one-third of either house can withhold the votes a covered rate-increase bill needs. That is a larger blocking share than a simple majority rule would require.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 rate",
+        "question_id": "Q7",
+        "answer": "The clause cites no study. Findings on how vote thresholds change later tax rates and public revenue are disputed, and this answer does not pick one finding.",
+        "disputed": true
+      },
+      {
+        "clause_id": "IA Amend 1 §1 rate",
+        "question_id": "Q9",
+        "answer": "The paragraph is proposed constitutional text and has no end date. A later change would need another constitutional amendment. The paragraph does not state that later threshold.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 new tax",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. A bill that establishes a new state tax on income or legal and special reserves needs the two-thirds vote. The paragraph does not itself establish that tax.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 new tax",
+        "question_id": "Q4",
+        "answer": "Sponsors of a new covered tax would need the larger vote. They might instead change a tax that is not based on income or legal and special reserves. The text does not measure that response.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 lawsuit",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The paragraph creates a one-year filing limit for a challenge to proper enactment under this section, and it treats the bill as properly enacted under this section if that limit passes with no such filing.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 lawsuit",
+        "question_id": "Q6",
+        "answer": "A challenger has one year. After that year the bill is considered properly enacted under this section, which shifts the position of anyone who would have challenged it later.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 lawsuit",
+        "question_id": "Q8",
+        "answer": "Courts and filers would have to apply the one-year limit. The paragraph does not name the court or the filing steps.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 bill statement",
+        "question_id": "Q4",
+        "answer": "Drafters of a covered bill must add the separate provision. A bill that omits it would not meet this sentence. The sentence does not state the consequence of an omission.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 implementation",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The general assembly must enact implementing laws. The sentence does not list those laws.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 §1 implementation",
+        "question_id": "Q8",
+        "answer": "Later laws carry the implementing work. No deadline and no funding are stated.",
+        "disputed": false
+      },
+      {
+        "clause_id": "IA Amend 1 Preamble",
+        "question_id": "Q9",
+        "answer": "The proposing sentence places the new section in the constitution. Removing it later would require another constitutional amendment.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "IA Amend 1 §1 rate",
+        "flag_id": "F1",
+        "quote": "legal and special reserves",
+        "note": "The phrase legal and special reserves is not defined in the text."
+      },
+      {
+        "clause_id": "IA Amend 1 §1 rate",
+        "flag_id": "F1",
+        "quote": "taxes imposed at the option of a local government",
+        "note": "The clause does not define which taxes count as imposed at the option of a local government."
+      },
+      {
+        "clause_id": "IA Amend 1 §1 implementation",
+        "flag_id": "F3",
+        "quote": "The general assembly shall enact laws to implement this section .",
+        "note": "Implementation depends on later laws that this sentence does not specify."
+      },
+      {
+        "clause_id": "IA Amend 1 §1 new tax",
+        "flag_id": "F5",
+        "quote": "Passage of a bill that establishes a new tax on any type of income or legal and special reserves imposed by the state",
+        "note": "No severability clause appears. The text does not say what remains if one paragraph is held invalid."
+      },
+      {
+        "clause_id": "IA Amend 1 §1 heading",
+        "flag_id": "F6",
+        "quote": "Two-thirds majority vote for state tax law changes",
+        "note": "The section states the vote rule and gives no effective date for the new article."
+      },
+      {
+        "clause_id": "IA Amend 1 §1 bill statement",
+        "flag_id": "F4",
+        "quote": "Each bill to which this section applies must include a separate provision describing the requirements for enactment prescribed by this section.",
+        "note": "The drafting duty is stated without any funding for the work of preparing that provision."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}
