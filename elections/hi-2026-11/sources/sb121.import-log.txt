@@ -1,0 +1,20 @@
+Import log for sb121.html (sha256 b7c0cab78794118316faab5a2c31a80f79996c0adc70c6d4ba39925d5ab9f071)
+Source: https://data.capitol.hawaii.gov/sessions/session2025/bills/SB121_.HTM
+Tool: manual extract from the archived Senate Bill 121 HTML. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Hawaii bill.
+Related official files archived beside this page, not used as the clause text:
+- elections/hi-2026-11/sources/sb121.pdf (same bill as a PDF from the Hawaii State Legislature)
+- elections/hi-2026-11/sources/sb121-status.html (Legislature status page; the only bill version listed is SB121; enrolled to the Governor on April 4, 2025)
+- elections/hi-2026-11/sources/2026-proposed-amendments.html (Office of Elections page; Question #1 ballot language, the link labeled SB121, and the two-test approval rule)
+- elections/hi-2026-11/sources/hawaii-constitution-article-vi-section-3.html (current Article VI, Section 3, which still states thirty days and does not include the April 1 to December 31 sixty-day clause; not attached as current_law)
+- elections/hi-2026-11/sources/hawaii-constitution-article-xvii-section-2.html and hawaii-constitution-article-xvii-section-3.html (ratification rule)
+- elections/hi-2026-11/sources/histatewide.pdf and summary.txt (certified statewide totals)
+
+kept the enacting clause, Section 1, Section 2, the proposed Article VI Section 3 text, Section 3's ballot question, Section 4, and Section 5
+the bill heading, introducer line, report title, and the informational description kept out of the clauses; the description page states that it is not legislation
+ballot title on the Office of Elections page kept out of the clauses; the ballot question printed in the bill is the ballot label in election.yaml, and models are not sent the ballot label
+layout spacing inside the bill collapsed to single spaces; line breaks in the HTML were joined
+the HTML underscores "or sixty days if the appointment is made between April 1 and December 31," in both consent sentences; the clauses keep those words and do not add underscore marks
+www.capitol.hawaii.gov returned 403 to scripted fetches; the same bill files were saved from data.capitol.hawaii.gov
+Clauses follow the bill's own order.
+Current law was not attached. The California, Kentucky, Kansas, West Virginia, Wyoming, Iowa, Minnesota, New Hampshire, Ohio, Nevada, and Utah November 2026 measure files also leave current_law null.
+The Office of Elections page and the certified summary call the measure Question #1 and ConAm 1. The code in election.yaml is Question 1.

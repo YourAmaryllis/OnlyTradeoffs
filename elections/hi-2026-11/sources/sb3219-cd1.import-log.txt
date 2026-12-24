@@ -1,0 +1,22 @@
+Import log for sb3219-cd1.html (sha256 ae599c9fd35c4d11bc8ac9eba4dee78e35230701af41fecc0e2f6866c976b750)
+Source: https://data.capitol.hawaii.gov/sessions/session2026/bills/SB3219_CD1_.HTM
+Tool: manual extract from the archived Senate Bill 3219 CD1 HTML. The bill heading prints H.D. 3 and C.D. 1. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Hawaii bill.
+Related official files archived beside this page, not used as the clause text:
+- elections/hi-2026-11/sources/sb3219-cd1.pdf (same CD1 bill as a PDF from the Hawaii State Legislature)
+- elections/hi-2026-11/sources/sb3219-status.html (Legislature status page; final reading passed CD1 on May 6, 2026; enrolled to the Governor on May 8, 2026)
+- elections/hi-2026-11/sources/2026-proposed-amendments.html (Office of Elections page; Question #2 ballot language, the link labeled SB3219 HD3 CD1, and the two-test approval rule)
+- elections/hi-2026-11/sources/hawaii-constitution-article-vii-section-12.html and hawaii-constitution-article-vii-section-13.html (current Article VII sections; they do not include the resilient infrastructure for shelter and equity bond definition or exclusion; not attached as current_law)
+- elections/hi-2026-11/sources/hawaii-constitution-article-xvii-section-2.html and hawaii-constitution-article-xvii-section-3.html (ratification rule)
+- elections/hi-2026-11/sources/histatewide.pdf and summary.txt (certified statewide totals)
+
+kept the enacting clause, Section 1, Section 2, the proposed Article VII Section 12 text, Section 3, the proposed Article VII Section 13 text, Section 4's ballot question, Section 5, and Section 6
+the bill heading, report title, and the informational description kept out of the clauses; the description page states that it is not legislation
+ballot title on the Office of Elections page kept out of the clauses; the ballot question printed in the bill is the ballot label in election.yaml, and models are not sent the ballot label
+layout spacing inside the bill collapsed to single spaces; line breaks in the HTML were joined
+the HTML prints deleted material in brackets with strike tags, and new material in underline tags; stricken words are kept inside square brackets, including the bill's own brackets around a stricken number, so a renumbered definition can appear as [[2.]] 4.; underscored words are kept without underscore marks
+the HTML includes empty underline tags after "colleges and universities;" in the special-purpose list; those empty tags add no words
+www.capitol.hawaii.gov returned 403 to scripted fetches; the same bill files were saved from data.capitol.hawaii.gov
+Clauses follow the bill's own order.
+Current law was not attached. The California, Kentucky, Kansas, West Virginia, Wyoming, Iowa, Minnesota, New Hampshire, Ohio, Nevada, and Utah November 2026 measure files also leave current_law null.
+The Office of Elections page and the certified summary call the measure Question #2 and ConAm 2. The code in election.yaml is Question 2.
+The Office of Elections page link text is SB3219 HD3 CD1. The archived bill file is the CD1 text, which prints H.D. 3 and C.D. 1.
