@@ -1,10 +1,2689 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Proposed Constitutional Amendment Question 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Committees are Virginia referendum committees whose statement of organization is dated 11/03/2026, is statewide, and whose purpose text names reproductive freedom, marriage, restoration of rights, or Question 1, 2, or 3.
+# Virginia Catholic Conference, LLC is left out because its purpose text does not name one of those questions.
+# Local referendum committees are left out.
+# Raised amounts and contributions are Schedule A rows on the latest filing for each periodic reporting period in the Department of Elections CSV extracts from 2025-01 through 2026-12.
+# A one-day report is included only when its gift is not already on that committee's latest periodic report.
+# A committee whose purpose names more than one statewide question is listed on each, with no raised amount and no itemized gifts.
+# Virginians Against 3 is listed on Question 2 because its purpose text says it opposes the marriage amendment.
+# Committee and donor names are the names on the official filing.
+as_of: '2026-12-24'
+sources:
+  elect:
+    title: Virginia Department of Elections referendum committee statements and campaign-finance CSV extracts
+    url: https://apps.elections.virginia.gov/SBE_CSV/CF/
+    fetched_at: '2026-12-24'
+  soo:
+    title: Virginia referendum committee statements of organization
+    url: https://cf.elections.virginia.gov/Printable/StatementOfOrganization/
+    fetched_at: '2026-12-24'
+measures:
+  Proposed Constitutional Amendment Question 1:
+    committees:
+    - entity: va-c-rc-26-00004
+      side: support
+      source: elect
+      raised_usd: 3404614.81
+    - entity: va-c-rc-26-00013
+      side: oppose
+      source: elect
+      raised_usd: 344401.0
+    - entity: va-c-rc-26-00020
+      side: oppose
+      source: elect
+      raised_usd: 72015.95
+    - entity: va-c-rc-26-00021
+      side: oppose
+      source: elect
+      raised_usd: 897301.47
+    - entity: va-c-rc-26-00023
+      side: oppose
+      source: elect
+      raised_usd: 102787.0
+    - entity: va-c-rc-26-00028
+      side: oppose
+      source: elect
+    - entity: va-c-rc-26-00029
+      side: support
+      source: elect
+      raised_usd: 0.0
+    - entity: va-c-rc-26-00035
+      side: oppose
+      source: elect
+    - entity: va-c-rc-26-00036
+      side: support
+      source: elect
+    - entity: va-c-rc-26-00041
+      side: oppose
+      source: elect
+    contributions:
+    - from: o-planned-parenthood-action-fund-inc
+      to: va-c-rc-26-00004
+      amount_usd: 525000.0
+      source: elect
+    - from: o-planned-parenthood-federation-of-america-inc
+      to: va-c-rc-26-00004
+      amount_usd: 400000.0
+      source: elect
+    - from: o-american-civil-liberties-union-foundation-inc
+      to: va-c-rc-26-00004
+      amount_usd: 400000.0
+      source: elect
+    - from: o-hopewell-fund
+      to: va-c-rc-26-00004
+      amount_usd: 250000.0
+      source: elect
+    - from: o-virginia-league-for-planned-parenthood
+      to: va-c-rc-26-00004
+      amount_usd: 207000.0
+      source: elect
+    - from: va-c-rc-26-00004
+      to: va-c-rc-26-00004
+      amount_usd: 201940.96
+      source: elect
+    - from: o-aclu-of-virginia
+      to: va-c-rc-26-00004
+      amount_usd: 200000.0
+      source: elect
+    - from: o-repro-rising-virginia
+      to: va-c-rc-26-00004
+      amount_usd: 199999.0
+      source: elect
+    - from: va-p-quinn-delaney
+      to: va-c-rc-26-00004
+      amount_usd: 125000.0
+      source: elect
+    - from: o-reproductive-freedom-for-all
+      to: va-c-rc-26-00004
+      amount_usd: 100000.0
+      source: elect
+    - from: o-movement-voter-project
+      to: va-c-rc-26-00004
+      amount_usd: 100000.0
+      source: elect
+    - from: o-american-center
+      to: va-c-rc-26-00004
+      amount_usd: 100000.0
+      source: elect
+    - from: o-aclu-foundation-of-virginia
+      to: va-c-rc-26-00004
+      amount_usd: 75000.0
+      source: elect
+    - from: o-planned-parenthood-advocates-for-dc-maryland-and-nova
+      to: va-c-rc-26-00004
+      amount_usd: 75000.0
+      source: elect
+    - from: o-planned-parenthood-south-atlantic
+      to: va-c-rc-26-00004
+      amount_usd: 75000.0
+      source: elect
+    - from: va-p-s-smith
+      to: va-c-rc-26-00004
+      amount_usd: 50000.0
+      source: elect
+    - from: o-think-big-america
+      to: va-c-rc-26-00004
+      amount_usd: 50000.0
+      source: elect
+    - from: va-p-mary-lamar-reilly
+      to: va-c-rc-26-00004
+      amount_usd: 25000.0
+      source: elect
+    - from: va-p-cecilia-boone
+      to: va-c-rc-26-00004
+      amount_usd: 25000.0
+      source: elect
+    - from: o-friends-of-jennifer-boysko
+      to: va-c-rc-26-00004
+      amount_usd: 10000.0
+      source: elect
+    - from: o-planned-parenthood-of-southern-new-england
+      to: va-c-rc-26-00004
+      amount_usd: 10000.0
+      source: elect
+    - from: o-common-ground-pac
+      to: va-c-rc-26-00004
+      amount_usd: 5000.0
+      source: elect
+    - from: o-planned-parenthood-of-northern-new-england-inc
+      to: va-c-rc-26-00004
+      amount_usd: 5000.0
+      source: elect
+    - from: o-forward-together-pac
+      to: va-c-rc-26-00004
+      amount_usd: 5000.0
+      source: elect
+    - from: o-defend-virginia-pac
+      to: va-c-rc-26-00004
+      amount_usd: 5000.0
+      source: elect
+    - from: o-ffrf-action-fund
+      to: va-c-rc-26-00004
+      amount_usd: 5000.0
+      source: elect
+    - from: va-p-annette-cumming
+      to: va-c-rc-26-00004
+      amount_usd: 5000.0
+      source: elect
+    - from: o-road-to-michigans-future
+      to: va-c-rc-26-00004
+      amount_usd: 5000.0
+      source: elect
+    - from: o-surovell-for-state-senate
+      to: va-c-rc-26-00004
+      amount_usd: 5000.0
+      source: elect
+    - from: va-p-edward-rice
+      to: va-c-rc-26-00004
+      amount_usd: 5000.0
+      source: elect
+    - from: va-p-jill-kapadia
+      to: va-c-rc-26-00004
+      amount_usd: 5000.0
+      source: elect
+    - from: o-planned-parenthood-of-greater-new-york
+      to: va-c-rc-26-00004
+      amount_usd: 5000.0
+      source: elect
+    - from: o-planned-parenthood-of-florida
+      to: va-c-rc-26-00004
+      amount_usd: 5000.0
+      source: elect
+    - from: o-fight-like-hell-pac
+      to: va-c-rc-26-00004
+      amount_usd: 5000.0
+      source: elect
+    - from: va-p-alice-hirata
+      to: va-c-rc-26-00004
+      amount_usd: 4976.23
+      source: elect
+    - from: o-virginia-now
+      to: va-c-rc-26-00004
+      amount_usd: 4000.0
+      source: elect
+    - from: o-planned-parenthood-league-of-massachusetts
+      to: va-c-rc-26-00004
+      amount_usd: 4000.0
+      source: elect
+    - from: va-p-eva-hardy
+      to: va-c-rc-26-00004
+      amount_usd: 3500.0
+      source: elect
+    - from: va-p-sophia-lynn
+      to: va-c-rc-26-00004
+      amount_usd: 3000.0
+      source: elect
+    - from: va-p-laura-miller-meyers
+      to: va-c-rc-26-00004
+      amount_usd: 3000.0
+      source: elect
+    - from: va-p-naomi-aberly
+      to: va-c-rc-26-00004
+      amount_usd: 2500.0
+      source: elect
+    - from: va-p-adalyn-brugger
+      to: va-c-rc-26-00004
+      amount_usd: 2500.0
+      source: elect
+    - from: va-p-jennifer-greenlee
+      to: va-c-rc-26-00004
+      amount_usd: 2500.0
+      source: elect
+    - from: va-p-david-baldacci
+      to: va-c-rc-26-00004
+      amount_usd: 2500.0
+      source: elect
+    - from: va-p-rachel-galbraith
+      to: va-c-rc-26-00004
+      amount_usd: 2500.0
+      source: elect
+    - from: o-friends-of-charniele-herring
+      to: va-c-rc-26-00004
+      amount_usd: 2500.0
+      source: elect
+    - from: va-p-lisa-ellis
+      to: va-c-rc-26-00004
+      amount_usd: 2500.0
+      source: elect
+    - from: va-p-nina-weissberg
+      to: va-c-rc-26-00004
+      amount_usd: 2129.73
+      source: elect
+    - from: va-p-margaret-vanderhye
+      to: va-c-rc-26-00004
+      amount_usd: 2000.0
+      source: elect
+    - from: va-p-jennifer-kaufman
+      to: va-c-rc-26-00004
+      amount_usd: 2000.0
+      source: elect
+    - from: va-p-james-tyson
+      to: va-c-rc-26-00004
+      amount_usd: 1500.0
+      source: elect
+    - from: va-p-lucile-miller
+      to: va-c-rc-26-00004
+      amount_usd: 1500.0
+      source: elect
+    - from: va-p-joan-peterson
+      to: va-c-rc-26-00004
+      amount_usd: 1025.0
+      source: elect
+    - from: va-p-achamma-chacko
+      to: va-c-rc-26-00004
+      amount_usd: 1002.0
+      source: elect
+    - from: va-p-martin-chapman
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-elizabeth-allen
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: o-the-virginia-forward-pac
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-dorothy-mcauliffe
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-shirley-bloomquist
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-wendy-brown
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-karen-duval
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-lisa-roday
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-blair-williamson
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-rachel-flynn
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-jennie-o-holleran
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-jeanne-morency
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-carolyn-burns
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-marianne-radcliff
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: o-mcclellan-for-congress
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-virginia-daugherty
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-heather-mutz
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-elizabeth-huber
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-jennifer-lesko
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-gerald-scholder
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-frances-crutchfield
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-tarina-keene
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-paige-goodpasture
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-ann-heerens
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-mindy-robertson
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-elizabeth-carrier
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-james-price
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-marc-purintun
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-kunal-kumar
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-naomi-cassirer
+      to: va-c-rc-26-00004
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-temple-basham
+      to: va-c-rc-26-00004
+      amount_usd: 975.0
+      source: elect
+    - from: va-p-herschel-kanter
+      to: va-c-rc-26-00004
+      amount_usd: 875.0
+      source: elect
+    - from: va-p-suzanne-peck
+      to: va-c-rc-26-00004
+      amount_usd: 750.0
+      source: elect
+    - from: va-p-joseph-papa
+      to: va-c-rc-26-00004
+      amount_usd: 607.89
+      source: elect
+    - from: va-p-megan-cassidy
+      to: va-c-rc-26-00004
+      amount_usd: 547.12
+      source: elect
+    - from: va-p-martha-rubenstein
+      to: va-c-rc-26-00004
+      amount_usd: 547.12
+      source: elect
+    - from: va-p-sonyia-elder
+      to: va-c-rc-26-00004
+      amount_usd: 536.41
+      source: elect
+    - from: va-p-sue-ann-messmer
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-sarah-haynes
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-ronald-abramson
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-polly-warner
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-nancy-eberhardt
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-ann-marie-elles
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-alison-farmer
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-sally-meyers
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-wendy-klein
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-sheila-corcoran
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-marc-lockhart
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-suzanne-larson
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-jeri-finard
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-susan-miller
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-robert-rizzi
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-janet-nelson
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-mary-ann-turner
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-leslie-strickler
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-lezlie-mcbride
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-louise-mcnamee
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-bradley-beychok
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-william-mansell
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-derry-miller
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-amy-eckert
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: o-deeds-for-state-senate
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-evelyn-tomaszewski
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-lori-smithson
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-cicely-powell
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-fritz-berry
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-carolyn-beach
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-brittaney-swift
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-mary-sisson-vaughan
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-ellen-brock
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-susan-lockhart
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-dawn-beckman
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-louisa-schneider
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-kelsey-salley
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-karin-buettner
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-dana-rose
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-alexandra-tate
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-andrea-bridgeman
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-john-hall
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-jeffrey-munns
+      to: va-c-rc-26-00004
+      amount_usd: 500.0
+      source: elect
+    - from: o-planned-parenthood-advocates-of-virginia-inc
+      to: va-c-rc-26-00004
+      amount_usd: 400.0
+      source: elect
+    - from: va-p-patricia-hyer
+      to: va-c-rc-26-00004
+      amount_usd: 350.0
+      source: elect
+    - from: va-p-jane-limmer
+      to: va-c-rc-26-00004
+      amount_usd: 305.0
+      source: elect
+    - from: va-p-rebecca-horton
+      to: va-c-rc-26-00004
+      amount_usd: 300.0
+      source: elect
+    - from: va-p-donna-shafer
+      to: va-c-rc-26-00004
+      amount_usd: 300.0
+      source: elect
+    - from: va-p-eugenia-anderson-ellis
+      to: va-c-rc-26-00004
+      amount_usd: 300.0
+      source: elect
+    - from: va-p-duncan-blair
+      to: va-c-rc-26-00004
+      amount_usd: 281.53
+      source: elect
+    - from: va-p-christine-west
+      to: va-c-rc-26-00004
+      amount_usd: 280.12
+      source: elect
+    - from: va-p-han-jones
+      to: va-c-rc-26-00004
+      amount_usd: 252.64
+      source: elect
+    - from: va-p-gordon-virgo
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-jamie-lockhart
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-may-nivar
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-margaret-maley
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-lisa-ebeling
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-ann-slaughter
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-vineeta-shah
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-wendy-martin
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-j-c-miller
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-robert-galgano
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-william-love
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-jeanette-hall
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-jennifer-williams
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-james-bierman
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-robert-brink
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-michael-scheinberg
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-laura-meyers
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-karen-raschke
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-elizabeth-king
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-zakiya-thomas
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-vanessa-fowlkes
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-susan-kornstein
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-tamara-kreinin
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-liz-bryant
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-lee-krumbein
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-maureen-choudhury
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-patrick-belisle
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-laura-bacon
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-penny-morrill
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-karol-gray
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-leanne-yanni
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-sonal-sheth
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-james-hingeley
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-amy-friedrich-karnik
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-mary-pasco
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-susan-kreikamp
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-karen-moran
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-katharine-webb
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-teresa-gancsos
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-penny-holmes
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-al-strickler
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-ann-moline
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-pamela-cipriano
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-susan-wolver
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-chelsea-haynes
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-dee-ann-remo
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-rachel-mckenna
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-patricia-vokoun
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-bob-kresek
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-heather-hawkins
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-leslie-kerman
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-kannan-srinivasan
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-amy-meadows
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-caran-mckee
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-kelly-green-kahn
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-adelaide-o-brien
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-jacqueline-cohen
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: o-holly-seibold-for-delegate
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-dace-svikis-pickens
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-brian-dixon
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-mark-whitney
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-susan-davenport
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-linda-wilkinson
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-paige-turner-holbert
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-linda-perriello
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-laura-davidson
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-annie-kasper
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-mary-ellen-pauli
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-julia-wolver
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-jessica-demay
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-holland-williams
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-sarah-peterson
+      to: va-c-rc-26-00004
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-caroline-symington
+      to: va-c-rc-26-00004
+      amount_usd: 228.08
+      source: elect
+    - from: va-p-elizabeth-gilchrist
+      to: va-c-rc-26-00004
+      amount_usd: 225.0
+      source: elect
+    - from: va-p-mary-olivia-rentner
+      to: va-c-rc-26-00004
+      amount_usd: 222.5
+      source: elect
+    - from: va-p-david-wray
+      to: va-c-rc-26-00004
+      amount_usd: 211.0
+      source: elect
+    - from: va-p-lauren-downey
+      to: va-c-rc-26-00004
+      amount_usd: 204.86
+      source: elect
+    - from: va-p-patricia-edinboro
+      to: va-c-rc-26-00004
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-leigh-feller
+      to: va-c-rc-26-00004
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-carrie-jamison
+      to: va-c-rc-26-00004
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-anthony-postert
+      to: va-c-rc-26-00004
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-rick-middleton
+      to: va-c-rc-26-00004
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-jenny-craddock
+      to: va-c-rc-26-00004
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-monica-markelz
+      to: va-c-rc-26-00004
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-leonore-nadler
+      to: va-c-rc-26-00004
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-patricia-carroll
+      to: va-c-rc-26-00004
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-richard-keckler
+      to: va-c-rc-26-00004
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-soma-pradhan
+      to: va-c-rc-26-00004
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-willoughby-obenchain
+      to: va-c-rc-26-00004
+      amount_usd: 180.0
+      source: elect
+    - from: va-p-karin-kirchoff
+      to: va-c-rc-26-00004
+      amount_usd: 177.31
+      source: elect
+    - from: va-p-gail-deady
+      to: va-c-rc-26-00004
+      amount_usd: 158.02
+      source: elect
+    - from: va-p-tracy-baynard
+      to: va-c-rc-26-00004
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-catherine-barnes
+      to: va-c-rc-26-00004
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-nancy-whitehurst
+      to: va-c-rc-26-00004
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-sheri-wilson
+      to: va-c-rc-26-00004
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-irwin-williams
+      to: va-c-rc-26-00004
+      amount_usd: 147.74
+      source: elect
+    - from: va-p-katherine-hoffman
+      to: va-c-rc-26-00004
+      amount_usd: 140.0
+      source: elect
+    - from: va-p-sandra-middleton
+      to: va-c-rc-26-00004
+      amount_usd: 131.35
+      source: elect
+    - from: va-p-irene-shin
+      to: va-c-rc-26-00004
+      amount_usd: 129.8
+      source: elect
+    - from: va-p-hillary-weisman
+      to: va-c-rc-26-00004
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-susan-hopkins
+      to: va-c-rc-26-00004
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-karis-hastings
+      to: va-c-rc-26-00004
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-ann-gardner
+      to: va-c-rc-26-00004
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-anne-goldberg
+      to: va-c-rc-26-00004
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-miriam-davidow
+      to: va-c-rc-26-00004
+      amount_usd: 123.89
+      source: elect
+    - from: va-p-ryley-trahan
+      to: va-c-rc-26-00004
+      amount_usd: 120.26
+      source: elect
+    - from: va-p-cynthia-cobbs
+      to: va-c-rc-26-00004
+      amount_usd: 115.27
+      source: elect
+    - from: va-p-katie-tyson
+      to: va-c-rc-26-00004
+      amount_usd: 109.97
+      source: elect
+    - from: va-p-sara-cooney
+      to: va-c-rc-26-00004
+      amount_usd: 102.7
+      source: elect
+    - from: va-p-joanie-hunn
+      to: va-c-rc-26-00004
+      amount_usd: 100.0
+      source: elect
+    - from: va-p-aidan-desmarais
+      to: va-c-rc-26-00004
+      amount_usd: 100.0
+      source: elect
+    - from: va-p-lisa-halberstadt
+      to: va-c-rc-26-00004
+      amount_usd: 100.0
+      source: elect
+    - from: va-p-bernice-spichiger
+      to: va-c-rc-26-00004
+      amount_usd: 100.0
+      source: elect
+    - from: va-p-lynda-white
+      to: va-c-rc-26-00004
+      amount_usd: 100.0
+      source: elect
+    - from: va-p-elizabeth-little
+      to: va-c-rc-26-00004
+      amount_usd: 75.0
+      source: elect
+    - from: va-p-melissa-dart
+      to: va-c-rc-26-00004
+      amount_usd: 65.49
+      source: elect
+    - from: va-p-kara-silva
+      to: va-c-rc-26-00004
+      amount_usd: 62.28
+      source: elect
+    - from: va-p-martha-cusick
+      to: va-c-rc-26-00004
+      amount_usd: 50.0
+      source: elect
+    - from: va-p-stephanie-cross
+      to: va-c-rc-26-00004
+      amount_usd: 50.0
+      source: elect
+    - from: va-p-ellen-lucas
+      to: va-c-rc-26-00004
+      amount_usd: 50.0
+      source: elect
+    - from: va-p-steven-mitchell
+      to: va-c-rc-26-00004
+      amount_usd: 50.0
+      source: elect
+    - from: va-p-katharine-harbury
+      to: va-c-rc-26-00004
+      amount_usd: 50.0
+      source: elect
+    - from: va-p-charlotte-brody
+      to: va-c-rc-26-00004
+      amount_usd: 50.0
+      source: elect
+    - from: va-p-arnold-miller
+      to: va-c-rc-26-00004
+      amount_usd: 50.0
+      source: elect
+    - from: va-p-samuel-rosen
+      to: va-c-rc-26-00004
+      amount_usd: 40.01
+      source: elect
+    - from: va-p-amanda-st-john
+      to: va-c-rc-26-00004
+      amount_usd: 35.77
+      source: elect
+    - from: va-p-susan-tatum
+      to: va-c-rc-26-00004
+      amount_usd: 35.0
+      source: elect
+    - from: va-p-amy-unger
+      to: va-c-rc-26-00004
+      amount_usd: 31.53
+      source: elect
+    - from: va-p-mary-anderson
+      to: va-c-rc-26-00004
+      amount_usd: 26.23
+      source: elect
+    - from: va-p-cheryl-outland
+      to: va-c-rc-26-00004
+      amount_usd: 25.0
+      source: elect
+    - from: va-p-laura-buckwald
+      to: va-c-rc-26-00004
+      amount_usd: 25.0
+      source: elect
+    - from: va-p-joy-williams
+      to: va-c-rc-26-00004
+      amount_usd: 10.0
+      source: elect
+    - from: o-the-family-foundation
+      to: va-c-rc-26-00013
+      amount_usd: 294136.0
+      source: elect
+    - from: o-virginia-for-fair-maps
+      to: va-c-rc-26-00013
+      amount_usd: 45000.0
+      source: elect
+    - from: o-the-family-foundation-action
+      to: va-c-rc-26-00013
+      amount_usd: 5265.0
+      source: elect
+    - from: o-aaplog-action
+      to: va-c-rc-26-00020
+      amount_usd: 72015.95
+      source: elect
+    - from: o-virginia-catholic-conference-llc
+      to: va-c-rc-26-00021
+      amount_usd: 350000.0
+      source: elect
+    - from: o-virginia-society-for-human-life
+      to: va-c-rc-26-00021
+      amount_usd: 105000.0
+      source: elect
+    - from: o-knights-of-columbus
+      to: va-c-rc-26-00021
+      amount_usd: 100000.0
+      source: elect
+    - from: o-the-church-of-jesus-christ-of-latter-day-saints
+      to: va-c-rc-26-00021
+      amount_usd: 100000.0
+      source: elect
+    - from: o-catholic-diocese-of-arlington
+      to: va-c-rc-26-00021
+      amount_usd: 33000.0
+      source: elect
+    - from: o-virginia-catholic-conference
+      to: va-c-rc-26-00021
+      amount_usd: 25000.0
+      source: elect
+    - from: o-st-john-the-apostle-catholic-church
+      to: va-c-rc-26-00021
+      amount_usd: 25000.0
+      source: elect
+    - from: o-st-raymond-of-penafort-catholic-church
+      to: va-c-rc-26-00021
+      amount_usd: 20000.0
+      source: elect
+    - from: va-p-mariano-diaz-bonilla
+      to: va-c-rc-26-00021
+      amount_usd: 10000.0
+      source: elect
+    - from: o-st-louis-catholic-church-school
+      to: va-c-rc-26-00021
+      amount_usd: 10000.0
+      source: elect
+    - from: va-p-st-elizabeth-ann-seton-catholic-church
+      to: va-c-rc-26-00021
+      amount_usd: 10000.0
+      source: elect
+    - from: o-st-rita-church
+      to: va-c-rc-26-00021
+      amount_usd: 10000.0
+      source: elect
+    - from: va-p-rev-john-de-celles
+      to: va-c-rc-26-00021
+      amount_usd: 10000.0
+      source: elect
+    - from: va-p-jedidiah-shirey
+      to: va-c-rc-26-00021
+      amount_usd: 5416.98
+      source: elect
+    - from: va-p-carolyn-vaseghi
+      to: va-c-rc-26-00021
+      amount_usd: 5208.65
+      source: elect
+    - from: va-p-mark-weber
+      to: va-c-rc-26-00021
+      amount_usd: 5000.0
+      source: elect
+    - from: va-p-george-vaseghi
+      to: va-c-rc-26-00021
+      amount_usd: 5000.0
+      source: elect
+    - from: va-p-teresa-cotter
+      to: va-c-rc-26-00021
+      amount_usd: 5000.0
+      source: elect
+    - from: o-st-anthony-of-padua-catholic-church
+      to: va-c-rc-26-00021
+      amount_usd: 3000.0
+      source: elect
+    - from: va-p-elaine-ventura
+      to: va-c-rc-26-00021
+      amount_usd: 3000.0
+      source: elect
+    - from: va-p-jean-beatty
+      to: va-c-rc-26-00021
+      amount_usd: 2604.8
+      source: elect
+    - from: va-p-andrew-buonopane
+      to: va-c-rc-26-00021
+      amount_usd: 2083.65
+      source: elect
+    - from: va-p-dan-boyer
+      to: va-c-rc-26-00021
+      amount_usd: 2083.65
+      source: elect
+    - from: va-p-mary-w-peppiatt
+      to: va-c-rc-26-00021
+      amount_usd: 2083.65
+      source: elect
+    - from: va-p-nina-newton
+      to: va-c-rc-26-00021
+      amount_usd: 2083.65
+      source: elect
+    - from: va-p-marcella-hadeed
+      to: va-c-rc-26-00021
+      amount_usd: 2000.0
+      source: elect
+    - from: va-p-cathy-ruse
+      to: va-c-rc-26-00021
+      amount_usd: 2000.0
+      source: elect
+    - from: va-p-daniel-rice
+      to: va-c-rc-26-00021
+      amount_usd: 2000.0
+      source: elect
+    - from: va-p-joseph-bergida
+      to: va-c-rc-26-00021
+      amount_usd: 2000.0
+      source: elect
+    - from: va-p-elizabeth-crnkovich
+      to: va-c-rc-26-00021
+      amount_usd: 1521.15
+      source: elect
+    - from: va-p-jane-kennedy
+      to: va-c-rc-26-00021
+      amount_usd: 1500.0
+      source: elect
+    - from: va-p-karen-shufflebarger
+      to: va-c-rc-26-00021
+      amount_usd: 1041.98
+      source: elect
+    - from: va-p-mike-dabadie
+      to: va-c-rc-26-00021
+      amount_usd: 1041.98
+      source: elect
+    - from: va-p-kathryn-cerroni
+      to: va-c-rc-26-00021
+      amount_usd: 1041.98
+      source: elect
+    - from: va-p-jeb-donelan
+      to: va-c-rc-26-00021
+      amount_usd: 1041.98
+      source: elect
+    - from: o-nativity-catholic-church
+      to: va-c-rc-26-00021
+      amount_usd: 1041.98
+      source: elect
+    - from: va-p-thomas-harrington
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-robert-mcdonnell
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-lynn-mcdowell
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-nancy-rosas
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-maria-blazevich
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-margaret-hogan
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-constance-donnelly
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-lindsey-bachman
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-john-de-celles
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-susan-valentine
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: o-st-katherine-drexel-mission
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: o-st-stephen-the-martyr-church
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-michaela-nicoloso
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-brian-bashista
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-nathaniel-zebrowski
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-christopher-murphy
+      to: va-c-rc-26-00021
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-stephen-shook
+      to: va-c-rc-26-00021
+      amount_usd: 833.96
+      source: elect
+    - from: va-p-timothy-boley
+      to: va-c-rc-26-00021
+      amount_usd: 521.15
+      source: elect
+    - from: va-p-deborah-whrlan
+      to: va-c-rc-26-00021
+      amount_usd: 521.15
+      source: elect
+    - from: va-p-patricia-logue
+      to: va-c-rc-26-00021
+      amount_usd: 521.15
+      source: elect
+    - from: va-p-mary-sue-himpler
+      to: va-c-rc-26-00021
+      amount_usd: 521.15
+      source: elect
+    - from: va-p-joellen-shook
+      to: va-c-rc-26-00021
+      amount_usd: 521.15
+      source: elect
+    - from: va-p-christine-frederick
+      to: va-c-rc-26-00021
+      amount_usd: 521.15
+      source: elect
+    - from: va-p-joseph-connor
+      to: va-c-rc-26-00021
+      amount_usd: 521.15
+      source: elect
+    - from: va-p-carole-morris
+      to: va-c-rc-26-00021
+      amount_usd: 521.15
+      source: elect
+    - from: va-p-kevin-roberts
+      to: va-c-rc-26-00021
+      amount_usd: 521.15
+      source: elect
+    - from: va-p-mark-sweeney
+      to: va-c-rc-26-00021
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-christopher-durel
+      to: va-c-rc-26-00021
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-sarah-moore
+      to: va-c-rc-26-00021
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-margaret-kabeiseman
+      to: va-c-rc-26-00021
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-robert-stoddart
+      to: va-c-rc-26-00021
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-dawn-beutner
+      to: va-c-rc-26-00021
+      amount_usd: 438.13
+      source: elect
+    - from: va-p-claudia-giknavorian
+      to: va-c-rc-26-00021
+      amount_usd: 416.98
+      source: elect
+    - from: va-p-william-keane
+      to: va-c-rc-26-00021
+      amount_usd: 300.0
+      source: elect
+    - from: va-p-jennifer-gallagher
+      to: va-c-rc-26-00021
+      amount_usd: 260.73
+      source: elect
+    - from: va-p-michael-siewers
+      to: va-c-rc-26-00021
+      amount_usd: 260.73
+      source: elect
+    - from: va-p-margaret-wheeler
+      to: va-c-rc-26-00021
+      amount_usd: 260.73
+      source: elect
+    - from: va-p-brenda-kerner
+      to: va-c-rc-26-00021
+      amount_usd: 208.96
+      source: elect
+    - from: va-p-robert-whearty
+      to: va-c-rc-26-00021
+      amount_usd: 208.65
+      source: elect
+    - from: va-p-lamont-wade
+      to: va-c-rc-26-00021
+      amount_usd: 208.65
+      source: elect
+    - from: va-p-robert-peace
+      to: va-c-rc-26-00021
+      amount_usd: 208.65
+      source: elect
+    - from: va-p-roxana-genovese
+      to: va-c-rc-26-00021
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-susan-muskett
+      to: va-c-rc-26-00021
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-robert-lee
+      to: va-c-rc-26-00021
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-raymond-goins
+      to: va-c-rc-26-00021
+      amount_usd: 197.19
+      source: elect
+    - from: va-p-pia-pell
+      to: va-c-rc-26-00021
+      amount_usd: 156.56
+      source: elect
+    - from: va-p-dennis-kleinmann
+      to: va-c-rc-26-00021
+      amount_usd: 156.56
+      source: elect
+    - from: va-p-william-kelley
+      to: va-c-rc-26-00021
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-christopher-buckner
+      to: va-c-rc-26-00021
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-michael-corrigan
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-elizabeth-spoth
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-carolyn-moore
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-craig-bowden
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-greg-kava
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-richard-hill
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-susan-c-autry
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-mary-hyland
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-ann-doss
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-jennifer-campbell
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-nancy-e-rector
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-rebecca-davis
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-tami-chrans
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-fr-kevin-dansereau
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-john-sitka
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-thomas-valentine
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-anita-and-pete-bernier
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-jim-and-liz-hildebrand
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-gary-a-sjurset
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-herve-leboeuf-iii
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-vincent-drouillard
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: va-p-amy-dupre
+      to: va-c-rc-26-00021
+      amount_usd: 104.48
+      source: elect
+    - from: o-virginia-society-for-human-life-2
+      to: va-c-rc-26-00023
+      amount_usd: 16000.0
+      source: elect
+    - from: va-p-daniel-cotter
+      to: va-c-rc-26-00023
+      amount_usd: 10025.0
+      source: elect
+    - from: va-p-valerie-allridge
+      to: va-c-rc-26-00023
+      amount_usd: 10000.0
+      source: elect
+    - from: va-p-jonathan-loo
+      to: va-c-rc-26-00023
+      amount_usd: 9000.0
+      source: elect
+    - from: o-virginia-society-for-huyman-life
+      to: va-c-rc-26-00023
+      amount_usd: 7000.0
+      source: elect
+    - from: va-p-james-cruse
+      to: va-c-rc-26-00023
+      amount_usd: 6025.0
+      source: elect
+    - from: va-p-anne-mcevoy
+      to: va-c-rc-26-00023
+      amount_usd: 5000.0
+      source: elect
+    - from: va-p-todd-vander-pol
+      to: va-c-rc-26-00023
+      amount_usd: 2000.0
+      source: elect
+    - from: va-p-deborah-simmon
+      to: va-c-rc-26-00023
+      amount_usd: 2000.0
+      source: elect
+    - from: va-p-john-pulju
+      to: va-c-rc-26-00023
+      amount_usd: 1525.0
+      source: elect
+    - from: va-p-suzanne-helderman
+      to: va-c-rc-26-00023
+      amount_usd: 1275.0
+      source: elect
+    - from: va-p-frederick-wood
+      to: va-c-rc-26-00023
+      amount_usd: 1025.0
+      source: elect
+    - from: va-p-michael-tyrrell
+      to: va-c-rc-26-00023
+      amount_usd: 1025.0
+      source: elect
+    - from: va-p-mary-babkirk
+      to: va-c-rc-26-00023
+      amount_usd: 1025.0
+      source: elect
+    - from: va-p-james-foster
+      to: va-c-rc-26-00023
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-gerald-scott
+      to: va-c-rc-26-00023
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-marietta-bernot
+      to: va-c-rc-26-00023
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-maria-blazevich
+      to: va-c-rc-26-00023
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-gail-gilligan
+      to: va-c-rc-26-00023
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-jeffrey-sexton
+      to: va-c-rc-26-00023
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-robert-crnkovich
+      to: va-c-rc-26-00023
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-richard-corrigan
+      to: va-c-rc-26-00023
+      amount_usd: 750.0
+      source: elect
+    - from: va-p-norman-huff
+      to: va-c-rc-26-00023
+      amount_usd: 625.0
+      source: elect
+    - from: va-p-margaret-lereche
+      to: va-c-rc-26-00023
+      amount_usd: 525.0
+      source: elect
+    - from: va-p-dancy-cowan
+      to: va-c-rc-26-00023
+      amount_usd: 525.0
+      source: elect
+    - from: va-p-warren-coburn
+      to: va-c-rc-26-00023
+      amount_usd: 525.0
+      source: elect
+    - from: va-p-barbara-young
+      to: va-c-rc-26-00023
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-robin-hellmuth
+      to: va-c-rc-26-00023
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-robert-muller
+      to: va-c-rc-26-00023
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-randall-o-bannon
+      to: va-c-rc-26-00023
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-louis-degrace
+      to: va-c-rc-26-00023
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-margaret-hogan
+      to: va-c-rc-26-00023
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-marie-thomas
+      to: va-c-rc-26-00023
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-david-chen
+      to: va-c-rc-26-00023
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-gary-thomas
+      to: va-c-rc-26-00023
+      amount_usd: 400.0
+      source: elect
+    - from: va-p-aubrey-bourgeois
+      to: va-c-rc-26-00023
+      amount_usd: 400.0
+      source: elect
+    - from: va-p-catherine-elliott
+      to: va-c-rc-26-00023
+      amount_usd: 400.0
+      source: elect
+    - from: va-p-drake-hoffman
+      to: va-c-rc-26-00023
+      amount_usd: 325.0
+      source: elect
+    - from: va-p-edna-mason
+      to: va-c-rc-26-00023
+      amount_usd: 325.0
+      source: elect
+    - from: va-p-curtis-stone
+      to: va-c-rc-26-00023
+      amount_usd: 300.0
+      source: elect
+    - from: va-p-james-berger
+      to: va-c-rc-26-00023
+      amount_usd: 300.0
+      source: elect
+    - from: va-p-regina-martin
+      to: va-c-rc-26-00023
+      amount_usd: 300.0
+      source: elect
+    - from: va-p-robert-kane
+      to: va-c-rc-26-00023
+      amount_usd: 300.0
+      source: elect
+    - from: va-p-llewellyn-kitchin
+      to: va-c-rc-26-00023
+      amount_usd: 300.0
+      source: elect
+    - from: va-p-george-mehan
+      to: va-c-rc-26-00023
+      amount_usd: 275.0
+      source: elect
+    - from: va-p-monique-baroudi
+      to: va-c-rc-26-00023
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-richard-snow
+      to: va-c-rc-26-00023
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-margaret-mayer
+      to: va-c-rc-26-00023
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-gerald-frazier
+      to: va-c-rc-26-00023
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-tim-hayes
+      to: va-c-rc-26-00023
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-mike-rupar
+      to: va-c-rc-26-00023
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-nancy-almasi
+      to: va-c-rc-26-00023
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-joseph-gorski
+      to: va-c-rc-26-00023
+      amount_usd: 225.0
+      source: elect
+    - from: va-p-ann-smith
+      to: va-c-rc-26-00023
+      amount_usd: 225.0
+      source: elect
+    - from: va-p-joseph-marotta
+      to: va-c-rc-26-00023
+      amount_usd: 225.0
+      source: elect
+    - from: va-p-phillip-mcdonald
+      to: va-c-rc-26-00023
+      amount_usd: 225.0
+      source: elect
+    - from: va-p-william-croft
+      to: va-c-rc-26-00023
+      amount_usd: 225.0
+      source: elect
+    - from: va-p-lynn-dimeo
+      to: va-c-rc-26-00023
+      amount_usd: 225.0
+      source: elect
+    - from: va-p-david-garner
+      to: va-c-rc-26-00023
+      amount_usd: 225.0
+      source: elect
+    - from: va-p-albert-mackay
+      to: va-c-rc-26-00023
+      amount_usd: 215.0
+      source: elect
+    - from: va-p-loyd-adams
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-kathleen-akridge
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-jean-wilder
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-mary-ruth-walker
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-claire-grendahl
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-gary-ball
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-hannah-helmer
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-christine-starnes
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-carl-snedeker
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-cindy-shirley
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-robert-pauli
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-timothy-malone
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-ellen-fleming
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-robert-demarcellus
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-jean-dudley
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-barbara-constable
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-randy-hubbard
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-jerry-lambert
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-randall-wyant
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-lucynda-carlton
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-steve-gick
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-teresa-hopkins
+      to: va-c-rc-26-00023
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-frederick-teskin
+      to: va-c-rc-26-00023
+      amount_usd: 175.0
+      source: elect
+    - from: va-p-douglas-barylski
+      to: va-c-rc-26-00023
+      amount_usd: 175.0
+      source: elect
+    - from: va-p-patricia-langley
+      to: va-c-rc-26-00023
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-james-carney
+      to: va-c-rc-26-00023
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-robert-cross
+      to: va-c-rc-26-00023
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-paul-fischer
+      to: va-c-rc-26-00023
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-thomas-hostitler
+      to: va-c-rc-26-00023
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-william-jackson
+      to: va-c-rc-26-00023
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-jacqueline-richards
+      to: va-c-rc-26-00023
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-jane-robinson
+      to: va-c-rc-26-00023
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-mary-dyer
+      to: va-c-rc-26-00023
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-james-shipe
+      to: va-c-rc-26-00023
+      amount_usd: 145.0
+      source: elect
+    - from: va-p-charles-wassum
+      to: va-c-rc-26-00023
+      amount_usd: 127.0
+      source: elect
+    - from: va-p-kathleen-sweeney
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-theodore-hendry
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-kathy-binns
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-thomas-boor
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-mary-shroeyer
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-david-ralston
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-lincoln-oliphant
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-shiela-mutter
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-suzanne-filliaggi
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-rita-dowling
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-daniel-dixon
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-andrea-delvecchio
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-diane-goulet
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-andrew-murphy
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-joseph-ingram
+      to: va-c-rc-26-00023
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-edward-laclare
+      to: va-c-rc-26-00023
+      amount_usd: 100.0
+      source: elect
+    - from: va-p-janet-marafino
+      to: va-c-rc-26-00023
+      amount_usd: 75.0
+      source: elect
+    - from: va-p-maureen-talbot
+      to: va-c-rc-26-00023
+      amount_usd: 75.0
+      source: elect
+    - from: va-p-sharon-patrick
+      to: va-c-rc-26-00023
+      amount_usd: 50.0
+      source: elect
+    - from: va-p-john-clemente
+      to: va-c-rc-26-00023
+      amount_usd: 50.0
+      source: elect
+    - from: va-p-james-reid
+      to: va-c-rc-26-00023
+      amount_usd: 50.0
+      source: elect
+    - from: va-p-william-canavan
+      to: va-c-rc-26-00023
+      amount_usd: 50.0
+      source: elect
+    - from: va-p-joanne-di-toro
+      to: va-c-rc-26-00023
+      amount_usd: 50.0
+      source: elect
+  Proposed Constitutional Amendment Question 2:
+    committees:
+    - entity: va-c-rc-26-00010
+      side: support
+      source: elect
+      raised_usd: 502933.3
+    - entity: va-c-rc-26-00025
+      side: oppose
+      source: elect
+      raised_usd: 37000.0
+    - entity: va-c-rc-26-00028
+      side: oppose
+      source: elect
+    - entity: va-c-rc-26-00032
+      side: support
+      source: elect
+      raised_usd: 0.0
+    - entity: va-c-rc-26-00035
+      side: oppose
+      source: elect
+    - entity: va-c-rc-26-00036
+      side: support
+      source: elect
+    - entity: va-c-rc-26-00041
+      side: oppose
+      source: elect
+    contributions:
+    - from: va-p-reginald-brown
+      to: va-c-rc-26-00010
+      amount_usd: 100000.0
+      source: elect
+    - from: o-centerline-liberties-inc
+      to: va-c-rc-26-00010
+      amount_usd: 90000.0
+      source: elect
+    - from: o-new-virginia-majority
+      to: va-c-rc-26-00010
+      amount_usd: 68143.29
+      source: elect
+    - from: o-american-civil-liberties-union-of-virginia
+      to: va-c-rc-26-00010
+      amount_usd: 50000.0
+      source: elect
+    - from: o-american-civil-liberties-union-inc
+      to: va-c-rc-26-00010
+      amount_usd: 50000.0
+      source: elect
+    - from: o-human-rights-campaign
+      to: va-c-rc-26-00010
+      amount_usd: 35000.0
+      source: elect
+    - from: o-glbtq-legal-advocates-defenders
+      to: va-c-rc-26-00010
+      amount_usd: 25000.0
+      source: elect
+    - from: va-p-s-smith
+      to: va-c-rc-26-00010
+      amount_usd: 25000.0
+      source: elect
+    - from: va-p-jeffrey-foldvik
+      to: va-c-rc-26-00010
+      amount_usd: 24000.0
+      source: elect
+    - from: va-p-paula-dubberly
+      to: va-c-rc-26-00010
+      amount_usd: 3000.0
+      source: elect
+    - from: va-p-neal-tilghman
+      to: va-c-rc-26-00010
+      amount_usd: 2500.0
+      source: elect
+    - from: va-p-rich-ross
+      to: va-c-rc-26-00010
+      amount_usd: 2500.0
+      source: elect
+    - from: va-p-adam-sanderson
+      to: va-c-rc-26-00010
+      amount_usd: 2500.0
+      source: elect
+    - from: va-p-marc-purintun
+      to: va-c-rc-26-00010
+      amount_usd: 1250.0
+      source: elect
+    - from: va-p-steven-boughton
+      to: va-c-rc-26-00010
+      amount_usd: 1250.0
+      source: elect
+    - from: va-p-eva-hardy
+      to: va-c-rc-26-00010
+      amount_usd: 1250.0
+      source: elect
+    - from: va-p-michael-schewel
+      to: va-c-rc-26-00010
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-cynthia-dahlin
+      to: va-c-rc-26-00010
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-mark-tyndall
+      to: va-c-rc-26-00010
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-bruce-reider
+      to: va-c-rc-26-00010
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-william-smith
+      to: va-c-rc-26-00010
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-mary-bonauto
+      to: va-c-rc-26-00010
+      amount_usd: 1000.0
+      source: elect
+    - from: o-hirschkop-family-fund
+      to: va-c-rc-26-00010
+      amount_usd: 1000.0
+      source: elect
+    - from: o-krizek-for-delegate
+      to: va-c-rc-26-00010
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-matthew-gray-keeling
+      to: va-c-rc-26-00010
+      amount_usd: 561.2
+      source: elect
+    - from: o-equality-virginia-advocates
+      to: va-c-rc-26-00010
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-j-catesby-saunders-devol
+      to: va-c-rc-26-00010
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-michelle-huff
+      to: va-c-rc-26-00010
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-matthew-crouch
+      to: va-c-rc-26-00010
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-joseph-papa
+      to: va-c-rc-26-00010
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-arlene-bright-allard
+      to: va-c-rc-26-00010
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-sara-scherr
+      to: va-c-rc-26-00010
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-joseph-fuld
+      to: va-c-rc-26-00010
+      amount_usd: 500.0
+      source: elect
+    - from: o-deeds-for-senate
+      to: va-c-rc-26-00010
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-elizabeth-fogarty
+      to: va-c-rc-26-00010
+      amount_usd: 436.61
+      source: elect
+    - from: va-p-roberta-finkelstein
+      to: va-c-rc-26-00010
+      amount_usd: 400.0
+      source: elect
+    - from: va-p-janet-lewis
+      to: va-c-rc-26-00010
+      amount_usd: 400.0
+      source: elect
+    - from: va-p-jennifer-kaufman
+      to: va-c-rc-26-00010
+      amount_usd: 375.0
+      source: elect
+    - from: va-p-steven-pulley
+      to: va-c-rc-26-00010
+      amount_usd: 375.0
+      source: elect
+    - from: va-p-andrea-weber
+      to: va-c-rc-26-00010
+      amount_usd: 300.0
+      source: elect
+    - from: va-p-bruce-rieder
+      to: va-c-rc-26-00010
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-robert-thomas
+      to: va-c-rc-26-00010
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-lisa-halberstadt
+      to: va-c-rc-26-00010
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-andrew-russell
+      to: va-c-rc-26-00010
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-william-hall
+      to: va-c-rc-26-00010
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-justin-lo
+      to: va-c-rc-26-00010
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-douglas-stroup
+      to: va-c-rc-26-00010
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-robert-frey
+      to: va-c-rc-26-00010
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-wayne-gauthier
+      to: va-c-rc-26-00010
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-greg-yates
+      to: va-c-rc-26-00010
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-stephen-nash
+      to: va-c-rc-26-00010
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-vivian-hamilton
+      to: va-c-rc-26-00010
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-l-maccubbin
+      to: va-c-rc-26-00010
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-max-penn
+      to: va-c-rc-26-00010
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-melodie-thigpen
+      to: va-c-rc-26-00010
+      amount_usd: 175.0
+      source: elect
+    - from: va-p-diana-clayton
+      to: va-c-rc-26-00010
+      amount_usd: 175.0
+      source: elect
+    - from: va-p-jeffrey-levi
+      to: va-c-rc-26-00010
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-bryan-graham
+      to: va-c-rc-26-00010
+      amount_usd: 150.0
+      source: elect
+    - from: va-p-claire-gastanaga
+      to: va-c-rc-26-00010
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-sherrie-guyer
+      to: va-c-rc-26-00010
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-sophie-mohrmann
+      to: va-c-rc-26-00010
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-christopher-mcdonald
+      to: va-c-rc-26-00010
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-julie-weissend
+      to: va-c-rc-26-00010
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-woody-fowler
+      to: va-c-rc-26-00010
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-patricia-sager
+      to: va-c-rc-26-00010
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-james-parrish
+      to: va-c-rc-26-00010
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-jennifer-jackson
+      to: va-c-rc-26-00010
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-ann-slaughter
+      to: va-c-rc-26-00010
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-david-berick
+      to: va-c-rc-26-00010
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-matthew-de-ferranti
+      to: va-c-rc-26-00010
+      amount_usd: 125.0
+      source: elect
+    - from: va-p-nona-massengill
+      to: va-c-rc-26-00010
+      amount_usd: 100.0
+      source: elect
+    - from: va-p-casey-whiting
+      to: va-c-rc-26-00010
+      amount_usd: 100.0
+      source: elect
+    - from: va-p-heidi-zimmerman
+      to: va-c-rc-26-00010
+      amount_usd: 100.0
+      source: elect
+    - from: ma-p-david-briggs
+      to: va-c-rc-26-00010
+      amount_usd: 100.0
+      source: elect
+    - from: va-p-eric-caplan
+      to: va-c-rc-26-00010
+      amount_usd: 100.0
+      source: elect
+    - from: va-p-breanna-diaz
+      to: va-c-rc-26-00010
+      amount_usd: 67.2
+      source: elect
+    - from: va-p-adam-howell-smith
+      to: va-c-rc-26-00010
+      amount_usd: 50.0
+      source: elect
+    - from: va-p-lawson-waring
+      to: va-c-rc-26-00010
+      amount_usd: 25.0
+      source: elect
+    - from: o-the-family-foundation
+      to: va-c-rc-26-00025
+      amount_usd: 36000.0
+      source: elect
+    - from: va-p-gregory-montgomery
+      to: va-c-rc-26-00025
+      amount_usd: 1000.0
+      source: elect
+  Proposed Constitutional Amendment Question 3:
+    committees:
+    - entity: va-c-rc-26-00005
+      side: support
+      source: elect
+      raised_usd: 1748232.0
+    - entity: va-c-rc-26-00033
+      side: support
+      source: elect
+      raised_usd: 0.0
+    - entity: va-c-rc-26-00036
+      side: support
+      source: elect
+    - entity: va-c-rc-26-00040
+      side: support
+      source: elect
+      raised_usd: 0.0
+    - entity: va-c-rc-26-00041
+      side: oppose
+      source: elect
+    contributions:
+    - from: o-new-virginia-majority
+      to: va-c-rc-26-00005
+      amount_usd: 450000.0
+      source: elect
+    - from: o-aclu-virginia
+      to: va-c-rc-26-00005
+      amount_usd: 300392.81
+      source: elect
+    - from: o-united-futures-inc
+      to: va-c-rc-26-00005
+      amount_usd: 200000.0
+      source: elect
+    - from: o-united-futures
+      to: va-c-rc-26-00005
+      amount_usd: 200000.0
+      source: elect
+    - from: o-open-society-foundations
+      to: va-c-rc-26-00005
+      amount_usd: 150000.0
+      source: elect
+    - from: o-american-center
+      to: va-c-rc-26-00005
+      amount_usd: 100000.0
+      source: elect
+    - from: o-aclu-national
+      to: va-c-rc-26-00005
+      amount_usd: 50000.19
+      source: elect
+    - from: o-underground-to-uplift
+      to: va-c-rc-26-00005
+      amount_usd: 50000.0
+      source: elect
+    - from: o-virginia-senate-democratic-caucus
+      to: va-c-rc-26-00005
+      amount_usd: 50000.0
+      source: elect
+    - from: o-seiu-virginia-state-council
+      to: va-c-rc-26-00005
+      amount_usd: 50000.0
+      source: elect
+    - from: o-don-scott-for-virginia
+      to: va-c-rc-26-00005
+      amount_usd: 25000.0
+      source: elect
+    - from: o-league-of-conservation-voters-2
+      to: va-c-rc-26-00005
+      amount_usd: 25000.0
+      source: elect
+    - from: o-common-ground-pac
+      to: va-c-rc-26-00005
+      amount_usd: 25000.0
+      source: elect
+    - from: o-virginians-for-the-commonwealth
+      to: va-c-rc-26-00005
+      amount_usd: 15000.0
+      source: elect
+    - from: va-p-tamara-harris
+      to: va-c-rc-26-00005
+      amount_usd: 8000.0
+      source: elect
+    - from: va-p-carlos-brown
+      to: va-c-rc-26-00005
+      amount_usd: 5550.0
+      source: elect
+    - from: o-defend-virginia
+      to: va-c-rc-26-00005
+      amount_usd: 5000.0
+      source: elect
+    - from: o-virginia-organizing
+      to: va-c-rc-26-00005
+      amount_usd: 5000.0
+      source: elect
+    - from: va-p-seth-houston
+      to: va-c-rc-26-00005
+      amount_usd: 2650.0
+      source: elect
+    - from: va-p-missy-neff
+      to: va-c-rc-26-00005
+      amount_usd: 2500.0
+      source: elect
+    - from: va-p-tram-nguyen
+      to: va-c-rc-26-00005
+      amount_usd: 2500.0
+      source: elect
+    - from: va-p-gregory-blake
+      to: va-c-rc-26-00005
+      amount_usd: 2500.0
+      source: elect
+    - from: o-friends-of-elizabeth-bennett-parker
+      to: va-c-rc-26-00005
+      amount_usd: 2000.0
+      source: elect
+    - from: o-strengthening-virginia-s-working-families-pac
+      to: va-c-rc-26-00005
+      amount_usd: 2000.0
+      source: elect
+    - from: o-friends-of-marcia-price
+      to: va-c-rc-26-00005
+      amount_usd: 1654.0
+      source: elect
+    - from: va-p-sheba-williams
+      to: va-c-rc-26-00005
+      amount_usd: 1375.0
+      source: elect
+    - from: va-p-marc-purintun
+      to: va-c-rc-26-00005
+      amount_usd: 1250.0
+      source: elect
+    - from: va-p-charles-dawson
+      to: va-c-rc-26-00005
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-blair-st-ledger-olson
+      to: va-c-rc-26-00005
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-harrison-roday
+      to: va-c-rc-26-00005
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-katharine-boyce
+      to: va-c-rc-26-00005
+      amount_usd: 1000.0
+      source: elect
+    - from: o-joyfully-mobilizing-action-and-community-pac
+      to: va-c-rc-26-00005
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-kenneth-alexander
+      to: va-c-rc-26-00005
+      amount_usd: 1000.0
+      source: elect
+    - from: va-p-joseph-papa
+      to: va-c-rc-26-00005
+      amount_usd: 950.0
+      source: elect
+    - from: va-p-lashrecse-aird
+      to: va-c-rc-26-00005
+      amount_usd: 750.0
+      source: elect
+    - from: va-p-michael-schewel
+      to: va-c-rc-26-00005
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-jennifer-boysko
+      to: va-c-rc-26-00005
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-leslie-mehta
+      to: va-c-rc-26-00005
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-jonathan-chan
+      to: va-c-rc-26-00005
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-stephen-pasternak
+      to: va-c-rc-26-00005
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-alex-mejias
+      to: va-c-rc-26-00005
+      amount_usd: 500.0
+      source: elect
+    - from: o-friends-of-charlie-schmidt
+      to: va-c-rc-26-00005
+      amount_usd: 500.0
+      source: elect
+    - from: o-deeds-for-state-senate-2
+      to: va-c-rc-26-00005
+      amount_usd: 500.0
+      source: elect
+    - from: va-p-alex-bastani
+      to: va-c-rc-26-00005
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-shavonda-dixon
+      to: va-c-rc-26-00005
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-may-nivar
+      to: va-c-rc-26-00005
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-schuyler-vanvalkenburg
+      to: va-c-rc-26-00005
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-danica-roem
+      to: va-c-rc-26-00005
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-romeo-toro
+      to: va-c-rc-26-00005
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-bonita-anthony
+      to: va-c-rc-26-00005
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-thomas-selden
+      to: va-c-rc-26-00005
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-martha-mugler
+      to: va-c-rc-26-00005
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-simone-dreher
+      to: va-c-rc-26-00005
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-charlene-ligon
+      to: va-c-rc-26-00005
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-christabelle-fernandez
+      to: va-c-rc-26-00005
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-everett-harley
+      to: va-c-rc-26-00005
+      amount_usd: 250.0
+      source: elect
+    - from: va-p-kristen-reese
+      to: va-c-rc-26-00005
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-adam-ewing
+      to: va-c-rc-26-00005
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-romesh-wijesooriya
+      to: va-c-rc-26-00005
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-suzanne-michels
+      to: va-c-rc-26-00005
+      amount_usd: 200.0
+      source: elect
+    - from: va-p-patrick-mulloy
+      to: va-c-rc-26-00005
+      amount_usd: 110.0
+      source: elect

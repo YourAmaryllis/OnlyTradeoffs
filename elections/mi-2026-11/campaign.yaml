@@ -1,10 +1,33 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Proposal 2026-1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Michigan Transparency Network ballot-question committee records name Proposal 2026-1 and Proposal 2026-2 and a side for these two committees.
+# Both committees also name other questions, so each is listed without a raised amount and without itemized gifts.
+# Committees whose official record does not print a numbered 2026 proposal were not assigned.
+# The Michigan committee search is not complete.
+# Committee names are the names on the official filing.
+as_of: '2026-12-24'
+sources:
+  mitn:
+    title: Michigan Transparency Network ballot-question committee search
+    url: https://mi-boe.entellitrak.com/etk-mi-boe-prod/
+    fetched_at: '2026-12-24'
+measures:
+  Proposal 2026-1:
+    committees:
+    - entity: mi-c-0616087
+      side: oppose
+      source: mitn
+    - entity: mi-c-516259
+      side: oppose
+      source: mitn
+    contributions: []
+  Proposal 2026-2:
+    committees:
+    - entity: mi-c-0616087
+      side: support
+      source: mitn
+    - entity: mi-c-516259
+      side: support
+      source: mitn
+    contributions: []

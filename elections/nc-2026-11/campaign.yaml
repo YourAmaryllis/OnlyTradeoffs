@@ -1,10 +1,33 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Constitutional Amendment - Require Photo ID for Voting:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# The statement of organization for NC By The People names all three November 3, 2026 referendums and marks Oppose.
+# The filing does not allocate receipts by referendum, so the committee is listed on each measure with no raised amount and no itemized gifts.
+# Other North Carolina committees were not fully searched.
+# Committee names are the names on the official filing.
+as_of: '2026-12-24'
+sources:
+  ncsbe:
+    title: North Carolina State Board of Elections statement of organization, NC By The People, document
+      340937
+    url: https://cf.ncsbe.gov/CFOrgLkup/ViewDocumentImage/?DID=340937
+    fetched_at: '2026-12-24'
+measures:
+  Constitutional Amendment - Require Photo ID for Voting:
+    committees:
+    - entity: nc-c-nc-by-the-people
+      side: oppose
+      source: ncsbe
+    contributions: []
+  Constitutional Amendment - Maximum Income Tax Rate of 3.5%:
+    committees:
+    - entity: nc-c-nc-by-the-people
+      side: oppose
+      source: ncsbe
+    contributions: []
+  Constitutional Amendment - Property Tax Levy Limit:
+    committees:
+    - entity: nc-c-nc-by-the-people
+      side: oppose
+      source: ncsbe
+    contributions: []

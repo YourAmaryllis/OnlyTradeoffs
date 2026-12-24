@@ -1,10 +1,505 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Proposition 141:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Pay Teachers First amended pre-general report marks ballot-measure expenditures Benefits: Proposition 320.
+# No on Prop 320 PAC reports for October 1 through November 20, 2026 mark expenditures Opposes: Proposition 320.
+# The July 5 through September 30, 2026 report is the same opposition committee's earlier receipts.
+# Raised amount for No on Prop 320 PAC is the sum of cash receipts on those three reports, which equals total income to date on the November 20 report.
+# Multiple Contributors on the $100-or-less schedule is included in the raised amount and is not listed as a named funder.
+# An operating-expense reimbursement is not treated as a contribution.
+# Other Arizona propositions were not fully searched and are left out of measures.
+# Committee and donor names are the names on the official filing.
+as_of: '2026-12-24'
+sources:
+  azsos:
+    title: Arizona Secretary of State See The Money filed campaign finance reports
+    url: https://seethemoney.az.gov/
+    fetched_at: '2026-12-24'
+  pay:
+    title: Pay Teachers First amended pre-general report, committee 102263, filed 2026-10-22
+    url: https://seethemoney.az.gov/PublicReports/2026/B0147790-5208-4F6E-976D-3414E7D07ECE.pdf
+    fetched_at: '2026-12-24'
+measures:
+  Proposition 320:
+    committees:
+    - entity: az-c-102263
+      side: support
+      raised_usd: 20000.0
+      source: pay
+    - entity: az-c-102248
+      side: oppose
+      raised_usd: 32214.31
+      source: azsos
+    contributions:
+    - from: az-p-smead-william
+      to: az-c-102263
+      amount_usd: 20000.0
+      source: azsos
+    - from: az-p-the-friends-of-asba-inc-az-small-business-assoc
+      to: az-c-102248
+      amount_usd: 25800.0
+      source: azsos
+    - from: az-p-steill-jane
+      to: az-c-102248
+      amount_usd: 250.0
+      source: azsos
+    - from: az-p-gerschutz-teresa
+      to: az-c-102248
+      amount_usd: 250.0
+      source: azsos
+    - from: az-p-morris-susan-k
+      to: az-c-102248
+      amount_usd: 250.0
+      source: azsos
+    - from: az-p-derango-joan
+      to: az-c-102248
+      amount_usd: 250.0
+      source: azsos
+    - from: az-p-tighe-paul
+      to: az-c-102248
+      amount_usd: 200.0
+      source: azsos
+    - from: az-p-bowers-mike
+      to: az-c-102248
+      amount_usd: 200.0
+      source: azsos
+    - from: az-p-yamashita-nicholas
+      to: az-c-102248
+      amount_usd: 200.0
+      source: azsos
+    - from: az-p-smith-barbara
+      to: az-c-102248
+      amount_usd: 200.0
+      source: azsos
+    - from: az-p-gookin-heather
+      to: az-c-102248
+      amount_usd: 115.0
+      source: azsos
+    - from: az-p-lewis-elizabeth
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-carstens-joshua
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-khazai-mitra
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-mcconnell-margaret
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-little-alan
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-fanning-donald-b
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-adelman-danny
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-buhrer-hans
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-gaab-donna
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-kuehn-tara
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-pope-karen
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-sanner-charles
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-hutchinson-mary
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-tracy-emily
+      to: az-c-102248
+      amount_usd: 100.0
+      source: azsos
+    - from: az-p-simons-judith
+      to: az-c-102248
+      amount_usd: 75.0
+      source: azsos
+    - from: az-p-rusk-sara
+      to: az-c-102248
+      amount_usd: 70.0
+      source: azsos
+    - from: az-p-zuidema-melissa
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-larson-jens
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-harden-joan
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-fernandez-wanda
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-gilbert-sada
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-mcfarland-heidi
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-smith-april
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-weissberg-sam
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-sedlak-stephanie
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-otero-kimberly
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-baggs-jeanne
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-capriola-penelope
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-mcnamara-jane
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-oberg-cynthia
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-tenney-clark
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-bell-melinda
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-boltz-kathy
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-hagerman-scott
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-harrelson-dorothy
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-hirsch-michelle
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-jackson-paige
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-randolph-nancy
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-rasmussen-lacotta-deanna-j
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-hamacher-allyson
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-walstad-terran
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-lassen-bonnie
+      to: az-c-102248
+      amount_usd: 50.0
+      source: azsos
+    - from: az-p-calderon-lisa
+      to: az-c-102248
+      amount_usd: 45.0
+      source: azsos
+    - from: az-p-pohlmeyer-kerry
+      to: az-c-102248
+      amount_usd: 40.0
+      source: azsos
+    - from: az-p-romo-terri
+      to: az-c-102248
+      amount_usd: 40.0
+      source: azsos
+    - from: az-p-kropp-robin
+      to: az-c-102248
+      amount_usd: 40.0
+      source: azsos
+    - from: az-p-a-mccain-timothy
+      to: az-c-102248
+      amount_usd: 25.0
+      source: azsos
+    - from: az-p-grossman-martin
+      to: az-c-102248
+      amount_usd: 25.0
+      source: azsos
+    - from: az-p-black-michelle
+      to: az-c-102248
+      amount_usd: 25.0
+      source: azsos
+    - from: az-p-hagerman-scot
+      to: az-c-102248
+      amount_usd: 25.0
+      source: azsos
+    - from: az-p-pedotto-amy
+      to: az-c-102248
+      amount_usd: 25.0
+      source: azsos
+    - from: az-p-carota-kea
+      to: az-c-102248
+      amount_usd: 25.0
+      source: azsos
+    - from: az-p-backman-jason
+      to: az-c-102248
+      amount_usd: 25.0
+      source: azsos
+    - from: az-p-ginsburg-laurel
+      to: az-c-102248
+      amount_usd: 25.0
+      source: azsos
+    - from: az-p-nation-janean
+      to: az-c-102248
+      amount_usd: 25.0
+      source: azsos
+    - from: az-p-colaianni-jeanie
+      to: az-c-102248
+      amount_usd: 25.0
+      source: azsos
+    - from: az-p-meeks-jenna
+      to: az-c-102248
+      amount_usd: 25.0
+      source: azsos
+    - from: az-p-shapley-peter
+      to: az-c-102248
+      amount_usd: 25.0
+      source: azsos
+    - from: az-p-mutchek-robert
+      to: az-c-102248
+      amount_usd: 25.0
+      source: azsos
+    - from: az-p-drury-laura
+      to: az-c-102248
+      amount_usd: 24.0
+      source: azsos
+    - from: az-p-post-jennifer
+      to: az-c-102248
+      amount_usd: 20.0
+      source: azsos
+    - from: az-p-hollister-amy
+      to: az-c-102248
+      amount_usd: 20.0
+      source: azsos
+    - from: az-p-martin-janet
+      to: az-c-102248
+      amount_usd: 20.0
+      source: azsos
+    - from: az-p-campbell-colette
+      to: az-c-102248
+      amount_usd: 20.0
+      source: azsos
+    - from: az-p-deluca-cate
+      to: az-c-102248
+      amount_usd: 20.0
+      source: azsos
+    - from: az-p-gladnick-elaine
+      to: az-c-102248
+      amount_usd: 20.0
+      source: azsos
+    - from: az-p-gupta-sapna
+      to: az-c-102248
+      amount_usd: 20.0
+      source: azsos
+    - from: az-p-rougee-marc
+      to: az-c-102248
+      amount_usd: 20.0
+      source: azsos
+    - from: az-p-donofrio-linda
+      to: az-c-102248
+      amount_usd: 20.0
+      source: azsos
+    - from: az-p-harris-cheryl
+      to: az-c-102248
+      amount_usd: 20.0
+      source: azsos
+    - from: az-p-martinez-jan
+      to: az-c-102248
+      amount_usd: 20.0
+      source: azsos
+    - from: az-p-stuckey-udelle
+      to: az-c-102248
+      amount_usd: 20.0
+      source: azsos
+    - from: az-p-guest-nelson-dorcas
+      to: az-c-102248
+      amount_usd: 20.0
+      source: azsos
+    - from: az-p-mitchell-laura
+      to: az-c-102248
+      amount_usd: 15.0
+      source: azsos
+    - from: az-p-tatlock-betsy
+      to: az-c-102248
+      amount_usd: 15.0
+      source: azsos
+    - from: az-p-vincent-peggie-jo
+      to: az-c-102248
+      amount_usd: 15.0
+      source: azsos
+    - from: az-p-riley-nancy
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-furkert-karen
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-arnold-trisha
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-kingsland-kristin
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-thomas-james
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-taylor-robin
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-calander-pete
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-dhaliwal-sarina
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-edwards-linda
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-kelling-katherine-i
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-schaeffer-debra
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-starnick-pamela
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-summons-anne
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-basta-joanne
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-braa-randall
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-dowling-jan
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-garfin-gregg
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-neilson-julie
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-scianna-christine
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-shestko-eddika
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-yost-abby
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-langstaff-larry
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-maas-carol
+      to: az-c-102248
+      amount_usd: 10.0
+      source: azsos
+    - from: az-p-cohen-cynthia
+      to: az-c-102248
+      amount_usd: 5.0
+      source: azsos
+    - from: az-p-kurtz-pat
+      to: az-c-102248
+      amount_usd: 5.0
+      source: azsos
+    - from: az-p-centanni-andrew
+      to: az-c-102248
+      amount_usd: 5.0
+      source: azsos
+    - from: az-p-kent-partridge-julie
+      to: az-c-102248
+      amount_usd: 5.0
+      source: azsos
+    - from: az-p-miller-christy
+      to: az-c-102248
+      amount_usd: 5.0
+      source: azsos
+    - from: az-p-webster-robert
+      to: az-c-102248
+      amount_usd: 5.0
+      source: azsos
+    - from: az-p-crawford-erin
+      to: az-c-102248
+      amount_usd: 5.0
+      source: azsos
+    - from: az-p-watkins-ric
+      to: az-c-102248
+      amount_usd: 5.0
+      source: azsos

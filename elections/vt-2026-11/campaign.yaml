@@ -1,10 +1,42 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Proposal 3:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Committees are Vermont public-question committees whose official record is for the 2026 Nov 03 public question and names Proposal 3, Proposition 3, Proposal 4, or Proposition 4.
+# Raised amounts are the totalRaised values on those committee records.
+# Itemized contributions were not retrieved and are not listed.
+# No official committee record naming opposition to Proposal 3 or Proposal 4 was on the public-question list retrieved on 2026-12-24.
+# CONCERNED CITIZENS OF DORSET is a local article committee and is left out.
+# Committee names are the names on the official filing.
+as_of: '2026-12-24'
+sources:
+  vt:
+    title: Vermont Campaign Finance System public committee details
+    url: https://api.campaignfinance.vermont.gov/api/PublicFilerDetails/GetCommitteeDetails
+    fetched_at: '2026-12-24'
+measures:
+  Proposal 3:
+    committees:
+    - entity: vt-c-303580
+      side: support
+      raised_usd: 8823.34
+      source: vt
+    - entity: vt-c-301134
+      side: support
+      raised_usd: 0.0
+      source: vt
+    - entity: vt-c-302559
+      side: support
+      raised_usd: 3977.6
+      source: vt
+    contributions: []
+  Proposal 4:
+    committees:
+    - entity: vt-c-302541
+      side: support
+      raised_usd: 0.0
+      source: vt
+    - entity: vt-c-302560
+      side: support
+      raised_usd: 3977.6
+      source: vt
+    contributions: []

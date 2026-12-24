@@ -1,10 +1,107 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Constitutional Amendment 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# The committee report marks ballot-question expenditures For Increasing funding to school districts.
+# Raised amount is the pre-general report total contributions through 2026-10-19, including non-itemized receipts.
+# Itemized contributions use the report names and totals. Non-itemized receipts are not listed as named funders.
+# A later report after 2026-10-19 was not confirmed.
+# Committee and donor names are the names on the official filing.
+as_of: '2026-12-24'
+sources:
+  cfb:
+    title: Minnesota Campaign Finance and Public Disclosure Board report of receipts and expenditures,
+      registration 60102, period through 2026-10-19
+    url: https://cfb.mn.gov/reports-and-data/viewers/campaign-finance/60102/
+    fetched_at: '2026-12-24'
+measures:
+  Constitutional Amendment 1:
+    committees:
+    - entity: mn-c-60102
+      side: support
+      raised_usd: 885302.39
+      source: cfb
+    contributions:
+    - from: o-education-minn-pac-registered-id-30558
+      to: mn-c-60102
+      amount_usd: 375813.04
+      source: cfb
+    - from: o-minnesota-school-boards-association
+      to: mn-c-60102
+      amount_usd: 253262.72
+      source: cfb
+    - from: o-school-administrators-charitable-and-education-foundation
+      to: mn-c-60102
+      amount_usd: 35000.0
+      source: cfb
+    - from: o-minnesota-rural-education-association
+      to: mn-c-60102
+      amount_usd: 34403.84
+      source: cfb
+    - from: o-association-of-metropolitan-school-districts
+      to: mn-c-60102
+      amount_usd: 30601.14
+      source: cfb
+    - from: o-ovative-group
+      to: mn-c-60102
+      amount_usd: 27740.0
+      source: cfb
+    - from: o-range-association-of-municipalities-and-schools
+      to: mn-c-60102
+      amount_usd: 26860.0
+      source: cfb
+    - from: o-mn-assoc-of-school-business-officials
+      to: mn-c-60102
+      amount_usd: 20000.01
+      source: cfb
+    - from: mn-p-grangaard-paul-d
+      to: mn-c-60102
+      amount_usd: 15000.0
+      source: cfb
+    - from: mn-p-ryan-joseph
+      to: mn-c-60102
+      amount_usd: 15000.0
+      source: cfb
+    - from: o-school-administrators-charitable-and-educational-foundation
+      to: mn-c-60102
+      amount_usd: 15000.0
+      source: cfb
+    - from: o-infinite-campus-inc
+      to: mn-c-60102
+      amount_usd: 10000.0
+      source: cfb
+    - from: o-mn-afl-cio-registered-id-30025
+      to: mn-c-60102
+      amount_usd: 5000.0
+      source: cfb
+    - from: o-idigital-outdoor
+      to: mn-c-60102
+      amount_usd: 4062.5
+      source: cfb
+    - from: o-the-three-boys-hunt-llc
+      to: mn-c-60102
+      amount_usd: 4000.0
+      source: cfb
+    - from: o-management-concerned-for-public-education-registered-id-30260
+      to: mn-c-60102
+      amount_usd: 2500.0
+      source: cfb
+    - from: o-minnesota-association-of-school-administrators
+      to: mn-c-60102
+      amount_usd: 2323.95
+      source: cfb
+    - from: o-northstar-media-partners
+      to: mn-c-60102
+      amount_usd: 1600.0
+      source: cfb
+    - from: o-minnesota-school-public-relations-association
+      to: mn-c-60102
+      amount_usd: 1000.0
+      source: cfb
+    - from: mn-p-smith-barbara-a
+      to: mn-c-60102
+      amount_usd: 1000.0
+      source: cfb
+    - from: o-the-sanneh-foundation
+      to: mn-c-60102
+      amount_usd: 1000.0
+      source: cfb

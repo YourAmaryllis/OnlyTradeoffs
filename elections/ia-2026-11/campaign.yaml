@@ -1,10 +1,396 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Constitutional Amendment 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Committees are the three Iowa Ethics and Campaign Disclosure Board local ballot committees whose statement of organization names Amendment 1 on the 2026 ballot and a side.
+# Raised amounts and contributions are the Iowa data hub contribution rows for those committee codes, including unnamed rows in the raised total.
+# Unnamed contribution rows are included in raised amounts and are not listed as named funders.
+# A committee gift from Iowa Farmers Union EF Vote NO Committee to Fair Taxes for Iowa's Future is recorded as that committee's contribution.
+# No official independent-expenditure filing tying another committee to Amendment 1 was retrieved.
+# Committee and donor names are the names on the official filing.
+as_of: '2026-12-24'
+sources:
+  iecdb:
+    title: Iowa Ethics and Campaign Disclosure Board ballot-committee statements and Iowa data hub campaign
+      contributions received
+    url: https://data.iowa.gov/
+    fetched_at: '2026-12-24'
+measures:
+  Constitutional Amendment 1:
+    committees:
+    - entity: ia-c-ballot51723
+      side: oppose
+      raised_usd: 31720.04
+      source: iecdb
+    - entity: ia-c-ballot51776
+      side: oppose
+      raised_usd: 26000.0
+      source: iecdb
+    - entity: ia-c-ballot51779
+      side: oppose
+      raised_usd: 150000.0
+      source: iecdb
+    contributions:
+    - from: o-common-good-iowa
+      to: ia-c-ballot51723
+      amount_usd: 6047.01
+      source: iecdb
+    - from: ia-c-ballot51776
+      to: ia-c-ballot51723
+      amount_usd: 5000.0
+      source: iecdb
+    - from: ia-p-jerry-depew
+      to: ia-c-ballot51723
+      amount_usd: 4000.0
+      source: iecdb
+    - from: ia-p-kay-and-tom-meyer
+      to: ia-c-ballot51723
+      amount_usd: 2000.0
+      source: iecdb
+    - from: ia-p-norma-hirsch
+      to: ia-c-ballot51723
+      amount_usd: 1139.0
+      source: iecdb
+    - from: ia-p-diana-sickles
+      to: ia-c-ballot51723
+      amount_usd: 1100.0
+      source: iecdb
+    - from: ia-p-jane-sheffield
+      to: ia-c-ballot51723
+      amount_usd: 1000.0
+      source: iecdb
+    - from: ia-p-fred-maharry
+      to: ia-c-ballot51723
+      amount_usd: 1000.0
+      source: iecdb
+    - from: ia-p-christine-luzzie
+      to: ia-c-ballot51723
+      amount_usd: 1000.0
+      source: iecdb
+    - from: ia-p-donna-paulsen
+      to: ia-c-ballot51723
+      amount_usd: 500.0
+      source: iecdb
+    - from: ia-p-alan-charlson
+      to: ia-c-ballot51723
+      amount_usd: 358.1
+      source: iecdb
+    - from: o-league-of-women-voters-of-sioux-city
+      to: ia-c-ballot51723
+      amount_usd: 300.0
+      source: iecdb
+    - from: ia-p-julie-preisser
+      to: ia-c-ballot51723
+      amount_usd: 250.0
+      source: iecdb
+    - from: ia-p-david-osterberg
+      to: ia-c-ballot51723
+      amount_usd: 240.0
+      source: iecdb
+    - from: o-league-of-women-voters-of-southeast-iowa
+      to: ia-c-ballot51723
+      amount_usd: 235.2
+      source: iecdb
+    - from: ia-p-jerry-and-vivian-mogensen
+      to: ia-c-ballot51723
+      amount_usd: 207.25
+      source: iecdb
+    - from: ia-p-janice-reinicke
+      to: ia-c-ballot51723
+      amount_usd: 200.0
+      source: iecdb
+    - from: ia-p-cynthia-needles-fletcher
+      to: ia-c-ballot51723
+      amount_usd: 200.0
+      source: iecdb
+    - from: ia-p-lee-fletcher
+      to: ia-c-ballot51723
+      amount_usd: 200.0
+      source: iecdb
+    - from: ma-p-peter-fisher
+      to: ia-c-ballot51723
+      amount_usd: 200.0
+      source: iecdb
+    - from: ia-p-roberta-gilbert
+      to: ia-c-ballot51723
+      amount_usd: 200.0
+      source: iecdb
+    - from: o-league-of-women-voters-of-johnson-county
+      to: ia-c-ballot51723
+      amount_usd: 182.4
+      source: iecdb
+    - from: ia-p-james-o-halloran-sr
+      to: ia-c-ballot51723
+      amount_usd: 155.5
+      source: iecdb
+    - from: ia-p-jeffrey-anderson
+      to: ia-c-ballot51723
+      amount_usd: 155.5
+      source: iecdb
+    - from: ia-p-pamela-klein
+      to: ia-c-ballot51723
+      amount_usd: 150.04
+      source: iecdb
+    - from: ia-p-galen-and-kathy-howsare
+      to: ia-c-ballot51723
+      amount_usd: 150.0
+      source: iecdb
+    - from: ia-p-richard-brimeyer
+      to: ia-c-ballot51723
+      amount_usd: 150.0
+      source: iecdb
+    - from: ia-p-michelle-stover-wright
+      to: ia-c-ballot51723
+      amount_usd: 124.7
+      source: iecdb
+    - from: ia-p-ann-broderick
+      to: ia-c-ballot51723
+      amount_usd: 124.7
+      source: iecdb
+    - from: ia-p-tony-raymer
+      to: ia-c-ballot51723
+      amount_usd: 124.45
+      source: iecdb
+    - from: ia-p-gaye-wiekierak
+      to: ia-c-ballot51723
+      amount_usd: 124.45
+      source: iecdb
+    - from: ia-p-shari-hawk
+      to: ia-c-ballot51723
+      amount_usd: 124.45
+      source: iecdb
+    - from: ia-p-tricia-lyman
+      to: ia-c-ballot51723
+      amount_usd: 124.45
+      source: iecdb
+    - from: ia-p-jean-clark
+      to: ia-c-ballot51723
+      amount_usd: 124.45
+      source: iecdb
+    - from: ia-p-sarah-swisher
+      to: ia-c-ballot51723
+      amount_usd: 124.45
+      source: iecdb
+    - from: ia-p-charlie-johnson
+      to: ia-c-ballot51723
+      amount_usd: 124.45
+      source: iecdb
+    - from: ia-p-cynthia-rosenberger
+      to: ia-c-ballot51723
+      amount_usd: 124.45
+      source: iecdb
+    - from: ia-p-pam-kenyon
+      to: ia-c-ballot51723
+      amount_usd: 124.45
+      source: iecdb
+    - from: ia-p-joshua-brown
+      to: ia-c-ballot51723
+      amount_usd: 120.0
+      source: iecdb
+    - from: ia-p-roger-white
+      to: ia-c-ballot51723
+      amount_usd: 120.0
+      source: iecdb
+    - from: ia-p-mark-and-susan-ackelson
+      to: ia-c-ballot51723
+      amount_usd: 120.0
+      source: iecdb
+    - from: ia-p-don-paulson
+      to: ia-c-ballot51723
+      amount_usd: 120.0
+      source: iecdb
+    - from: ia-p-barbara-and-joel-wells
+      to: ia-c-ballot51723
+      amount_usd: 120.0
+      source: iecdb
+    - from: ia-p-ellyn-paulus
+      to: ia-c-ballot51723
+      amount_usd: 120.0
+      source: iecdb
+    - from: ia-p-michael-and-kathe-sherer
+      to: ia-c-ballot51723
+      amount_usd: 120.0
+      source: iecdb
+    - from: ia-p-garry-klein
+      to: ia-c-ballot51723
+      amount_usd: 120.0
+      source: iecdb
+    - from: ia-p-kathleen-murrin
+      to: ia-c-ballot51723
+      amount_usd: 120.0
+      source: iecdb
+    - from: ia-p-scott-hartsook
+      to: ia-c-ballot51723
+      amount_usd: 103.75
+      source: iecdb
+    - from: ia-p-robert-mulqueen
+      to: ia-c-ballot51723
+      amount_usd: 103.75
+      source: iecdb
+    - from: ia-p-robert-narup
+      to: ia-c-ballot51723
+      amount_usd: 100.0
+      source: iecdb
+    - from: ia-p-barbara-klubal
+      to: ia-c-ballot51723
+      amount_usd: 100.0
+      source: iecdb
+    - from: ia-p-larry-stone
+      to: ia-c-ballot51723
+      amount_usd: 100.0
+      source: iecdb
+    - from: ia-p-al-and-pam-hays
+      to: ia-c-ballot51723
+      amount_usd: 100.0
+      source: iecdb
+    - from: ia-p-john-pollak
+      to: ia-c-ballot51723
+      amount_usd: 100.0
+      source: iecdb
+    - from: ia-p-susan-wright
+      to: ia-c-ballot51723
+      amount_usd: 100.0
+      source: iecdb
+    - from: ia-p-barbara-beaumont
+      to: ia-c-ballot51723
+      amount_usd: 100.0
+      source: iecdb
+    - from: ia-p-agnes-tauke
+      to: ia-c-ballot51723
+      amount_usd: 100.0
+      source: iecdb
+    - from: ia-p-jean-and-paul-swenson
+      to: ia-c-ballot51723
+      amount_usd: 100.0
+      source: iecdb
+    - from: ia-p-will-hoekman
+      to: ia-c-ballot51723
+      amount_usd: 100.0
+      source: iecdb
+    - from: ia-p-susan-hurst
+      to: ia-c-ballot51723
+      amount_usd: 62.35
+      source: iecdb
+    - from: ia-p-peggy-fitch
+      to: ia-c-ballot51723
+      amount_usd: 62.35
+      source: iecdb
+    - from: ia-p-nancy-cadmus
+      to: ia-c-ballot51723
+      amount_usd: 62.35
+      source: iecdb
+    - from: ia-p-beverly-burns
+      to: ia-c-ballot51723
+      amount_usd: 62.35
+      source: iecdb
+    - from: ia-p-teresa-bomhoff
+      to: ia-c-ballot51723
+      amount_usd: 60.0
+      source: iecdb
+    - from: ia-p-robert-bacon
+      to: ia-c-ballot51723
+      amount_usd: 60.0
+      source: iecdb
+    - from: ia-p-david-tingwald
+      to: ia-c-ballot51723
+      amount_usd: 55.09
+      source: iecdb
+    - from: ia-p-steve-and-mona-gude
+      to: ia-c-ballot51723
+      amount_usd: 52.0
+      source: iecdb
+    - from: ia-p-mary-riche
+      to: ia-c-ballot51723
+      amount_usd: 52.0
+      source: iecdb
+    - from: ia-p-becky-cady
+      to: ia-c-ballot51723
+      amount_usd: 52.0
+      source: iecdb
+    - from: ia-p-susan-olesen
+      to: ia-c-ballot51723
+      amount_usd: 52.0
+      source: iecdb
+    - from: ia-p-craig-mosher
+      to: ia-c-ballot51723
+      amount_usd: 50.0
+      source: iecdb
+    - from: ia-p-ron-ewald
+      to: ia-c-ballot51723
+      amount_usd: 50.0
+      source: iecdb
+    - from: ia-p-barbara-wheelock
+      to: ia-c-ballot51723
+      amount_usd: 50.0
+      source: iecdb
+    - from: ia-p-steve-siegel
+      to: ia-c-ballot51723
+      amount_usd: 50.0
+      source: iecdb
+    - from: ia-p-greg-cusack
+      to: ia-c-ballot51723
+      amount_usd: 50.0
+      source: iecdb
+    - from: ia-p-stephen-tews
+      to: ia-c-ballot51723
+      amount_usd: 47.0
+      source: iecdb
+    - from: ia-p-maddie-anderson
+      to: ia-c-ballot51723
+      amount_usd: 41.65
+      source: iecdb
+    - from: ia-p-madalyn-anderson
+      to: ia-c-ballot51723
+      amount_usd: 41.65
+      source: iecdb
+    - from: ia-p-anne-discher
+      to: ia-c-ballot51723
+      amount_usd: 41.38
+      source: iecdb
+    - from: ia-p-jacqueline-schmitt
+      to: ia-c-ballot51723
+      amount_usd: 36.48
+      source: iecdb
+    - from: ia-p-mickey-carlson
+      to: ia-c-ballot51723
+      amount_usd: 26.13
+      source: iecdb
+    - from: ia-p-katie-rock
+      to: ia-c-ballot51723
+      amount_usd: 25.09
+      source: iecdb
+    - from: ia-p-jesse-pace
+      to: ia-c-ballot51723
+      amount_usd: 25.09
+      source: iecdb
+    - from: ia-p-gretchen-bromley
+      to: ia-c-ballot51723
+      amount_usd: 25.09
+      source: iecdb
+    - from: ia-p-aran-cox
+      to: ia-c-ballot51723
+      amount_usd: 25.09
+      source: iecdb
+    - from: ia-p-terri-hale
+      to: ia-c-ballot51723
+      amount_usd: 25.09
+      source: iecdb
+    - from: ia-p-dave-kurns
+      to: ia-c-ballot51723
+      amount_usd: 25.09
+      source: iecdb
+    - from: ia-p-diane-graham
+      to: ia-c-ballot51723
+      amount_usd: 25.09
+      source: iecdb
+    - from: ia-p-jerry-kearns
+      to: ia-c-ballot51723
+      amount_usd: 20.0
+      source: iecdb
+    - from: o-iowa-farmers-union-education-foundation
+      to: ia-c-ballot51776
+      amount_usd: 26000.0
+      source: iecdb
+    - from: o-progressnow
+      to: ia-c-ballot51779
+      amount_usd: 150000.0
+      source: iecdb

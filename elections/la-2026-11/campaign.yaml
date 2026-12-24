@@ -1,10 +1,31 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Amendment 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# KEEP LOUISIANA AFFORDABLE reports LA-138195 and LA-138993 cover 2026-09-24 through 2026-12-04 and mark Support AMENDMENT 2 for the 11/3/2026 election.
+# Raised amount is the sum of contributions received on those two reports.
+# Schedule A-1 on both reports names the committee itself as the contributor, so no outside donor is recorded.
+# PROTECT LOUISIANA VALUES report LA-137303 marks Support CONSTITUTIONAL AMENDMENT 3 for 11/3/2026.
+# That committee's raised amount is omitted because the retrieved report covers only 2026-09-25 through 2026-10-14 and its schedule names the committee itself.
+# Reports filed for the May 2026 election are not used.
+# Other Louisiana amendments were not fully searched and are left out of measures.
+# Committee names are the names on the official filing.
+as_of: '2026-12-24'
+sources:
+  ethics:
+    title: Louisiana Board of Ethics campaign finance reports for the November 3, 2026 election
+    url: https://www.ethics.la.gov/CampaignFinanceSearch/
+    fetched_at: '2026-12-24'
+measures:
+  Amendment 2:
+    committees:
+    - entity: la-c-keep-louisiana-affordable
+      side: support
+      raised_usd: 1089668.1
+      source: ethics
+    contributions: []
+  Amendment 3:
+    committees:
+    - entity: la-c-protect-louisiana-values
+      side: support
+      source: ethics
+    contributions: []
