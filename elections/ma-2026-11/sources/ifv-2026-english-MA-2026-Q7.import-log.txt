@@ -1,0 +1,11 @@
+Import log for ifv-2026-english.pdf (sha256 0d809a430ccef217f3aa3c13350e6a75fda284b24b996a92462331a8be339b09)
+Source: https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf
+Tool: column-aware extract from the official PDF text layer. Each page is two columns. Within each question band, the left column is read top to bottom, then the right column.
+Retrieval: downloaded 2026-12-24 from the Secretary of the Commonwealth archive URL.
+Question 7 full text of the proposed law, as printed in the 2026 Information for Voters booklet.
+Page headers, question headings, and page numbers were removed. Line breaks were joined with a space. A hyphen at the end of a line was kept and the next line was joined without a space.
+Summaries, yes/no statements, fiscal statements, campaign arguments, and legislative reports in the same booklet were not used as clauses.
+Clauses follow the act's own SECTION numbering. Citations inside a section, such as "Section 7 of Chapter 4", were not treated as new clauses.
+Clauses: 4. Words: 221.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The ballot label is stored in election.yaml and is not sent to a model.

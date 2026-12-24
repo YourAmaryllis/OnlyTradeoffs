@@ -1,0 +1,267 @@
+# Certified statewide results for Massachusetts's November 3, 2026 state election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-24 from PD43+, the Secretary of the Commonwealth's official
+# election-results database. Each statewide question page prints county Yes, No,
+# Blanks, and Total Votes Cast, and a Totals row. The search listing for
+# November 3, 2026 prints the same Yes and No counts and a percent to one
+# decimal place. The percents below are the percents that listing prints. They
+# are Yes and No as shares of Yes plus No. Blanks are not included in those
+# shares. Yes plus No plus Blanks equals Total Votes Cast, 2,749,609, on each
+# question.
+#
+# The Secretary's November 19, 2026 turnout announcement states that local
+# election officials certified results on November 18, 2026, and that the
+# Secretary had received and reviewed official certified election results from
+# all 351 cities and towns. It states that 2,749,609 voters participated. The
+# Secretary's turnout-statistics table prints 5,230,765 registered voters,
+# 2,749,609 total votes cast, and 52.57 percent turnout for the 2026 state
+# election. The Secretary's results page states that official results are
+# published on the election-results database after local certification, and
+# that the results are then presented to the Governor and Governor's Council
+# for final certification, typically in late November or early December. An
+# official Governor's Council minute reprinting these ballot-question totals
+# was not found in this collection. News reports dated December 1 and
+# December 16, 2026 describe Council certification and a later amended
+# certification after a House recount. Those reports are not the source of
+# the vote totals below. The PD43+ pages collected on December 24, 2026 are
+# the source.
+#
+# Live HTML pages on sec.state.ma.us returned an automated-access challenge
+# from this workspace. The Information for Voters PDF and the PD43+ pages
+# downloaded directly. The turnout announcement, turnout-statistics table,
+# ballot-questions page, and results-certification page are Internet Archive
+# captures of the official Secretary URLs.
+#
+# Passage, laws proposed by initiative petition (Questions 1-8): Mass. Const.
+# amend. art. XLVIII, as amended by art. LXXXI, Initiative, Part V, Section 1,
+# states that if a proposed law is approved by voters equal in number to at
+# least thirty percent of the total number of ballots cast at that state
+# election and also by a majority of the voters voting on such law, it shall
+# become law. Thirty percent of 2,749,609 ballots cast is 824,882.7. Questions
+# 1, 2, 4, and 6 each received a majority of Yes plus No and more than
+# 824,883 Yes votes. Questions 3, 5, 7, and 8 did not receive a majority of
+# the voters voting on the law.
+#
+# Passage, referendum (Question 9): Mass. Const. amend. art. XLVIII, as
+# amended by art. LXXXI, Referendum, Section 4, states that if the law is not
+# approved by a majority of the qualified voters voting thereon, it shall be
+# repealed, but no such law shall be held to be disapproved if the negative
+# vote is less than thirty percent of the total number of ballots cast. A Yes
+# vote approves the existing law. Question 9 received more Yes votes than No
+# votes, so the law was approved and is not repealed.
+#
+# Non-binding public-policy questions and local questions appear on the same
+# PD43+ search. They are not statewide measures and are not included.
+
+election_id: ma-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-18
+collected_on: 2026-12-24
+authority: Massachusetts Secretary of the Commonwealth; local election officials
+certification:
+  officer: Secretary of the Commonwealth William Francis Galvin
+  board: Local election officials certified the returns. The Secretary states that state-election results are then presented to the Governor and Governor's Council for final certification.
+  document_title: PD43+ official results, November 3, 2026 statewide ballot questions
+  note: Local election officials certified results on November 18, 2026. On November 19, 2026, the Secretary announced that official certified results had been received and reviewed from all 351 cities and towns. The vote totals below are the PD43+ Totals rows collected on December 24, 2026. An official Governor's Council minute reprinting these totals was not found.
+scope: statewide binding ballot questions only; non-binding public-policy questions and local questions on the same election are not included
+pass_rule: An initiative law needs a majority of the voters voting on the law and Yes votes equal to at least thirty percent of the ballots cast. A referendum law is repealed only if it is not approved by a majority of the voters voting thereon and the negative vote is at least thirty percent of the ballots cast.
+pass_rule_source: Mass. Const. amend. art. XLVIII, Initiative, Part V, sec. 1, as amended by art. LXXXI, sec. 2; Mass. Const. amend. art. XLVIII, Referendum, sec. 4, as amended by art. LXXXI, sec. 5
+sources:
+  results_page: https://electionstats.state.ma.us/ballot_questions/search/date:2026-11-03/type
+  ballot_text_page: https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf
+  ballot_question_page: https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-ballot-questions.htm
+  pass_rule_page: https://malegislature.gov/Laws/Constitution
+  files:
+    - title: PD43+ search, November 3, 2026 ballot questions
+      url: https://electionstats.state.ma.us/ballot_questions/search/date:2026-11-03/type
+      sha256: bc363324803d93bf84b4fe963a7606bbd474d9034e925c64e686f4ec700cd891
+      archived: elections/ma-2026-11/sources/pd43-ballot-questions-2026-11-03.html
+    - title: PD43+ 2026 statewide Question 1
+      url: https://electionstats.state.ma.us/ballot_questions/view/11789/
+      sha256: bda6d97d19b85cc792ba5bdceb7351d9a793127cb93ac568da10c26329f5ab30
+      archived: elections/ma-2026-11/sources/pd43-question-1.html
+    - title: PD43+ 2026 statewide Question 2
+      url: https://electionstats.state.ma.us/ballot_questions/view/11790/
+      sha256: 8e79161fe9c449213021b66c23884c71d79db7b6e08d95be68bb6f5180353625
+      archived: elections/ma-2026-11/sources/pd43-question-2.html
+    - title: PD43+ 2026 statewide Question 3
+      url: https://electionstats.state.ma.us/ballot_questions/view/11791/
+      sha256: 8b135478ebbd3cd6cffa13d7bdec6cad1f4e02e02921e5cca23ac891bec3c587
+      archived: elections/ma-2026-11/sources/pd43-question-3.html
+    - title: PD43+ 2026 statewide Question 4
+      url: https://electionstats.state.ma.us/ballot_questions/view/11792/
+      sha256: 41e2c60e75be825f4a2b86959cfb7c58fb656297abdaf43362eab0eaf208de23
+      archived: elections/ma-2026-11/sources/pd43-question-4.html
+    - title: PD43+ 2026 statewide Question 5
+      url: https://electionstats.state.ma.us/ballot_questions/view/11793/
+      sha256: b45775095b4c59017b7236466eddc5c63921a2d6c6768b2d0030d8a4dc687a83
+      archived: elections/ma-2026-11/sources/pd43-question-5.html
+    - title: PD43+ 2026 statewide Question 6
+      url: https://electionstats.state.ma.us/ballot_questions/view/11794/
+      sha256: c5e85977378a886c0fb3b9918cf05f1f8099d9a5c00ce26f6e3279aa997b9318
+      archived: elections/ma-2026-11/sources/pd43-question-6.html
+    - title: PD43+ 2026 statewide Question 7
+      url: https://electionstats.state.ma.us/ballot_questions/view/11795/
+      sha256: 4732addbecdf5fed6779f53b8063ff971d9017b05f63d6cf098e2850f60f89ad
+      archived: elections/ma-2026-11/sources/pd43-question-7.html
+    - title: PD43+ 2026 statewide Question 8
+      url: https://electionstats.state.ma.us/ballot_questions/view/11796/
+      sha256: 9652b26dd20976ab090a7461267485b7f354bc7bb1d4f918c0a22cc678549f17
+      archived: elections/ma-2026-11/sources/pd43-question-8.html
+    - title: PD43+ 2026 statewide Question 9
+      url: https://electionstats.state.ma.us/ballot_questions/view/11797/
+      sha256: c98146f32ea54dcd8e39d3c53dce9135c14d604cd22727378752dd3bffdf9b0d
+      archived: elections/ma-2026-11/sources/pd43-question-9.html
+    - title: 2026 Information for Voters, English PDF
+      url: https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf
+      sha256: 0d809a430ccef217f3aa3c13350e6a75fda284b24b996a92462331a8be339b09
+      archived: elections/ma-2026-11/sources/ifv-2026-english.pdf
+    - title: Guide to Statewide Ballot Questions, 2025-26
+      url: https://www.sec.state.ma.us/divisions/elections/download/getting-on-the-ballot/Guide-to-Statewide-Ballot-Questions-2025-26.pdf
+      sha256: d82ac5b195ed62285d67d444d9b16c67bde5a9e8880b5e4d09d13d158cba18b6
+      archived: elections/ma-2026-11/sources/guide-ballot-questions-2025-26.pdf
+    - title: Massachusetts Constitution, General Court
+      url: https://malegislature.gov/Laws/Constitution
+      sha256: 4f4366bc996af35519fa8b48a1f41715dd02217bc29abf96b6a3dbe3cfa636c3
+      archived: elections/ma-2026-11/sources/ma-constitution.html
+    - title: Galvin Announces Official Voter Turnout Numbers, Internet Archive capture of the Secretary page
+      url: https://www.sec.state.ma.us/divisions/news/left-story.htm
+      sha256: c8cb2b4604de30852efecf22e542c7c58fa192abf0c0631000085f55cf78b245
+      archived: elections/ma-2026-11/sources/turnout-announcement-wayback.html
+    - title: Secretary of the Commonwealth voter turnout statistics, Internet Archive capture
+      url: https://www.sec.state.ma.us/divisions/elections/research-and-statistics/voter-turnout-statistics.htm
+      sha256: b5935e030a6f9dc987c70a30759be6ebf5c8f5552267fa86d2e17f5586e25214
+      archived: elections/ma-2026-11/sources/voter-turnout-statistics-wayback.html
+    - title: Secretary archived news stories, Internet Archive capture
+      url: https://www.sec.state.ma.us/divisions/news/news-archives/archived-news-stories.htm
+      sha256: 58c9352b4e889bd396ff33be185605ec411b70282b338d18b18a3f0566127d8f
+      archived: elections/ma-2026-11/sources/archived-news-wayback.html
+    - title: 2026 State Election Ballot Questions, Internet Archive capture
+      url: https://www.sec.state.ma.us/divisions/elections/research-and-statistics/2026-ballot-questions.htm
+      sha256: 18409870aac73b0fd05da1f0e5da4154ed21b1983864bd07d6b458aa0ffa6f3a
+      archived: elections/ma-2026-11/sources/ballot-questions-wayback.html
+    - title: Where Do I Find Election Results, Internet Archive capture
+      url: https://www.sec.state.ma.us/divisions/elections/voting-information/announcing-certifying.htm
+      sha256: 998d530139025ef1c56be11948f6b15d1698827b288aea495705d69fc7ebb1af
+      archived: elections/ma-2026-11/sources/announcing-certifying-wayback.html
+measures:
+  - code: Question 1
+    ballot_title: Expanding the Public Records Law
+    yes_votes: 2272677
+    no_votes: 373149
+    blank_votes: 103783
+    yes_percent: 85.8
+    no_percent: 14.2
+    total_votes: 2749609
+    ballots_cast: 2749609
+    outcome: passed
+    in_project_election: true
+    measure_id: MA-2026-Q1
+    note: PD43+ prints Yes 2,272,677 and No 373,149. The search listing prints 85.8 percent Yes and 14.2 percent No. Yes is a majority of Yes plus No, and Yes exceeds thirty percent of the 2,749,609 ballots cast.
+  - code: Question 2
+    ballot_title: Collective Bargaining for CPCS Employees
+    yes_votes: 1680008
+    no_votes: 933380
+    blank_votes: 136221
+    yes_percent: 64.3
+    no_percent: 35.7
+    total_votes: 2749609
+    ballots_cast: 2749609
+    outcome: passed
+    in_project_election: true
+    measure_id: MA-2026-Q2
+    note: PD43+ prints Yes 1,680,008 and No 933,380. The search listing prints 64.3 percent Yes and 35.7 percent No. Yes is a majority of Yes plus No, and Yes exceeds thirty percent of the ballots cast.
+  - code: Question 3
+    ballot_title: State Primary Elections
+    yes_votes: 1036345
+    no_votes: 1613458
+    blank_votes: 99806
+    yes_percent: 39.1
+    no_percent: 60.9
+    total_votes: 2749609
+    ballots_cast: 2749609
+    outcome: failed
+    in_project_election: true
+    measure_id: MA-2026-Q3
+    note: PD43+ prints Yes 1,036,345 and No 1,613,458. The search listing prints 39.1 percent Yes and 60.9 percent No. Yes is not a majority of Yes plus No.
+  - code: Question 4
+    ballot_title: Election Day Registration
+    yes_votes: 1503168
+    no_votes: 1147939
+    blank_votes: 98502
+    yes_percent: 56.7
+    no_percent: 43.3
+    total_votes: 2749609
+    ballots_cast: 2749609
+    outcome: passed
+    in_project_election: true
+    measure_id: MA-2026-Q4
+    note: PD43+ prints Yes 1,503,168 and No 1,147,939. The search listing prints 56.7 percent Yes and 43.3 percent No. Yes is a majority of Yes plus No, and Yes exceeds thirty percent of the ballots cast.
+  - code: Question 5
+    ballot_title: State Revenue Limit & Rebate
+    yes_votes: 1245557
+    no_votes: 1371170
+    blank_votes: 132882
+    yes_percent: 47.6
+    no_percent: 52.4
+    total_votes: 2749609
+    ballots_cast: 2749609
+    outcome: failed
+    in_project_election: true
+    measure_id: MA-2026-Q5
+    note: PD43+ prints Yes 1,245,557 and No 1,371,170. The search listing prints 47.6 percent Yes and 52.4 percent No. Yes is not a majority of Yes plus No.
+  - code: Question 6
+    ballot_title: Natural Resource Conservation Fund
+    yes_votes: 1603716
+    no_votes: 1023039
+    blank_votes: 122854
+    yes_percent: 61.1
+    no_percent: 38.9
+    total_votes: 2749609
+    ballots_cast: 2749609
+    outcome: passed
+    in_project_election: true
+    measure_id: MA-2026-Q6
+    note: PD43+ prints Yes 1,603,716 and No 1,023,039. The search listing prints 61.1 percent Yes and 38.9 percent No. Yes is a majority of Yes plus No, and Yes exceeds thirty percent of the ballots cast.
+  - code: Question 7
+    ballot_title: Single Family Homes
+    yes_votes: 1303375
+    no_votes: 1321207
+    blank_votes: 125027
+    yes_percent: 49.7
+    no_percent: 50.3
+    total_votes: 2749609
+    ballots_cast: 2749609
+    outcome: failed
+    in_project_election: true
+    measure_id: MA-2026-Q7
+    note: PD43+ prints Yes 1,303,375 and No 1,321,207. The search listing prints 49.7 percent Yes and 50.3 percent No. Yes is not a majority of Yes plus No.
+  - code: Question 8
+    ballot_title: Prohibit Retail Sale of Adult Recreational Use Marijuana
+    yes_votes: 650351
+    no_votes: 2021388
+    blank_votes: 77870
+    yes_percent: 24.3
+    no_percent: 75.7
+    total_votes: 2749609
+    ballots_cast: 2749609
+    outcome: failed
+    in_project_election: true
+    measure_id: MA-2026-Q8
+    note: PD43+ prints Yes 650,351 and No 2,021,388. The search listing prints 24.3 percent Yes and 75.7 percent No. Yes is not a majority of Yes plus No.
+  - code: Question 9
+    ballot_title: Firearms Regulation
+    yes_votes: 1815693
+    no_votes: 868201
+    blank_votes: 65715
+    yes_percent: 67.6
+    no_percent: 32.4
+    total_votes: 2749609
+    ballots_cast: 2749609
+    outcome: passed
+    in_project_election: true
+    measure_id: MA-2026-Q9
+    note: PD43+ prints Yes 1,815,693 and No 868,201. The search listing prints 67.6 percent Yes and 32.4 percent No. A Yes vote approves the existing law. Yes is a majority of Yes plus No, so the law is not repealed. The No vote is also more than thirty percent of ballots cast, but the referendum repeal rule requires both a failure of majority approval and a negative vote of at least thirty percent. The law was approved by a majority.

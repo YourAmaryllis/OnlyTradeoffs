@@ -1,0 +1,726 @@
+{
+  "manifest": {
+    "measure_id": "MA-2026-Q8",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 1,
+    "concern_order": [
+      "C05",
+      "C34",
+      "C32",
+      "C65",
+      "C63",
+      "C04",
+      "C72",
+      "C03",
+      "C35",
+      "C31",
+      "C58",
+      "C40",
+      "C56",
+      "C46",
+      "C18",
+      "C64",
+      "C45",
+      "C70",
+      "C83",
+      "C50",
+      "C08",
+      "C81",
+      "C19",
+      "C77",
+      "C68",
+      "C15",
+      "C37",
+      "C25",
+      "C44",
+      "C09",
+      "C20",
+      "C74",
+      "C33",
+      "C10",
+      "C06",
+      "C39",
+      "C61",
+      "C57",
+      "C17",
+      "C52",
+      "C59",
+      "C80",
+      "C76",
+      "C42",
+      "C30",
+      "C26",
+      "C78",
+      "C13",
+      "C28",
+      "C67",
+      "C41",
+      "C23",
+      "C82",
+      "C38",
+      "C21",
+      "C55",
+      "C53",
+      "C36",
+      "C49",
+      "C62",
+      "C02",
+      "C75",
+      "C54",
+      "C12",
+      "C24",
+      "C29",
+      "C69",
+      "C01",
+      "C47",
+      "C79",
+      "C73",
+      "C51",
+      "C11",
+      "C22",
+      "C43",
+      "C66",
+      "C48",
+      "C71",
+      "C14",
+      "C27",
+      "C07",
+      "C60",
+      "C16"
+    ],
+    "sha256": {
+      "measure": "ee087c5132e56d6820407139395fa921f2f1514107516dbb1e6cfa788c91ccb5",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "cc6e347db3e2695a8223b1f55757b26c147349889c39b2c81aca2c7bda159c7e"
+    }
+  },
+  "prompt_file": "MA-2026-Q8.run1.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T11:07:59.795344+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"MA-2026-Q8\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"MA Q8 Title\",\n      \"text\": \"The act concerns marijuana policy.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Enacting\",\n      \"text\": \"The people enact the act.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 1\",\n      \"text\": \"The purpose is to continue medical use, keep stated possession amounts from stated penalties, and repeal the chapters that govern non-medical possession, use, distribution, cultivation, and taxation.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 2\",\n      \"text\": \"The act states a short name.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 3\",\n      \"text\": \"Chapter 64N is repealed.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 4\",\n      \"text\": \"A person 21 or older is not penalized for possessing 1 ounce or less, a civil penalty applies above that to 2 ounces, and younger possession follows a civil rule with a program.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 5\",\n      \"text\": \"Two references to eighteen in section 32M are changed to 21.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 6\",\n      \"text\": \"Chapter 94G is repealed.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 7\",\n      \"text\": \"The clause sets powers of the commission over the medical use program, including licensing, inspection, and regulations.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 8\",\n      \"text\": \"The commission expedites licenses for existing licensees to enter the medical program and to sell existing supplies to medical centers.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 9\",\n      \"text\": \"The act is severable.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 10\",\n      \"text\": \"The act takes effect on January 1, 2028.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MA Q8 Sec. 3\",\n          \"quote\": \"Chapter 64N of the General Laws is hereby repealed.\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause repeals the chapter the purpose section says governs taxation of marijuana not medically prescribed.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MA Q8 Sec. 6\",\n          \"quote\": \"Chapter 94G of the General Laws is hereby repealed.\",\n          \"effect\": \"supports\",\n          \"why\": \"Repealing that chapter removes the statutory scheme the purpose section says governs non-medical distribution and cultivation.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MA Q8 Sec. 7\",\n          \"quote\": \"determine which applicants shall be awarded licenses\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause gives the commission power to decide which applicants receive licenses.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MA Q8 Sec. 7\",\n          \"quote\": \"determine which applicants shall be awarded licenses\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause gives the commission power to decide which applicants receive licenses.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MA Q8 Sec. 1\",\n          \"quote\": \"repealing Chapters 94G and 64N of the General Laws which govern the possession, use, distribution, cultivation, and taxation of marijuana not medically prescribed\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause repeals the chapters that govern non-medical distribution, cultivation, and related activity.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MA Q8 Sec. 4\",\n          \"quote\": \"a person 21 years of age or older shall not be arrested, prosecuted, penalized, sanctioned or disqualified\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause bars those penalties for the stated possession by a person 21 or older.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MA Q8 Sec. 4\",\n          \"quote\": \"possession of an amount between more than 1 ounce and 2 ounces or less of marihuana for an offender 21 years of age or older shall only be a civil offense\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Possession in that range remains a civil offense with a penalty and forfeiture.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MA Q8 Sec. 1\",\n          \"quote\": \"repealing Chapters 94G and 64N of the General Laws which govern the possession, use, distribution, cultivation, and taxation of marijuana not medically prescribed\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause repeals the chapters that govern non-medical distribution, cultivation, and related activity.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MA Q8 Sec. 4\",\n          \"quote\": \"a person 21 years of age or older shall not be arrested, prosecuted, penalized, sanctioned or disqualified\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause bars those penalties for the stated possession by a person 21 or older.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MA Q8 Sec. 4\",\n          \"quote\": \"possession of an amount between more than 1 ounce and 2 ounces or less of marihuana for an offender 21 years of age or older shall only be a civil offense\",\n          \"effect\": \"supports\",\n          \"why\": \"Possession in that range remains a civil offense with a penalty and forfeiture.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"MA Q8 Sec. 1\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. The purpose section states that two chapters governing non-medical marijuana are repealed and that medical use continues.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 4\",\n      \"question_id\": \"Q5\",\n      \"answer\": \"The clause keeps stated possession from the listed penalties. It does not itself set a retail sale rule.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 7\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"The commission receives licensing, inspection, and regulation powers over the medical program.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 10\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The act takes effect on a stated date and is severable.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"MA Q8 Sec. 1\",\n      \"flag_id\": \"F8\",\n      \"quote\": \"continuing the medical use of marijuana program\",\n      \"note\": \"The act both keeps a medical program and repeals the non-medical chapters.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 9\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"The provisions of this law are severable\",\n      \"note\": \"The act includes a severability sentence.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 10\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"This law shall take effect January 1, 2028.\",\n      \"note\": \"The act sets an effective date.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 4\",\n      \"flag_id\": \"F2\",\n      \"quote\": \"Notwithstanding any other general or special law to the contrary\",\n      \"note\": \"The possession section opens with override language.\"\n    },\n    {\n      \"clause_id\": \"MA Q8 Sec. 7\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"adopt, amend or repeal regulations for the implementation, administration and enforcement of this chapter\",\n      \"note\": \"Much of the medical program depends on later regulations.\"\n    }\n  ]\n}",
+  "parsed": {
+    "measure_id": "MA-2026-Q8",
+    "restatements": [
+      {
+        "clause_id": "MA Q8 Title",
+        "text": "The act concerns marijuana policy."
+      },
+      {
+        "clause_id": "MA Q8 Enacting",
+        "text": "The people enact the act."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 1",
+        "text": "The purpose is to continue medical use, keep stated possession amounts from stated penalties, and repeal the chapters that govern non-medical possession, use, distribution, cultivation, and taxation."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 2",
+        "text": "The act states a short name."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 3",
+        "text": "Chapter 64N is repealed."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 4",
+        "text": "A person 21 or older is not penalized for possessing 1 ounce or less, a civil penalty applies above that to 2 ounces, and younger possession follows a civil rule with a program."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 5",
+        "text": "Two references to eighteen in section 32M are changed to 21."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 6",
+        "text": "Chapter 94G is repealed."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 7",
+        "text": "The clause sets powers of the commission over the medical use program, including licensing, inspection, and regulations."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 8",
+        "text": "The commission expedites licenses for existing licensees to enter the medical program and to sell existing supplies to medical centers."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 9",
+        "text": "The act is severable."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 10",
+        "text": "The act takes effect on January 1, 2028."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MA Q8 Sec. 3",
+            "quote": "Chapter 64N of the General Laws is hereby repealed.",
+            "effect": "supports",
+            "why": "The clause repeals the chapter the purpose section says governs taxation of marijuana not medically prescribed.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C02",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MA Q8 Sec. 6",
+            "quote": "Chapter 94G of the General Laws is hereby repealed.",
+            "effect": "supports",
+            "why": "Repealing that chapter removes the statutory scheme the purpose section says governs non-medical distribution and cultivation.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C75",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C19",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "MA Q8 Sec. 7",
+            "quote": "determine which applicants shall be awarded licenses",
+            "effect": "conflicts",
+            "why": "The clause gives the commission power to decide which applicants receive licenses.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C76",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MA Q8 Sec. 7",
+            "quote": "determine which applicants shall be awarded licenses",
+            "effect": "supports",
+            "why": "The clause gives the commission power to decide which applicants receive licenses.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C20",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C21",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C77",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C78",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "MA Q8 Sec. 1",
+            "quote": "repealing Chapters 94G and 64N of the General Laws which govern the possession, use, distribution, cultivation, and taxation of marijuana not medically prescribed",
+            "effect": "conflicts",
+            "why": "The clause repeals the chapters that govern non-medical distribution, cultivation, and related activity.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MA Q8 Sec. 4",
+            "quote": "a person 21 years of age or older shall not be arrested, prosecuted, penalized, sanctioned or disqualified",
+            "effect": "supports",
+            "why": "The clause bars those penalties for the stated possession by a person 21 or older.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MA Q8 Sec. 4",
+            "quote": "possession of an amount between more than 1 ounce and 2 ounces or less of marihuana for an offender 21 years of age or older shall only be a civil offense",
+            "effect": "conflicts",
+            "why": "Possession in that range remains a civil offense with a penalty and forfeiture.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C38",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "MA Q8 Sec. 1",
+            "quote": "repealing Chapters 94G and 64N of the General Laws which govern the possession, use, distribution, cultivation, and taxation of marijuana not medically prescribed",
+            "effect": "supports",
+            "why": "The clause repeals the chapters that govern non-medical distribution, cultivation, and related activity.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MA Q8 Sec. 4",
+            "quote": "a person 21 years of age or older shall not be arrested, prosecuted, penalized, sanctioned or disqualified",
+            "effect": "conflicts",
+            "why": "The clause bars those penalties for the stated possession by a person 21 or older.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MA Q8 Sec. 4",
+            "quote": "possession of an amount between more than 1 ounce and 2 ounces or less of marihuana for an offender 21 years of age or older shall only be a civil offense",
+            "effect": "supports",
+            "why": "Possession in that range remains a civil offense with a penalty and forfeiture.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "MA Q8 Sec. 1",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The purpose section states that two chapters governing non-medical marijuana are repealed and that medical use continues.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MA Q8 Sec. 4",
+        "question_id": "Q5",
+        "answer": "The clause keeps stated possession from the listed penalties. It does not itself set a retail sale rule.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MA Q8 Sec. 7",
+        "question_id": "Q6",
+        "answer": "The commission receives licensing, inspection, and regulation powers over the medical program.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MA Q8 Sec. 10",
+        "question_id": "Q9",
+        "answer": "The act takes effect on a stated date and is severable.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "MA Q8 Sec. 1",
+        "flag_id": "F8",
+        "quote": "continuing the medical use of marijuana program",
+        "note": "The act both keeps a medical program and repeals the non-medical chapters."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 9",
+        "flag_id": "F5",
+        "quote": "The provisions of this law are severable",
+        "note": "The act includes a severability sentence."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 10",
+        "flag_id": "F6",
+        "quote": "This law shall take effect January 1, 2028.",
+        "note": "The act sets an effective date."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 4",
+        "flag_id": "F2",
+        "quote": "Notwithstanding any other general or special law to the contrary",
+        "note": "The possession section opens with override language."
+      },
+      {
+        "clause_id": "MA Q8 Sec. 7",
+        "flag_id": "F3",
+        "quote": "adopt, amend or repeal regulations for the implementation, administration and enforcement of this chapter",
+        "note": "Much of the medical program depends on later regulations."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}

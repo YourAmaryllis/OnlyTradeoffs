@@ -1,0 +1,21 @@
+Import log for ifv-2026-english.pdf (sha256 0d809a430ccef217f3aa3c13350e6a75fda284b24b996a92462331a8be339b09)
+Source: https://www.sec.state.ma.us/divisions/elections/download/information-for-voters/archive/IFV_2026%20English.pdf
+Tool: column-aware extract from the official PDF text layer. Each page is two columns. Within each question band, the left column is read top to bottom, then the right column.
+Retrieval: downloaded 2026-12-24 from the Secretary of the Commonwealth archive URL.
+Question 9 full text of the existing law, as printed in the 2026 Information for Voters booklet.
+Page headers, question headings, and page numbers were removed. Line breaks were joined with a space. A hyphen at the end of a line was kept and the next line was joined without a space. On two Question 9 pages the PDF text layer prints the running header with each letter doubled, and prints the continuation marker the same way. Those doubled header lines were removed so they are not part of the legal text. The surrounding words of the act were kept.
+Summaries, yes/no statements, fiscal statements, campaign arguments, and legislative reports in the same booklet were not used as clauses.
+Clauses follow the act's own SECTION numbering. Citations inside a section, such as "Section 7 of Chapter 4", were not treated as new clauses.
+Clauses: 162. Words: 33952.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The ballot label is stored in election.yaml and is not sent to a model.
+Line-end hyphen joins: 9.
+kept line-end hyphen: 'ts, cigarette-lighters or cigarette-' + 'packages, flare guns, pellet guns an'
+kept line-end hyphen: 'actured or assembled as a privately-' + 'made firearm'
+kept line-end hyphen: '8 years of age does not have a self-' + 'defense spray permit, shall be punis'
+kept line-end hyphen: ' 18 years of age who possesses self-' + 'defense spray and who does not have '
+kept line-end hyphen: 's self-defense spray without a self-' + 'defense spray permit issued by a lic'
+kept line-end hyphen: 'that are not large capacity or semi-' + 'automatic and ammunition therefor fr'
+kept line-end hyphen: 'capacity feeding devices or assault-' + 'style firearms unless such transfer,'
+kept line-end hyphen: 'eme risk protection order the clerk-' + 'magistrate of the court shall transm'
+kept line-end hyphen: 'ppointed by the Massachusetts Asian-' + 'American Legislative Caucus who is n'
