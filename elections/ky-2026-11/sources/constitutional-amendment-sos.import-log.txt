@@ -1,0 +1,14 @@
+Import log for constitutional-amendment-sos.html (sha256 f840bbd08db07d2bf878543efc4aeaf7a14586e6886306bc52d082f4faedde5d)
+Source: https://www.sos.ky.gov/elections/Pages/Constitutional-Amendments.aspx
+Tool: manual extract from the archived Secretary of State page. tools/import_measure.py reads California legislative HTML and initiative PDFs, not this SharePoint page.
+Related official files archived beside this page, not used as the clause text:
+- elections/ky-2026-11/sources/sb10-26rs-bill.pdf (Senate Bill 10, linked from the Secretary of State page; the legislature file is marked UNOFFICIAL COPY)
+- elections/ky-2026-11/sources/2026-general-certification-of-vote-totals-final.pdf (official certification; prints the same ballot question and proposed Section 77 text)
+
+removed 14 zero-width spaces inserted by the page markup
+non-breaking spaces replaced with ordinary spaces
+ballot question collapsed to a single line for election.yaml; models are not sent the ballot question
+kept the proposing sentence and the proposed text of Section 77; dropped the page note, the Senate Bill 10 link, and the YES/NO labels
+layout spacing inside lines collapsed to single spaces; line breaks kept between the measure's numbered parts
+Clauses follow the proposed section's own numbering: the proposing sentence, then Section 77 subsections (1), (2), and (3).
+Current law was not attached. The California November 2026 measure files also leave current_law null.
