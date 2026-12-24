@@ -1,0 +1,22 @@
+id: ks-2026-11
+name: Kansas, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: ks
+  name: Kansas
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# official source in sources/ (the Secretary of State page that prints the ballot
+# statement and the proposed constitutional text, with additions and deletions).
+measures:
+- file: elections/ks-2026-11/measures/KS-2026-A1.json
+  code: Constitutional Amendment
+  ballot_label: "Explanatory statement. This amendment would clarify that only a person who is a citizen of the United States is eligible to vote in this state. A vote for this proposition would clarify that only a person who is a citizen of the United States is eligible to vote in this state. A vote against this proposition would make no change to the constitution of the state of Kansas, and the language concerning voter qualifications would remain the same. Shall the following be adopted?"
+  jurisdiction: ks
+  kind: amendment
+  source_name: 2026 General Election Constitutional Amendment, Kansas Secretary of State
