@@ -1,0 +1,21 @@
+Import log for 2026_Statewide_Ballot_Propositions.pdf (sha256 d14cbcee098c14c8526025d778bbbcaa4e7ce79c292138a988078166aa9e786f)
+Source: https://sos.wyo.gov/Elections/Docs/2026/2026_Statewide_Ballot_Propositions.pdf
+Tool: manual extract from the archived Secretary of State PDF. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Secretary of State propositions PDF.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/wy-2026-11/sources/2026-voter-guide.pdf (2026 Wyoming Voter’s Guide; reprints the same ballot language and fiscal estimate)
+- elections/wy-2026-11/sources/elections.html (Secretary of State Election Center; links the propositions PDF, the voter guide, and the 2026 general-election official results)
+- elections/wy-2026-11/sources/2026_General_Statewide_Ballot_Proposition_Summary.pdf (official summary; For 80,047 and Against 105,209)
+- elections/wy-2026-11/sources/2026_General_Statewide_Total_Ballots_Cast_Summary.pdf (official summary; 191,713 ballots cast)
+- elections/wy-2026-11/sources/2026_General_State_Canvassing_Board_Minutes.pdf (State Canvassing Board minutes and certification, November 10, 2026; the PDF is a scan)
+- elections/wy-2026-11/sources/2026-general-results.html (Secretary of State 2026 Official General Election Results page)
+- elections/wy-2026-11/sources/wy-constitution.pdf (Wyoming Constitution Article 3, Section 52(f), the enactment rule; not attached as current_law)
+- elections/wy-2026-11/sources/initiative-process-information.pdf (Secretary of State initiative-process summary; restates the enactment rule)
+
+kept the initiative title, the bill title, the enacting clause, Section 1, the existing section heading and subsection (a) lead-in printed under "amended to read", and new paragraph (xliii) with subparagraphs (A) through (D)
+ballot language, estimated fiscal impact, FOR/AGAINST labels, and the sentence that a complete copy of the text is attached kept out of the clauses; the ballot language is the ballot label in election.yaml, and models are not sent the ballot label
+page numbers 1 through 4 on the initiative pages omitted as page furniture
+layout spacing inside the initiative collapsed to single spaces; line breaks kept between the title, the bill title, the enacting clause, Section 1, paragraph (xliii), and subparagraphs (A) through (D)
+curly apostrophes and the curly quotation marks around “Primary residence” kept as printed; the straight apostrophes in "homeowner's", "person's", and "assessor's", and the straight quotation marks around "Homeowner", also kept as printed
+Clauses follow the initiative's own numbering: the preamble, Section 1 with the section heading and subsection (a) lead-in, paragraph (xliii), then subparagraphs (A), (B), (C), and (D).
+Current law was not attached. The California, Kentucky, Kansas, and West Virginia November 2026 measure files also leave current_law null.
+The voter guide reprints the same ballot language. The clauses follow the complete initiative text attached to the Secretary of State propositions PDF.

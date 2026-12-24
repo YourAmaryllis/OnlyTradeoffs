@@ -1,0 +1,824 @@
+{
+  "manifest": {
+    "measure_id": "WY-2026-P1",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 2,
+    "concern_order": [
+      "C01",
+      "C26",
+      "C58",
+      "C06",
+      "C79",
+      "C36",
+      "C03",
+      "C55",
+      "C16",
+      "C12",
+      "C51",
+      "C08",
+      "C05",
+      "C48",
+      "C18",
+      "C77",
+      "C82",
+      "C17",
+      "C32",
+      "C70",
+      "C40",
+      "C45",
+      "C65",
+      "C15",
+      "C57",
+      "C59",
+      "C31",
+      "C54",
+      "C11",
+      "C50",
+      "C25",
+      "C46",
+      "C33",
+      "C35",
+      "C76",
+      "C37",
+      "C60",
+      "C22",
+      "C78",
+      "C71",
+      "C80",
+      "C38",
+      "C20",
+      "C39",
+      "C69",
+      "C07",
+      "C43",
+      "C66",
+      "C68",
+      "C02",
+      "C13",
+      "C14",
+      "C64",
+      "C30",
+      "C63",
+      "C28",
+      "C56",
+      "C62",
+      "C21",
+      "C67",
+      "C61",
+      "C49",
+      "C24",
+      "C83",
+      "C73",
+      "C72",
+      "C29",
+      "C52",
+      "C81",
+      "C42",
+      "C53",
+      "C44",
+      "C47",
+      "C75",
+      "C04",
+      "C23",
+      "C27",
+      "C34",
+      "C19",
+      "C41",
+      "C09",
+      "C10",
+      "C74"
+    ],
+    "sha256": {
+      "measure": "4c473af18940b41f17f486d3d115a29269d54b5f10291e395c4e2407d6dd94af",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "65433785f8a0176832c44c8613a32989e13b3b24328e4d41243ef72daf77f026"
+    }
+  },
+  "prompt_file": "WY-2026-P1.run2.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T02:07:47.524689+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"WY-2026-P1\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"WY Prop 1 Preamble\",\n      \"text\": \"This clause is the initiative title, the bill title on taxation and a homeowner’s exemption, and the enacting clause. The exemption amount and the claim rules are in later clauses.\"\n    },\n    {\n      \"clause_id\": \"WY Prop 1 Sec. 1\",\n      \"text\": \"This clause amends W.S. 39-11-105(a) by creating paragraph (xliii) and states that the listed property is exempt from property taxation.\"\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)\",\n      \"text\": \"This clause describes a homeowner’s exemption for a portion of property used as a primary residence and points to the rules that follow.\"\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n      \"text\": \"This clause exempts 50 percent of the assessed value of primary property used as a primary residence. It allows one exemption per property and one per owner each year, including multifamily residences. It requires one year of residence in this state, six months of occupancy in the prior tax year, and a sworn claim to the county assessor by the fourth Monday in May. False claims are punishable under W.S. 6-5-303.\"\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(B)\",\n      \"text\": \"This clause continues the exemption in later years when the claimant contacts the assessor's office by the fourth Monday in May and confirms continued eligibility.\"\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(C)\",\n      \"text\": \"This clause defines primary residence and homeowner, including owners, vendees in possession, and certain occupants of farm or ranch business-entity housing, and it allows only one qualifying owner to apply for a property in a year.\"\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(D)\",\n      \"text\": \"This clause applies the act beginning with tax year 2025 and continuing after that year.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n          \"quote\": \"fifty percent (50%) of the assessed value of the primary property is exempt from property taxation\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause exempts half of the assessed value of the primary property from property taxation, so a qualifying claim lowers that property tax.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WY Prop 1 Sec. 1\",\n          \"quote\": \"The following property is exempt from property taxation:\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause states that the following property is exempt from property taxation. Tax that the exemption removes is not collected.\",\n          \"certainty\": \"likely\"\n        },\n        {\n          \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n          \"quote\": \"fifty percent (50%) of the assessed value of the primary property is exempt from property taxation\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Half of the assessed value of the primary property is exempt from property taxation, which reduces the tax collected on that value.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n          \"quote\": \"To claim a homeowner’s exemption the person shall have been a resident of this state for not less than one (1) year\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Eligibility turns on a one-year residence period, a six-month occupancy period, and a sworn claim. Those added conditions make the tax rule less simple.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n          \"quote\": \"the owner of the property shall submit a sworn claim to the county assessor not later than the fourth Monday in May on forms provided by the department of revenue\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The owner must submit a sworn claim on required forms by a set Monday. That is paperwork the owner must complete to receive the exemption.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(C)\",\n          \"quote\": \"A person who occupies a primary residence owned by a business entity primarily formed for the purpose of farming or ranching\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The homeowner definition includes an occupant of property owned by a business entity primarily formed for farming or ranching when the stated ownership or family link is present. That is a carve-out tied to that kind of entity.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n          \"quote\": \"fifty percent (50%) of the assessed value of the primary property is exempt from property taxation\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The exemption applies to primary-residence property that meets the claim rules, and not to other property.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n          \"quote\": \"the owner of the property shall submit a sworn claim to the county assessor not later than the fourth Monday in May on forms provided by the department of revenue\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The sworn claim goes to the county assessor on forms from the department of revenue, which adds work for those offices.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n          \"quote\": \"the owner of the property shall submit a sworn claim to the county assessor not later than the fourth Monday in May on forms provided by the department of revenue\",\n          \"effect\": \"supports\",\n          \"why\": \"The sworn claim goes to the county assessor on forms from the department of revenue, which adds work for those offices.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(B)\",\n          \"quote\": \"contacts the assessor's office by telephone, mail or other communication method on or before the fourth Monday in May\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Confirmation in later years is made to the assessor's office, while the deadline and the exemption rules are set in this statewide paragraph.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(B)\",\n          \"quote\": \"contacts the assessor's office by telephone, mail or other communication method on or before the fourth Monday in May\",\n          \"effect\": \"supports\",\n          \"why\": \"Confirmation in later years is made to the assessor's office, while the deadline and the exemption rules are set in this statewide paragraph.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n          \"quote\": \"False claims are punishable as provided by W.S. 6-5-303.\",\n          \"effect\": \"supports\",\n          \"why\": \"False claims are punishable under the cited statute, so the text adds a penalty path for a false claim.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n          \"quote\": \"False claims are punishable as provided by W.S. 6-5-303.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"False claims are punishable under the cited statute, so the text adds a penalty path for a false claim.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n          \"quote\": \"demonstrating that the person is the owner of the property, and that the property is the person's primary residence\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The sworn claim must demonstrate ownership and primary-residence status, which collects those personal facts.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"WY Prop 1 Preamble\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. This opening clause names the initiative and the subject of the act. It does not itself exempt property.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. This clause sets a 50 percent assessed-value exemption for qualifying primary-residence property, with one-claim limits, residence and occupancy conditions, a sworn claim, and a penalty for false claims.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n      \"question_id\": \"Q2\",\n      \"answer\": \"The clause sets no appropriation. The direct tax effect is that half of the stated assessed value is exempt. Compliance cost includes the sworn claim and the required forms. The clause gives no dollar estimate.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"Qualifying owners who file on time can receive the exemption. Owners who miss the deadline or fail the residence or occupancy rules do not. The clause does not name who uses the property-tax money that is not collected.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n      \"question_id\": \"Q4\",\n      \"answer\": \"Owners seeking the exemption would file a sworn claim by the fourth Monday in May. Assessors would receive those claims. The clause does not describe how a disputed claim is resolved.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n      \"question_id\": \"Q5\",\n      \"answer\": \"The clause states the exemption and the claim conditions. It does not state a problem those conditions address.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"The county assessor receives claims, and the department of revenue provides forms. The percentage and the time periods are fixed in the text.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n      \"question_id\": \"Q7\",\n      \"answer\": \"The text cites no studies. Some researchers find that primary-residence exemptions reduce tax for claimants and reduce collections. Other researchers find that rents or other charges can absorb part of a property-tax change, depending on local conditions. The findings disagree, and this text does not choose between them.\",\n      \"disputed\": true\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n      \"question_id\": \"Q8\",\n      \"answer\": \"The work includes receiving sworn claims, supplying forms, and applying the false-claim penalty. The clause does not measure that work.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"This clause has no sunset. The last clause applies the act to tax year 2025 and thereafter.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(B)\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. This clause continues eligibility after the first sworn claim if the claimant confirms continued qualification by the fourth Monday in May.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(C)\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. This clause defines the two key terms and limits each property to one qualifying applicant in a year.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(C)\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"The definitions decide who can be a homeowner for this paragraph, including certain farm or ranch occupants. The clause does not name an office that interprets related.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(D)\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The act applies to tax year 2025 and thereafter and has no end date in this text.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"WY Prop 1 Sec. 1\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. This clause inserts the new exemption paragraph into the exemptions section and states that the listed property is exempt from property taxation.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"primary property\",\n      \"note\": \"The clause uses primary property without defining it or distinguishing it from primary residence.\"\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(C)\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"other dwelling place\",\n      \"note\": \"The definition ends with other dwelling place and does not list what that covers.\"\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(C)\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"or is related to a shareholder or partner of the business entity\",\n      \"note\": \"Related is used as a qualification and is not defined.\"\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(B)\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"other communication method\",\n      \"note\": \"Later confirmation may use other communication method, which is not listed.\"\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(A)\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"forms provided by the department of revenue\",\n      \"note\": \"The claim uses forms that the department of revenue provides. The text does not specify those forms.\"\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(B)\",\n      \"flag_id\": \"F4\",\n      \"quote\": \"contacts the assessor's office by telephone, mail or other communication method on or before the fourth Monday in May\",\n      \"note\": \"The assessor's office must take later-year confirmation contacts. The text does not fund that work.\"\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"A portion of property used as a primary residence as a homeowner’s exemption.\",\n      \"note\": \"The act contains no severability clause.\"\n    },\n    {\n      \"clause_id\": \"WY Prop 1 §39-11-105(a)(xliii)(D)\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"This act is applicable to tax year 2025 and thereafter.\",\n      \"note\": \"Applicability starts with tax year 2025 and continues thereafter, with no phase-in stated.\"\n    }\n  ]\n}",
+  "parsed": {
+    "measure_id": "WY-2026-P1",
+    "restatements": [
+      {
+        "clause_id": "WY Prop 1 Preamble",
+        "text": "This clause is the initiative title, the bill title on taxation and a homeowner’s exemption, and the enacting clause. The exemption amount and the claim rules are in later clauses."
+      },
+      {
+        "clause_id": "WY Prop 1 Sec. 1",
+        "text": "This clause amends W.S. 39-11-105(a) by creating paragraph (xliii) and states that the listed property is exempt from property taxation."
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)",
+        "text": "This clause describes a homeowner’s exemption for a portion of property used as a primary residence and points to the rules that follow."
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+        "text": "This clause exempts 50 percent of the assessed value of primary property used as a primary residence. It allows one exemption per property and one per owner each year, including multifamily residences. It requires one year of residence in this state, six months of occupancy in the prior tax year, and a sworn claim to the county assessor by the fourth Monday in May. False claims are punishable under W.S. 6-5-303."
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(B)",
+        "text": "This clause continues the exemption in later years when the claimant contacts the assessor's office by the fourth Monday in May and confirms continued eligibility."
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(C)",
+        "text": "This clause defines primary residence and homeowner, including owners, vendees in possession, and certain occupants of farm or ranch business-entity housing, and it allows only one qualifying owner to apply for a property in a year."
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(D)",
+        "text": "This clause applies the act beginning with tax year 2025 and continuing after that year."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+            "quote": "fifty percent (50%) of the assessed value of the primary property is exempt from property taxation",
+            "effect": "supports",
+            "why": "The clause exempts half of the assessed value of the primary property from property taxation, so a qualifying claim lowers that property tax.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C02",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "WY Prop 1 Sec. 1",
+            "quote": "The following property is exempt from property taxation:",
+            "effect": "conflicts",
+            "why": "The clause states that the following property is exempt from property taxation. Tax that the exemption removes is not collected.",
+            "certainty": "likely"
+          },
+          {
+            "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+            "quote": "fifty percent (50%) of the assessed value of the primary property is exempt from property taxation",
+            "effect": "conflicts",
+            "why": "Half of the assessed value of the primary property is exempt from property taxation, which reduces the tax collected on that value.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+            "quote": "To claim a homeowner’s exemption the person shall have been a resident of this state for not less than one (1) year",
+            "effect": "conflicts",
+            "why": "Eligibility turns on a one-year residence period, a six-month occupancy period, and a sworn claim. Those added conditions make the tax rule less simple.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+            "quote": "the owner of the property shall submit a sworn claim to the county assessor not later than the fourth Monday in May on forms provided by the department of revenue",
+            "effect": "conflicts",
+            "why": "The owner must submit a sworn claim on required forms by a set Monday. That is paperwork the owner must complete to receive the exemption.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(C)",
+            "quote": "A person who occupies a primary residence owned by a business entity primarily formed for the purpose of farming or ranching",
+            "effect": "conflicts",
+            "why": "The homeowner definition includes an occupant of property owned by a business entity primarily formed for farming or ranching when the stated ownership or family link is present. That is a carve-out tied to that kind of entity.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+            "quote": "fifty percent (50%) of the assessed value of the primary property is exempt from property taxation",
+            "effect": "conflicts",
+            "why": "The exemption applies to primary-residence property that meets the claim rules, and not to other property.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+            "quote": "the owner of the property shall submit a sworn claim to the county assessor not later than the fourth Monday in May on forms provided by the department of revenue",
+            "effect": "conflicts",
+            "why": "The sworn claim goes to the county assessor on forms from the department of revenue, which adds work for those offices.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C75",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+            "quote": "the owner of the property shall submit a sworn claim to the county assessor not later than the fourth Monday in May on forms provided by the department of revenue",
+            "effect": "supports",
+            "why": "The sworn claim goes to the county assessor on forms from the department of revenue, which adds work for those offices.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C19",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C76",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C20",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C21",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(B)",
+            "quote": "contacts the assessor's office by telephone, mail or other communication method on or before the fourth Monday in May",
+            "effect": "conflicts",
+            "why": "Confirmation in later years is made to the assessor's office, while the deadline and the exemption rules are set in this statewide paragraph.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C77",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(B)",
+            "quote": "contacts the assessor's office by telephone, mail or other communication method on or before the fourth Monday in May",
+            "effect": "supports",
+            "why": "Confirmation in later years is made to the assessor's office, while the deadline and the exemption rules are set in this statewide paragraph.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+            "quote": "False claims are punishable as provided by W.S. 6-5-303.",
+            "effect": "supports",
+            "why": "False claims are punishable under the cited statute, so the text adds a penalty path for a false claim.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C78",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+            "quote": "False claims are punishable as provided by W.S. 6-5-303.",
+            "effect": "conflicts",
+            "why": "False claims are punishable under the cited statute, so the text adds a penalty path for a false claim.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+            "quote": "demonstrating that the person is the owner of the property, and that the property is the person's primary residence",
+            "effect": "conflicts",
+            "why": "The sworn claim must demonstrate ownership and primary-residence status, which collects those personal facts.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "WY Prop 1 Preamble",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. This opening clause names the initiative and the subject of the act. It does not itself exempt property.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. This clause sets a 50 percent assessed-value exemption for qualifying primary-residence property, with one-claim limits, residence and occupancy conditions, a sworn claim, and a penalty for false claims.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+        "question_id": "Q2",
+        "answer": "The clause sets no appropriation. The direct tax effect is that half of the stated assessed value is exempt. Compliance cost includes the sworn claim and the required forms. The clause gives no dollar estimate.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+        "question_id": "Q3",
+        "answer": "Qualifying owners who file on time can receive the exemption. Owners who miss the deadline or fail the residence or occupancy rules do not. The clause does not name who uses the property-tax money that is not collected.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+        "question_id": "Q4",
+        "answer": "Owners seeking the exemption would file a sworn claim by the fourth Monday in May. Assessors would receive those claims. The clause does not describe how a disputed claim is resolved.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+        "question_id": "Q5",
+        "answer": "The clause states the exemption and the claim conditions. It does not state a problem those conditions address.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+        "question_id": "Q6",
+        "answer": "The county assessor receives claims, and the department of revenue provides forms. The percentage and the time periods are fixed in the text.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+        "question_id": "Q7",
+        "answer": "The text cites no studies. Some researchers find that primary-residence exemptions reduce tax for claimants and reduce collections. Other researchers find that rents or other charges can absorb part of a property-tax change, depending on local conditions. The findings disagree, and this text does not choose between them.",
+        "disputed": true
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+        "question_id": "Q8",
+        "answer": "The work includes receiving sworn claims, supplying forms, and applying the false-claim penalty. The clause does not measure that work.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+        "question_id": "Q9",
+        "answer": "This clause has no sunset. The last clause applies the act to tax year 2025 and thereafter.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(B)",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. This clause continues eligibility after the first sworn claim if the claimant confirms continued qualification by the fourth Monday in May.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(C)",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. This clause defines the two key terms and limits each property to one qualifying applicant in a year.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(C)",
+        "question_id": "Q6",
+        "answer": "The definitions decide who can be a homeowner for this paragraph, including certain farm or ranch occupants. The clause does not name an office that interprets related.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(D)",
+        "question_id": "Q9",
+        "answer": "The act applies to tax year 2025 and thereafter and has no end date in this text.",
+        "disputed": false
+      },
+      {
+        "clause_id": "WY Prop 1 Sec. 1",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. This clause inserts the new exemption paragraph into the exemptions section and states that the listed property is exempt from property taxation.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+        "flag_id": "F1",
+        "quote": "primary property",
+        "note": "The clause uses primary property without defining it or distinguishing it from primary residence."
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(C)",
+        "flag_id": "F1",
+        "quote": "other dwelling place",
+        "note": "The definition ends with other dwelling place and does not list what that covers."
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(C)",
+        "flag_id": "F1",
+        "quote": "or is related to a shareholder or partner of the business entity",
+        "note": "Related is used as a qualification and is not defined."
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(B)",
+        "flag_id": "F1",
+        "quote": "other communication method",
+        "note": "Later confirmation may use other communication method, which is not listed."
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(A)",
+        "flag_id": "F3",
+        "quote": "forms provided by the department of revenue",
+        "note": "The claim uses forms that the department of revenue provides. The text does not specify those forms."
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(B)",
+        "flag_id": "F4",
+        "quote": "contacts the assessor's office by telephone, mail or other communication method on or before the fourth Monday in May",
+        "note": "The assessor's office must take later-year confirmation contacts. The text does not fund that work."
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)",
+        "flag_id": "F5",
+        "quote": "A portion of property used as a primary residence as a homeowner’s exemption.",
+        "note": "The act contains no severability clause."
+      },
+      {
+        "clause_id": "WY Prop 1 §39-11-105(a)(xliii)(D)",
+        "flag_id": "F6",
+        "quote": "This act is applicable to tax year 2025 and thereafter.",
+        "note": "Applicability starts with tax year 2025 and continues thereafter, with no phase-in stated."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}
