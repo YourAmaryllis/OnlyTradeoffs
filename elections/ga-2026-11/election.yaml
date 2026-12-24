@@ -1,0 +1,39 @@
+id: ga-2026-11
+name: Georgia, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: ga
+  name: Georgia
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# Secretary of State booklet that prints the three proposed amendments in their
+# entirety for the November 3, 2026 general election.
+# Constitutional Amendment 1 is House Resolution No. 32. Constitutional Amendment 2
+# is House Resolution No. 251. Constitutional Amendment 3 is House Resolution No. 1243.
+# Ballot labels are the questions printed in each resolution and are never sent to a model.
+# The booklet lists no statewide referendum question. Local questions on county
+# ballots are not included.
+measures:
+- file: elections/ga-2026-11/measures/GA-2026-A1.json
+  code: Constitutional Amendment 1
+  ballot_label: "Shall the Constitution of Georgia, for the purpose of protecting family farmland, be amended so as to increase the maximum acreage to qualify for assessment and taxation as a bona fide conservation use property from 2,000 acres to 4,000 acres?"
+  jurisdiction: ga
+  kind: amendment
+  source_name: House Resolution No. 32, 2026 Constitutional Amendments booklet, Georgia Secretary of State
+- file: elections/ga-2026-11/measures/GA-2026-A2.json
+  code: Constitutional Amendment 2
+  ballot_label: "Shall the Constitution of Georgia be amended so as to require that all probate court judges be elected in nonpartisan elections?"
+  jurisdiction: ga
+  kind: amendment
+  source_name: House Resolution No. 251, 2026 Constitutional Amendments booklet, Georgia Secretary of State
+- file: elections/ga-2026-11/measures/GA-2026-A3.json
+  code: Constitutional Amendment 3
+  ballot_label: "Shall the Constitution of Georgia be amended so as to authorize the General Assembly to dedicate certain existing revenues, including revenues reallocated by law, to a nonlapsing fund to be used exclusively for the expansion, maintenance, and operation of emergency 9-1-1 systems in this state?"
+  jurisdiction: ga
+  kind: amendment
+  source_name: House Resolution No. 1243, 2026 Constitutional Amendments booklet, Georgia Secretary of State
