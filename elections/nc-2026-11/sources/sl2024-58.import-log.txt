@@ -1,0 +1,17 @@
+Import log for sl2024-58.pdf (sha256 e71e76b48e30855b887b77e82a9317bfbd66c5a6de8f76f045335ff63191324b)
+Source: https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/2023-2024/SL2024-58.pdf
+Tool: manual extract from the archived session law. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this North Carolina session law.
+Retrieval: downloaded on 2026-12-23 from the General Assembly session-law PDF. The HTML session law at https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2023-2024/SL2024-58.html prints the same act and marks deletions with strikethrough and additions with underline.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/nc-2026-11/sources/sl2024-58.html
+- elections/nc-2026-11/sources/statewide-referendums-20261103.pdf
+- elections/nc-2026-11/sources/caswell-sample-ballot.pdf
+
+kept the session-law caption, title, enacting clause, Sections 1 through 6, the rewritten constitutional text, and the ratification sentence
+the PDF prints stricken text and underlined text; the PDF text layer concatenates both. The clauses put stricken words in square brackets and leave underlined words unmarked, matching the HTML session law
+the ballot question printed after Section 3 kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+page headers, the barcode line, signature blocks, and page numbers kept out of the clauses
+layout spacing collapsed to single spaces; line breaks in the PDF were joined
+the PDF prints an ellipsis character for omitted unchanged constitutional text; the clause keeps that character
+Clauses follow the session law's own order.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.

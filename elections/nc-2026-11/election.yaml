@@ -1,0 +1,41 @@
+id: nc-2026-11
+name: North Carolina, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: nc
+  name: North Carolina
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# session law of the General Assembly. Session Law 2024-58 is the photo-identification
+# amendment. Session Law 2026-4 is the income-tax-rate amendment. Session Law 2026-5
+# is the property-tax-levy-limit amendment.
+# The State Board of Elections statewide referendum list for November 3, 2026 names
+# these three constitutional amendments and no other statewide question.
+# Ballot labels are the questions printed in each session law and on the State Board
+# referendum list. They are never sent to a model.
+# Local questions, including the Town of Mount Olive charter amendment and county
+# and city questions, are not included.
+measures:
+- file: elections/nc-2026-11/measures/NC-2026-ID.json
+  code: Constitutional Amendment - Require Photo ID for Voting
+  ballot_label: "Constitutional amendment to require all voters, not just those presenting to vote in person, to present photo identification before voting."
+  jurisdiction: nc
+  kind: amendment
+  source_name: Session Law 2024-58, Senate Bill 921, North Carolina General Assembly
+- file: elections/nc-2026-11/measures/NC-2026-TAX.json
+  code: Constitutional Amendment - Maximum Income Tax Rate of 3.5%
+  ballot_label: "Constitutional amendment to keep the State income tax rate from being raised higher than three and one-half percent (3.5%)."
+  jurisdiction: nc
+  kind: amendment
+  source_name: Session Law 2026-4, Senate Bill 1080, North Carolina General Assembly
+- file: elections/nc-2026-11/measures/NC-2026-PT.json
+  code: Constitutional Amendment - Property Tax Levy Limit
+  ballot_label: "Constitutional amendment requiring limits on property tax increases by local governments."
+  jurisdiction: nc
+  kind: amendment
+  source_name: Session Law 2026-5, House Bill 1089, North Carolina General Assembly
