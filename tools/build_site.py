@@ -193,7 +193,7 @@ def assert_published_sizes(root):
 
 BUNDLE_README = """Only Tradeoffs: verification bundle for {code} ({ballot_label}), {election}
 
-Everything here is what the models received and returned. To rerun:
+The evaluation files are what the models received and returned. campaign.json is the funder data shown on the measure page. It was never sent to a model. To rerun the evaluation:
 
   pip install pyyaml jsonschema boto3 google-genai openai
   python3 tools/run_eval.py measure.json --concerns values.yaml --provider <vertex|bedrock|openai> --model <id> --runs 3 --out myruns
@@ -209,6 +209,7 @@ Contents
   runs/                 every attempt by every model: manifest, exact prompt file name, raw reply,
                         parsed output, validation errors (rejected attempts included)
   reconciled.json       the published result
+  campaign.json         funders, committees, and sources shown on the measure page; never sent to a model
   tools/                the scripts that built the prompts, validated, and reconciled
 
 Models are not fully deterministic and vendors update them, so compare findings, not wording.
@@ -253,6 +254,12 @@ def build_measure(election, m_entry, concerns, concerns_path, out_root, env, run
     paste = f"{p['messages'][0]['content']}\n\n---\n\n{p['messages'][1]['content']}"
     (out / "prompt.txt").write_text(paste)
 
+    camp_view = campaign.measure_view(m_entry["code"], camp, ents, policy)
+    campaign_bundle = {
+        "note": "Funder data shown on the measure page. Never sent to a model.",
+        "collected": camp_view is not None,
+        "campaign": camp_view,
+    }
     files = {
         "README.txt": BUNDLE_README.format(code=meta["code"], ballot_label=meta["ballot_label"], election=election["name"],
                                            concern_version=election["pins"]["concern_list_version"],
@@ -263,6 +270,7 @@ def build_measure(election, m_entry, concerns, concerns_path, out_root, env, run
         "schema.json": (ROOT / f"schema/eval-output-{election['pins']['prompt_version']}.schema.json").read_bytes(),
         "prompt.txt": paste.encode(),
         "reconciled.json": json.dumps(rec, indent=2, ensure_ascii=False).encode(),
+        "campaign.json": json.dumps(campaign_bundle, indent=2, ensure_ascii=False).encode(),
     }
     pv = election["pins"]["prompt_version"]
     for f in (f"system-{pv}.md", f"user-{pv}.md", "blocked-terms.txt"):
@@ -297,7 +305,7 @@ def build_measure(election, m_entry, concerns, concerns_path, out_root, env, run
         analysis_groups=[(cid, [x for x in rec["analysis"] if x["clause_id"] == cid])
                          for cid in dict.fromkeys(x["clause_id"] for x in rec["analysis"])],
         splits=[c for c in rec["results"] if c["status"] == "split"],
-        camp=campaign.measure_view(m_entry["code"], camp, ents, policy),
+        camp=camp_view,
         policy_min=policy.get("individual_min_usd", 0), depth=3)
     (out / "index.html").write_text(page)
     return {**meta, "slug": code_slug, "n_models": len(rec["models"]),

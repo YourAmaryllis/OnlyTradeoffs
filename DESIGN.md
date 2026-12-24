@@ -248,7 +248,7 @@ Every published evaluation records: source text hash, concern-list version, prom
 
 We don't ask anyone to trust us. Each measure page has a **"Verify this"** panel that gives:
 
-- **Download bundle** (one zip): source text + hash, current-law text, clause segmentation, concern list version, every prompt exactly as sent (system + user messages), JSON schema, model IDs and parameters, every raw model response, and the reconciliation output.
+- **Download bundle** (one zip): source text + hash, current-law text, clause segmentation, concern list version, every prompt exactly as sent (system + user messages), JSON schema, model IDs and parameters, every raw model response, and the reconciliation output. The same zip also contains `campaign.json`, the funder data shown on that measure page. That file is for the reader. It was never sent to a model.
 - **Copy-paste prompt:** the complete prompt for one model run, ready to paste into any AI chat, for people without technical setup.
 - **CLI / script:** an open-source runner (`npx onlytradeoffs verify <measure-id>` or a Python equivalent) that rebuilds the prompts from the bundle, runs them against the user's own API keys, and diffs the results against ours.
 - **Public repository** holding the methodology, prompts, concern lists (all versions), bias test suite, and the Phase 0 research archive, with full history.
@@ -304,8 +304,9 @@ build/site/                        plain files; any static host (S3+CloudFront, 
 - `tools/campaign.py check` (also run by `pipeline.py check` and before every build): unknown entities, unknown sources, contributions to a committee not on that measure, missing URLs for real data.
 - **Never sent to a model.** The prompt builder reads only the measure file. The page says so next to the data.
 - **Privacy:** an individual who isn't a public official is named only at or above `individual_min_usd` (default $5,000) per measure, or if they endorsed publicly. Smaller gifts are shown as a count and a total.
-- **No labels:** names come from filings, and nobody is described by what they fund. An entity whose official name contains a blocked term (e.g. a party committee) fails the check until there's a rule for it (open question).
-- **Not built yet:** importers for state filing data (e.g. Cal-Access, other states' bulk CSVs), entity matching across filings (same donor, different spellings).
+- **No labels:** names come from filings, and nobody is described by what they fund. An official filing name is shown as filed, even when it contains a word on the model blocked-term list. Renaming or dropping that name would misreport the filing. The blocked-term list still applies to model-written text. `campaign.py check` warns when an official name contains such a word.
+- **Collection, separate from the evaluation:** every statewide ballot collection includes official campaign-finance records for each measure. Use the state or local filing office: committees for and against, contributions, top funders, amounts, source URL, and the as-of date. Do not invent donors, sides, or amounts. Do not copy figures from news stories, Ballotpedia, or other unofficial summaries. If a committee's filing does not allocate money across the measures it names, list the committee on each of those measures and leave the unallocated gifts off each measure. If the official public filing cannot be used, record that in `campaign.yaml` sources and leave that measure without fabricated rows. A finished check with no committee is stored as an empty committee list, so the page can say none are on record. An election that has not been checked stays `measures: {}`. These records are never added to the prompt. See `tools/CAMPAIGN_COLLECTION.md`.
+- **Not built yet:** a general importer for every state's filing format, and entity matching across filings (same donor, different spellings). November 2026 records that could be tied to an official filing are stored in `campaign.yaml`.
 
 ## 7. Data model (sketch)
 
@@ -333,7 +334,7 @@ Flag(id, measure_id, clause_id, kind, note)
 2. **Local measure coverage:** thousands of local jurisdictions publish text inconsistently (scanned PDFs, clerk sites). This needs OCR, per-county scrapers, or crowdsourced uploads with hash verification.
 3. **Human panel:** who, how many, how paid, how chosen so the panel itself is balanced.
 4. **Concern-list size:** too few and real tradeoffs are hidden; too many and the page becomes unreadable. Now 83 (revision 4). The page shows only touched concerns, grouped by domain and collapsed, so list size mostly costs model tokens, not reader attention.
-8. **Party and ideology names in campaign data:** party committees and some advocacy groups have a party or ideology word in their legal name. Showing the name breaks "no tribes anywhere"; hiding or renaming it misreports a filing. Undecided; `campaign.py check` blocks such entities until decided.
+8. **Party and ideology names in campaign data:** resolved for display of official filings. The filing name is shown as filed. Model prompts and model-written fields still may not use party or ideology labels.
 5. **Bond measures and tax renewals:** mostly money concerns; may need a lighter template.
 6. **Legal review:** election-law and defamation exposure for statements about measures (low, given text-only and no recommendations, but check).
 7. **Cost:** N models × K runs × passes × measures. Estimate after the pilot.

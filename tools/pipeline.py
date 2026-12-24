@@ -11,7 +11,8 @@
 Typical cycle for a new election:
   python3 tools/pipeline.py new ca-2028-11 --name "California, November 2028" --date 2028-11-07
   # put each official text in elections/ca-2028-11/measures/<file>.json and list it in election.yaml
-  # put funders / committees / endorsements in elections/ca-2028-11/campaign.yaml (entities in data/entities.yaml)
+  # collect official campaign-finance filings into elections/ca-2028-11/campaign.yaml
+  # (entities in data/entities.yaml). See tools/CAMPAIGN_COLLECTION.md. Never send them to a model.
   python3 tools/pipeline.py check ca-2028-11
   python3 tools/pipeline.py run ca-2028-11 -- --provider vertex --model <id> --runs 3
   python3 tools/pipeline.py run ca-2028-11 -- --provider bedrock --model <id> --runs 3
@@ -83,6 +84,10 @@ measures: []
 #   (the source URL, archived copy and sha256 are written into the measure file by tools/import_measure.py)
 """)
     (d / "campaign.yaml").write_text("""# Who funds, supports, and opposes each measure. Never sent to a model.
+# Collect official state or local campaign-finance filings: committees for and against,
+# contributions, top funders, amounts, source URL, and as-of date. Do not invent donors.
+# If no usable public filing exists, record that in sources and leave the measure without rows.
+# See tools/CAMPAIGN_COLLECTION.md.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
 as_of: null
 sources: {}

@@ -1,10 +1,1539 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Initiative Measure No. IP26-645:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Committees and contributions are Washington Public Disclosure Commission records published on data.wa.gov.
+# Ballot numbers 645, 001, and 638 are the three statewide initiatives on the November 2026 ballot. Committees registered only for other numbers are left out.
+# A committee registered for more than one of these measures is listed on each. Its raised amount and itemized gifts are omitted because the filing does not allocate them by measure.
+# Committee and donor names are the names on the official filing.
+as_of: '2026-12-10'
+sources:
+  pdc:
+    title: Washington Public Disclosure Commission campaign finance summary, ballot committees
+    url: https://data.wa.gov/Politics/Campaign-Finance-Summary/3h9x-7bvm
+    fetched_at: '2026-12-24'
+  pdc-contrib:
+    title: Washington Public Disclosure Commission contributions to candidates and political committees
+    url: https://data.wa.gov/Politics/Contributions-to-Candidates-and-Political-Committe/kv7h-kjye
+    fetched_at: '2026-12-24'
+measures:
+  Initiative Measure No. IP26-645:
+    committees:
+    - entity: wa-c-indis-680
+      side: oppose
+      source: pdc
+    - entity: wa-c-washd-788
+      side: oppose
+      source: pdc
+    - entity: wa-c-duffs-645
+      side: support
+      source: pdc
+    - entity: wa-c-skayo-284
+      side: support
+      source: pdc
+    - entity: wa-c-47thdr-058
+      side: support
+      source: pdc
+    - entity: wa-c-plann-202
+      side: oppose
+      source: pdc
+    - entity: wa-c-unitp-156
+      side: oppose
+      source: pdc
+    - entity: wa-c-645-n-960
+      side: oppose
+      source: pdc
+      raised_usd: 13163620.87
+    - entity: wa-c-tax-v-889
+      side: support
+      source: pdc
+      raised_usd: 3887666.99
+    - entity: wa-c-skagib-273
+      side: support
+      source: pdc
+      raised_usd: 100.0
+    - entity: wa-c-heywl-535
+      side: support
+      source: pdc
+    - entity: wa-c-actis-296
+      side: oppose
+      source: pdc
+    - entity: wa-c-allic-580
+      side: oppose
+      source: pdc
+    - entity: wa-c-washm-071
+      side: oppose
+      source: pdc
+      raised_usd: 243799.0
+    contributions:
+    - from: o-washington-education-association
+      to: wa-c-645-n-960
+      amount_usd: 3028287.28
+      source: pdc-contrib
+    - from: o-washington-federation-of-state-employees
+      to: wa-c-645-n-960
+      amount_usd: 2501816.76
+      source: pdc-contrib
+    - from: o-seiu-775-ballot-fund
+      to: wa-c-645-n-960
+      amount_usd: 1500000.0
+      source: pdc-contrib
+    - from: o-national-education-association
+      to: wa-c-645-n-960
+      amount_usd: 1000000.0
+      source: pdc-contrib
+    - from: o-seiu-initiative-fund
+      to: wa-c-645-n-960
+      amount_usd: 1000000.0
+      source: pdc-contrib
+    - from: o-seiu-healthcare-1199nw
+      to: wa-c-645-n-960
+      amount_usd: 750000.0
+      source: pdc-contrib
+    - from: o-american-federation-of-state-county-municipal-employees
+      to: wa-c-645-n-960
+      amount_usd: 500000.0
+      source: pdc-contrib
+    - from: o-service-employees-international-union-local-925
+      to: wa-c-645-n-960
+      amount_usd: 330000.0
+      source: pdc-contrib
+    - from: wa-p-david-habib
+      to: wa-c-645-n-960
+      amount_usd: 250000.0
+      source: pdc-contrib
+    - from: o-ppp-committee
+      to: wa-c-645-n-960
+      amount_usd: 250000.0
+      source: pdc-contrib
+    - from: o-ufcw-local-3000
+      to: wa-c-645-n-960
+      amount_usd: 250000.0
+      source: pdc-contrib
+    - from: o-invest-in-washington-now
+      to: wa-c-645-n-960
+      amount_usd: 217107.0
+      source: pdc-contrib
+    - from: wa-p-jabe-blumenthal
+      to: wa-c-645-n-960
+      amount_usd: 200000.0
+      source: pdc-contrib
+    - from: o-american-federation-of-teachers
+      to: wa-c-645-n-960
+      amount_usd: 200000.0
+      source: pdc-contrib
+    - from: wa-p-holly-marklyn
+      to: wa-c-645-n-960
+      amount_usd: 150000.0
+      source: pdc-contrib
+    - from: wa-p-samuel-mcveety
+      to: wa-c-645-n-960
+      amount_usd: 100000.0
+      source: pdc-contrib
+    - from: o-washington-state-nurses-association
+      to: wa-c-645-n-960
+      amount_usd: 100000.0
+      source: pdc-contrib
+    - from: o-north-coast-states-regional-council-of-carpenters
+      to: wa-c-645-n-960
+      amount_usd: 100000.0
+      source: pdc-contrib
+    - from: wa-p-brian-jacobson
+      to: wa-c-645-n-960
+      amount_usd: 75000.0
+      source: pdc-contrib
+    - from: o-aclu-of-washington
+      to: wa-c-645-n-960
+      amount_usd: 50548.77
+      source: pdc-contrib
+    - from: wa-p-ari-hertz
+      to: wa-c-645-n-960
+      amount_usd: 50000.0
+      source: pdc-contrib
+    - from: wa-p-rebecca-liebman
+      to: wa-c-645-n-960
+      amount_usd: 50000.0
+      source: pdc-contrib
+    - from: wa-p-ruth-lipscomb
+      to: wa-c-645-n-960
+      amount_usd: 50000.0
+      source: pdc-contrib
+    - from: o-teamsters-joint-council-28
+      to: wa-c-645-n-960
+      amount_usd: 39703.2
+      source: pdc-contrib
+    - from: o-stolte-family-foundation
+      to: wa-c-645-n-960
+      amount_usd: 37500.0
+      source: pdc-contrib
+    - from: wa-p-rachel-gelman
+      to: wa-c-645-n-960
+      amount_usd: 25000.0
+      source: pdc-contrib
+    - from: wa-p-peter-goldman
+      to: wa-c-645-n-960
+      amount_usd: 25000.0
+      source: pdc-contrib
+    - from: wa-p-matthew-loschen
+      to: wa-c-645-n-960
+      amount_usd: 20000.0
+      source: pdc-contrib
+    - from: o-oneamerica
+      to: wa-c-645-n-960
+      amount_usd: 14610.0
+      source: pdc-contrib
+    - from: o-latino-progress-alliance
+      to: wa-c-645-n-960
+      amount_usd: 14000.0
+      source: pdc-contrib
+    - from: o-firelands-workers-united
+      to: wa-c-645-n-960
+      amount_usd: 13399.56
+      source: pdc-contrib
+    - from: wa-p-stephen-sundquist
+      to: wa-c-645-n-960
+      amount_usd: 13000.0
+      source: pdc-contrib
+    - from: o-seiu-775
+      to: wa-c-645-n-960
+      amount_usd: 11161.48
+      source: pdc-contrib
+    - from: o-professional-technical-employees-local-17-pac
+      to: wa-c-645-n-960
+      amount_usd: 10500.0
+      source: pdc-contrib
+    - from: wa-p-wendy-roemer
+      to: wa-c-645-n-960
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-scott-renschler
+      to: wa-c-645-n-960
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-daniel-weise
+      to: wa-c-645-n-960
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: o-campion-advocacy-fund
+      to: wa-c-645-n-960
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: o-wa-multi-family-housing-assoc
+      to: wa-c-645-n-960
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: o-lavendar-rights-project
+      to: wa-c-645-n-960
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: o-united-auto-workers
+      to: wa-c-645-n-960
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: o-washington-state-budget-and-policy-center
+      to: wa-c-645-n-960
+      amount_usd: 8113.5
+      source: pdc-contrib
+    - from: wa-p-michael-stansbury
+      to: wa-c-645-n-960
+      amount_usd: 7500.0
+      source: pdc-contrib
+    - from: wa-p-nina-crocker
+      to: wa-c-645-n-960
+      amount_usd: 7000.0
+      source: pdc-contrib
+    - from: o-save-the-children-action-network
+      to: wa-c-645-n-960
+      amount_usd: 5502.56
+      source: pdc-contrib
+    - from: wa-p-keri-rhodes
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-alan-preston
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-charles-fleming
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: o-nw-regional-council-of-smart-ssf
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-jane-harvey
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-lawrence-powelson
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-brian-arbogast
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-peter-lewis-miller
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: o-the-share-fund
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: o-pac-48-of-washington
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: o-kindercare-education-llc
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-rodney-brown
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-alexandra-loeb
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: o-moms-rising
+      to: wa-c-645-n-960
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: o-northwest-harvest
+      to: wa-c-645-n-960
+      amount_usd: 4757.2
+      source: pdc-contrib
+    - from: o-washington-progress-alliance
+      to: wa-c-645-n-960
+      amount_usd: 4135.91
+      source: pdc-contrib
+    - from: wa-p-megan-anderson
+      to: wa-c-645-n-960
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-kira-mcgieson
+      to: wa-c-645-n-960
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-zane-behnke
+      to: wa-c-645-n-960
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-sally-ketcham
+      to: wa-c-645-n-960
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-lance-milliman
+      to: wa-c-645-n-960
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-martha-wyckoff
+      to: wa-c-645-n-960
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-karen-fries
+      to: wa-c-645-n-960
+      amount_usd: 2000.0
+      source: pdc-contrib
+    - from: o-economic-opportunity-institute
+      to: wa-c-645-n-960
+      amount_usd: 1976.45
+      source: pdc-contrib
+    - from: wa-p-dawn-aiken
+      to: wa-c-645-n-960
+      amount_usd: 1500.0
+      source: pdc-contrib
+    - from: wa-p-james-collins
+      to: wa-c-645-n-960
+      amount_usd: 1250.0
+      source: pdc-contrib
+    - from: o-miscellaneous-receipts
+      to: wa-c-645-n-960
+      amount_usd: 1000.63
+      source: pdc-contrib
+    - from: wa-p-knoll-lowney
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-clara-lippert
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-arlene-levy
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-keith-blume
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-david-morgan
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-edward-lazowska
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-joel-horn
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-shaula-massena
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: o-love-and-justice-alliance-pac
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-stephanie-solien
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-anne-bishop
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: o-spokane-regional-labor-council-srlc
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-bruce-wilson-williams
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: o-mlk-jr-county-labor-council
+      to: wa-c-645-n-960
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: o-uaw-local-4121
+      to: wa-c-645-n-960
+      amount_usd: 979.92
+      source: pdc-contrib
+    - from: o-planned-parenthood-advocates-of-greater-washington-and-north-idaho
+      to: wa-c-645-n-960
+      amount_usd: 850.03
+      source: pdc-contrib
+    - from: wa-p-james-stanton
+      to: wa-c-645-n-960
+      amount_usd: 750.0
+      source: pdc-contrib
+    - from: o-progress-alliance
+      to: wa-c-645-n-960
+      amount_usd: 719.13
+      source: pdc-contrib
+    - from: wa-p-mark-mcdermott
+      to: wa-c-645-n-960
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-sally-goodwin
+      to: wa-c-645-n-960
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-sharon-hsiang-chen
+      to: wa-c-645-n-960
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-j-paul-knox
+      to: wa-c-645-n-960
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-kendall-guthrie
+      to: wa-c-645-n-960
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-michael-lazarus
+      to: wa-c-645-n-960
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-cheryl-houser
+      to: wa-c-645-n-960
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-charles-gust
+      to: wa-c-645-n-960
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-charles-m-bagley-jr
+      to: wa-c-645-n-960
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-w-s-williams
+      to: wa-c-645-n-960
+      amount_usd: 499.0
+      source: pdc-contrib
+    - from: o-jefferson-county-democrats
+      to: wa-c-645-n-960
+      amount_usd: 453.5
+      source: pdc-contrib
+    - from: wa-p-makeba-greene
+      to: wa-c-645-n-960
+      amount_usd: 400.0
+      source: pdc-contrib
+    - from: o-rural-people-s-voice
+      to: wa-c-645-n-960
+      amount_usd: 396.0
+      source: pdc-contrib
+    - from: wa-p-clive-pontusson
+      to: wa-c-645-n-960
+      amount_usd: 300.0
+      source: pdc-contrib
+    - from: wa-p-john-jamison
+      to: wa-c-645-n-960
+      amount_usd: 251.0
+      source: pdc-contrib
+    - from: wa-p-louise-pathe
+      to: wa-c-645-n-960
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-joseph-k-berkson
+      to: wa-c-645-n-960
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-fran-korten
+      to: wa-c-645-n-960
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-thomas-schaer
+      to: wa-c-645-n-960
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-h-b-kahn
+      to: wa-c-645-n-960
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-bing-tso
+      to: wa-c-645-n-960
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-rich-voget
+      to: wa-c-645-n-960
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-gary-condra
+      to: wa-c-645-n-960
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-elizabeth-schott
+      to: wa-c-645-n-960
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-suzi-wong-swint
+      to: wa-c-645-n-960
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-whitney-lane
+      to: wa-c-645-n-960
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: o-washington-community-alliance-action-fund
+      to: wa-c-645-n-960
+      amount_usd: 211.0
+      source: pdc-contrib
+    - from: wa-p-eugene-duvernoy
+      to: wa-c-645-n-960
+      amount_usd: 200.0
+      source: pdc-contrib
+    - from: wa-p-paul-williams-derry
+      to: wa-c-645-n-960
+      amount_usd: 200.0
+      source: pdc-contrib
+    - from: wa-p-sarah-doherty
+      to: wa-c-645-n-960
+      amount_usd: 200.0
+      source: pdc-contrib
+    - from: wa-p-lisa-ornstein
+      to: wa-c-645-n-960
+      amount_usd: 150.0
+      source: pdc-contrib
+    - from: wa-p-dustin-lambro
+      to: wa-c-645-n-960
+      amount_usd: 150.0
+      source: pdc-contrib
+    - from: wa-p-stephen-fogard
+      to: wa-c-645-n-960
+      amount_usd: 150.0
+      source: pdc-contrib
+    - from: wa-p-24th-legislative-district-democrats
+      to: wa-c-645-n-960
+      amount_usd: 134.82
+      source: pdc-contrib
+    - from: wa-p-shira-fraida-brewer
+      to: wa-c-645-n-960
+      amount_usd: 108.0
+      source: pdc-contrib
+    - from: wa-p-laurie-mceachern
+      to: wa-c-645-n-960
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-gail-frare
+      to: wa-c-645-n-960
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-april-sims
+      to: wa-c-645-n-960
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-joe-elliott
+      to: wa-c-645-n-960
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-cathy-wiggins
+      to: wa-c-645-n-960
+      amount_usd: 50.0
+      source: pdc-contrib
+    - from: wa-p-virginia-richter
+      to: wa-c-645-n-960
+      amount_usd: 26.0
+      source: pdc-contrib
+    - from: wa-p-madeleine-foutch
+      to: wa-c-645-n-960
+      amount_usd: 25.0
+      source: pdc-contrib
+    - from: wa-p-benjamin-golden
+      to: wa-c-645-n-960
+      amount_usd: 20.0
+      source: pdc-contrib
+    - from: wa-p-hughes-lawrence
+      to: wa-c-tax-v-889
+      amount_usd: 1000000.0
+      source: pdc-contrib
+    - from: wa-p-gordon-steve
+      to: wa-c-tax-v-889
+      amount_usd: 550000.0
+      source: pdc-contrib
+    - from: wa-p-gordon-larry
+      to: wa-c-tax-v-889
+      amount_usd: 350000.0
+      source: pdc-contrib
+    - from: o-kemper-holdings-llc
+      to: wa-c-tax-v-889
+      amount_usd: 255000.0
+      source: pdc-contrib
+    - from: o-madrona-venture-group-llc
+      to: wa-c-tax-v-889
+      amount_usd: 250000.0
+      source: pdc-contrib
+    - from: o-emerald-pacific-properties-llc
+      to: wa-c-tax-v-889
+      amount_usd: 250000.0
+      source: pdc-contrib
+    - from: o-gordon-truck-centers
+      to: wa-c-tax-v-889
+      amount_usd: 100000.0
+      source: pdc-contrib
+    - from: o-weidner-community-enhancement-association
+      to: wa-c-tax-v-889
+      amount_usd: 100000.0
+      source: pdc-contrib
+    - from: wa-p-crow-robert
+      to: wa-c-tax-v-889
+      amount_usd: 100000.0
+      source: pdc-contrib
+    - from: o-biaw-member-services-corporation
+      to: wa-c-tax-v-889
+      amount_usd: 75000.0
+      source: pdc-contrib
+    - from: wa-p-lyon-gordon
+      to: wa-c-tax-v-889
+      amount_usd: 50000.0
+      source: pdc-contrib
+    - from: wa-p-every-nathan
+      to: wa-c-tax-v-889
+      amount_usd: 50000.0
+      source: pdc-contrib
+    - from: wa-p-muglia-bob
+      to: wa-c-tax-v-889
+      amount_usd: 50000.0
+      source: pdc-contrib
+    - from: wa-p-muglia-laura-ellen
+      to: wa-c-tax-v-889
+      amount_usd: 50000.0
+      source: pdc-contrib
+    - from: wa-p-gupta-sachin
+      to: wa-c-tax-v-889
+      amount_usd: 50000.0
+      source: pdc-contrib
+    - from: o-catalynt-solutions-inc
+      to: wa-c-tax-v-889
+      amount_usd: 50000.0
+      source: pdc-contrib
+    - from: wa-p-delgado-domingos-pedro
+      to: wa-c-tax-v-889
+      amount_usd: 25000.0
+      source: pdc-contrib
+    - from: wa-p-barr-thomas
+      to: wa-c-tax-v-889
+      amount_usd: 25000.0
+      source: pdc-contrib
+    - from: o-wafd-inc
+      to: wa-c-tax-v-889
+      amount_usd: 25000.0
+      source: pdc-contrib
+    - from: wa-p-huang-hazel
+      to: wa-c-tax-v-889
+      amount_usd: 25000.0
+      source: pdc-contrib
+    - from: wa-p-morkill-liz
+      to: wa-c-tax-v-889
+      amount_usd: 25000.0
+      source: pdc-contrib
+    - from: wa-p-morkill-peter
+      to: wa-c-tax-v-889
+      amount_usd: 25000.0
+      source: pdc-contrib
+    - from: o-rowley-properties
+      to: wa-c-tax-v-889
+      amount_usd: 15000.0
+      source: pdc-contrib
+    - from: wa-p-bacigalupi-carol
+      to: wa-c-tax-v-889
+      amount_usd: 12500.0
+      source: pdc-contrib
+    - from: wa-p-bacigalupi-richard
+      to: wa-c-tax-v-889
+      amount_usd: 12500.0
+      source: pdc-contrib
+    - from: wa-p-zieve-peter
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-hermanson-richard-l
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-mcfarland-greg
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: o-associated-general-contractors-of-washington-build-east-pac
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: o-associated-general-contractors-of-washingtons-build-pac
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-muller-sean
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: o-acg-builds-inc
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-heckerman-david
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-wu-edward
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-hathaway-collin
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: o-capital-ventures
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-shintaffer-kurt
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-randall-chris
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-dillon-eric
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: o-wa-multi-family-housing-assoc
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: o-nuca-of-washington
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-perry-wayne
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-korum-jerry
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-keiter-ken
+      to: wa-c-tax-v-889
+      amount_usd: 10000.0
+      source: pdc-contrib
+    - from: wa-p-lorenzini-robin
+      to: wa-c-tax-v-889
+      amount_usd: 7500.0
+      source: pdc-contrib
+    - from: wa-p-mcquaid-tom
+      to: wa-c-tax-v-889
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-leaf-richard
+      to: wa-c-tax-v-889
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-fitzgerald-charles
+      to: wa-c-tax-v-889
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-powers-michael
+      to: wa-c-tax-v-889
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-brotherton-joseph
+      to: wa-c-tax-v-889
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-daher-majdi
+      to: wa-c-tax-v-889
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-paladin-michael
+      to: wa-c-tax-v-889
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-ellison-thomas
+      to: wa-c-tax-v-889
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-lott-jeremy
+      to: wa-c-tax-v-889
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-alvord-nancy
+      to: wa-c-tax-v-889
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-alvord-richard
+      to: wa-c-tax-v-889
+      amount_usd: 5000.0
+      source: pdc-contrib
+    - from: wa-p-rosenbaum-tyler
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-wallace-kevin
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-petter-terry
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-nielsen-donald
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-nielsen-melissa
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-wang-chong
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-true-janet
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-orndorff-chris
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-orndorff-virginia
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-decker-jacob
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-severson-william
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-christensen-corey
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-ghassemi-mahmood
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-deutsch-deborah
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-poter-greg
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-klein-alexander
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-lorenzini-court
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-hall-brian
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: wa-p-hall-edie
+      to: wa-c-tax-v-889
+      amount_usd: 2500.0
+      source: pdc-contrib
+    - from: o-km-resorts-of-america-inc
+      to: wa-c-tax-v-889
+      amount_usd: 2000.0
+      source: pdc-contrib
+    - from: wa-p-hadley-robert
+      to: wa-c-tax-v-889
+      amount_usd: 2000.0
+      source: pdc-contrib
+    - from: wa-p-may-richard
+      to: wa-c-tax-v-889
+      amount_usd: 2000.0
+      source: pdc-contrib
+    - from: o-retail-action-council
+      to: wa-c-tax-v-889
+      amount_usd: 2000.0
+      source: pdc-contrib
+    - from: wa-p-honeysett-robyn
+      to: wa-c-tax-v-889
+      amount_usd: 2000.0
+      source: pdc-contrib
+    - from: wa-p-xu-bing
+      to: wa-c-tax-v-889
+      amount_usd: 1700.0
+      source: pdc-contrib
+    - from: o-whites-investments-llc
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-rimmer-nathan
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-richter-william
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-dunn-michael
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-sharpe-matthew
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-kim-han
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-gee-megan
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-haley-david
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-mcleod-mike
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-sloan-brian
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-rossman-glenn
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-durrell-mark
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-remala-rao
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-titus-bruce
+      to: wa-c-tax-v-889
+      amount_usd: 1200.0
+      source: pdc-contrib
+    - from: wa-p-mckenzie-chris
+      to: wa-c-tax-v-889
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-mccollum-doug
+      to: wa-c-tax-v-889
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-burke-suzanne-m
+      to: wa-c-tax-v-889
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-abrash-michael
+      to: wa-c-tax-v-889
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-simpson-john
+      to: wa-c-tax-v-889
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-pedersen-kaj
+      to: wa-c-tax-v-889
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-oconnell-timothy
+      to: wa-c-tax-v-889
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-marker-todd
+      to: wa-c-tax-v-889
+      amount_usd: 1000.0
+      source: pdc-contrib
+    - from: wa-p-bleu-robert
+      to: wa-c-tax-v-889
+      amount_usd: 700.0
+      source: pdc-contrib
+    - from: wa-p-wright-jeffrey
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-turner-justin
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-trautman-micah
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-mckenna-robert
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-marlow-brian
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-cahoon-aaron
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-curtiss-eric
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-kunis-gary
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-bylund-gary
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-bylund-catherine
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-hill-matt
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-raji-vijaye
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-shim-david
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-thomlinson-matt
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-kaplan-kenneth
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-abib-elbio
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-orem-margaret
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-orem-james-d
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-harwood-melissa
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-williams-wayne
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-brown-regina
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-kuykendall-kari
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-robertson-jeffrey
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-dammeier-bruce
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-bartell-george
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-walls-burton
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-scott-jeffrey
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-eggers-kathleen
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-harbin-roger
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-kang-thomas
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-hansen-george
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: o-turnure-telecom-llc
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-walrath-tom
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-fade-richard
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-blodgett-debra
+      to: wa-c-tax-v-889
+      amount_usd: 500.0
+      source: pdc-contrib
+    - from: wa-p-newell-shirley
+      to: wa-c-tax-v-889
+      amount_usd: 450.0
+      source: pdc-contrib
+    - from: wa-p-johns-william
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-hardy-brian
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-brady-daniel
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: o-rogers-agency-llc
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-mead-smith-daniel
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-torkaman-eleheh
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-khorram-hossein
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-pollastro-carmen
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-ridgeway-michael
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-clark-steven
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-clark-tami
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-luthra-vidur
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-burnett-william
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-tidwell-troy
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-aylen-karla
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-aylen-richard
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-ellison-keri
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-macaulay-robert
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-parbs2-brad2
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-shubin-judy
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-foley-kevin
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-clay-cameron
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-jolicoeur-bruce
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-estes-richard
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-nordstrom-glyn
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-carlin-sonja
+      to: wa-c-tax-v-889
+      amount_usd: 250.0
+      source: pdc-contrib
+    - from: wa-p-mann-patti
+      to: wa-c-tax-v-889
+      amount_usd: 200.0
+      source: pdc-contrib
+    - from: wa-p-dickerson-martha
+      to: wa-c-tax-v-889
+      amount_usd: 200.0
+      source: pdc-contrib
+    - from: wa-p-lambert-kathy
+      to: wa-c-tax-v-889
+      amount_usd: 150.0
+      source: pdc-contrib
+    - from: wa-p-scott-stella
+      to: wa-c-tax-v-889
+      amount_usd: 125.0
+      source: pdc-contrib
+    - from: wa-p-scott-roger
+      to: wa-c-tax-v-889
+      amount_usd: 125.0
+      source: pdc-contrib
+    - from: wa-p-bell-john
+      to: wa-c-tax-v-889
+      amount_usd: 125.0
+      source: pdc-contrib
+    - from: wa-p-bwll-paula
+      to: wa-c-tax-v-889
+      amount_usd: 125.0
+      source: pdc-contrib
+    - from: wa-p-koehler-tim
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-andrews-douglas
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-wright-james
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-howley-carolyne
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-stevens-robert
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-mustonen-lois
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-odle-gary
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-barkley-michael
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-hipps-k-w
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-arthur-jim
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-sandstrom-richard
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-gonchar-marc
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-mckenzie-joni
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-symms-diane
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-howard-bryan
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-simon-mark
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-burrage-jeanette
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-reynolds-brian
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-sw-john
+      to: wa-c-tax-v-889
+      amount_usd: 100.0
+      source: pdc-contrib
+    - from: wa-p-barr-susan
+      to: wa-c-tax-v-889
+      amount_usd: 50.0
+      source: pdc-contrib
+    - from: wa-p-bell-matt
+      to: wa-c-tax-v-889
+      amount_usd: 50.0
+      source: pdc-contrib
+    - from: wa-p-kaufman-bell-terina
+      to: wa-c-tax-v-889
+      amount_usd: 50.0
+      source: pdc-contrib
+    - from: wa-p-cowan-bruce
+      to: wa-c-tax-v-889
+      amount_usd: 50.0
+      source: pdc-contrib
+    - from: wa-p-cowan-sally
+      to: wa-c-tax-v-889
+      amount_usd: 50.0
+      source: pdc-contrib
+    - from: wa-p-magnenat-gunnar
+      to: wa-c-tax-v-889
+      amount_usd: 50.0
+      source: pdc-contrib
+    - from: wa-p-richmond-charles
+      to: wa-c-tax-v-889
+      amount_usd: 25.0
+      source: pdc-contrib
+    - from: wa-p-sackman-michele
+      to: wa-c-tax-v-889
+      amount_usd: 25.0
+      source: pdc-contrib
+    - from: wa-p-boggs-james
+      to: wa-c-tax-v-889
+      amount_usd: 25.0
+      source: pdc-contrib
+    - from: wa-p-cuoio-greg
+      to: wa-c-tax-v-889
+      amount_usd: 25.0
+      source: pdc-contrib
+    - from: wa-p-leonov-vendrovskiy-alexey
+      to: wa-c-tax-v-889
+      amount_usd: 25.0
+      source: pdc-contrib
+    - from: wa-p-skrivanek-george
+      to: wa-c-tax-v-889
+      amount_usd: 20.0
+      source: pdc-contrib
+    - from: wa-p-murphy-karen
+      to: wa-c-tax-v-889
+      amount_usd: 20.0
+      source: pdc-contrib
+    - from: wa-p-mcdonald-scott
+      to: wa-c-tax-v-889
+      amount_usd: 15.0
+      source: pdc-contrib
+    - from: wa-p-jensen-ann
+      to: wa-c-tax-v-889
+      amount_usd: 12.5
+      source: pdc-contrib
+    - from: wa-p-jensen-gary
+      to: wa-c-tax-v-889
+      amount_usd: 12.5
+      source: pdc-contrib
+    - from: wa-p-edmondson-harry
+      to: wa-c-tax-v-889
+      amount_usd: 10.0
+      source: pdc-contrib
+    - from: o-invest-in-washington-now
+      to: wa-c-washm-071
+      amount_usd: 68799.0
+      source: pdc-contrib
+    - from: o-seiu-initiative-fund
+      to: wa-c-washm-071
+      amount_usd: 50000.0
+      source: pdc-contrib
+    - from: o-seiu-775-ballot-fund
+      to: wa-c-washm-071
+      amount_usd: 50000.0
+      source: pdc-contrib
+    - from: o-washington-education-association
+      to: wa-c-washm-071
+      amount_usd: 50000.0
+      source: pdc-contrib
+    - from: o-washington-federation-of-state-employees
+      to: wa-c-washm-071
+      amount_usd: 25000.0
+      source: pdc-contrib
+    endorsements: []
+  Initiative Measure No. IL26-001:
+    committees:
+    - entity: wa-c-indis-680
+      side: oppose
+      source: pdc
+    - entity: wa-c-washd-788
+      side: oppose
+      source: pdc
+    - entity: wa-c-duffs-645
+      side: support
+      source: pdc
+    - entity: wa-c-skayo-284
+      side: support
+      source: pdc
+    - entity: wa-c-47thdr-058
+      side: support
+      source: pdc
+    - entity: wa-c-freew-138
+      side: oppose
+      source: pdc
+    - entity: wa-c-plann-202
+      side: oppose
+      source: pdc
+    - entity: wa-c-unitp-156
+      side: oppose
+      source: pdc
+    - entity: wa-c-netwc-841
+      side: support
+      source: pdc
+    - entity: wa-c-heywl-535
+      side: support
+      source: pdc
+    - entity: wa-c-actis-296
+      side: oppose
+      source: pdc
+    - entity: wa-c-allic-580
+      side: oppose
+      source: pdc
+    - entity: wa-c-may-ah-046
+      side: oppose
+      source: pdc
+    contributions: []
+    endorsements: []
+  Initiative Measure No. IL26-638:
+    committees:
+    - entity: wa-c-indis-680
+      side: oppose
+      source: pdc
+    - entity: wa-c-washd-788
+      side: oppose
+      source: pdc
+    - entity: wa-c-skayo-284
+      side: support
+      source: pdc
+    - entity: wa-c-47thdr-058
+      side: support
+      source: pdc
+    - entity: wa-c-freew-138
+      side: oppose
+      source: pdc
+    - entity: wa-c-plann-202
+      side: oppose
+      source: pdc
+    - entity: wa-c-unitp-156
+      side: oppose
+      source: pdc
+    - entity: wa-c-netwc-841
+      side: support
+      source: pdc
+    - entity: wa-c-heywl-535
+      side: support
+      source: pdc
+    - entity: wa-c-actis-296
+      side: oppose
+      source: pdc
+    - entity: wa-c-allic-580
+      side: oppose
+      source: pdc
+    - entity: wa-c-may-ah-046
+      side: oppose
+      source: pdc
+    contributions: []
+    endorsements: []
