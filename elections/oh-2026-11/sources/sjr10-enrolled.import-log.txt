@@ -1,0 +1,26 @@
+Import log for sjr10-enrolled.html (sha256 4516b41c58c648499a33de7162076aa14ff3e3fbec4c363667dd4dd12f3196a1)
+Source: https://search-prod.lis.state.oh.us/api/v2/general_assembly_136/legislation/sjr10/05_EN/html/
+Tool: manual extract from the archived enrolled Substitute Senate Joint Resolution 10 HTML. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Ohio joint resolution.
+Related official files archived beside this page, not used as the clause text:
+- elections/oh-2026-11/sources/sjr10-enrolled.pdf (same enrolled resolution as a PDF from the Ohio Legislature)
+- elections/oh-2026-11/sources/legislature-sjr10.html (Ohio Legislature status page for SJR 10; current version listed as As Enrolled)
+- elections/oh-2026-11/sources/2026-11-statewide-issue-3-report.pdf (Secretary of State certified Issue 3 report; ballot language, explanation, arguments, and full text of Substitute SJR 10)
+- elections/oh-2026-11/sources/2026-11-03-amended-canvass.pdf (Secretary of State amended canvass of votes, signed December 6, 2026; State Issue 3 Yes 2,984,489 and No 1,586,148)
+- elections/oh-2026-11/sources/sos-certifies-2026-general.html (Secretary of State certification release dated 12/05/2026)
+- elections/oh-2026-11/sources/sos-elections.html and sos-press-releases.html (Secretary of State elections page and press-release listing)
+- elections/oh-2026-11/sources/ohio-constitution-article-v.html (current Article V; it has no Section 5; not attached as current_law)
+- elections/oh-2026-11/sources/ohio-constitution-article-xvi-section-1.html (ratification rule: a majority of the electors voting on the amendment)
+- elections/oh-2026-11/sources/orc-3505.35.html and orc-3505.062.html (statewide canvass, and ballot-board publication duties)
+
+kept the proposing sentence, the Article V heading, Section 5 and its divisions, and the effective-date sentence
+the resolution heading, the joint-resolution title, the signature block, and the blank adoption line kept out of the clauses
+ballot language, the Ballot Board explanation, and the arguments for and against kept out of the clauses; the ballot language is the ballot label in election.yaml, and models are not sent the ballot label
+layout spacing inside the resolution collapsed to single spaces; line breaks in the HTML were joined
+the enrolled HTML underlines "(A" and ")" in separate tags; joining those tags without inserting a space yields "(A)", which matches the Secretary of State full text; the clause follows that reading
+the enrolled PDF text layer can be read as "(A )" because of character order; that spacing is not used
+quotation marks in the HTML are straight quotes
+Clauses follow the enrolled resolution's own order: the proposing sentence, Article V, Section 5(A), Section 5(B), Section 5(C) and its numbered and lettered divisions, and the effective-date sentence.
+Current law was not attached. The California, Kentucky, Kansas, West Virginia, Wyoming, Iowa, Minnesota, and New Hampshire November 2026 measure files also leave current_law null.
+The Secretary of State report and the amended canvass call the measure State Issue 3, and the report heading is ISSUE 3. That is the code in election.yaml.
+The Secretary of State report is the only statewide issue in that certified publication. The June 26, 2026 Secretary of State week-in-review said the only issue then appearing on the November general election ballot would be this voter-identification amendment. That page was read on 2026-12-23 and was not archived, because a later scripted fetch returned a maintenance page.
+ohiosos.gov returned 403 or a Cloudflare challenge to scripted fetches and to a headed browser on 2026-12-23. The Issue 3 report, the amended canvass, the certification release, the elections page, and the press-release listing were saved from Internet Archive copies of those official URLs the same day. The Issue 3 report hash matches the December 20, 2026 archive capture. The amended-canvass hash matches the December 18, 2026 archive capture. A December 10, 2026 archive capture of the same canvass URL is byte-identical after decompression.
