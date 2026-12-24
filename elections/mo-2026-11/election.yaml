@@ -1,0 +1,57 @@
+id: mo-2026-11
+name: Missouri, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: mo
+  name: Missouri
+  type: state
+# Each measure file holds the clauses the models read. The Secretary of State
+# 2026 Ballot Measures page lists five measures certified for the November 3,
+# 2026 general election: Amendments 3, 6, 7, and 8, and Proposition A.
+# August 4, 2026 Amendments 1, 2, 4, and 5 are a different election and are
+# not included. Local questions are not included.
+# Amendment 3, Amendment 7, and Amendment 8 clauses come from the truly agreed
+# joint-resolution PDFs linked as full text on that page. Amendment 6 clauses
+# come from initiative petition 2026-106, the full text linked for that
+# amendment. Proposition A clauses come from the truly agreed text of House
+# Bill No. 1 (2025 Second Extraordinary Session), the act the referendum
+# petition asks voters to approve or reject. The petition scan linked as the
+# Proposition A full text is archived.
+# Ballot labels are the official ballot titles printed on the Secretary of
+# State page. They are never sent to a model.
+measures:
+- file: elections/mo-2026-11/measures/MO-2026-A3.json
+  code: Amendment 3
+  ballot_label: "Shall the Missouri Constitution be amended to: Repeal the 2024 voter-approved Amendment providing reproductive healthcare rights, including abortion through fetal viability; Allow abortions for rape and incest (under twelve-weeks’ gestation), emergencies, and fetal anomalies; Allow legislation regulating abortion; Ensure parental consent for minors’ abortions; Prohibit gender transition procedures for minors?"
+  jurisdiction: mo
+  kind: amendment
+  source_name: House Committee Substitute for House Joint Resolution No. 73, truly agreed and finally passed
+- file: elections/mo-2026-11/measures/MO-2026-A6.json
+  code: Amendment 6
+  ballot_label: "Shall the Missouri Constitution be amended to: expand the initiative and referendum petition process by making it a fundamental right; allow courts to revise ballot summaries through lawsuits; prohibit the legislature from weakening initiative or referendum powers; prohibit the legislature from changing or repealing laws enacted through the initiative process, or passing laws similar to those rejected by referendum, without approval from at least 80% of both chambers; and preserve existing majority vote and signature requirements for initiative and referendum petitions?"
+  jurisdiction: mo
+  kind: amendment
+  source_name: Initiative petition 2026-106, full text linked by the Secretary of State
+- file: elections/mo-2026-11/measures/MO-2026-A7.json
+  code: Amendment 7
+  ballot_label: "Shall the Missouri Constitution be amended to establish a permanent public endowment fund to support state government instead of taxing Missouri residents, prohibit the General Assembly from appropriating or diverting the fund, and eliminate state-imposed taxes once the fund generates sufficient revenue to replace them?"
+  jurisdiction: mo
+  kind: amendment
+  source_name: Senate Substitute for Senate Committee Substitute for Senate Joint Resolution No. 95, truly agreed and finally passed
+- file: elections/mo-2026-11/measures/MO-2026-A8.json
+  code: Amendment 8
+  ballot_label: "Shall the Missouri Constitution be amended to support law enforcement by preserving the right of citizens to elect a county sheriff, prohibiting the removal of a county sheriff except by a writ of quo warranto, and recognizing the office of sheriff as part of the administration of justice?"
+  jurisdiction: mo
+  kind: amendment
+  source_name: Conference Committee Substitute for House Committee Substitute for Senate Substitute for Senate Joint Resolution No. 87, truly agreed and finally passed
+- file: elections/mo-2026-11/measures/MO-2026-PA.json
+  code: Proposition A
+  ballot_label: "Do the people of the state of Missouri approve the act of the General Assembly entitled “House Bill No. 1 (2025 Second Extraordinary Session),” which repeals Missouri’s existing congressional plan, and replaces it with new congressional boundaries that keep more counties intact?"
+  jurisdiction: mo
+  kind: referendum
+  source_name: House Bill No. 1 (2025 Second Extraordinary Session), truly agreed and finally passed

@@ -1,0 +1,816 @@
+{
+  "manifest": {
+    "measure_id": "MO-2026-A6",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 1,
+    "concern_order": [
+      "C05",
+      "C34",
+      "C32",
+      "C65",
+      "C63",
+      "C04",
+      "C72",
+      "C03",
+      "C35",
+      "C31",
+      "C58",
+      "C40",
+      "C56",
+      "C46",
+      "C18",
+      "C64",
+      "C45",
+      "C70",
+      "C83",
+      "C50",
+      "C08",
+      "C81",
+      "C19",
+      "C77",
+      "C68",
+      "C15",
+      "C37",
+      "C25",
+      "C44",
+      "C09",
+      "C20",
+      "C74",
+      "C33",
+      "C10",
+      "C06",
+      "C39",
+      "C61",
+      "C57",
+      "C17",
+      "C52",
+      "C59",
+      "C80",
+      "C76",
+      "C42",
+      "C30",
+      "C26",
+      "C78",
+      "C13",
+      "C28",
+      "C67",
+      "C41",
+      "C23",
+      "C82",
+      "C38",
+      "C21",
+      "C55",
+      "C53",
+      "C36",
+      "C49",
+      "C62",
+      "C02",
+      "C75",
+      "C54",
+      "C12",
+      "C24",
+      "C29",
+      "C69",
+      "C01",
+      "C47",
+      "C79",
+      "C73",
+      "C51",
+      "C11",
+      "C22",
+      "C43",
+      "C66",
+      "C48",
+      "C71",
+      "C14",
+      "C27",
+      "C07",
+      "C60",
+      "C16"
+    ],
+    "sha256": {
+      "measure": "9fde6f47878841b7be681caa8d6e4f986f999cba514ac446f372123be4fffcda",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "bff03bd6d06d593c7bd85778c00ae971ce4d8fc83fe8437022ae93229e469ada"
+    }
+  },
+  "prompt_file": "MO-2026-A6.run1.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T10:19:12.914332+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"MO-2026-A6\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"MO A6 Preamble\",\n      \"text\": \"States that the people resolve to amend the constitution.\"\n    },\n    {\n      \"clause_id\": \"MO A6 Art. III lead\",\n      \"text\": \"Adds six new sections, numbered 54 through 59, to Article III.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §54\",\n      \"text\": \"Requires ballot summaries to be clear, unbiased, fair, accurate, and understandable, and bars any law from stopping courts from rewriting those summaries.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §55.1\",\n      \"text\": \"Prohibits the legislature from weakening initiative or referendum powers, construes weakening broadly, and prohibits such measures proposed after January 1, 2025.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §55.2\",\n      \"text\": \"Declares initiative and referendum fundamental rights, lists related voter rights, and bars forgery offenders from serving as petition circulators.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §55.3\",\n      \"text\": \"Subjects laws and actions on those rights to strict scrutiny and narrow tailoring, except as the constitution specifically sets forth.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §56.1\",\n      \"text\": \"Bars the legislature from changing a citizen-initiated law or amendment, or acting similarly to a law rejected by referendum, unless eighty percent of each chamber refers the change to voters.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §56.2\",\n      \"text\": \"Defines citizen-initiated law, citizen-initiated amendment, changing, rejected by referendum petition, and the eighty percent referral rule.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §56.3\",\n      \"text\": \"Applies the protections to initiatives and referendum vetoes after January 1, 2010, against legislative action on or after the effective date.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §56.4\",\n      \"text\": \"Preserves a legislator's right to introduce a bill, while subjecting passage, proposal, or referral to the section.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §57\",\n      \"text\": \"Keeps a simple statewide majority as sufficient and keeps the stated signature percentages and governor-vote calculation.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §58\",\n      \"text\": \"Makes sections 54 through 57 self-executing and directs that they be construed to protect initiative and referendum.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §59\",\n      \"text\": \"States that invalidity of one provision does not affect the rest.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MO A6 §56.1\",\n          \"quote\": \"the legislature shall be prohibited from changing any citizen-initiated law, changing any citizen-initiated amendment\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Changing covered laws is locked unless the eighty percent referral occurs.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MO A6 §54\",\n          \"quote\": \"Ballot summaries shall not seek to mislead voters.\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause bars misleading summaries, a rule against a deceptive presentation.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MO A6 §55.1\",\n          \"quote\": \"no law passed by the legislature and no legislatively-referred law or constitutional amendment shall weaken citizens' initiative or referendum powers\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause removes legislative power to enact measures that weaken those citizen powers.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MO A6 §54\",\n          \"quote\": \"rewriting ballot summaries in whole or in part\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Courts receive a power to rewrite summaries.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MO A6 §54\",\n          \"quote\": \"rewriting ballot summaries in whole or in part\",\n          \"effect\": \"supports\",\n          \"why\": \"Courts receive a power to rewrite summaries.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MO A6 §55.1\",\n          \"quote\": \"no law passed by the legislature and no legislatively-referred law or constitutional amendment shall weaken citizens' initiative or referendum powers\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause removes legislative power to enact measures that weaken those citizen powers.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MO A6 §55.2\",\n          \"quote\": \"Any registered voter of the state of Missouri has a right to propose laws and constitutional amendments by initiative petition\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause places the proposal of laws and amendments with registered voters.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MO A6 §54\",\n          \"quote\": \"rewriting ballot summaries in whole or in part\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Courts, not voters or the legislature, may rewrite the summary that appears with the measure.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MO A6 §54\",\n          \"quote\": \"No current or future law passed by the legislature shall prevent the circuit court or appellate courts, including the supreme court, from immediately adjudicating and rewriting ballot summaries\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause assigns rewriting of ballot summaries to the courts.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MO A6 §54\",\n          \"quote\": \"No current or future law passed by the legislature shall prevent the circuit court or appellate courts, including the supreme court, from immediately adjudicating and rewriting ballot summaries\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause assigns rewriting of ballot summaries to the courts.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MO A6 §55.2\",\n          \"quote\": \"Any registered voter of the state of Missouri has a right to propose laws and constitutional amendments by initiative petition\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause places the proposal of laws and amendments with registered voters.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MO A6 §54\",\n          \"quote\": \"rewriting ballot summaries in whole or in part\",\n          \"effect\": \"supports\",\n          \"why\": \"Courts, not voters or the legislature, may rewrite the summary that appears with the measure.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MO A6 §54\",\n          \"quote\": \"Ballot summaries, including summary statements and fiscal note summaries, shall be clear, unbiased, fair, accurate, and easy to understand.\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause sets standards for the summaries voters receive.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MO A6 §56.1\",\n          \"quote\": \"unless eighty percent of the House and Senate refer the change to a vote of the people\",\n          \"effect\": \"supports\",\n          \"why\": \"A legislative change to an initiated law needs a high referral vote or is barred, which limits one branch.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MO A6 §54\",\n          \"quote\": \"immediately adjudicating and rewriting ballot summaries in whole or in part\",\n          \"effect\": \"supports\",\n          \"why\": \"Courts are kept able to hear and rewrite summaries.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MO A6 §54\",\n          \"quote\": \"immediately adjudicating and rewriting ballot summaries in whole or in part\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Courts are kept able to hear and rewrite summaries.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"MO A6 §55.1\",\n          \"quote\": \"The legislature shall be prohibited from weakening citizens' initiative or referendum powers\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause blocks laws that would make initiative or referendum harder.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MO A6 §57\",\n          \"quote\": \"signatures from five percent of the individual legal voters in each of two-thirds of Missouri's congressional districts shall be sufficient to propose a law\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause keeps the stated signature share as sufficient to propose a law.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"MO A6 §55.2\",\n          \"quote\": \"no person shall qualify as a petition circulator who has been convicted of, found guilty of, or pled guilty to an offense involving forgery\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The forgery bar adds a qualification that some people cannot meet in order to circulate petitions.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"MO A6 §55.1\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"The new section bars the legislature from weakening initiative or referendum powers and lists examples such as raising signature thresholds. It does not quote the prior constitutional text it overrides.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MO A6 §56.1\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"The legislature loses ordinary power to change covered initiated laws. Voters gain the deciding vote when eighty percent of each chamber refers a change. Courts gain a role under section 54.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MO A6 §54\",\n      \"question_id\": \"Q4\",\n      \"answer\": \"Drafters of ballot summaries would have to meet the stated standards, and a court could rewrite a summary. Sponsors and opponents would litigate summary wording more readily if the bar on delay holds.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MO A6 §57\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The signature and majority rules are placed in the constitution and stated to survive contrary provisions. Changing them would require a later amendment that itself does not weaken the powers, under section 55.1.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MO A6 §55.2\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"Registered voters gain stated rights to propose, sign, circulate, and vote. People with a forgery offense lose the ability to circulate.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"MO A6 §56.3\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"The protection reaches initiatives and referendum vetoes after January 1, 2010, including those enacted before this section takes effect.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"MO A6 §55.1\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"The phrase \\\"weaken citizens' initiative or referendum powers\\\" shall be construed broadly\",\n      \"note\": \"The key prohibition is defined by a broad construction and a nonexclusive list of examples.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §55.1\",\n      \"flag_id\": \"F2\",\n      \"quote\": \"notwithstanding Sections 2(a) and 2(b) of Article XII of this Constitution\",\n      \"note\": \"The prohibition overrides named constitutional sections and any other contrary provision.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §59\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"the remainder of those provisions and the application of such provisions to others or other circumstances shall not be affected thereby\",\n      \"note\": \"The new sections include a severability rule.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §56.1\",\n      \"flag_id\": \"F7\",\n      \"quote\": \"unless eighty percent of the House and Senate refer the change to a vote of the people\",\n      \"note\": \"Changing a covered initiated law requires an eighty percent referral in each chamber, not an ordinary majority.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §56.1\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"As of the effective date of this section\",\n      \"note\": \"The prohibition starts on the section's effective date and reaches earlier initiated laws as section 56.3 states.\"\n    },\n    {\n      \"clause_id\": \"MO A6 §56.2\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"would modify, repeal, supersede, or undermine any part of a citizen-initiated law\",\n      \"note\": \"Changing includes undermining, whether explicitly or by implication.\"\n    }\n  ]\n}",
+  "parsed": {
+    "measure_id": "MO-2026-A6",
+    "restatements": [
+      {
+        "clause_id": "MO A6 Preamble",
+        "text": "States that the people resolve to amend the constitution."
+      },
+      {
+        "clause_id": "MO A6 Art. III lead",
+        "text": "Adds six new sections, numbered 54 through 59, to Article III."
+      },
+      {
+        "clause_id": "MO A6 §54",
+        "text": "Requires ballot summaries to be clear, unbiased, fair, accurate, and understandable, and bars any law from stopping courts from rewriting those summaries."
+      },
+      {
+        "clause_id": "MO A6 §55.1",
+        "text": "Prohibits the legislature from weakening initiative or referendum powers, construes weakening broadly, and prohibits such measures proposed after January 1, 2025."
+      },
+      {
+        "clause_id": "MO A6 §55.2",
+        "text": "Declares initiative and referendum fundamental rights, lists related voter rights, and bars forgery offenders from serving as petition circulators."
+      },
+      {
+        "clause_id": "MO A6 §55.3",
+        "text": "Subjects laws and actions on those rights to strict scrutiny and narrow tailoring, except as the constitution specifically sets forth."
+      },
+      {
+        "clause_id": "MO A6 §56.1",
+        "text": "Bars the legislature from changing a citizen-initiated law or amendment, or acting similarly to a law rejected by referendum, unless eighty percent of each chamber refers the change to voters."
+      },
+      {
+        "clause_id": "MO A6 §56.2",
+        "text": "Defines citizen-initiated law, citizen-initiated amendment, changing, rejected by referendum petition, and the eighty percent referral rule."
+      },
+      {
+        "clause_id": "MO A6 §56.3",
+        "text": "Applies the protections to initiatives and referendum vetoes after January 1, 2010, against legislative action on or after the effective date."
+      },
+      {
+        "clause_id": "MO A6 §56.4",
+        "text": "Preserves a legislator's right to introduce a bill, while subjecting passage, proposal, or referral to the section."
+      },
+      {
+        "clause_id": "MO A6 §57",
+        "text": "Keeps a simple statewide majority as sufficient and keeps the stated signature percentages and governor-vote calculation."
+      },
+      {
+        "clause_id": "MO A6 §58",
+        "text": "Makes sections 54 through 57 self-executing and directs that they be construed to protect initiative and referendum."
+      },
+      {
+        "clause_id": "MO A6 §59",
+        "text": "States that invalidity of one provision does not affect the rest."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C02",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "MO A6 §56.1",
+            "quote": "the legislature shall be prohibited from changing any citizen-initiated law, changing any citizen-initiated amendment",
+            "effect": "conflicts",
+            "why": "Changing covered laws is locked unless the eighty percent referral occurs.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MO A6 §54",
+            "quote": "Ballot summaries shall not seek to mislead voters.",
+            "effect": "supports",
+            "why": "The clause bars misleading summaries, a rule against a deceptive presentation.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "MO A6 §55.1",
+            "quote": "no law passed by the legislature and no legislatively-referred law or constitutional amendment shall weaken citizens' initiative or referendum powers",
+            "effect": "supports",
+            "why": "The clause removes legislative power to enact measures that weaken those citizen powers.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MO A6 §54",
+            "quote": "rewriting ballot summaries in whole or in part",
+            "effect": "conflicts",
+            "why": "Courts receive a power to rewrite summaries.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C75",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "MO A6 §54",
+            "quote": "rewriting ballot summaries in whole or in part",
+            "effect": "supports",
+            "why": "Courts receive a power to rewrite summaries.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MO A6 §55.1",
+            "quote": "no law passed by the legislature and no legislatively-referred law or constitutional amendment shall weaken citizens' initiative or referendum powers",
+            "effect": "conflicts",
+            "why": "The clause removes legislative power to enact measures that weaken those citizen powers.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C19",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "MO A6 §55.2",
+            "quote": "Any registered voter of the state of Missouri has a right to propose laws and constitutional amendments by initiative petition",
+            "effect": "supports",
+            "why": "The clause places the proposal of laws and amendments with registered voters.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MO A6 §54",
+            "quote": "rewriting ballot summaries in whole or in part",
+            "effect": "conflicts",
+            "why": "Courts, not voters or the legislature, may rewrite the summary that appears with the measure.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MO A6 §54",
+            "quote": "No current or future law passed by the legislature shall prevent the circuit court or appellate courts, including the supreme court, from immediately adjudicating and rewriting ballot summaries",
+            "effect": "conflicts",
+            "why": "The clause assigns rewriting of ballot summaries to the courts.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C76",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "MO A6 §54",
+            "quote": "No current or future law passed by the legislature shall prevent the circuit court or appellate courts, including the supreme court, from immediately adjudicating and rewriting ballot summaries",
+            "effect": "supports",
+            "why": "The clause assigns rewriting of ballot summaries to the courts.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MO A6 §55.2",
+            "quote": "Any registered voter of the state of Missouri has a right to propose laws and constitutional amendments by initiative petition",
+            "effect": "conflicts",
+            "why": "The clause places the proposal of laws and amendments with registered voters.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MO A6 §54",
+            "quote": "rewriting ballot summaries in whole or in part",
+            "effect": "supports",
+            "why": "Courts, not voters or the legislature, may rewrite the summary that appears with the measure.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C20",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MO A6 §54",
+            "quote": "Ballot summaries, including summary statements and fiscal note summaries, shall be clear, unbiased, fair, accurate, and easy to understand.",
+            "effect": "supports",
+            "why": "The clause sets standards for the summaries voters receive.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C21",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C77",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C22",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MO A6 §56.1",
+            "quote": "unless eighty percent of the House and Senate refer the change to a vote of the people",
+            "effect": "supports",
+            "why": "A legislative change to an initiated law needs a high referral vote or is barred, which limits one branch.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C23",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MO A6 §54",
+            "quote": "immediately adjudicating and rewriting ballot summaries in whole or in part",
+            "effect": "supports",
+            "why": "Courts are kept able to hear and rewrite summaries.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C78",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "MO A6 §54",
+            "quote": "immediately adjudicating and rewriting ballot summaries in whole or in part",
+            "effect": "conflicts",
+            "why": "Courts are kept able to hear and rewrite summaries.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "MO A6 §55.1",
+            "quote": "The legislature shall be prohibited from weakening citizens' initiative or referendum powers",
+            "effect": "supports",
+            "why": "The clause blocks laws that would make initiative or referendum harder.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MO A6 §57",
+            "quote": "signatures from five percent of the individual legal voters in each of two-thirds of Missouri's congressional districts shall be sufficient to propose a law",
+            "effect": "supports",
+            "why": "The clause keeps the stated signature share as sufficient to propose a law.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MO A6 §55.2",
+            "quote": "no person shall qualify as a petition circulator who has been convicted of, found guilty of, or pled guilty to an offense involving forgery",
+            "effect": "conflicts",
+            "why": "The forgery bar adds a qualification that some people cannot meet in order to circulate petitions.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "MO A6 §55.1",
+        "question_id": "Q1",
+        "answer": "The new section bars the legislature from weakening initiative or referendum powers and lists examples such as raising signature thresholds. It does not quote the prior constitutional text it overrides.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MO A6 §56.1",
+        "question_id": "Q6",
+        "answer": "The legislature loses ordinary power to change covered initiated laws. Voters gain the deciding vote when eighty percent of each chamber refers a change. Courts gain a role under section 54.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MO A6 §54",
+        "question_id": "Q4",
+        "answer": "Drafters of ballot summaries would have to meet the stated standards, and a court could rewrite a summary. Sponsors and opponents would litigate summary wording more readily if the bar on delay holds.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MO A6 §57",
+        "question_id": "Q9",
+        "answer": "The signature and majority rules are placed in the constitution and stated to survive contrary provisions. Changing them would require a later amendment that itself does not weaken the powers, under section 55.1.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MO A6 §55.2",
+        "question_id": "Q3",
+        "answer": "Registered voters gain stated rights to propose, sign, circulate, and vote. People with a forgery offense lose the ability to circulate.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MO A6 §56.3",
+        "question_id": "Q1",
+        "answer": "The protection reaches initiatives and referendum vetoes after January 1, 2010, including those enacted before this section takes effect.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "MO A6 §55.1",
+        "flag_id": "F1",
+        "quote": "The phrase \"weaken citizens' initiative or referendum powers\" shall be construed broadly",
+        "note": "The key prohibition is defined by a broad construction and a nonexclusive list of examples."
+      },
+      {
+        "clause_id": "MO A6 §55.1",
+        "flag_id": "F2",
+        "quote": "notwithstanding Sections 2(a) and 2(b) of Article XII of this Constitution",
+        "note": "The prohibition overrides named constitutional sections and any other contrary provision."
+      },
+      {
+        "clause_id": "MO A6 §59",
+        "flag_id": "F5",
+        "quote": "the remainder of those provisions and the application of such provisions to others or other circumstances shall not be affected thereby",
+        "note": "The new sections include a severability rule."
+      },
+      {
+        "clause_id": "MO A6 §56.1",
+        "flag_id": "F7",
+        "quote": "unless eighty percent of the House and Senate refer the change to a vote of the people",
+        "note": "Changing a covered initiated law requires an eighty percent referral in each chamber, not an ordinary majority."
+      },
+      {
+        "clause_id": "MO A6 §56.1",
+        "flag_id": "F6",
+        "quote": "As of the effective date of this section",
+        "note": "The prohibition starts on the section's effective date and reaches earlier initiated laws as section 56.3 states."
+      },
+      {
+        "clause_id": "MO A6 §56.2",
+        "flag_id": "F1",
+        "quote": "would modify, repeal, supersede, or undermine any part of a citizen-initiated law",
+        "note": "Changing includes undermining, whether explicitly or by implication."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}
