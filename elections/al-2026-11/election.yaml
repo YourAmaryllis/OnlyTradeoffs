@@ -1,0 +1,50 @@
+id: al-2026-11
+name: Alabama, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: al
+  name: Alabama
+  type: state
+# Each measure file holds the clauses the models read, imported from the
+# enrolled bill of the Alabama Legislature. The Secretary of State
+# certification of constitutional amendments for November 3, 2026, dated
+# August 26, 2026, lists Statewide Amendment 1 through Statewide Amendment 4
+# and no other statewide question. The May 19, 2026 statewide amendments are
+# a different election and are not included. Local amendments that appear
+# only in the county of application are not included.
+# Ballot labels are the questions printed in that certification. They are
+# never sent to a model.
+# Statewide Amendment 1 is Act 2026-341, Senate Bill 271.
+# Statewide Amendment 2 is Act 2026-378, House Bill 380.
+# Statewide Amendment 3 is Act 2026-379, House Bill 511.
+# Statewide Amendment 4 is Act 2026-424, Senate Bill 5.
+measures:
+- file: elections/al-2026-11/measures/AL-2026-A1.json
+  code: Statewide Amendment 1
+  ballot_label: "Proposing an amendment to the Constitution of Alabama of 2022, to provide for the election of a Lieutenant Governor if the Office of Lieutenant Governor becomes vacant during the first two years of a term, to authorize the Legislature to set the salary of the Lieutenant Governor and officers of the Legislature, and to require any expenditure of legislative funds for travel to be approved by a legislative officer. (Proposed by Act 2026-341)"
+  jurisdiction: al
+  kind: amendment
+  source_name: Enrolled Senate Bill 271, Act 2026-341, Alabama Legislature
+- file: elections/al-2026-11/measures/AL-2026-A2.json
+  code: Statewide Amendment 2
+  ballot_label: "Proposing an amendment to the Constitution of Alabama of 2022, to provide a process for the creation of a consolidated county school system by merging two or more contiguous county boards of education; to require the State Board of Education to conduct an impact study on the potential effects of the consolidation; to require publication of the impact study; to provide a procedure for protesting a proposed consolidation of two or more county school systems; and to require the State Board of Education to adopt rules. (Proposed by Act 2026-378)"
+  jurisdiction: al
+  kind: amendment
+  source_name: Enrolled House Bill 380, Act 2026-378, Alabama Legislature
+- file: elections/al-2026-11/measures/AL-2026-A3.json
+  code: Statewide Amendment 3
+  ballot_label: "Proposing an amendment to the Constitution of Alabama of 2022, to require local boards of education to adopt policies requiring each public K-12 school to recite The Pledge of Allegiance to the United States flag at the beginning of each school day; and to require local boards of education to adopt a policy authorizing student-initiated and student-led prayer. (Proposed by Act 2026-379)"
+  jurisdiction: al
+  kind: amendment
+  source_name: Enrolled House Bill 511, Act 2026-379, Alabama Legislature
+- file: elections/al-2026-11/measures/AL-2026-A4.json
+  code: Statewide Amendment 4
+  ballot_label: "Proposing an amendment to the Constitution of Alabama of 2022, to require local boards of education to adopt policies requiring each public K-12 school to broadcast or sanction the performance of the first stanza of The Star-Spangled Banner at least once per week during school hours. (Proposed by Act 2026-424)"
+  jurisdiction: al
+  kind: amendment
+  source_name: Enrolled Senate Bill 5, Act 2026-424, Alabama Legislature

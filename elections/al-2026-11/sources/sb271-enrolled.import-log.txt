@@ -1,0 +1,9 @@
+Import log for sb271-enrolled.pdf (sha256 6da243c5dce4625abcb7c484bc8b590dd163789ac0ca175e1ffef832f60eeb45)
+Source: https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/SB271-enr.pdf
+Tool: manual extract from the archived enrolled Senate Bill 271. The PDF has a text layer. The same bytes were also served from https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2026RS/SB271-enr.pdf. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled bill.
+The enrolled PDF prints stricken text and underlined text. The PDF text layer concatenates both. The clauses put stricken words in square brackets and leave insertions unmarked.
+The ballot description printed in Section 2 was kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label.
+The line numbers, page headers, page numbers, signature lines, and the Senate and House certification blocks were kept out of the clauses.
+The Secretary of State act scan at https://arc-sos.state.al.us/ucp/L2109672.AI1.pdf is archived as act-2026-341.pdf. That scan stamps Act 2026-341 on the enrolled bill.
+The August 26, 2026 certification lists this act as Statewide Amendment 1.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.

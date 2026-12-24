@@ -1,0 +1,185 @@
+# Certified statewide results for Alabama's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-24 from the Alabama Secretary of State.
+# The State Canvassing Board certified the official results on November 23, 2026.
+# The canvass PDF is a scan. Its cover is the Alabama State Canvassing Board
+# Meeting of November 23, 2026. The signed Canvass of Results, dated
+# November 23, 2026, certifies that the results of the general election,
+# including proposed constitutional amendments, were opened and counted and
+# that the tabulated results are recorded on the following pages. The
+# Secretary of State 2026 election page lists that file as State Certification
+# of General Election Results, certified by the State Canvassing Board on
+# November 23, 2026.
+#
+# Results pages 203 through 206 print Proposed Statewide Amendment 1 through
+# Proposed Statewide Amendment 4, with Yes and No by county and a Total row.
+# Those pages do not print a percent. The Total row is:
+# Statewide Amendment 1: Yes 988,061; No 522,176.
+# Statewide Amendment 2: Yes 760,118; No 732,338.
+# Statewide Amendment 3: Yes 975,291; No 583,141.
+# Statewide Amendment 4: Yes 909,826; No 643,543.
+# Yes plus No is recorded below as total_votes. The canvass does not print
+# that sum.
+#
+# The November 23, 2026 letter from the Secretary of State says District 10
+# of the State Senate is excluded from the Senate certification because of an
+# automatic recount. That recount is a candidate contest. It is not one of
+# the statewide amendments. A later certification of the Senate District 10
+# recount is dated December 10, 2026.
+#
+# The Secretary of State proposed-amendments register lists Act 2026-341,
+# Act 2026-378, Act 2026-379, and Act 2026-424 as statewide amendments on
+# November 3, 2026, each proclaimed on November 25, 2026, as Amendments 1055,
+# 1059, 1060, and 1061. Local amendments on the same election date are not
+# included.
+#
+# Passage: Ala. Const. § 284. If a majority of the qualified electors who
+# voted at the election upon the proposed amendments voted in favor of the
+# same, the amendments are valid as parts of the Constitution. Ala. Const.
+# § 285 states that no amendment shall be adopted unless it receives the
+# affirmative vote of a majority of all the qualified electors who vote at
+# such election. Section 3 of each enrolled act states that the proposed
+# amendment becomes valid when approved by a majority of the qualified
+# electors voting thereon. Yes is a majority of Yes plus No on each statewide
+# amendment.
+
+election_id: al-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-23
+collected_on: 2026-12-24
+authority: Alabama State Canvassing Board
+certification:
+  officer: Wes Allen, Secretary of State
+  board: Alabama State Canvassing Board
+  document_title: Canvass of Results, General Election, November 23, 2026
+  press_release_url: https://www.sos.alabama.gov/alabama-votes/voter/election-information/2026
+  note: The signed canvass dated November 23, 2026 certifies the tabulated results of the November 3, 2026 general election, including proposed constitutional amendments. The Secretary of State 2026 election page lists the State Certification of General Election Results as certified by the State Canvassing Board on November 23, 2026. The November 23 letter excluding Senate District 10 pending recount does not exclude the statewide amendments.
+scope: statewide constitutional amendments only; local amendments and the May 19, 2026 statewide amendments are not included
+pass_rule: A majority of the qualified electors voting on the proposed amendment
+pass_rule_source: Ala. Const. §§ 284 and 285; Section 3 of each enrolled act
+sources:
+  results_page: https://www.sos.alabama.gov/alabama-votes/voter/election-information/2026
+  ballot_text_page: https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/SB271-enr.pdf
+  canvass_page: https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+  pass_rule_page: https://alaleg.gov/files/pdf/lsa/proposed-constitution/Proposed_Final_Statewide_Provisions.pdf
+  files:
+    - title: State Certification of General Election Results, November 23, 2026
+      url: https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf
+      sha256: d256dc456d30698722642dbfcaf6acf819528eb4bbd7d54982453bf850579c79
+      archived: elections/al-2026-11/sources/2026-general-election-canvass.pdf
+    - title: State Certification of Constitutional Amendments, November 3, 2026
+      url: https://www.sos.alabama.gov/sites/default/files/election-2026/2026GeneralElectionStateCertificationofConstitutionalAmendments.pdf
+      sha256: b826b52294585be940a15ce65bdfb994220c238bb5647143c68f9a8bb12ebfad
+      archived: elections/al-2026-11/sources/2026-general-certification-of-constitutional-amendments.pdf
+    - title: Enrolled Senate Bill 271
+      url: https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/SB271-enr.pdf
+      sha256: 6da243c5dce4625abcb7c484bc8b590dd163789ac0ca175e1ffef832f60eeb45
+      archived: elections/al-2026-11/sources/sb271-enrolled.pdf
+    - title: Enrolled House Bill 380
+      url: https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB380-enr.pdf
+      sha256: 875d37e5c7d9db56086f533741f8f185cec66d3ce430f401c0461dab9e0a4995
+      archived: elections/al-2026-11/sources/hb380-enrolled.pdf
+    - title: Enrolled House Bill 511
+      url: https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB511-enr.pdf
+      sha256: df97387cb8c466b8358042b03573dfc762654f40916994b47238f3374aed4a0b
+      archived: elections/al-2026-11/sources/hb511-enrolled.pdf
+    - title: Enrolled Senate Bill 5
+      url: https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/SB5-enr.pdf
+      sha256: 1fd88b3cbc195dbc42caba1297e6302eeb03d142cda7b1454b8fc9a1f4e536e2
+      archived: elections/al-2026-11/sources/sb5-enrolled.pdf
+    - title: Act 2026-341, Secretary of State scan
+      url: https://arc-sos.state.al.us/ucp/L2109672.AI1.pdf
+      sha256: 31bc654a07f57720e782ef088a7d17a1600dc92095fb6965b149e9d6e8333e17
+      archived: elections/al-2026-11/sources/act-2026-341.pdf
+    - title: Act 2026-378, Secretary of State scan
+      url: https://arc-sos.state.al.us/ucp/L2116402.AI1.pdf
+      sha256: bebd37bed0fa55e305c78561ece351cd365d71c089aebe27a977adea64d6f383
+      archived: elections/al-2026-11/sources/act-2026-378.pdf
+    - title: Act 2026-379, Secretary of State scan
+      url: https://arc-sos.state.al.us/ucp/L2116401.AI1.pdf
+      sha256: b96aa2a3a9f650f18b270a20092ec600f722c9ea775ccba8fa1999b2a0f3cc2c
+      archived: elections/al-2026-11/sources/act-2026-379.pdf
+    - title: Act 2026-424, Secretary of State scan
+      url: https://arc-sos.state.al.us/ucp/L2116644.AI1.pdf
+      sha256: 4b42760e76a3cd22a47ccc4d8b39287f12a3d0f00b309eec5573bccd2dad0304
+      archived: elections/al-2026-11/sources/act-2026-424.pdf
+    - title: Proposed Final Statewide Provisions, Legislative Services Agency
+      url: https://alaleg.gov/files/pdf/lsa/proposed-constitution/Proposed_Final_Statewide_Provisions.pdf
+      sha256: 1e881a971322be18f1e83ea0e9c8bc69b5da9e51a2e640b773e492d1b7eab5ff
+      archived: elections/al-2026-11/sources/proposed-final-statewide-provisions.pdf
+    - title: Fair Ballot Commission statement, Statewide Amendment 1
+      url: https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-1.pdf
+      sha256: e2bd5886c549f86266a2ade6c2ed766e90c691edf92c2886403502309dcc443e
+      archived: elections/al-2026-11/sources/fbc-statewide-amendment-1.pdf
+    - title: Fair Ballot Commission statement, Statewide Amendment 2
+      url: https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-2.pdf
+      sha256: f0acc6474990bfb6a420e526dfcfebfb26787c3b214af7cfa04c7ffec96692e1
+      archived: elections/al-2026-11/sources/fbc-statewide-amendment-2.pdf
+    - title: Fair Ballot Commission statement, Statewide Amendment 3
+      url: https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-3.pdf
+      sha256: 2472e1e470b42428886d1857501240c5ae5037fed67b619b35c3367ed80e588e
+      archived: elections/al-2026-11/sources/fbc-statewide-amendment-3.pdf
+    - title: Fair Ballot Commission statement, Statewide Amendment 4
+      url: https://www.sos.alabama.gov/sites/default/files/2026-08/FBCStatewideAmendment-4.pdf
+      sha256: f081df9f7b8bda1b096e305f0c2e6e280481e121f4648aad4614f1dad5f2c277
+      archived: elections/al-2026-11/sources/fbc-statewide-amendment-4.pdf
+    - title: 2026 general election statewide ballot back
+      url: https://www.sos.alabama.gov/sites/default/files/sample-ballots/2026/gen/2026GeneralElectionStatewideBack.pdf
+      sha256: d727d16e01a25a58ed592efec7222eb6fb67bbc16f4619aa4fd008676154c12b
+      archived: elections/al-2026-11/sources/2026-general-election-statewide-ballot-back.pdf
+    - title: Secretary of State 2026 election information page
+      url: https://www.sos.alabama.gov/alabama-votes/voter/election-information/2026
+      sha256: a3fdbf7df9b9d1a245655833130788df79ac82c1fc06422eb940e19601d11039
+      archived: elections/al-2026-11/sources/sos-2026-election-information.html
+    - title: Secretary of State statewide ballot measures page
+      url: https://www.sos.alabama.gov/alabama-votes/voter/ballot-measures/statewide
+      sha256: 1df8f1d366e9df9533ba919c9a57055052f3a62b6f26f7d7c081f1466939c1e1
+      archived: elections/al-2026-11/sources/sos-statewide-ballot-measures.html
+    - title: Secretary of State proposed amendments register
+      url: https://arc-sos.state.al.us/cgi/elactnum.mbr/output
+      sha256: 7fc014ecd0e1aae43937608e00982a239d46d65fecf0e5f47d00ecfef056515a
+      archived: elections/al-2026-11/sources/sos-proposed-amendments.html
+measures:
+  - code: Statewide Amendment 1
+    ballot_title: Statewide Amendment 1
+    ballot_question: "Proposing an amendment to the Constitution of Alabama of 2022, to provide for the election of a Lieutenant Governor if the Office of Lieutenant Governor becomes vacant during the first two years of a term, to authorize the Legislature to set the salary of the Lieutenant Governor and officers of the Legislature, and to require any expenditure of legislative funds for travel to be approved by a legislative officer. (Proposed by Act 2026-341)"
+    yes_votes: 988061
+    no_votes: 522176
+    total_votes: 1510237
+    outcome: passed
+    in_project_election: true
+    measure_id: AL-2026-A1
+    note: The canvass Total row prints Yes 988,061 and No 522,176. It does not print a percent. Yes plus No is 1,510,237. Yes is a majority of the votes cast on the question. The proposed-amendments register lists Act 2026-341 as ratified and proclaimed on November 25, 2026, as Amendment 1055.
+  - code: Statewide Amendment 2
+    ballot_title: Statewide Amendment 2
+    ballot_question: "Proposing an amendment to the Constitution of Alabama of 2022, to provide a process for the creation of a consolidated county school system by merging two or more contiguous county boards of education; to require the State Board of Education to conduct an impact study on the potential effects of the consolidation; to require publication of the impact study; to provide a procedure for protesting a proposed consolidation of two or more county school systems; and to require the State Board of Education to adopt rules. (Proposed by Act 2026-378)"
+    yes_votes: 760118
+    no_votes: 732338
+    total_votes: 1492456
+    outcome: passed
+    in_project_election: true
+    measure_id: AL-2026-A2
+    note: The canvass Total row prints Yes 760,118 and No 732,338. It does not print a percent. Yes plus No is 1,492,456. Yes is a majority of the votes cast on the question. The proposed-amendments register lists Act 2026-378 as ratified and proclaimed on November 25, 2026, as Amendment 1059.
+  - code: Statewide Amendment 3
+    ballot_title: Statewide Amendment 3
+    ballot_question: "Proposing an amendment to the Constitution of Alabama of 2022, to require local boards of education to adopt policies requiring each public K-12 school to recite The Pledge of Allegiance to the United States flag at the beginning of each school day; and to require local boards of education to adopt a policy authorizing student-initiated and student-led prayer. (Proposed by Act 2026-379)"
+    yes_votes: 975291
+    no_votes: 583141
+    total_votes: 1558432
+    outcome: passed
+    in_project_election: true
+    measure_id: AL-2026-A3
+    note: The canvass Total row prints Yes 975,291 and No 583,141. It does not print a percent. Yes plus No is 1,558,432. Yes is a majority of the votes cast on the question. The proposed-amendments register lists Act 2026-379 as ratified and proclaimed on November 25, 2026, as Amendment 1060.
+  - code: Statewide Amendment 4
+    ballot_title: Statewide Amendment 4
+    ballot_question: "Proposing an amendment to the Constitution of Alabama of 2022, to require local boards of education to adopt policies requiring each public K-12 school to broadcast or sanction the performance of the first stanza of The Star-Spangled Banner at least once per week during school hours. (Proposed by Act 2026-424)"
+    yes_votes: 909826
+    no_votes: 643543
+    total_votes: 1553369
+    outcome: passed
+    in_project_election: true
+    measure_id: AL-2026-A4
+    note: The canvass Total row prints Yes 909,826 and No 643,543. It does not print a percent. Yes plus No is 1,553,369. Yes is a majority of the votes cast on the question. The proposed-amendments register lists Act 2026-424 as ratified and proclaimed on November 25, 2026, as Amendment 1061.
