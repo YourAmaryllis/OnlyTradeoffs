@@ -1,0 +1,11 @@
+Import log for act-606-enrolled.pdf (sha256 233d005b83a53f50084283789a8f571d542813aee5cdffc31dc54e836d132832)
+Source: https://legis.la.gov/legis/ViewDocument.aspx?d=1480365
+Tool: manual extract from the archived enrolled Act linked by the Louisiana Secretary of State.
+The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled Act.
+The enrolled PDF prints stricken text and underlined or bold text. The PDF text layer concatenates both.
+The clauses put stricken words in square brackets and leave insertions unmarked.
+Strike-through and underline were read from the PDF curve marks: a mark through the middle of a glyph is a deletion; a mark at the baseline is an insertion underline.
+The ballot proposition printed at the end of the Act was kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label.
+Line numbers, page headers, page numbers, the coding footer, and the signature lines were kept out of the clauses.
+This Act is Proposed Amendment No. 5 on the November 3, 2026 statewide ballot. HB 27, 2026 Regular Session.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
