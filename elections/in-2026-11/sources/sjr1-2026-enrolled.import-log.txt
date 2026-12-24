@@ -1,0 +1,20 @@
+Import log for sjr1-2026-enrolled.pdf (sha256 26bd73220b5e2dd405f097e29b14bd3c2a27d79049c91b7ca0585da451b3bf2a)
+Source: https://iga.in.gov/pdf-documents/124/2026/senate/resolutions/SJ0001/SJ0001.04.ENRH.pdf
+Tool: manual extract from the archived Senate Enrolled Joint Resolution 1 (2026). The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled joint resolution.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/in-2026-11/sources/sjr1-2023-enrolled.pdf (first-passage Senate Enrolled Joint Resolution 1, 2023, Public Law 255-2023; the proposed Article 1, Section 17 text matches the 2026 enrolled resolution)
+- elections/in-2026-11/sources/sea3-2026-enrolled.pdf (Senate Enrolled Act 3; submits the amendment and prescribes Public Question #1)
+- elections/in-2026-11/sources/2026-indiana-election-legislation-summary.pdf (Election Division summary; prints the public-question wording)
+- elections/in-2026-11/sources/2026-noncode.pdf (published noncode text of SEA 3)
+- elections/in-2026-11/sources/clark-county-sample-ballots-november-2026.pdf (county sample ballots; print PUBLIC QUESTION 1 with the SEA 3 wording)
+- elections/in-2026-11/sources/indiana-constitution-as-amended-2026.pdf (codified constitution after the November 3, 2026 election; Article 1, Section 17 history reads As Amended November 3, 2026)
+
+kept the joint-resolution title, the resolving clause, SECTION 1, SECTION 2, and the proposed Article 1, Section 17 text
+the enrolled heading, printing-code legend, page numbers, signature block, and blank passage-date lines kept out of the clauses
+ballot language from SEA 3 kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+layout spacing collapsed to single spaces; line breaks in the PDF were joined
+the enrolled PDF prints additions in bold; the clauses keep those words and do not add bold marks
+the 2023 first-passage resolution prints the same proposed Section 17 words, with the last words of clause (2) wrapping onto the next page
+Clauses follow the enrolled resolution's own order.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The Election Division results file labels the contest Public Question #1. The code in election.yaml is Public Question 1.

@@ -1,0 +1,36 @@
+id: in-2026-11
+name: Indiana, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: in
+  name: Indiana
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# official source in sources/ (the enrolled second-passage joint resolution that
+# prints the proposed constitutional text submitted to the voters).
+# Public Question 1 is Senate Enrolled Joint Resolution 1 (2026), Public Law 164-2026.
+# Public Question 2 is House Enrolled Joint Resolution 1 (2025), Public Law 244-2025.
+# Ballot labels are the public-question wording prescribed by Senate Enrolled Act 3
+# and by Senate Enrolled Act 80 section 283. House Enrolled Act 1019 had labeled
+# the residency question Public Question #1; SEA 80 changed that label to
+# Public Question #2. The Election Division legislation summary prints both
+# public questions. Local public questions and judicial-retention questions on
+# the same election are not included.
+measures:
+- file: elections/in-2026-11/measures/IN-2026-PQ1.json
+  code: Public Question 1
+  ballot_label: "Public Question #1 Currently, under the Constitution of the State of Indiana, a person charged with murder or treason is not entitled to be released on bail if the proof is evident or the presumption strong. Shall the Constitution of the State of Indiana be amended to provide that a person charged with an offense other than murder or treason is not entitled to bail if: (1) the proof is evident or the presumption strong; and (2) the state proves by clear and convincing evidence that no release conditions will reasonably protect the safety of any other person or the community. (This question concerns Article 1, Section 17 of the Constitution of the State of Indiana.)"
+  jurisdiction: in
+  kind: amendment
+  source_name: Senate Enrolled Joint Resolution 1, Indiana General Assembly, 2026
+- file: elections/in-2026-11/measures/IN-2026-PQ2.json
+  code: Public Question 2
+  ballot_label: "Public Question #2 Shall the Constitution of the State of Indiana be amended to permit the judge of a city or town court to reside in: (1) the county in which the court is located; or (2) the bordering county closest to the city or town in which the court is located? (This question concerns Article 6, Section 6 of the Constitution of the State of Indiana.)"
+  jurisdiction: in
+  kind: amendment
+  source_name: House Enrolled Joint Resolution 1, Indiana General Assembly, 2025

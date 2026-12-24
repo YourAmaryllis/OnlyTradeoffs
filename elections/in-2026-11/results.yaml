@@ -1,0 +1,159 @@
+# Official statewide results for Indiana's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Indiana Election Division election-night
+# results site. The results page states: Results for the November 2026 General
+# Election are final, subject to pending local recounts/special elections.
+# The page last-updated stamp is filled by the site script. The archived
+# settings file prints VersionCode 20261211_100103, WriteTime
+# 2026-12-11T20:03:08.07, and Certified F. The statewide referendum ticker
+# prints WriteTime 2026-12-11T20:01:24.383.
+#
+# The ticker prints Public Question #1 and Public Question #2 for each of the
+# 92 counties, with YES_VOTES and NO_VOTES. It does not print a statewide
+# total or a percent. The 92 county rows sum to the totals below. Percents
+# below are calculated from those Yes and No totals and are not printed by
+# the ticker. Adams County detail JSON matches the ticker for both questions.
+# Martin County (FIPS 18101) is printed as Public Question #2 Yes 0 and No 0
+# on both the ticker and the Martin County detail JSON. The same county's
+# Public Question #1 row prints Yes 1,680 and No 1,260. The turnout file
+# prints Martin County VotersVoting 3,624. No separate Martin County canvass
+# with Public Question #2 totals was found. The statewide Public Question #2
+# totals below are the sum of the 92 ticker rows, including that 0 and 0 row.
+# The ticker also prints Public Question #3 in two counties only: Steuben
+# County, inland casino gambling, and DeKalb County, inland casino gambling.
+# Those local questions are not included.
+#
+# The turnout file prints a Total row: REGISTERED_VOTERS 4,768,979 and
+# VotersVoting 1,980,742. The 92 county rows sum to those printed totals.
+# InPerson 1,087,780 plus Absentee 892,962 equals VotersVoting.
+#
+# No separately signed Secretary of State certificate of ratification under
+# IC 3-12-5-1 was found. That statute requires the secretary of state, not
+# later than the third Friday after the election, to issue a certificate
+# certifying each state constitutional amendment ratified or rejected. The
+# third Friday after November 3, 2026, was November 20, 2026. The historical
+# results page, read on 2026-12-23, still printed Last Updated August 19, 2016,
+# and a year=2026 query redirected to an error page. The live ticker and
+# settings files, reread the same day, matched the archived hashes. The
+# codified Indiana Constitution published as amended in 2026 prints both
+# amendments, each with history As Amended November 3, 2026.
+#
+# Indiana Constitution Article 16, Section 1(c): If a majority of the electors
+# voting on the amendment ratify the amendment, the amendment becomes a part
+# of this Constitution. The Election Division summary states the same rule.
+# IC 3-10-3-2(b): if a voter does not vote on the public question, the ballot
+# is void with regard to the public question and may not be counted.
+# Each Yes total is a majority of Yes plus No on that question.
+#
+# Local public questions, including casino questions, and court-of-appeals
+# retention questions printed in the same ticker are not included.
+
+election_id: in-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-12-11
+collected_on: 2026-12-23
+authority: Indiana Election Division
+certification:
+  officer: Indiana Election Division
+  document_title: Indiana Election Results, November 3, 2026
+  press_release_url: https://enr.indianavoters.in.gov/site/index.html
+  note: The Election Division results page states that the November 2026 general election results are final, subject to pending local recounts/special elections. Settings VersionCode 20261211_100103. The settings file prints Certified F. No separately signed Secretary of State certificate of ratification was found. certified_on is the date stamp in VersionCode 20261211_100103.
+scope: statewide constitutional public questions only; local public questions and judicial retention questions printed in the same results files are not included
+pass_rule: A majority of the electors voting on the amendment
+pass_rule_source: Indiana Constitution Article 16, Section 1(c)
+sources:
+  results_page: https://enr.indianavoters.in.gov/site/index.html
+  ballot_text_page: https://iga.in.gov/pdf-documents/124/2026/senate/resolutions/SJ0001/SJ0001.04.ENRH.pdf
+  ballot_language_page: https://www.in.gov/sos/elections/files/2026-Indiana-Election-Legislation-Summary.FINAL.pdf
+  pass_rule_page: https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-%28As-Amended-2026%29.pdf
+  files:
+    - title: Indiana Election Division statewide referendum ticker, November 3, 2026
+      url: https://enr.indianavoters.in.gov/site/data/statewideTickerR_A.json
+      sha256: bf855ad16ef9da6589ef1f40df59723de7a3232d7ca28dae8416ea2ce429ff68
+      archived: elections/in-2026-11/sources/enr-statewide-ticker-r.json
+    - title: Indiana Election Division statewide referendum county list
+      url: https://enr.indianavoters.in.gov/site/data/statewideElectionsR_A.json
+      sha256: 121ce9192291df6a74f7eb617e1b5ff3be066f9a61432afe701ee7b1812d53fb
+      archived: elections/in-2026-11/sources/enr-statewide-elections-r.json
+    - title: Indiana Election Division statewide turnout
+      url: https://enr.indianavoters.in.gov/site/data/statewideTurnout_A.json
+      sha256: d81898738e01d46658d405ffcff1a62ad4f360f39b734a03b04c5e662a1777fa
+      archived: elections/in-2026-11/sources/enr-statewide-turnout.json
+    - title: Indiana Election Division results settings
+      url: https://enr.indianavoters.in.gov/site/data/settings.json
+      sha256: 16abe53dfd5fbf9b2120d3a56d83366dd1c404ef820d64998638a4279eb2db5b
+      archived: elections/in-2026-11/sources/enr-settings.json
+    - title: Indiana Election Division results page
+      url: https://enr.indianavoters.in.gov/site/index.html
+      sha256: 160ce0f8c1ca5a6cd60c48d31994944029b43eb5f95a987eedbd5254180d3cfe
+      archived: elections/in-2026-11/sources/enr-index.html
+    - title: Adams County referendum detail
+      url: https://enr.indianavoters.in.gov/site/data/JurR_18001_A.json
+      sha256: e29497b1a91ac1227a7f3bb7ccda588af0f18f05aa9bd6167bccbaf70299f6c9
+      archived: elections/in-2026-11/sources/enr-jurr-adams.json
+    - title: Martin County referendum detail
+      url: https://enr.indianavoters.in.gov/site/data/JurR_18101_A.json
+      sha256: f3795d8b1f20f3f508b010a804229188dd90cc83566f43d535325bc28d8a2469
+      archived: elections/in-2026-11/sources/enr-jurr-martin.json
+    - title: Senate Enrolled Joint Resolution 1, 2026
+      url: https://iga.in.gov/pdf-documents/124/2026/senate/resolutions/SJ0001/SJ0001.04.ENRH.pdf
+      sha256: 26bd73220b5e2dd405f097e29b14bd3c2a27d79049c91b7ca0585da451b3bf2a
+      archived: elections/in-2026-11/sources/sjr1-2026-enrolled.pdf
+    - title: House Enrolled Joint Resolution 1, 2025
+      url: https://iga.in.gov/pdf-documents/124/2025/house/resolutions/HJ0001/HJ0001.04.ENRS.pdf
+      sha256: 152b0e4c41b3fb88055576d3213820ebd98b998a64a79c163d62567db201b224
+      archived: elections/in-2026-11/sources/hjr1-2025-enrolled.pdf
+    - title: 2026 Indiana Election Legislation Summary
+      url: https://www.in.gov/sos/elections/files/2026-Indiana-Election-Legislation-Summary.FINAL.pdf
+      sha256: babf8cd2a50941415b3cb2fbf26c67a008efb9498273a1bc8927b70665eaea52
+      archived: elections/in-2026-11/sources/2026-indiana-election-legislation-summary.pdf
+    - title: Senate Enrolled Act 3, 2026
+      url: https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0003/SB0003.04.ENRH.pdf
+      sha256: 133da27bc39f37699c4fe9acb645ea36435e39e602a748ee2a4b4c97e6a19691
+      archived: elections/in-2026-11/sources/sea3-2026-enrolled.pdf
+    - title: House Enrolled Act 1019, 2026
+      url: https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1019/HB1019.04.ENRS.pdf
+      sha256: 58b2508efce3fc3df012de20c7e5f5ca46bf10ee7d1fb5414f555bbf6ee565e0
+      archived: elections/in-2026-11/sources/hea1019-2026-enrolled.pdf
+    - title: Senate Enrolled Act 80, 2026
+      url: https://iga.in.gov/pdf-documents/124/2026/senate/bills/SB0080/SB0080.04.ENRH.pdf
+      sha256: c6c3f6825d6853c146cfe4b773708bdd9da701fa1c5f27e21309f558da1f944c
+      archived: elections/in-2026-11/sources/sea80-2026-enrolled.pdf
+    - title: Indiana Constitution as amended 2026
+      url: https://iga.in.gov/publications/indiana_constitution/Indiana-Constitution-%28As-Amended-2026%29.pdf
+      sha256: 661405313dac326834243071292a98e1b557ea4402dd47f49cb3c286e2a4ec80
+      archived: elections/in-2026-11/sources/indiana-constitution-as-amended-2026.pdf
+    - title: Indiana Code 3-12-5
+      url: https://iga.in.gov/ic/2026/Title_3/Article_12/Chapter_5.pdf
+      sha256: ce65e3edc02418699faba3aee834b5ce9e6432f188cb4364d782053496f983b5
+      archived: elections/in-2026-11/sources/ic-3-12-5.pdf
+measures:
+  - code: Public Question 1
+    ballot_title: "Public Question #1"
+    ballot_question: "Currently, under the Constitution of the State of Indiana, a person charged with murder or treason is not entitled to be released on bail if the proof is evident or the presumption strong. Shall the Constitution of the State of Indiana be amended to provide that a person charged with an offense other than murder or treason is not entitled to bail if: (1) the proof is evident or the presumption strong; and (2) the state proves by clear and convincing evidence that no release conditions will reasonably protect the safety of any other person or the community. (This question concerns Article 1, Section 17 of the Constitution of the State of Indiana.)"
+    yes_votes: 1063872
+    no_votes: 759197
+    yes_percent: 58.36
+    no_percent: 41.64
+    total_votes: 1823069
+    ballots_cast: 1980742
+    outcome: approved
+    in_project_election: true
+    measure_id: IN-2026-PQ1
+    note: The ticker labels the choices YES_VOTES and NO_VOTES and does not print a percent. yes_percent and no_percent are calculated from Yes plus No. The 92 county rows sum to Yes 1,063,872 and No 759,197. Yes is a majority of the electors voting on the amendment.
+  - code: Public Question 2
+    ballot_title: "Public Question #2"
+    ballot_question: "Shall the Constitution of the State of Indiana be amended to permit the judge of a city or town court to reside in: (1) the county in which the court is located; or (2) the bordering county closest to the city or town in which the court is located? (This question concerns Article 6, Section 6 of the Constitution of the State of Indiana.)"
+    yes_votes: 1140452
+    no_votes: 682912
+    yes_percent: 62.55
+    no_percent: 37.45
+    total_votes: 1823364
+    ballots_cast: 1980742
+    outcome: approved
+    in_project_election: true
+    measure_id: IN-2026-PQ2
+    note: The ticker labels the choices YES_VOTES and NO_VOTES and does not print a percent. yes_percent and no_percent are calculated from Yes plus No. The 92 county rows sum to Yes 1,140,452 and No 682,912, including Martin County Yes 0 and No 0. Yes is a majority of the electors voting on the amendment.
