@@ -1,0 +1,50 @@
+id: ar-2026-11
+name: Arkansas, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: ar
+  name: Arkansas
+  type: state
+# Each measure file holds the clauses the models read. Issues 1, 2, and 3
+# are imported from the Secretary of State PDFs that print the proposed
+# constitutional text, with stricken words in square brackets. Issue 4 is
+# imported from Act 578 of 2025, the referred statute. The Secretary of State
+# Issue 4 PDF prints the ballot question and not the act.
+# The Secretary of State Initiatives and Referenda page lists Issues 1
+# through 4 as the 2026 measures certified by the General Assembly, and
+# lists no citizen initiative certified for the 2026 General Election.
+# Ballot labels are the popular names and ballot titles or the Issue 4
+# ballot question printed on those PDFs. They are never sent to a model.
+# Local questions on the same election, including Issue No. 5 in Garland
+# County and Saline County, Issue No. 6, Issue No. 7 in Hot Springs, and
+# Issue No. 8 in Diamondhead, are not included.
+measures:
+- file: elections/ar-2026-11/measures/AR-2026-I1.json
+  code: Issue No. 1
+  ballot_label: "Issue No. 1. A Constitutional Amendment to be Known as \"The Citizens Only Voting Amendment\" and Providing That Only a Citizen of the United States Meeting the Qualifications of an Elector Under the Arkansas Constitution May Vote in an Election in this State. AN AMENDMENT TO THE ARKANSAS CONSTITUTION TO CREATE \"THE CITIZENS ONLY VOTING AMENDMENT\"; TO PROVIDE THAT ONLY A CITIZEN OF THE UNITED STATES MEETING THE QUALIFICATIONS OF AN ELECTOR UNDER THE ARKANSAS CONSTITUTION MAY VOTE IN AN ELECTION IN THIS STATE; AND PROVIDING THAT A PERSON WHO DOES NOT MEET THE QUALIFICATIONS OF AN ELECTOR UNDER THE ARKANSAS CONSTITUTION SHALL NOT BE PERMITTED TO VOTE IN ANY STATE OR LOCAL ELECTION HELD IN THIS STATE."
+  jurisdiction: ar
+  kind: amendment
+  source_name: Secretary of State Issue No. 1 notice, HJR 1018 of 2025
+- file: elections/ar-2026-11/measures/AR-2026-I2.json
+  code: Issue No. 2
+  ballot_label: "Issue No. 2. A Constitutional Amendment to Amend Arkansas Constitution, Article 2, § 5, to Protect the Right to Keep and Bear Arms. AN AMENDMENT TO THE ARKANSAS CONSTITUTION TO PROVIDE THAT THE CITIZENS OF THE STATE OF ARKANSAS SHALL HAVE THE RIGHT TO KEEP AND BEAR ARMS FOR THEIR COMMON DEFENSE, FOR LAWFUL HUNTING AND RECREATIONAL USE, AND FOR ANY OTHER LAWFUL PURPOSE; PROVIDING THAT THE RIGHT TO KEEP AND BEAR ARMS INCLUDES WITHOUT LIMITATION THE POSSESSION AND USE OF AMMUNITION, FIREARM ACCESSORIES, AND FIREARM COMPONENTS; AND PROVIDING THAT THE RIGHT TO KEEP AND BEAR ARMS IS A NATURAL, FUNDAMENTAL, AND INDIVIDUAL RIGHT THAT SHALL NOT BE INFRINGED."
+  jurisdiction: ar
+  kind: amendment
+  source_name: Secretary of State Issue No. 2 notice, SJR 11 of 2025
+- file: elections/ar-2026-11/measures/AR-2026-I3.json
+  code: Issue No. 3
+  ballot_label: "Issue No. 3. A Constitutional Amendment Concerning Economic Development in the State of Arkansas; and Authorizing the General Assembly to Provide for the Creation of Economic Development Districts Within Cities, Counties, or Cooperative Areas to Promote Economic Development Within the Economic Development District. AN AMENDMENT TO THE ARKANSAS CONSTITUTION CONCERNING ECONOMIC DEVELOPMENT IN THE STATE OF ARKANSAS; AND AUTHORIZING THE GENERAL ASSEMBLY TO PROVIDE FOR THE CREATION OF ECONOMIC DEVELOPMENT DISTRICTS WITHIN CITIES, COUNTIES, OR COOPERATIVE AREAS TO PROMOTE ECONOMIC DEVELOPMENT WITHIN THE ECONOMIC DEVELOPMENT DISTRICT."
+  jurisdiction: ar
+  kind: amendment
+  source_name: Secretary of State Issue No. 3 notice, SJR 15 of 2025
+- file: elections/ar-2026-11/measures/AR-2026-I4.json
+  code: Issue No. 4
+  ballot_label: "Issue No. 4. Arkansas Water, Waste Disposal, and Pollution Abatement Facilities Financing Act of 2025. Shall the Arkansas Natural Resources Commission be authorized to issue general obligation bonds under the authority of the Arkansas Water, Waste Disposal, and Pollution Abatement Facilities Financing Act of 2025, for the financing and refinancing of the development of water, waste disposal, water pollution control, abatement and prevention, drainage, irrigation, flood control, and wetlands and aquatic resources projects to serve the citizens of the State of Arkansas, in total principal amount not to exceed five hundred million dollars ($500,000,000), with no more than one hundred sixty-five million dollars ($165,000,000) in total principal amount of such bonds to be issued to finance and refinance the development of irrigation facilities, in series from time to time in principal amounts not to exceed, without prior approval of the General Assembly, sixty million dollars ($60,000,000) in any two-year period beginning on July 1 of each odd-numbered year, which bonds shall be secured by a pledge of the full faith and credit of the State of Arkansas?"
+  jurisdiction: ar
+  kind: bond
+  source_name: Act 578 of 2025, Arkansas Water, Waste Disposal, and Pollution Abatement Facilities Financing Act of 2025

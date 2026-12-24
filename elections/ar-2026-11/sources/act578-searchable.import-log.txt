@@ -1,0 +1,10 @@
+Import log for act578-searchable.pdf (sha256 14eedc61866198937aa2b353c807f82a2c8150755272e1369d028cf3e6975006)
+Source: https://webftp.blr.arkansas.gov/Home/FTPDocument?path=ACTS%2F2025R%2FPublic%2FSearchable%2FACT578.pdf
+Also archived: https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT578.pdf (sha256 487560ef9d4a6785aba873189c1cdbcb19e90320b4d0e8e728645e1f74906daa)
+Tool: manual extract from the searchable Act 578 PDF of the Arkansas Bureau of Legislative Research. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this act.
+Retrieval: downloaded on 2026-12-24.
+The Secretary of State Issue No. 4 PDF prints the ballot title and ballot question only. It does not print Act 578. That notice is archived as issue-4-act-578-notice.pdf. The clauses are the act, which is the legal text the question submits.
+Page headers, page numbers, line numbers, the drafting timestamp, and the bill identifier SB421 were removed. Line-break hyphenation in the act title was rejoined where the PDF split "SIXTY-FIVE" across lines as "SIXTY- FIVE". Line-break splits in section citations in § 15-20-1513 were rejoined so the cites read § 15-20-1503(a) and § 15-20-1503(b).
+The ballot question printed in § 15-20-1518 is part of the act and remains in the clauses. The same question is the ballot label in election.yaml.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The measure is over 5,000 words, so evaluation is in parts.
