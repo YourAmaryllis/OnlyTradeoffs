@@ -1,0 +1,7 @@
+Import log for 2026-ballot-measures-pamphlet.pdf (sha256 d2c683a548905c64b688dc5af79d4f52a13841b48ecb7043b8b412dcb37cf258)
+Source: https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026%20Ballot%20Measures%20Pamphlet.pdf
+Tool: manual extract from the Secretary of State informational pamphlet. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this pamphlet.
+Retrieval: downloaded on 2026-12-24 from the Secretary of State 2026 Elections page.
+The pamphlet prints the full text of Initiative Measure 440. Underscored language is added language. The clauses include the object statement and the proposed Article III, section 24 text as printed. The added span in subsection (5), beginning ", including sports wagering", is kept as proposed text and is not bracketed.
+The ballot title, the vote-for and vote-against explanations, and the arguments for and against were kept out of the clauses. The ballot question is the ballot label in election.yaml, and models are not sent the ballot label.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.

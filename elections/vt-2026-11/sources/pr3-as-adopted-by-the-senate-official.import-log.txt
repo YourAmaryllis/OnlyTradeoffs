@@ -1,0 +1,24 @@
+Import log for pr3-as-adopted-by-the-senate-official.pdf (sha256 5c0cf3c66b6014647eebd712385446355c923aac382dada66a5c606a2e0ca704)
+Source: https://legislature.vermont.gov/Documents/2026/Docs/BILLS/PR0003/PR0003%20As%20adopted%20by%20the%20Senate%20Official.pdf
+Tool: manual extract from the archived Vermont General Assembly PDF of Proposal 3, as adopted by the Senate. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this proposal.
+Retrieval: downloaded on 2026-12-23 from the official legislature URL linked from the PR.3 bill-status page as As Adopted By the Senate Official. The same bytes are also served at the 2024 Documents path for the same filename.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/vt-2026-11/sources/2026-const-amendment-publication-notice.pdf
+- elections/vt-2026-11/sources/plainfield-sample-ballot.pdf
+- elections/vt-2026-11/sources/burlington-chi-15-sample-ballot.pdf
+- elections/vt-2026-11/sources/winooski-sample-ballot.pdf
+- elections/vt-2026-11/sources/proclamation-26-120-proposition-3.pdf
+- elections/vt-2026-11/sources/pr3-bill-status.html
+
+The PDF is headed PROPOSAL 3 AS ADOPTED BY SENATE, 2023. It prints the 2023 text first. That first printing includes the sentence “and that a labor organization chosen to represent a group of employees shall have the right to collect dues from its members.” The same PDF then prints a second PROPOSAL 3 block. That second block does not include the dues sentence.
+The clauses follow the second block. That second block matches the article text in the General Assembly publication notice, the official state constitutional amendment ballot, and the December 8, 2026 ratification proclamation.
+kept the proposal heading, Sec. 1 PURPOSE and its sentence, Sec. 2, the Article 23 heading, the Article 23 text, Sec. 3 EFFECTIVE DATE, and the effective-date sentence
+the 2023 first printing, including the dues sentence, kept out of the clauses
+the chamber heading, sponsor lines, subject line, page headers, and page numbers kept out of the clauses
+ballot language kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+layout spacing collapsed to single spaces; line breaks in the PDF were joined
+the PDF prints a curly apostrophe in employer’s; the clause keeps that character
+Clauses follow the adopted proposal’s own order.
+The proposal, the publication notice, and the ballot all say Article 23 would be added. After ratification the Governor enrolled Proposal 3 as Article 23. The clauses keep Article 23 as printed in the proposal submitted to the voters.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The canvassing committee report labels the contest Prop 3 - Adding Article 23 (Right to Collectively Bargain). The Governor’s enrollment release uses Proposition 3. The ballot and the legislature use Proposal 3.

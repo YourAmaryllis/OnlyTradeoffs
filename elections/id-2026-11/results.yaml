@@ -1,0 +1,222 @@
+# Certified statewide results for Idaho's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-24 from the Idaho Secretary of State.
+# Idaho Code 34-1211 requires the state board of canvassers to meet within
+# twenty-one days after the general election. The Secretary of State 2026
+# election calendar prints November 24 as the state-canvass deadline, citing
+# section 34-1211. Idaho Code 34-1212 requires the board to examine the county
+# canvass reports and to certify a statement of the votes cast for special
+# questions. The signed board statement was not published as a standalone PDF
+# on VoteIdaho.gov or on the Idaho Townhall meeting list on 2026-12-24.
+#
+# The Secretary of State Election Results page labels the November 3, 2026
+# general election Official Results and links the statewide results explorer.
+# The statewide results API, fetched 2026-12-24, still prints
+# isOfficialResults false, lastUpdated 2026-12-04T03:20:01.5346711Z, and
+# publishDate 2026-12-04T03:22:38.3387448Z. The public results pages are a
+# JavaScript application; the archived election JSON is the official API
+# record of that flag.
+#
+# The statewide Summary Results by Contest report, last updated
+# 12/03/2026 20:23:01, prints the vote totals and percents below. The same
+# vote counts are in the statewide ballot-items API. Each of the 44 county
+# results APIs was read on 2026-12-24. Those county vote counts sum to the
+# statewide totals. Forty-three county APIs print isOfficialResults true.
+# Shoshone County prints isOfficialResults false, lastUpdated
+# 2026-12-04T03:19:57.9070878Z, and ballotsCast 4723. The 44 county
+# ballotsCast figures sum to 734,140, the ballot count printed in the
+# Secretary of State 2026 General Election Audit Report.
+#
+# The summary report prints Total Ballots Cast 734,138 on the House Joint
+# Resolution 4, House Joint Resolution 6, and Proposition 1 pages, and
+# 734,080 on the Advisory Question page. Those printed ballot counts are
+# recorded with each measure. The audit report prints 734,140 ballots.
+#
+# The Secretary of State Initiatives and Amendments page marks Proposition
+# One Did Not Pass, Proposed Constitutional Amendment HJR 4 Did Not Pass,
+# and Proposed Constitutional Amendment HJR 6 PASSED.
+#
+# Passage:
+# House Joint Resolution 4 and House Joint Resolution 6: Idaho Constitution
+# Article XX, Section 1. If a majority of the electors shall ratify a
+# proposed amendment, it becomes part of the Constitution. The summary
+# report prints Requires 50% + 1 vote to pass for each amendment. Idaho Code
+# 34-1811 states that no measure shall be adopted unless it receives an
+# affirmative majority of the aggregate number of votes cast on such measure.
+# Proposition 1: Idaho Constitution Article III, Section 1, and Idaho Code
+# 34-1811. The summary report prints Requires 50% + 1 vote to pass.
+# Advisory Question, House Bill 932: the act submits a nonbinding advisory
+# question. Section 1(4) says the results will guide the Legislature as to
+# which gun shall be designated the state gun. The act sets no majority
+# threshold and does not itself designate a state gun. The voter pamphlet
+# says the question is non-binding and that the Legislature would have to
+# take action in a future session. The Winchester Model 1873 received the
+# most votes. The results report does not mark a winner.
+
+election_id: id-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-24
+collected_on: 2026-12-24
+authority: Idaho State Board of Canvassers
+certification:
+  officer: Phil McGrane, Secretary of State
+  board: Idaho State Board of Canvassers
+  document_title: Statewide Summary Results by Contest, General Election, November 3, 2026
+  press_release_url: https://voteidaho.gov/election-results/
+  note: The state canvass deadline was November 24, 2026. The Secretary of State results page labels the November 3, 2026 general election Official Results. The signed board statement required by Idaho Code 34-1212 was not found as a published PDF. The statewide results API still prints isOfficialResults false as of December 4, 2026. Vote totals below are the December 3, 2026 summary-report totals, and the 44 county vote counts sum to those totals.
+scope: statewide questions only; local measures, and initiatives that did not qualify, are not included
+pass_rule: A majority of the votes cast on a constitutional amendment or an initiative. The advisory question has no passage threshold; the act says the results will guide the Legislature.
+pass_rule_source: Idaho Constitution Article XX, Section 1; Idaho Constitution Article III, Section 1; Idaho Code 34-1811; House Bill 932, Section 1(4)
+sources:
+  results_page: https://results.voteidaho.gov/results/public/id/elections/nov2026
+  ballot_text_page: https://voteidaho.gov/idaho-general-election/
+  canvass_page: https://voteidaho.gov/election-results/
+  pass_rule_page: https://legislature.idaho.gov/statutesrules/idconst/artxx/sect1/
+  files:
+    - title: Summary Results by Contest with Contest-Level Details, last updated December 3, 2026
+      url: https://results.voteidaho.gov/cdn/results/8c9d6490-6c2e-460e-8e42-0d1c8609ce42/Summary%20Results%20with%20Contest-Level%20Details_9200fde5-4890-4416-a3d6-9ba69ad1a785.PDF
+      sha256: fac5963e18f39a094308190421c84d32878b4e04450fa61c3c056ee3f3a1dc65
+      archived: elections/id-2026-11/sources/summary-results-contest-details.pdf
+    - title: Statewide election API record
+      url: https://results.voteidaho.gov/results/public/api/elections/id/nov2026
+      sha256: 2492f51fecee2c6e6195ee8f2104a1b34d9c2707d94962266704e9ed8869f19d
+      archived: elections/id-2026-11/sources/results-election-api.json
+    - title: Statewide ballot-items API record
+      url: https://results.voteidaho.gov/results/public/api/elections/id/nov2026/ballot-items
+      sha256: 2894477dd1906f51e02527516fac1eeba438f21d22fdeecc72188c18c938f22b
+      archived: elections/id-2026-11/sources/results-ballot-items.json
+    - title: Statewide ballot-item extract for the four statewide questions
+      url: https://results.voteidaho.gov/results/public/api/elections/id/nov2026/ballot-items
+      sha256: a2f2edc6aa60b3208b287d2ce9b9666515108e7b63478afc9225bbb24e98b60c
+      archived: elections/id-2026-11/sources/statewide-measures-ballot-items.json
+    - title: County vote-count sums for the four statewide questions
+      url: https://results.voteidaho.gov/results/public/api/elections/ada-county-id/nov2026/ballot-items
+      sha256: 4b4f4d4577dc3748e0af680a5383404b415f747ab1d94b0e2a4a456b5a639ef7
+      archived: elections/id-2026-11/sources/county-official-sums.json
+    - title: Summary and Precinct Results Excel
+      url: https://results.voteidaho.gov/cdn/results/8c9d6490-6c2e-460e-8e42-0d1c8609ce42/Results_067f36bf-917d-4ccc-bae4-b2ffea2bb348.xlsx
+      sha256: 04a99516981f23190d0826e4364e26cebf89c12756348f2afe3d2adea15a85bd
+      archived: elections/id-2026-11/sources/results-summary-and-precinct.xlsx
+    - title: 2026 General Election Audit Report
+      url: https://archive.voteidaho.gov/results/2026/general/audit_report_2026_general.pdf
+      sha256: a2182ea6bebec7d70cefa817a19a077643d4d4eef71c2c0794d70e4660e829fb
+      archived: elections/id-2026-11/sources/audit-report-2026-general.pdf
+    - title: 2026 Idaho Voter Pamphlet
+      url: https://archive.voteidaho.gov/download/2026_Voter_Pamphlet.pdf
+      sha256: 3838f0085eca2141f1115b3a727af28509bbf19c406bbc11b74231622abc21d7
+      archived: elections/id-2026-11/sources/2026-voter-pamphlet.pdf
+    - title: House Joint Resolution No. 4
+      url: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/legislation/HJR004.pdf
+      sha256: 509aa7e6a35bd80e3c6e85f9ab109c05e9a24aa06278c06861968c1f817c5576
+      archived: elections/id-2026-11/sources/hjr004.pdf
+    - title: House Joint Resolution No. 6
+      url: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2025/legislation/HJR006.pdf
+      sha256: 993196806fa32338c4c66fb477a75fe29a3f75b0d236c01a0752e2fff80029ae
+      archived: elections/id-2026-11/sources/hjr006.pdf
+    - title: Reproductive Freedom and Privacy Act initiative scan
+      url: https://archive.sos.idaho.gov/elections/initiatives/2026/RFPA.pdf
+      sha256: b6411cedca3df67d6a65ee81abf4c414df1a6bd8d8a041b0d27db06aefde5354
+      archived: elections/id-2026-11/sources/rfpa-initiative.pdf
+    - title: House Bill No. 932
+      url: https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0932.pdf
+      sha256: 032a0d4ed2d1834885a83cce3c52a79a3da23a7c5097b6488817434b9cce7372
+      archived: elections/id-2026-11/sources/h0932.pdf
+    - title: Secretary of State 2026 general election page
+      url: https://voteidaho.gov/idaho-general-election/
+      sha256: 625deb46474802ab3f896ed99f2ebff472b51d74909a763381e5f62316cb0e19
+      archived: elections/id-2026-11/sources/idaho-general-election.html
+    - title: Secretary of State Initiatives and Amendments page
+      url: https://voteidaho.gov/initiatives-amendments/
+      sha256: 9d26732b6c3cbbeadf5dc91c6b69635744ead53c67be8dc068c4ab5b25793870
+      archived: elections/id-2026-11/sources/initiatives-amendments.html
+    - title: Secretary of State Election Results page
+      url: https://voteidaho.gov/election-results/
+      sha256: 8387ac060113d4e275d36188c2f7ad7f60f4a564aa2673040c0482a635083802
+      archived: elections/id-2026-11/sources/election-results.html
+    - title: Idaho Constitution Article XX, Section 1
+      url: https://legislature.idaho.gov/statutesrules/idconst/artxx/sect1/
+      sha256: 5f47958bdb03a65b5aa4a59cb192b0e96e4a5275550c656fd140315cdded3530
+      archived: elections/id-2026-11/sources/idconst-artxx-sect1.html
+    - title: Idaho Code 34-1811
+      url: https://legislature.idaho.gov/statutesrules/idstat/title34/t34ch18/sect34-1811/
+      sha256: 9b6c4c6a21c4713476c0d26f0cc6b16bbfe5212ae03b3a8806dd1d57e184b406
+      archived: elections/id-2026-11/sources/idcode-34-1811.html
+    - title: Idaho Code 34-1211
+      url: https://legislature.idaho.gov/statutesrules/idstat/title34/t34ch12/sect34-1211/
+      sha256: 467fe111c568185de32fcb94eb879403ab23762b6490ec74738ff20c1cb81c82
+      archived: elections/id-2026-11/sources/idcode-34-1211.html
+    - title: Idaho Code 34-1212
+      url: https://legislature.idaho.gov/statutesrules/idstat/title34/t34ch12/sect34-1212/
+      sha256: 9183949b9a5e14f972518c4278981c6c3fb246de4b07bee21bcbedc3fd8f17f2
+      archived: elections/id-2026-11/sources/idcode-34-1212.html
+measures:
+  - code: House Joint Resolution 4
+    ballot_title: Idaho Constitutional Amendment, House Joint Resolution 4
+    ballot_question: "Shall Section 26, Article III of the Constitution of the State of Idaho be amended to provide that only the Idaho Legislature shall have power and authority to legalize the growing, producing, manufacturing, transporting, selling, delivering, dispensing, administering, prescribing, distributing, possessing, or using of marijuana, narcotics, or other psychoactive substances?"
+    yes_votes: 240832
+    no_votes: 472957
+    yes_percent: 33.74
+    no_percent: 66.26
+    total_votes: 713789
+    ballots_cast: 734138
+    outcome: failed
+    in_project_election: true
+    measure_id: ID-2026-HJR4
+    note: The summary report prints YES 240,832 (33.74%), NO 472,957 (66.26%), Total Votes Cast 713,789, Over Votes 1,229, Under Votes 19,102, and Total Ballots Cast 734,138. Yes plus No equals Total Votes Cast. The report prints Requires 50% + 1 vote to pass. Yes is not a majority of the votes cast on the question. The Initiatives and Amendments page marks Proposed Constitutional Amendment HJR 4 Did Not Pass.
+  - code: House Joint Resolution 6
+    ballot_title: Idaho Constitutional Amendment, House Joint Resolution 6
+    ballot_question: "Shall Article X of the Constitution of the State of Idaho be amended by the addition of a new Section 8, to provide that the English language shall be the official language for the state of Idaho, and to further provide that, except as required by federal law, English shall be used in all public proceedings, public documents, public instruction, and any other public acts of any public institution in the state of Idaho?"
+    yes_votes: 449061
+    no_votes: 262276
+    yes_percent: 63.13
+    no_percent: 36.87
+    total_votes: 711337
+    ballots_cast: 734138
+    outcome: passed
+    in_project_election: true
+    measure_id: ID-2026-HJR6
+    note: The summary report prints YES 449,061 (63.13%), NO 262,276 (36.87%), Total Votes Cast 711,337, Over Votes 475, Under Votes 22,308, and Total Ballots Cast 734,138. Yes plus No equals Total Votes Cast. The report prints Requires 50% + 1 vote to pass. Yes is a majority of the votes cast on the question. The Initiatives and Amendments page marks Proposed Constitutional Amendment HJR 6 PASSED.
+  - code: Proposition 1
+    ballot_title: Proposition 1, Reproductive Freedom and Privacy Act
+    ballot_question: "Measure creating right to abortion before fetus viability, and post-viability to protect health; right to privacy; healthcare provider liability protections."
+    yes_votes: 320210
+    no_votes: 406097
+    yes_percent: 44.09
+    no_percent: 55.91
+    total_votes: 726307
+    ballots_cast: 734138
+    outcome: failed
+    in_project_election: true
+    measure_id: ID-2026-P1
+    note: The summary report prints YES 320,210 (44.09%), NO 406,097 (55.91%), Total Votes Cast 726,307, Over Votes 397, Under Votes 7,406, and Total Ballots Cast 734,138. Yes plus No equals Total Votes Cast. The report prints Requires 50% + 1 vote to pass. Yes is not a majority of the votes cast on the measure. The Initiatives and Amendments page marks Proposition One Did Not Pass.
+  - code: Advisory Question, House Bill 932
+    ballot_title: Advisory Question, House Bill 932
+    ballot_question: "Which of the following guns should be designated as the state gun of Idaho? Please choose only one answer."
+    total_votes: 530448
+    ballots_cast: 734080
+    outcome: advisory
+    in_project_election: true
+    measure_id: ID-2026-HB932
+    choices:
+      - name: Winchester Model 1894 (.30-30)
+        votes: 134244
+        percent: 25.31
+      - name: Winchester Model 1873 "Gun that Won the West" (.44-40)
+        votes: 165147
+        percent: 31.13
+      - name: 1873 Colt Single Action Army Revolver "Peacemaker" (.45 Colt)
+        votes: 80894
+        percent: 15.25
+      - name: M1 Garand rifle (.30-06)
+        votes: 37633
+        percent: 7.09
+      - name: Colt M1911 .45 automatic Colt pistol (.45 ACP)
+        votes: 46511
+        percent: 8.77
+      - name: Remington Model 700 bolt-action rifle (.30-06)
+        votes: 66019
+        percent: 12.45
+    note: The summary report prints the six choices, the percents, Total Votes Cast 530,448, Over Votes 1,227, Under Votes 202,377, and Total Ballots Cast 734,080. The six choice totals sum to 530,448. The report does not print Requires 50% + 1 vote to pass for this question and does not mark a winner. Winchester Model 1873 received the most votes. House Bill 932 says the results will guide the Legislature and does not itself designate a state gun. The voter pamphlet says the question is non-binding.

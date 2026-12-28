@@ -1,0 +1,55 @@
+Import log for hjr1215-enrolled.pdf (sha256 409e605920570ef510c180926dd2e5c741d562fa36a1aaa6039fd5801149a0ae)
+Source: https://initiativepetitions.dos.fl.gov/InitiativeForms/FulltextPDF/10-109.pdf
+Tool: manual extract from the archived enrolled joint resolution hosted by the Florida Division of Elections. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled joint resolution.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/fl-2026-11/sources/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf (Division of Elections booklet; ballot title, summary, and text)
+- elections/fl-2026-11/sources/20261103-amendment-02-english.pdf (Florida Election Watch English full text)
+
+kept the joint-resolution title, the resolving clause, and the proposed constitutional text through the last amending paragraph or schedule section
+the enrolled heading, page numbers, coding footer, and file stamp kept out of the clauses
+ballot title and ballot summary kept out of the clauses; the certified ballot title and summary are the ballot label in election.yaml, and models are not sent the ballot label
+BE IT FURTHER RESOLVED ballot-statement text kept out of the clauses
+layout spacing collapsed to single spaces; a line ending in a hyphen is joined without a space and the hyphen is kept
+enrolled line numbers removed
+the enrolled PDFs print additions and deletions without underline or strikethrough in the text layer; deleted and added words appear in sequence as extracted, including phrases such as '25% 10%'. The clauses keep that extracted reading and do not reconstruct markup the text layer does not contain
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+clauses: 20; words: 954
+
+furniture and line-number removals:
+removed 127 enrolled line numbers
+p1 furniture removed: 'F L O R I D A H O U S E O F R E P R E S E N T A T I V E S'
+p1 furniture removed: 'ENROLLED'
+p1 furniture removed: 'CS/HJR 1215 2025 Legislature'
+p1 furniture removed: 'Page 1 of 6'
+p1 furniture removed: 'CODING: Words stricken are deletions; words underlined are additions.'
+p1 furniture removed: 'hjr1215 -01-er'
+p2 furniture removed: 'F L O R I D A H O U S E O F R E P R E S E N T A T I V E S'
+p2 furniture removed: 'ENROLLED'
+p2 furniture removed: 'CS/HJR 1215 2025 Legislature'
+p2 furniture removed: 'Page 2 of 6'
+p2 furniture removed: 'CODING: Words stricken are deletions; words underlined are additions.'
+p2 furniture removed: 'hjr1215 -01-er'
+p3 furniture removed: 'F L O R I D A H O U S E O F R E P R E S E N T A T I V E S'
+p3 furniture removed: 'ENROLLED'
+p3 furniture removed: 'CS/HJR 1215 2025 Legislature'
+p3 furniture removed: 'Page 3 of 6'
+p3 furniture removed: 'CODING: Words stricken are deletions; words underlined are additions.'
+p3 furniture removed: 'hjr1215 -01-er'
+p4 furniture removed: 'F L O R I D A H O U S E O F R E P R E S E N T A T I V E S'
+p4 furniture removed: 'ENROLLED'
+p4 furniture removed: 'CS/HJR 1215 2025 Legislature'
+p4 furniture removed: 'Page 4 of 6'
+p4 furniture removed: 'CODING: Words stricken are deletions; words underlined are additions.'
+p4 furniture removed: 'hjr1215 -01-er'
+p5 furniture removed: 'F L O R I D A H O U S E O F R E P R E S E N T A T I V E S'
+p5 furniture removed: 'ENROLLED'
+p5 furniture removed: 'CS/HJR 1215 2025 Legislature'
+p5 furniture removed: 'Page 5 of 6'
+p5 furniture removed: 'CODING: Words stricken are deletions; words underlined are additions.'
+p5 furniture removed: 'hjr1215 -01-er'
+p6 furniture removed: 'F L O R I D A H O U S E O F R E P R E S E N T A T I V E S'
+p6 furniture removed: 'ENROLLED'
+p6 furniture removed: 'CS/HJR 1215 2025 Legislature'
+p6 furniture removed: 'Page 6 of 6'
+p6 furniture removed: 'CODING: Words stricken are deletions; words underlined are additions.'
+p6 furniture removed: 'hjr1215 -01-er'

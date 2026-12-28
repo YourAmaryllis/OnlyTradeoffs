@@ -1,0 +1,746 @@
+{
+  "manifest": {
+    "measure_id": "NC-2026-PT",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 1,
+    "concern_order": [
+      "C05",
+      "C34",
+      "C32",
+      "C65",
+      "C63",
+      "C04",
+      "C72",
+      "C03",
+      "C35",
+      "C31",
+      "C58",
+      "C40",
+      "C56",
+      "C46",
+      "C18",
+      "C64",
+      "C45",
+      "C70",
+      "C83",
+      "C50",
+      "C08",
+      "C81",
+      "C19",
+      "C77",
+      "C68",
+      "C15",
+      "C37",
+      "C25",
+      "C44",
+      "C09",
+      "C20",
+      "C74",
+      "C33",
+      "C10",
+      "C06",
+      "C39",
+      "C61",
+      "C57",
+      "C17",
+      "C52",
+      "C59",
+      "C80",
+      "C76",
+      "C42",
+      "C30",
+      "C26",
+      "C78",
+      "C13",
+      "C28",
+      "C67",
+      "C41",
+      "C23",
+      "C82",
+      "C38",
+      "C21",
+      "C55",
+      "C53",
+      "C36",
+      "C49",
+      "C62",
+      "C02",
+      "C75",
+      "C54",
+      "C12",
+      "C24",
+      "C29",
+      "C69",
+      "C01",
+      "C47",
+      "C79",
+      "C73",
+      "C51",
+      "C11",
+      "C22",
+      "C43",
+      "C66",
+      "C48",
+      "C71",
+      "C14",
+      "C27",
+      "C07",
+      "C60",
+      "C16"
+    ],
+    "sha256": {
+      "measure": "0cb1fcdf29ea22c5727e3cbf6200f9dba9b63f1b326d3a753f0e4e70642d2774",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "62ee3c0933aac13c8a0772b0fce1417f84be85e88c2a884d4f6ea304d0caa932"
+    }
+  },
+  "prompt_file": "NC-2026-PT.run1.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T07:28:36.009801+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"NC-2026-PT\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"NC PT Caption\",\n      \"text\": \"The clause identifies the act as SESSION LAW 2026-5 HOUSE BILL 1089.\"\n    },\n    {\n      \"clause_id\": \"NC PT Title\",\n      \"text\": \"The title states that the act amends the Constitution to require the legislature to enact a property tax levy limit.\"\n    },\n    {\n      \"clause_id\": \"NC PT Enacting clause\",\n      \"text\": \"The General Assembly of North Carolina enacts the act.\"\n    },\n    {\n      \"clause_id\": \"NC PT §1\",\n      \"text\": \"Section 1 states that Subsection (5) of Section 2 of Article V is rewritten.\"\n    },\n    {\n      \"clause_id\": \"NC PT Art. V §2(5)\",\n      \"text\": \"The rewritten text retitles the provision, keeps the rule on local property-tax purposes and voter approval, and requires the General Assembly to enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.\"\n    },\n    {\n      \"clause_id\": \"NC PT §2\",\n      \"text\": \"Section 2 submits the amendment to the qualified voters at the statewide general election on November 3, 2026, and states that the question shall be used on the voting systems and ballots.\"\n    },\n    {\n      \"clause_id\": \"NC PT §3\",\n      \"text\": \"Section 3 requires the State Board of Elections to certify the referendum. If a majority of votes cast are in favor, the Secretary of State enrolls the amendment. If a majority are against, the amendment has no effect.\"\n    },\n    {\n      \"clause_id\": \"NC PT §4\",\n      \"text\": \"Section 4 makes the amendment effective upon certification if a majority of votes cast are in favor.\"\n    },\n    {\n      \"clause_id\": \"NC PT §5\",\n      \"text\": \"Section 5 states that, except as otherwise provided, the act is effective when it becomes law.\"\n    },\n    {\n      \"clause_id\": \"NC PT Ratification\",\n      \"text\": \"The clause states that the act was read three times and ratified on the 21st day of May, 2026.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NC PT Art. V §2(5)\",\n          \"quote\": \"The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause requires general laws limiting the amount by which the levy of taxes on property may increase, which limits how high those taxes can rise.\",\n          \"certainty\": \"depends-on-implementation\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NC PT Art. V §2(5)\",\n          \"quote\": \"The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause requires limits on increases in the levy of taxes on property, which can reduce money available to the local governments that levy those taxes.\",\n          \"certainty\": \"depends-on-implementation\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NC PT Art. V §2(5)\",\n          \"quote\": \"The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause places a duty to limit levy increases in the constitutional text, locking in that limit.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NC PT Art. V §2(5)\",\n          \"quote\": \"The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause places the duty to enact the limiting laws on the General Assembly.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NC PT Art. V §2(5)\",\n          \"quote\": \"The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause places the duty to enact the limiting laws on the General Assembly, rather than on an appointed board.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NC PT Art. V §2(5)\",\n          \"quote\": \"The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause requires the General Assembly to enact general laws limiting local levies of taxes on property, moving that authority toward the state.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NC PT Art. V §2(5)\",\n          \"quote\": \"The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause requires the General Assembly to enact general laws limiting local levies of taxes on property, a statewide rule.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"NC PT Art. V §2(5)\",\n      \"question_id\": \"Q1\",\n      \"disputed\": false,\n      \"answer\": \"The current law was not provided as a separate attachment. The rewritten text keeps the rule that local property taxes need uniform general-law purposes or voter approval, and it adds a duty to enact general laws limiting levy increases, which may include exceptions.\"\n    },\n    {\n      \"clause_id\": \"NC PT Art. V §2(5)\",\n      \"question_id\": \"Q2\",\n      \"disputed\": false,\n      \"answer\": \"The text sets no tax rate, fee, or appropriation. The size of any levy limit, and any revenue change, depends on the general laws the clause requires.\"\n    },\n    {\n      \"clause_id\": \"NC PT Art. V §2(5)\",\n      \"question_id\": \"Q3\",\n      \"disputed\": false,\n      \"answer\": \"The text names the General Assembly, and it names county, city or town, special district, or other unit of local government as the units that levy taxes on property. The later limiting laws determine who pays less tax and which local services receive less money.\"\n    },\n    {\n      \"clause_id\": \"NC PT Art. V §2(5)\",\n      \"question_id\": \"Q4\",\n      \"disputed\": false,\n      \"answer\": \"The General Assembly would have to enact general laws limiting levy increases. The local units would set levies within those laws. The persons who own property, and local budgets, would respond to the limits those laws set. The text does not set the numeric limit.\"\n    },\n    {\n      \"clause_id\": \"NC PT Art. V §2(5)\",\n      \"question_id\": \"Q5\",\n      \"disputed\": false,\n      \"answer\": \"The text does not assert a problem. The text requires general laws limiting levy increases and allows exceptions. The text names no problem and does not specify the limit.\"\n    },\n    {\n      \"clause_id\": \"NC PT Art. V §2(5)\",\n      \"question_id\": \"Q6\",\n      \"disputed\": false,\n      \"answer\": \"The General Assembly gains the duty and the discretion to write the levy limits and any exceptions. The local units would apply those laws when they levy taxes on property.\"\n    },\n    {\n      \"clause_id\": \"NC PT Art. V §2(5)\",\n      \"question_id\": \"Q7\",\n      \"disputed\": true,\n      \"answer\": \"The text does not settle the effect of limits on local property-tax levies. The published findings do not agree: some report slower growth in tax bills, and others report pressure on local services funded by those levies. The text does not measure either effect, and it does not set the numeric limit.\"\n    },\n    {\n      \"clause_id\": \"NC PT Art. V §2(5)\",\n      \"question_id\": \"Q8\",\n      \"disputed\": false,\n      \"answer\": \"The text creates no penalty or enforcement agency. The General Assembly would enact the laws, and the local units would levy within them. The amount of that work is not stated.\"\n    },\n    {\n      \"clause_id\": \"NC PT Art. V §2(5)\",\n      \"question_id\": \"Q9\",\n      \"disputed\": false,\n      \"answer\": \"The text sets no sunset. The duty to enact limiting laws becomes part of the Constitution if the amendment takes effect. The later general laws could still set exceptions. The text does not state the later constitutional threshold.\"\n    },\n    {\n      \"clause_id\": \"NC PT §4\",\n      \"question_id\": \"Q9\",\n      \"disputed\": false,\n      \"answer\": \"Section 4 states that the amendment is effective upon certification if a majority of votes cast are in favor. Section 4 states no later phase-in date.\"\n    },\n    {\n      \"clause_id\": \"NC PT §3\",\n      \"question_id\": \"Q1\",\n      \"disputed\": false,\n      \"answer\": \"The current law was not provided. Section 3 requires certification by the State Board of Elections, enrollment by the Secretary of State if a majority of votes cast are in favor, and no effect if a majority are against.\"\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"NC PT Art. V §2(5)\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"limiting the amount by which the levy of taxes on property may increase\",\n      \"note\": \"The clause requires a limit and does not state the amount or formula of that limit.\"\n    },\n    {\n      \"clause_id\": \"NC PT Art. V §2(5)\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.\",\n      \"note\": \"The limit and any exceptions depend on later general laws.\"\n    },\n    {\n      \"clause_id\": \"NC PT Art. V §2(5)\",\n      \"flag_id\": \"F4\",\n      \"quote\": \"The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase\",\n      \"note\": \"The clause requires the General Assembly to enact limiting laws and provides no funding for that work or for any local revenue change.\"\n    },\n    {\n      \"clause_id\": \"NC PT §4\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"the amendment set out in Section 1 of this act is effective upon certification.\",\n      \"note\": \"The act contains no severability clause.\"\n    },\n    {\n      \"clause_id\": \"NC PT §4\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"the amendment set out in Section 1 of this act is effective upon certification.\",\n      \"note\": \"The clause sets effect upon certification and states no later phase-in.\"\n    },\n    {\n      \"clause_id\": \"NC PT §2\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"the statewide general election to be held on November 3, 2026\",\n      \"note\": \"The clause sets the submission date as November 3, 2026.\"\n    }\n  ]\n}\n",
+  "parsed": {
+    "measure_id": "NC-2026-PT",
+    "restatements": [
+      {
+        "clause_id": "NC PT Caption",
+        "text": "The clause identifies the act as SESSION LAW 2026-5 HOUSE BILL 1089."
+      },
+      {
+        "clause_id": "NC PT Title",
+        "text": "The title states that the act amends the Constitution to require the legislature to enact a property tax levy limit."
+      },
+      {
+        "clause_id": "NC PT Enacting clause",
+        "text": "The General Assembly of North Carolina enacts the act."
+      },
+      {
+        "clause_id": "NC PT §1",
+        "text": "Section 1 states that Subsection (5) of Section 2 of Article V is rewritten."
+      },
+      {
+        "clause_id": "NC PT Art. V §2(5)",
+        "text": "The rewritten text retitles the provision, keeps the rule on local property-tax purposes and voter approval, and requires the General Assembly to enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions."
+      },
+      {
+        "clause_id": "NC PT §2",
+        "text": "Section 2 submits the amendment to the qualified voters at the statewide general election on November 3, 2026, and states that the question shall be used on the voting systems and ballots."
+      },
+      {
+        "clause_id": "NC PT §3",
+        "text": "Section 3 requires the State Board of Elections to certify the referendum. If a majority of votes cast are in favor, the Secretary of State enrolls the amendment. If a majority are against, the amendment has no effect."
+      },
+      {
+        "clause_id": "NC PT §4",
+        "text": "Section 4 makes the amendment effective upon certification if a majority of votes cast are in favor."
+      },
+      {
+        "clause_id": "NC PT §5",
+        "text": "Section 5 states that, except as otherwise provided, the act is effective when it becomes law."
+      },
+      {
+        "clause_id": "NC PT Ratification",
+        "text": "The clause states that the act was read three times and ratified on the 21st day of May, 2026."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "NC PT Art. V §2(5)",
+            "quote": "The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.",
+            "effect": "supports",
+            "why": "The clause requires general laws limiting the amount by which the levy of taxes on property may increase, which limits how high those taxes can rise.",
+            "certainty": "depends-on-implementation"
+          }
+        ]
+      },
+      {
+        "value_id": "C02",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "NC PT Art. V §2(5)",
+            "quote": "The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.",
+            "effect": "conflicts",
+            "why": "The clause requires limits on increases in the levy of taxes on property, which can reduce money available to the local governments that levy those taxes.",
+            "certainty": "depends-on-implementation"
+          }
+        ]
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "NC PT Art. V §2(5)",
+            "quote": "The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.",
+            "effect": "conflicts",
+            "why": "The clause places a duty to limit levy increases in the constitutional text, locking in that limit.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C75",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C19",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "NC PT Art. V §2(5)",
+            "quote": "The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.",
+            "effect": "supports",
+            "why": "The clause places the duty to enact the limiting laws on the General Assembly.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C76",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "NC PT Art. V §2(5)",
+            "quote": "The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.",
+            "effect": "conflicts",
+            "why": "The clause places the duty to enact the limiting laws on the General Assembly, rather than on an appointed board.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C20",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C21",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "NC PT Art. V §2(5)",
+            "quote": "The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.",
+            "effect": "conflicts",
+            "why": "The clause requires the General Assembly to enact general laws limiting local levies of taxes on property, moving that authority toward the state.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C77",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "NC PT Art. V §2(5)",
+            "quote": "The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.",
+            "effect": "supports",
+            "why": "The clause requires the General Assembly to enact general laws limiting local levies of taxes on property, a statewide rule.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C78",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "NC PT Art. V §2(5)",
+        "question_id": "Q1",
+        "disputed": false,
+        "answer": "The current law was not provided as a separate attachment. The rewritten text keeps the rule that local property taxes need uniform general-law purposes or voter approval, and it adds a duty to enact general laws limiting levy increases, which may include exceptions."
+      },
+      {
+        "clause_id": "NC PT Art. V §2(5)",
+        "question_id": "Q2",
+        "disputed": false,
+        "answer": "The text sets no tax rate, fee, or appropriation. The size of any levy limit, and any revenue change, depends on the general laws the clause requires."
+      },
+      {
+        "clause_id": "NC PT Art. V §2(5)",
+        "question_id": "Q3",
+        "disputed": false,
+        "answer": "The text names the General Assembly, and it names county, city or town, special district, or other unit of local government as the units that levy taxes on property. The later limiting laws determine who pays less tax and which local services receive less money."
+      },
+      {
+        "clause_id": "NC PT Art. V §2(5)",
+        "question_id": "Q4",
+        "disputed": false,
+        "answer": "The General Assembly would have to enact general laws limiting levy increases. The local units would set levies within those laws. The persons who own property, and local budgets, would respond to the limits those laws set. The text does not set the numeric limit."
+      },
+      {
+        "clause_id": "NC PT Art. V §2(5)",
+        "question_id": "Q5",
+        "disputed": false,
+        "answer": "The text does not assert a problem. The text requires general laws limiting levy increases and allows exceptions. The text names no problem and does not specify the limit."
+      },
+      {
+        "clause_id": "NC PT Art. V §2(5)",
+        "question_id": "Q6",
+        "disputed": false,
+        "answer": "The General Assembly gains the duty and the discretion to write the levy limits and any exceptions. The local units would apply those laws when they levy taxes on property."
+      },
+      {
+        "clause_id": "NC PT Art. V §2(5)",
+        "question_id": "Q7",
+        "disputed": true,
+        "answer": "The text does not settle the effect of limits on local property-tax levies. The published findings do not agree: some report slower growth in tax bills, and others report pressure on local services funded by those levies. The text does not measure either effect, and it does not set the numeric limit."
+      },
+      {
+        "clause_id": "NC PT Art. V §2(5)",
+        "question_id": "Q8",
+        "disputed": false,
+        "answer": "The text creates no penalty or enforcement agency. The General Assembly would enact the laws, and the local units would levy within them. The amount of that work is not stated."
+      },
+      {
+        "clause_id": "NC PT Art. V §2(5)",
+        "question_id": "Q9",
+        "disputed": false,
+        "answer": "The text sets no sunset. The duty to enact limiting laws becomes part of the Constitution if the amendment takes effect. The later general laws could still set exceptions. The text does not state the later constitutional threshold."
+      },
+      {
+        "clause_id": "NC PT §4",
+        "question_id": "Q9",
+        "disputed": false,
+        "answer": "Section 4 states that the amendment is effective upon certification if a majority of votes cast are in favor. Section 4 states no later phase-in date."
+      },
+      {
+        "clause_id": "NC PT §3",
+        "question_id": "Q1",
+        "disputed": false,
+        "answer": "The current law was not provided. Section 3 requires certification by the State Board of Elections, enrollment by the Secretary of State if a majority of votes cast are in favor, and no effect if a majority are against."
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "NC PT Art. V §2(5)",
+        "flag_id": "F1",
+        "quote": "limiting the amount by which the levy of taxes on property may increase",
+        "note": "The clause requires a limit and does not state the amount or formula of that limit."
+      },
+      {
+        "clause_id": "NC PT Art. V §2(5)",
+        "flag_id": "F3",
+        "quote": "The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase, which may include exceptions.",
+        "note": "The limit and any exceptions depend on later general laws."
+      },
+      {
+        "clause_id": "NC PT Art. V §2(5)",
+        "flag_id": "F4",
+        "quote": "The General Assembly shall enact general laws limiting the amount by which the levy of taxes on property may increase",
+        "note": "The clause requires the General Assembly to enact limiting laws and provides no funding for that work or for any local revenue change."
+      },
+      {
+        "clause_id": "NC PT §4",
+        "flag_id": "F5",
+        "quote": "the amendment set out in Section 1 of this act is effective upon certification.",
+        "note": "The act contains no severability clause."
+      },
+      {
+        "clause_id": "NC PT §4",
+        "flag_id": "F6",
+        "quote": "the amendment set out in Section 1 of this act is effective upon certification.",
+        "note": "The clause sets effect upon certification and states no later phase-in."
+      },
+      {
+        "clause_id": "NC PT §2",
+        "flag_id": "F6",
+        "quote": "the statewide general election to be held on November 3, 2026",
+        "note": "The clause sets the submission date as November 3, 2026."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}

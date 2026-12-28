@@ -214,6 +214,8 @@ Output is strict JSON against a schema (`schema/eval-output-v1.schema.json`), wh
 
 **Exact prompts:** a run counts only if its system prompt, user template, and schema are byte-identical to the current files for its version, so drafts never mix on a page.
 
+**Grok Build offline (no API key):** when `XAI_API_KEY` is not available, a Grok Build worker may write a `grok-4.7` reply and `run_eval.py --provider grokbuild --model grok-4.7 --reply <file>` validates and saves it. The default official runner remains the xAI API. The worker path is still a batch before publish, never a call made when a visitor opens a page. It does not call `api.x.ai`. Consumer chat apps stay self-verification only.
+
 **Prompt hygiene:**
 - Concern list order is randomized per run.
 - Blocked vocabulary in outputs: party names, ideology labels, and loaded adjectives ("radical", "extreme", "common-sense", "dangerous", "progress", "freedom" used as a slogan). An output containing them is rejected and rerun.
@@ -224,7 +226,7 @@ Output is strict JSON against a schema (`schema/eval-output-v1.schema.json`), wh
 - **Model:** official evaluation uses one pinned Grok model, `grok-4.7`, through the xAI API (`https://api.x.ai/v1`). The repo did not previously name a Grok model id; `grok-4.7` is the flagship id named by the xAI model docs. The exact model version reported by the API is recorded with each run. Other vendors are not part of the official path.
 - **Runs:** K = 3 runs, to measure the model's own consistency. A result counts only if it appears in at least half the seeds.
 - **Reconciliation:** compare concern by concern (result), and evidence by evidence (clause × concern × effect). A value is shown when the official model reaches the same result in at least half its runs. A value found in fewer than half the runs stays in "How we got this".
-- **Until Grok runs exist:** earlier saved evaluations may still be shown so the site can build. Those pages say which model and how many runs produced them. They are replaced when accepted official Grok runs are present. Existing Gemini run folders are kept.
+- **Until xAI API runs exist:** saved `grokbuild` runs of `grok-4.7` are shown when present. Measures that still have only an earlier Gemini evaluation keep showing that evaluation so the site can build. Those pages name the model and the number of runs. Existing Gemini run folders are kept.
 - **Consistency is not neutrality.** Repeating one model can agree with itself and still lean. The bias test suite (§5.5) is the gate.
 - **No judge model** picks winners. A later wording merge, if used, is checked against the source findings.
 - **Offline only.** Model calls happen in the batch runner. The public site never calls a model.
@@ -246,7 +248,7 @@ Every published evaluation records: source text hash, concern-list version, prom
 
 We don't ask anyone to trust us. Each measure page has a **"Verify this"** panel that gives:
 
-- **Download bundle** (one zip): source text + hash, current-law text, clause segmentation, concern list version, every prompt exactly as sent (system + user messages), JSON schema, model IDs and parameters, every raw model response, and the reconciliation output.
+- **Download bundle** (one zip): source text + hash, current-law text, clause segmentation, concern list version, every prompt exactly as sent (system + user messages), JSON schema, model IDs and parameters, every raw model response, and the reconciliation output. The same zip also contains `campaign.json`, the funder data shown on that measure page. That file is for the reader. It was never sent to a model.
 - **Copy-paste prompt:** the complete prompt for one model run, ready to paste into any AI chat, for people without technical setup.
 - **CLI / script:** an open-source runner (`npx onlytradeoffs verify <measure-id>` or a Python equivalent) that rebuilds the prompts from the bundle, runs them against the user's own API keys, and diffs the results against ours.
 - **Public repository** holding the methodology, prompts, concern lists (all versions), bias test suite, and the Phase 0 research archive, with full history.
@@ -302,8 +304,9 @@ build/site/                        plain files; any static host (S3+CloudFront, 
 - `tools/campaign.py check` (also run by `pipeline.py check` and before every build): unknown entities, unknown sources, contributions to a committee not on that measure, missing URLs for real data.
 - **Never sent to a model.** The prompt builder reads only the measure file. The page says so next to the data.
 - **Privacy:** an individual who isn't a public official is named only at or above `individual_min_usd` (default $5,000) per measure, or if they endorsed publicly. Smaller gifts are shown as a count and a total.
-- **No labels:** names come from filings, and nobody is described by what they fund. An entity whose official name contains a blocked term (e.g. a party committee) fails the check until there's a rule for it (open question).
-- **Not built yet:** importers for state filing data (e.g. Cal-Access, other states' bulk CSVs), entity matching across filings (same donor, different spellings).
+- **No labels:** names come from filings, and nobody is described by what they fund. An official filing name is shown as filed, even when it contains a word on the model blocked-term list. Renaming or dropping that name would misreport the filing. The blocked-term list still applies to model-written text. `campaign.py check` warns when an official name contains such a word.
+- **Collection, separate from the evaluation:** every statewide ballot collection includes official campaign-finance records for each measure. Use the state or local filing office: committees for and against, contributions, top funders, amounts, source URL, and the as-of date. Do not invent donors, sides, or amounts. Do not copy figures from news stories, Ballotpedia, or other unofficial summaries. If a committee's filing does not allocate money across the measures it names, list the committee on each of those measures and leave the unallocated gifts off each measure. If the official public filing cannot be used, record that in `campaign.yaml` sources and leave that measure without fabricated rows. A finished check with no committee is stored as an empty committee list, so the page can say none are on record. An election that has not been checked stays `measures: {}`. These records are never added to the prompt. See `tools/CAMPAIGN_COLLECTION.md`.
+- **Not built yet:** a general importer for every state's filing format, and entity matching across filings (same donor, different spellings). November 2026 records that could be tied to an official filing are stored in `campaign.yaml`.
 
 ## 7. Data model (sketch)
 
@@ -331,7 +334,7 @@ Flag(id, measure_id, clause_id, kind, note)
 2. **Local measure coverage:** thousands of local jurisdictions publish text inconsistently (scanned PDFs, clerk sites). This needs OCR, per-county scrapers, or crowdsourced uploads with hash verification.
 3. **Human panel:** who, how many, how paid, how chosen so the panel itself is balanced.
 4. **Concern-list size:** too few and real tradeoffs are hidden; too many and the page becomes unreadable. Now 83 (revision 4). The page shows only touched concerns, grouped by domain and collapsed, so list size mostly costs model tokens, not reader attention.
-8. **Party and ideology names in campaign data:** party committees and some advocacy groups have a party or ideology word in their legal name. Showing the name breaks "no tribes anywhere"; hiding or renaming it misreports a filing. Undecided; `campaign.py check` blocks such entities until decided.
+8. **Party and ideology names in campaign data:** resolved for display of official filings. The filing name is shown as filed. Model prompts and model-written fields still may not use party or ideology labels.
 5. **Bond measures and tax renewals:** mostly money concerns; may need a lighter template.
 6. **Legal review:** election-law and defamation exposure for statements about measures (low, given text-only and no recommendations, but check).
 7. **Cost:** 3 official Grok runs × passes × measures. Estimate after the pilot.
@@ -354,5 +357,5 @@ Flag(id, measure_id, clause_id, kind, note)
    - `tools/bias_check.py compare` reports asymmetries per seed and stable (majority of runs), recall misses on `required` concerns, and a per-concern supports/conflicts tilt table per model.
    - `tools/run_eval.py` (one measure × the official Grok model × K seeds) and `tools/run_batch.py` (parallel). Every attempt is saved, rejected ones included.
 4a. Do-it-yourself packs (§5.7): `tools/build_portable.py` → `dist/portable/` with a Claude skill, Gemini Gem and custom GPT instructions plus knowledge files, and one self-contained paste prompt for any other chat (Grok, open-weights UIs). All are generated from the same prompt, concern list, and schema files as the official runs. `build_prompt.py --paste` gives the per-run prompt for the "Verify this" panel.
-4b. Model access: official runs use Grok `grok-4.7` via the xAI API (OpenAI-compatible; `run_eval.py` defaults to `--provider openai --model grok-4.7 --base-url https://api.x.ai/v1`, key in `XAI_API_KEY`). Consumer chat apps (Gems, GPTs, Grok's app, and other chats) are for public self-verification only, never for official runs, because they add hidden instructions and don't pin model versions. Earlier Gemini runs stay in `runs/` so the site can still build until official Grok runs are saved.
+4b. Model access: official runs use Grok `grok-4.7` via the xAI API (OpenAI-compatible; `run_eval.py` defaults to `--provider openai --model grok-4.7 --base-url https://api.x.ai/v1`, key in `XAI_API_KEY`). When that key is not available, a Grok Build worker may still save a `grok-4.7` reply offline (`--provider grokbuild --model grok-4.7`); that path validates a file the worker already wrote and does not call `api.x.ai`. Current saved Grok runs use that offline path. Consumer chat apps (Gems, GPTs, Grok's app, and other chats) are for public self-verification only, never for official runs, because they add hidden instructions and don't pin model versions. Earlier Gemini runs stay in `runs/` so California propositions that do not yet have Grok runs can still build.
 5. Pilot on ~10 statewide 2026 measures across several states and both directions of policy.

@@ -1,0 +1,19 @@
+Import log for proposed-constitutional-amendments-sos.html (sha256 2f853596c067d996af6e7ca89e9a5d5eaf5808a932b4b2c4231d0ff12fe99a70)
+Source: https://www.kssos.org/elections/proposed-constitutional-amendments.html
+Tool: manual extract from the archived Secretary of State page. tools/import_measure.py reads California legislative HTML and initiative PDFs, not this page.
+Related official files archived beside this page, not used as the clause text:
+- elections/ks-2026-11/sources/2026-general-election-constitutional-amendment-citizen-clarification.pdf (official general-election ballot for the constitutional amendment; prints the same explanatory statement and the same proposed section, with additions in italics)
+- elections/ks-2026-11/sources/hcr5004-enrolled.pdf (House Concurrent Resolution No. 5004, enrolled; prints the proposed section with additions and deletions. Its ballot statement is shorter in two sentences than the statement printed by the Secretary of State and on the official ballot. The ballot label in election.yaml follows the Secretary of State page and the official ballot.)
+- elections/ks-2026-11/sources/2026-general-election-official-vote-totals.pdf (official vote totals; prints Constitutional Amendment Yes 685,147 and No 391,957)
+- elections/ks-2026-11/sources/2026-12-01-state-board-of-canvassers-certify.html (State Board of Canvassers certification release, December 1, 2026)
+- elections/ks-2026-11/sources/kansas-constitution-article-5.html (current published Section 1 of Article 5, not attached as current_law)
+- elections/ks-2026-11/sources/kansas-constitution-article-14.html (Article 14, Section 1, the majority rule for an amendment)
+
+struck words dropped and added words kept, so the clauses are the section as it would read if adopted
+wrapping quotation marks around the ballot proposition omitted
+ballot explanatory statement, the vote-for and vote-against sentences, "Shall the following be adopted?", and the Yes/No labels kept out of the clauses; the explanatory statement and the question are the ballot label in election.yaml, and models are not sent the ballot label
+layout spacing inside lines collapsed to single spaces; line breaks kept between the section heading, subsection (a) and its numbered items, subsection (b), and subsection (c)
+curly apostrophes in "person's" kept as printed on the Secretary of State page
+Clauses follow the proposed section's own numbering: the heading, then subsections (a), (b), and (c).
+Current law was not attached. The California and Kentucky November 2026 measure files also leave current_law null.
+The August 4, 2026 judicial-selection amendment was a different election and is not included.

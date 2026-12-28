@@ -1,0 +1,30 @@
+Import log for cacr13-adopted.html (sha256 d92d4e1fe07d2fa560b0cf7775d51992dec9842db12c718f217514b5d2c50e69)
+Source: https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=25972026&sy=2026&txtFormat=html
+Tool: manual extract from the archived General Court bill-text page. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this New Hampshire concurrent resolution.
+The inventory URL that used bill id 1803 now returns "No bill text is on file." The bill-status page for CACR 13 links bill text id 25972026, which is the page archived here.
+Related official files archived beside this page, not used as the clause text:
+- elections/nh-2026-11/sources/cacr13-adopted.pdf (same adopted CACR 13 as a PDF from the General Court)
+- elections/nh-2026-11/sources/cacr13-bill-status.html (General Court bill status for CACR 13; House passed 325-15 on 2026-02-05, Senate passed 23-1 on 2026-03-26)
+- elections/nh-2026-11/sources/cacr13-bill-docket.html (General Court docket for CACR 13)
+- elections/nh-2026-11/sources/questions-on-general-election-ballot-2026.pdf (Secretary of State "Questions on the General Election Ballot"; Question 1 is the statewide constitutional question; Question 2 is the local HB 1300 school-tax question and is not in this election)
+- elections/nh-2026-11/sources/sos-2026-election-details.html (Secretary of State 2026 election details page that links the questions PDF)
+- elections/nh-2026-11/sources/nh-constitution-part-ii-article-71.html, nh-constitution-part-ii-article-81.html, nh-constitution-part-ii-article-100.html and the matching .txt extracts (current constitution text; articles 71 and 81 still name registers of probate; article 100 is the two-thirds ratification rule; not attached as current_law)
+- elections/nh-2026-11/sources/gc-meetings.html (Governor and Executive Council meetings page that links the December 2, 2026 minutes, quick results, and agenda print PDF)
+- elections/nh-2026-11/sources/2026-ge-constitutional-question-summary.xlsx (Secretary of State Summary of Question No. 1)
+- elections/nh-2026-11/sources/2026-ge-constitutional-questions-*.xlsx (county tally sheets for the ten counties)
+- elections/nh-2026-11/sources/sos-2026-general-election-results.html (Secretary of State 2026 general election results page)
+- elections/nh-2026-11/sources/gc-2026-12-02-item-121-return-of-votes.pdf (Secretary of State return of votes laid before the Governor and Executive Council on December 2, 2026)
+- elections/nh-2026-11/sources/gc-2026-12-02-minutes.pdf, gc-2026-12-02-quick-results.pdf, gc-2026-12-02-agenda.html, gc-2026-12-02-agenda-print.pdf (Governor and Executive Council record that Item 121 was accepted and placed on file)
+- elections/nh-2026-11/sources/rsa-660-26.html, rsa-663-3.html, rsa-663-4.html (canvass, ballot form, and proclamation statutes)
+
+kept the two amending sentences and the text of articles 71 and 81 as those articles will read if the amendment is adopted
+struck words on the bill-text page were left out; the inserted words "or she" in article 81 were kept
+the resolution title, sponsors, analysis, the enacting words, sections III through VI on submission and the ballot, section VII on the two-thirds threshold and the governor's proclamation, and section VIII, the voters' guide, kept out of the clauses; those sections are not the proposed constitutional text
+ballot question kept out of the clauses; it is the ballot label in election.yaml, including the House and Senate vote line printed with the question, and models are not sent the ballot label
+the ballot question printed by the Secretary of State uses "State" in article 71; the adopted CACR article 71 text uses "state"; the clause follows the adopted CACR
+layout spacing inside the articles collapsed to single spaces
+Clauses follow the adopted resolution's own order: the article 71 amending sentence, article 71 as it will read, the article 81 amending sentence, and article 81 as it will read.
+Current law was not attached. The California, Kentucky, Kansas, West Virginia, Wyoming, Iowa, and Minnesota November 2026 measure files also leave current_law null.
+The Secretary of State questions PDF, the results spreadsheet, and the return of votes call the measure Question No. 1. That is the code in election.yaml.
+The questions PDF lists one statewide constitutional question. The HB 1300 school-tax question is local and is not in this election.
+sos.nh.gov, mm.nh.gov, media.sos.nh.gov, and nh.gov returned 403 to scripted fetches on 2026-12-23. Those official files were saved from a headed browser session the same day. The questions PDF saved that way is byte-identical to an Internet Archive copy of the same official URL.

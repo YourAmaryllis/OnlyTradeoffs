@@ -1,0 +1,15 @@
+Import log for 2026-constitutional-summaries-booklet.pdf (sha256 30ea8d29d64f646aaf9dde202c62ce0a5c5474567aab27a5b4970a841df0af6b)
+Source: https://sos.ga.gov/sites/default/files/2026-09/2026%20Constitutional%20Summaries%20booklet%20FINAL.pdf
+Tool: manual extract from the archived Secretary of State booklet. The PDF has a text layer. The booklet page that prints the three resolutions is set in four columns. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this booklet.
+Retrieval: a direct request for the official SOS URL from this workspace returned HTTP 403. The archived PDF is the Internet Archive capture of that official URL (captures dated 2026-10-28 and 2026-12-11, identical bytes, sha256 30ea8d29d64f646aaf9dde202c62ce0a5c5474567aab27a5b4970a841df0af6b). The Secretary of State proposed-amendments page, captured 2026-10-27, links that PDF as "2026 Proposed Constitutional Amendments and Statewide Referendum Questions."
+The booklet states that it contains copies of the three proposed amendments to the Constitution in their entirety, for the general election on November 3, 2026. The statewide results feed lists Proposed Constitutional Amendment 1, 2, and 3 and no other statewide question.
+kept House Resolution No. 32, House Resolution No. 251, and House Resolution No. 1243, each with its caption, title, resolving clause, Section 1, the proposed constitutional text, Section 2, and the ratification sentences
+the ballot question printed in each Section 2 kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+the summaries prepared by the Attorney General, the Secretary of State, and the Legislative Counsel kept out of the clauses
+cover, booklet introduction, and page furniture kept out of the clauses
+layout spacing collapsed to single spaces; line breaks and the YES checkbox split across lines in the PDF were not copied
+the PDF prints a modifier letter double prime at the start and end of each proposed constitutional paragraph; the clauses keep that character
+the PDF hyphenates single-family in Amendment 1; the clause keeps that hyphen
+Clauses follow each resolution's own order.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+Local questions on county ballots are not included. The booklet lists no statewide referendum question.

@@ -1,0 +1,76 @@
+# Certified statewide results for Wyoming's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Secretary of State 2026 Official General Election
+# Results. The State Canvassing Board certified the statewide abstract as the
+# official State Canvass on 2026-11-10. The official summary prints For, Against,
+# overvotes, and undervotes. It does not print a combined For-and-Against total
+# or a percent. For and Against votes sum to 185,256. Percents below are
+# calculated from those certified totals.
+#
+# County rows in the same summary sum to the printed Total:
+# 23 counties, For 80,047, Against 105,209, overvotes 210, undervotes 6,247.
+# The Total Ballots Cast summary prints 191,713 ballots cast.
+#
+# Wyoming Constitution Article 3, Section 52(f): an initiated measure is enacted
+# if votes in an amount in excess of fifty percent of those voting in the
+# general election are cast in favor of adoption. The official summary states
+# that an initiated measure must receive a majority of the total ballots cast
+# in the election. The canvassing-board minutes state that Proposed Initiative
+# Proposition Number One did not receive a majority of votes cast and therefore
+# did not pass. For votes were 80,047. Half of 191,713 is 95,856.5.
+
+election_id: wy-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-10
+collected_on: 2026-12-23
+authority: Wyoming Secretary of State
+certification:
+  officer: Chuck Gray, Secretary of State
+  board: State Canvassing Board
+  document_title: Minutes of the Wyoming State Canvassing Board, November 10, 2026
+  note: The canvassing-board minutes record that the board certified the statewide abstract as the official State Canvass on November 10, 2026, and that Proposed Initiative Proposition Number One did not pass. The vote totals below are the totals in the Statewide Ballot Propositions Official Summary.
+scope: statewide ballot proposition only; county and local questions are not included
+pass_rule: Votes in favor in excess of fifty percent of those voting in the general election
+pass_rule_source: Wyoming Constitution Article 3, Section 52(f)
+sources:
+  results_page: https://sos.wyo.gov/Elections/Docs/2026/2026GeneralResults.aspx
+  ballot_text_page: https://sos.wyo.gov/Elections/Docs/2026/2026_Statewide_Ballot_Propositions.pdf
+  pass_rule_page: https://sos.wyo.gov/Forms/Publications/WYConstitution.pdf
+  files:
+    - title: Statewide Ballot Propositions Official Summary, Wyoming General Election, November 3, 2026
+      url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Ballot_Proposition_Summary.pdf
+      sha256: e97354dc01ce0f07d3ab40f41b4a114b141b4beaeb428e3b69d013e90887cc9f
+      last_modified: 2026-11-07T17:45:08Z
+      archived: elections/wy-2026-11/sources/2026_General_Statewide_Ballot_Proposition_Summary.pdf
+    - title: Statewide Total Ballots Cast, Wyoming General Election, November 3, 2026
+      url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_Statewide_Total_Ballots_Cast_Summary.pdf
+      sha256: 9c55c8e18d1b7a83c3819fa7672b559bc9544e7eddec9b33acb9f1c2c013dc11
+      last_modified: 2026-11-07T17:44:45Z
+      archived: elections/wy-2026-11/sources/2026_General_Statewide_Total_Ballots_Cast_Summary.pdf
+    - title: Minutes of the Wyoming State Canvassing Board, November 10, 2026
+      url: https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf
+      sha256: e6463cc4bb79069ed30242bdd9b825323307be28346f996568eaff514a0e5798
+      last_modified: 2026-11-10T18:18:10Z
+      archived: elections/wy-2026-11/sources/2026_General_State_Canvassing_Board_Minutes.pdf
+    - title: 2026 Official General Election Results
+      url: https://sos.wyo.gov/Elections/Docs/2026/2026GeneralResults.aspx
+      sha256: fe11b1405812a091418b4db081598c504ada052dbf7033946d69f3d6a3881ce9
+      archived: elections/wy-2026-11/sources/2026-general-results.html
+measures:
+  - code: Proposed Initiative Proposition Number One
+    ballot_title: "Shall a law be enacted: Establishing a property tax exemption for qualified homeowners’ primary residence in the amount of fifty percent (50%) of the assessed value of the dwelling; AND Defining “homeowner” and “primary residence”; providing that no more than one exemption shall apply to a single property or be claimed by a single owner per year; requiring a homeowner to be a resident of Wyoming for at least one year and to have occupied the primary residence for at least six months of the previous tax year to qualify; requiring an initial sworn claim to be filed with the county assessor by the fourth Monday in May; providing for continuing the exemption in subsequent years through annually confirming eligibility; providing a penalty for false claims; clarifying that the exemption applies to the residential structure; and specifying applicability?"
+    yes_votes: 80047
+    no_votes: 105209
+    yes_percent: 43.21
+    no_percent: 56.79
+    total_votes: 185256
+    ballots_cast: 191713
+    overvotes: 210
+    undervotes: 6247
+    outcome: defeated
+    in_project_election: true
+    measure_id: WY-2026-P1
+    note: The results files label the two choices For and Against. yes_votes is For. no_votes is Against. yes_percent and no_percent are For and Against as shares of For plus Against. Enactment uses ballots cast, not that share.

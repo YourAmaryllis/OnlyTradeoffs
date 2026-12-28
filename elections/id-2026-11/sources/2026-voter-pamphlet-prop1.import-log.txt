@@ -1,0 +1,10 @@
+Import log for 2026-voter-pamphlet.pdf (sha256 3838f0085eca2141f1115b3a727af28509bbf19c406bbc11b74231622abc21d7)
+Source: https://archive.voteidaho.gov/download/2026_Voter_Pamphlet.pdf
+Tool: manual extract from the archived 2026 Idaho Voter Pamphlet. The PDF has a text layer. Pages 11 through 13 print FULL TEXT OF PROPOSED LAW FOR PROPOSITION ONE.
+The Secretary of State Initiatives and Amendments page also links Initiative Text at https://archive.sos.idaho.gov/elections/initiatives/2026/RFPA.pdf. That PDF is a scan with no text layer. It is archived as rfpa-initiative.pdf. OCR of the scan matches the pamphlet operative text. The pamphlet text layer is the clause source.
+The cover letter, Attorney General ballot titles, funding statement, and fiscal-impact statements in the initiative PDF were not included. Those are not the proposed law.
+Pamphlet page furniture was removed: running headers, page numbers, and the absentee-voting block that follows Section 2.
+Curly quotation marks and apostrophes in the pamphlet text layer were written as straight quotation marks and apostrophes. Em dashes in 39-802 were kept.
+The short ballot title and long ballot title are stored in election.yaml as the ballot label and are never sent to a model.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+ID-2026-P1: 44 clauses, 1223 words.

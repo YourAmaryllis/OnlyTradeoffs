@@ -1,0 +1,22 @@
+id: ky-2026-11
+name: Kentucky, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: ky
+  name: Kentucky
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# official source in sources/ (the Secretary of State page that prints the ballot
+# question and the proposed constitutional text).
+measures:
+- file: elections/ky-2026-11/measures/KY-2026-A1.json
+  code: Constitutional Amendment 1
+  ballot_label: Are you in favor of limiting a Governor's ability to grant pardons or commute sentences by prohibiting him or her from granting pardons or commuting sentences during the time period beginning 60 days prior to the general election at which the Governor is elected, and ending when the Governor is sworn in for that term by amending the Constitution of Kentucky as stated below?
+  jurisdiction: ky
+  kind: amendment
+  source_name: 2026 Constitutional Amendment, Kentucky Secretary of State

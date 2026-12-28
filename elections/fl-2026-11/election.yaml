@@ -1,0 +1,40 @@
+id: fl-2026-11
+name: Florida, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: fl
+  name: Florida
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# enrolled joint resolution hosted by the Florida Division of Elections. The
+# Division of Elections booklet and the Florida Election Watch English PDFs print
+# the ballot title, summary, and text. Those files are archived in sources/.
+# The booklet and Election Watch text layers omit "general revenue fund" in
+# Article III, Section 19(f)(4); the enrolled joint resolution prints that phrase.
+# Amendment 3's enrolled joint resolution still prints the pre-rewrite ballot
+# title "Save Our Homes From Excessive Property Taxes". The ballot label below
+# uses the revised title and summary printed in the booklet and on Election Watch.
+measures:
+- file: elections/fl-2026-11/measures/FL-2026-A1.json
+  code: Amendment No. 1
+  ballot_label: "Amendment No. 1. BUDGET STABILIZATION FUND. Proposing an amendment to the State Constitution to increase the amount of funds that may be retained in the budget stabilization fund from 10% to 25% of general revenue collections, require the legislature to transfer the lesser of $750 million or the amount required to reach 25% of the general revenue collections each year unless certain conditions are met, and allow the legislature to withdraw funds for critical state needs."
+  jurisdiction: fl
+  kind: amendment
+  source_name: Enrolled House Joint Resolution 5019, Florida Division of Elections
+- file: elections/fl-2026-11/measures/FL-2026-A2.json
+  code: Amendment No. 2
+  ballot_label: "Amendment No. 2. EXEMPTION OF TANGIBLE PERSONAL PROPERTY ON AGRICULTURAL LAND FROM TAXATION. Proposing an amendment to the State Constitution to exempt tangible personal property habitually located or typically present on land classified as agricultural, used in the production of agricultural products or for agritourism activities, and owned by the landowner or leaseholder of the agricultural land from ad valorem taxation. If approved this amendment would first apply for tax years beginning January 1, 2027."
+  jurisdiction: fl
+  kind: amendment
+  source_name: Enrolled Committee Substitute for House Joint Resolution 1215, Florida Division of Elections
+- file: elections/fl-2026-11/measures/FL-2026-A3.json
+  code: Amendment No. 3
+  ballot_label: "Amendment No. 3. INCREASED HOMESTEAD EXEMPTION; LOWER CAP ON INCREASES IN NON-HOMESTEAD PROPERTY ASSESSMENTS. This amendment increases the homestead exemption, for all non-school taxes, to $150,000 in 2027 and $250,000 in 2028, and adjusts for inflation thereafter. It requires the Legislature to prescribe a uniform procedure for counties and municipalities, for their respective levies, to increase the homestead exemption up to full assessed value, and allows special districts, subject to referendum approval, to do the same. Persons who are not Florida residents on December 31, 2026, will receive the existing homestead exemption upon qualifying for a homestead exemption, with the increased homestead exemption beginning with the fifth year of exemption, to the extent permitted by the U.S. Constitution. This amendment reduces the annual cap on assessment increases for non-homestead properties from 10% to 5%. This amendment requires counties and municipalities to use property taxes solely for public safety, education and schools, infrastructure, natural resources, bond debt service, retirement benefits for employees, and operations and administration. Other expenditures may be approved by county officers or county or municipal governing bodies unless prohibited by general law, notwithstanding Article VII, Section 9(a) of the Florida Constitution, which allows counties and municipalities to levy property taxes for their respective purposes. This amendment takes effect January 1, 2027."
+  jurisdiction: fl
+  kind: amendment
+  source_name: Enrolled Committee Substitute for House Joint Resolution 1F, Florida Division of Elections

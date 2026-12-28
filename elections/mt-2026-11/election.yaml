@@ -1,0 +1,36 @@
+id: mt-2026-11
+name: Montana, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: mt
+  name: Montana
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# Secretary of State ballot-language PDF, which prints the official ballot
+# language and the complete text of the issue. The 2026 Voter Information
+# Pamphlet reprints the same complete text. Ballot language is the ballot label
+# below and is never sent to a model.
+measures:
+- file: elections/mt-2026-11/measures/MT-2026-CI132.json
+  code: CI-132
+  ballot_label: "CI-132 amends the Montana Constitution to require that judicial elections remain nonpartisan."
+  jurisdiction: mt
+  kind: amendment
+  source_name: Constitutional Initiative No. 132, ballot language and complete text, Montana Secretary of State
+- file: elections/mt-2026-11/measures/MT-2026-CI133.json
+  code: CI-133
+  ballot_label: "The Montana constitution reserves to the people the powers of initiative and referendum. CI-133 amends the constitution to secure this fundamental right from interference by the government. Specifically, CI-133 requires impartial, predictable, open, and timely processes for ballot issues. Petitions and ballot statements must be approved within 90 days of the initial submission, and legal challenges to ballot qualification must be resolved before the deadline for finalizing ballots. CI-133 requires the state to allow ample time for signature gathering, prohibits disqualification of petitions because of minor or technical issues, allows voters to withdraw their signatures if they so choose, and prohibits the use of government resources to support or oppose a ballot measure."
+  jurisdiction: mt
+  kind: amendment
+  source_name: Constitutional Initiative No. 133, ballot language and complete text, Montana Secretary of State
+- file: elections/mt-2026-11/measures/MT-2026-I194.json
+  code: I-194
+  ballot_label: "I-194, if passed, limits the powers of artificial persons to those powers necessary or convenient as provided by law. These powers must exclude contributing anything of value to candidate elections, supporting or opposing political parties, or supporting or opposing state or local ballot issues. Artificial persons include non-profits, trusts, partnerships, corporations, trade associations, or unincorporated associations and includes all such entities doing business in Montana. Any violation of I-194 is punished by forfeiting all privileges to do business in Montana. Those privileges may be, but are not automatically, restored upon disgorgement and certification of compliance with I-194. I-194 does not apply to the distribution of news, commentary, or editorial content. I-194 also does not apply to the state of Montana, political subdivisions, individuals, political committees, or public corporations."
+  jurisdiction: mt
+  kind: initiative
+  source_name: Initiative No. 194, ballot language and complete text, Montana Secretary of State

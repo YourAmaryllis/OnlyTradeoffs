@@ -1,0 +1,49 @@
+id: id-2026-11
+name: Idaho, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: id
+  name: Idaho
+  type: state
+# Each measure file holds the clauses the models read. The Secretary of State
+# 2026 general election page lists House Joint Resolution 4, House Joint
+# Resolution 6, Proposition 1, and the advisory question under House Bill 932.
+# The Initiatives and Amendments page lists the two amendments and Proposition
+# One as the initiatives and amendments that qualified, and it marks HJR 6
+# PASSED and the other two Did Not Pass. Initiatives that did not qualify, and
+# local questions, are not included.
+# Ballot labels are the questions or short titles printed for voters. They are
+# never sent to a model.
+# House Joint Resolution 4 and House Joint Resolution 6 are the 2025 joint
+# resolutions. Proposition 1 is the Reproductive Freedom and Privacy Act.
+# The advisory question is House Bill 932, Session Law Chapter 301.
+measures:
+- file: elections/id-2026-11/measures/ID-2026-HJR4.json
+  code: House Joint Resolution 4
+  ballot_label: "Shall Section 26, Article III of the Constitution of the State of Idaho be amended to provide that only the Idaho Legislature shall have power and authority to legalize the growing, producing, manufacturing, transporting, selling, delivering, dispensing, administering, prescribing, distributing, possessing, or using of marijuana, narcotics, or other psychoactive substances?"
+  jurisdiction: id
+  kind: amendment
+  source_name: House Joint Resolution No. 4 (2025), Idaho Legislature, linked as Amendment Text by the Idaho Secretary of State
+- file: elections/id-2026-11/measures/ID-2026-HJR6.json
+  code: House Joint Resolution 6
+  ballot_label: "Shall Article X of the Constitution of the State of Idaho be amended by the addition of a new Section 8, to provide that the English language shall be the official language for the state of Idaho, and to further provide that, except as required by federal law, English shall be used in all public proceedings, public documents, public instruction, and any other public acts of any public institution in the state of Idaho?"
+  jurisdiction: id
+  kind: amendment
+  source_name: House Joint Resolution No. 6 (2025), Idaho Legislature, linked as Amendment Text by the Idaho Secretary of State
+- file: elections/id-2026-11/measures/ID-2026-P1.json
+  code: Proposition 1
+  ballot_label: "Measure creating right to abortion before fetus viability, and post-viability to protect health; right to privacy; healthcare provider liability protections."
+  jurisdiction: id
+  kind: initiative
+  source_name: Full Text of Proposed Law for Proposition One, 2026 Idaho Voter Pamphlet, Idaho Secretary of State
+- file: elections/id-2026-11/measures/ID-2026-HB932.json
+  code: Advisory Question, House Bill 932
+  ballot_label: "Which of the following guns should be designated as the state gun of Idaho? Please choose only one answer. (a) Winchester Model 1894 (.30-30); (b) Winchester Model 1873 \"Gun that Won the West\" (.44-40); (c) 1873 Colt Single Action Army Revolver \"Peacemaker\" (.45 Colt); (d) M1 Garand rifle (.30-06); (e) Colt M1911 .45 automatic Colt pistol (.45 ACP); or (f) Remington Model 700 bolt-action rifle (.30-06)."
+  jurisdiction: id
+  kind: advisory
+  source_name: House Bill No. 932 (2026), Idaho Legislature

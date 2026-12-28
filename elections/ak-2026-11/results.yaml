@@ -1,0 +1,146 @@
+# Certified statewide results for Alaska's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Alaska Division of Elections 2026 General
+# Election Summary Report. The archived PDF is headed OFFICIAL RESULTS and is
+# timestamped 11/23/2026 10:54:32 AM. The Division homepage states
+# "2026 General Election" and "Election Certified". The results page states
+# "Results Status: Official". Its statistics table was last updated
+# November 23, 2026 at 11:45 am. The page itself was last updated
+# December 2, 2026 at 2:59 pm, after recounts of House Districts 6, 29, and 30.
+# Those recount links are legislative races. They do not change the ballot-measure
+# totals. No separate signed canvass-certificate PDF was found beyond this
+# official summary, the homepage certification statement, and the results page.
+#
+# The election calendar lists November 25, 2026 as the target date to certify
+# the general election. The official summary is dated November 23, 2026.
+# certified_on below is the date printed on that official summary.
+#
+# The summary cover prints Precincts Reported 401 of 401 and Voters Cast
+# 290,483 of 605,433 (47.98%). Federal contests use that 401-precinct base.
+# Ballot Measure No. 2, Ballot Measure No. 3, and the statewide judicial
+# retention contests print Precincts Reported 400 of 400 and Times Cast
+# 290,217 of 604,611 (48.00%). The precinct CSV sums to the printed YES and NO
+# totals. For Ballot Measure No. 2 the CSV also sums to 14,894 undervotes and
+# 129 overvotes; 275,194 + 14,894 + 129 = 290,217. For Ballot Measure No. 3 the
+# CSV sums to 14,157 undervotes and 329 overvotes; 275,731 + 14,157 + 329 =
+# 290,217. The CSV has 522 precinct-name rows for each measure, including
+# absentee, early, and question aggregations. The summary still reports 400
+# precincts. A combined precinct report URL returned a blocked response on
+# 2026-12-23 and is not archived.
+#
+# The summary prints YES, NO, a percent, and Total Votes. The percents below
+# are the percents the summary prints.
+#
+# Alaska Constitution Article XI, Section 6: if a majority of the votes cast
+# on the proposition favor its adoption, the initiated measure is enacted.
+# The lieutenant governor shall certify the election returns. AS 15.45.220:
+# if a majority of the votes cast on the initiative proposition favor its
+# adoption, the proposed law is enacted, and the lieutenant governor shall so
+# certify. The act becomes effective 90 days after certification.
+#
+# Ballot Measure No. 2 YES is 127,090 of 275,194 votes cast on the proposition,
+# which is not a majority. The Division petition-status page states that the
+# initiative was rejected, YES 127,090 and NO 148,104, and that the petition
+# status is "Not approved by voters".
+# Ballot Measure No. 3 YES is 188,132 of 275,731 votes cast on the proposition,
+# which is a majority. The same page states that the initiative was approved,
+# YES 188,132 and NO 87,599, and that the petition status is "Approved by voters".
+#
+# The August 18, 2026 primary official summary prints Ballot Measure No. 1,
+# 23RCF2, YES 117,962 and NO 45,418. That measure is a different election and
+# is not part of this November file.
+
+election_id: ak-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-23
+collected_on: 2026-12-23
+authority: Alaska Division of Elections
+certification:
+  officer: Alaska Division of Elections
+  board: Alaska Division of Elections
+  document_title: State of Alaska 2026 General Election Summary Report, Official Results
+  press_release_url: https://www.elections.alaska.gov/
+  note: The archived summary is headed OFFICIAL RESULTS and is timestamped November 23, 2026, 10:54:32 AM. The Division homepage states that the 2026 General Election is certified. The results page states Results Status Official. Alaska Constitution Article XI, Section 6, and AS 15.45.220 assign certification of an enacted initiative to the lieutenant governor. No separate signed lieutenant-governor certificate was found on the Division results page.
+scope: statewide ballot measures only; judicial retention questions and local questions on the same official summary are not included
+pass_rule: A majority of the votes cast on the initiative proposition
+pass_rule_source: Alaska Constitution Article XI, Section 6; AS 15.45.220
+sources:
+  results_page: https://www.elections.alaska.gov/election-results/e/
+  ballot_text_page: https://www.elections.alaska.gov/publications/official-election-pamphlet/
+  ballot_question_page: https://www.elections.alaska.gov/petitions-and-ballot-measures/petition-status/
+  pass_rule_page: https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+  files:
+    - title: 2026 General Election Summary Report, Official Results
+      url: https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf
+      sha256: 5f18ac111e5a3208abc1aeb5dc85e64ffeeca51c9dd0ec60be2992b0454b11a7
+      archived: elections/ak-2026-11/sources/2026-general-election-summary-official.pdf
+    - title: 2026 General Election precinct results
+      url: https://www.elections.alaska.gov/enr/26GENR/results/GA_ENR_Precinct_State_of_Alaska.csv
+      sha256: 448d82a6beba47904a1460b250d41b9f560a7e6f358a35f32ffbf9b6607d871b
+      archived: elections/ak-2026-11/sources/2026-general-precinct-results.csv
+    - title: 2026 Alaska General Official Election Pamphlet, Region I
+      url: https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf
+      sha256: bb990dd4923c821d1b834e7b6eeca9ba5a639926bef07b3c033caff0703a0044
+      archived: elections/ak-2026-11/sources/2026-alaska-general-oep-region-1.pdf
+    - title: Division of Elections results page
+      url: https://www.elections.alaska.gov/election-results/e/
+      sha256: eed5839d8ca27488a1556f604aa6bf34ab53393f7b7679784325806f42486af9
+      archived: elections/ak-2026-11/sources/2026-general-election-results.html
+    - title: Division of Elections homepage
+      url: https://www.elections.alaska.gov/
+      sha256: e647a6d142297aa24b0b657d080f24e2bdc97aba6f18e9d6fb4b24cebc7097e0
+      archived: elections/ak-2026-11/sources/homepage.html
+    - title: Petition status
+      url: https://www.elections.alaska.gov/petitions-and-ballot-measures/petition-status/
+      sha256: 726246ead5f476f0699eba44eb70fff1d50bf4413029e33326482571b92206ea
+      archived: elections/ak-2026-11/sources/petition-status.html
+    - title: Alaska Constitution
+      url: https://akleg.gov/docs/pdf/Alaska_Constitution.pdf
+      sha256: 5854f712a8e45f89a81f91c16d90c1746fddf786bf312cc2ebfb99afab35b438
+      archived: elections/ak-2026-11/sources/alaska-constitution.pdf
+    - title: AS 15.45.220, Adoption and effective date of proposed law
+      url: https://www.akleg.gov/basis/statutes.asp?media=print&secStart=15.45.220&secEnd=15.45.220
+      sha256: f0387eca662e239b130d4bd28d7112cb36a6058865ea8cc5acada2cde15760d9
+      archived: elections/ak-2026-11/sources/as-15.45.220.html
+    - title: 2026 Primary Election Summary Report, Official Results
+      url: https://www.elections.alaska.gov/enr/26PRIM/results/ElectionSummaryReportRPT.pdf
+      sha256: 5d97a98f682a9dfa66eabdf64965e4728feb744c7863682acfeacbeb7241dee9
+      archived: elections/ak-2026-11/sources/2026-primary-election-summary-official.pdf
+    - title: Election calendar
+      url: https://www.elections.alaska.gov/calendar/
+      sha256: 8cb4c1b4735bb096f6333a972dfc34420ea3786d84171bd014cf2d6d48b84f7d
+      archived: elections/ak-2026-11/sources/election-calendar.html
+measures:
+  - code: Ballot Measure No. 2
+    ballot_title: "Ballot Measure No. 2 - 24ESEG"
+    ballot_question: "Should this initiative become law?"
+    yes_votes: 127090
+    no_votes: 148104
+    yes_percent: 46.18
+    no_percent: 53.82
+    total_votes: 275194
+    ballots_cast: 290217
+    undervotes: 14894
+    overvotes: 129
+    outcome: defeated
+    in_project_election: true
+    measure_id: AK-2026-BM2
+    note: The official summary labels the choices YES and NO and prints the percents. yes_percent and no_percent are those printed percents. YES plus NO is 275,194. Times Cast is 290,217. YES is not a majority of the votes cast on the proposition. The petition-status page records the initiative as rejected.
+  - code: Ballot Measure No. 3
+    ballot_title: "Ballot Measure No. 3 - 25USCV"
+    ballot_question: "Should this initiative become law?"
+    yes_votes: 188132
+    no_votes: 87599
+    yes_percent: 68.23
+    no_percent: 31.77
+    total_votes: 275731
+    ballots_cast: 290217
+    undervotes: 14157
+    overvotes: 329
+    outcome: approved
+    in_project_election: true
+    measure_id: AK-2026-BM3
+    note: The official summary labels the choices YES and NO and prints the percents. yes_percent and no_percent are those printed percents. YES plus NO is 275,731. Times Cast is 290,217. YES is a majority of the votes cast on the proposition. The petition-status page records the initiative as approved.

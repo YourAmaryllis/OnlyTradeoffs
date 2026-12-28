@@ -1,0 +1,177 @@
+# Certified statewide results for Tennessee's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Tennessee Secretary of State.
+# The Secretary of State results page lists, for November 3, 2026, Results by
+# Office, Results by County, Results by Precinct, and the precinct spreadsheet,
+# under the heading Constitutional Amendments, U.S. Senate, U.S. House,
+# Tennessee Senate, Tennessee House. The Results by Office and Results by
+# County PDFs print the footer December 1, 2026. certified_on below is that
+# date. A separate certification press release was not retrieved.
+#
+# The results page also states: Official results for Governor will be posted
+# upon certification by the General Assembly in January 2027. Governor is not
+# in the December 1 Results by Office PDF, the Results by County PDF, or the
+# precinct spreadsheet.
+#
+# Results by Office prints Yes, No, and Total Votes for each constitutional
+# amendment. It does not print a percent. Yes plus No equals the printed
+# Total Votes. The county PDF STATE TOTALS match those Yes and No figures.
+# The precinct spreadsheet, summing every precinct row, matches the same
+# Yes, No, and Total Votes.
+# Constitutional Amendment #1: Yes 1,331,554; No 651,751; Total Votes 1,983,305.
+# Constitutional Amendment #2: Yes 1,334,764; No 665,146; Total Votes 1,999,910.
+# Constitutional Amendment #3: Yes 1,527,117; No 480,820; Total Votes 2,007,937.
+#
+# Passage: Tenn. Const. art. XI, § 3. The amendment becomes part of the
+# Constitution if the people approve and ratify it by a majority of all the
+# citizens of the State voting for Governor, voting in their favor. The
+# Secretary of State amendments page states the operational rule: the
+# amendment must receive more yes votes than no votes, and the number of yes
+# votes must be more than half of all votes cast in the governor's race. All
+# votes cast for all candidates for governor are added together and divided
+# by two.
+# Tenn. Const. art. III, § 2: returns of every election for Governor are
+# directed to the Speaker of the Senate, who opens and publishes them in the
+# presence of a majority of the members of each House of the General Assembly.
+#
+# Because official governor results are not posted as of December 23, 2026,
+# the second passage condition cannot yet be applied to a certified governor
+# canvass. The live election-night site no longer prints candidate totals.
+# Internet Archive copies of the Secretary of State election-night pages,
+# labeled Final Unofficial Results, 95 of 95 counties completed, print these
+# governor votes: Marsha Blackburn 957,136; Jerri Green 902,953; David Hatley
+# 195,564; and twelve other candidates. The county-breakdown page lists the
+# same candidates by county. Summing the 95 county rows gives 2,102,474 votes
+# for governor. Half of that unofficial total is 1,051,237. Each certified
+# amendment yes total is more than that half, and each yes total is more than
+# the matching no total. Those unofficial governor figures are not the
+# January 2027 certification. outcome below records that the certified
+# amendment votes meet both parts of the Secretary of State rule when
+# measured against the final unofficial governor total, and that the official
+# governor canvass is still pending.
+#
+# The Secretary of State amendments page names these three amendments and no
+# other statewide question on the November 3, 2026 ballot. Resolutions listed
+# for a possible November 2030 ballot are not included. Local questions are
+# not included.
+
+election_id: tn-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-12-01
+collected_on: 2026-12-23
+authority: Tennessee Secretary of State
+certification:
+  officer: Tennessee Secretary of State
+  board: Secretary of State
+  document_title: Results by Office, November 3, 2026
+  press_release_url: https://sos.tn.gov/elections/results
+  note: The Results by Office and Results by County PDFs print December 1, 2026. The Secretary of State results page posts those files for the constitutional amendments and states that official results for Governor will be posted upon certification by the General Assembly in January 2027.
+scope: statewide constitutional amendments only; proposed amendments listed for a possible November 2030 ballot, and local questions, are not included
+pass_rule: More yes votes than no votes, and yes votes more than half of all votes cast for governor
+pass_rule_source: Tenn. Const. art. XI, § 3; Secretary of State explanation on the 2026 proposed constitutional amendments page
+governor_canvass:
+  status: unofficial_final
+  official_results_expected: January 2027, upon certification by the General Assembly
+  unofficial_total_votes: 2102474
+  unofficial_half: 1051237
+  source_note: Final unofficial governor totals from Internet Archive copies of the Secretary of State election-night pages, 95 of 95 counties. Not the official governor canvass.
+sources:
+  results_page: https://sos.tn.gov/elections/results
+  ballot_text_page: https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments
+  canvass_page: https://sos-prod.tnsosgovfiles.com/s3fs-public/document/20261103ResultsbyOffice.pdf
+  pass_rule_page: https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments
+  files:
+    - title: Results by Office, November 3, 2026
+      url: https://sos-prod.tnsosgovfiles.com/s3fs-public/document/20261103ResultsbyOffice.pdf
+      sha256: 7cc4eb68d91285b15ffe090a083c86ddf7dc14065fdb007a332fc722f522012d
+      archived: elections/tn-2026-11/sources/20261103ResultsbyOffice.pdf
+    - title: Results by County, November 3, 2026
+      url: https://sos-prod.tnsosgovfiles.com/s3fs-public/document/20261103ResultsbyCounty.pdf
+      sha256: d3847078732f826d93985c5b8896f99c67f4269ac2e4dd01440d9b4619baed34
+      archived: elections/tn-2026-11/sources/20261103ResultsbyCounty.pdf
+    - title: Results by Precinct spreadsheet, November 3, 2026
+      url: https://sos-prod.tnsosgovfiles.com/s3fs-public/document/20261103ResultsbyPrecinct.xlsx
+      sha256: 367234345fb1143c7db8573cf32ce20d0fb4d5672b622b34753b25d0f76c357a
+      archived: elections/tn-2026-11/sources/20261103ResultsbyPrecinct.xlsx
+    - title: Secretary of State election results page
+      url: https://sos.tn.gov/elections/results
+      sha256: ae0a4f027b6fca0110f3f3d0dbee1656e0d2d1611b2dc5f0c7638ecd2f6a548d
+      archived: elections/tn-2026-11/sources/sos-election-results.html
+    - title: 2026 Proposed Constitutional Amendments
+      url: https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments
+      sha256: 7d08198d93c7ee598da19afc70aaf35818cb9ec224bb6b70ac91937087bebc61
+      archived: elections/tn-2026-11/sources/sos-proposed-constitutional-amendments.html
+    - title: Senate Joint Resolution No. 25, enrolled
+      url: https://publications.tnsosfiles.com/acts/114/resolutions/sjr0025.pdf
+      sha256: 0f02c4e91c24667de9bf268e9818bed41031f6ecf99381440d3741334a23e0a1
+      archived: elections/tn-2026-11/sources/sjr0025.pdf
+    - title: Senate Joint Resolution No. 1, enrolled
+      url: https://publications.tnsosfiles.com/acts/114/resolutions/sjr0001.pdf
+      sha256: 8d761237225a5a36d6c229ce2d35f3017f7715f9d1fa230f8fd6335f638ce2b2
+      archived: elections/tn-2026-11/sources/sjr0001.pdf
+    - title: Senate Joint Resolution No. 9, enrolled
+      url: https://publications.tnsosfiles.com/acts/114/resolutions/sjr0009.pdf
+      sha256: 95cf370fc57a6749883fbd5d1d6f862d85045bf91e22a241e3a58205578f67d5
+      archived: elections/tn-2026-11/sources/sjr0009.pdf
+    - title: Senate Joint Resolution No. 919, 113th General Assembly
+      url: https://publications.tnsosfiles.com/acts/113/resolutions/sjr0919.pdf
+      sha256: 2a9dcdfa77ce90eb0696c56f135fd2815225aca19c6b202ad5c8b69041c6478f
+      archived: elections/tn-2026-11/sources/sjr0919.pdf
+    - title: House Joint Resolution No. 81, 113th General Assembly
+      url: https://publications.tnsosfiles.com/acts/113/resolutions/hjr0081.pdf
+      sha256: 28dd8b05f8cbb5c6623974d61302929a1e437a03e2e47654230b989130db6627
+      archived: elections/tn-2026-11/sources/hjr0081.pdf
+    - title: House Joint Resolution No. 94, 113th General Assembly
+      url: https://publications.tnsosfiles.com/acts/113/resolutions/hjr0094.pdf
+      sha256: 54fa8185f5931509b08532ab15e887ebfee06c766684c149e1ac4a4c685f6edc
+      archived: elections/tn-2026-11/sources/hjr0094.pdf
+    - title: Tennessee Blue Book 2025-2026, including the Constitution
+      url: https://publications.tnsosfiles.com/pub/blue_book/25-26/25-26_TennesseeState.pdf
+      sha256: 8e46b2d64aa862f5e951b256a51554c2679db68a9b7c3714f57eb1c5484a326a
+      archived: elections/tn-2026-11/sources/25-26_TennesseeState.pdf
+    - title: Election Night Reporting, Governor, Final Unofficial Results, Internet Archive copy of November 13, 2026
+      url: https://web.archive.org/web/20261113111716/https://elections.tn.gov/categories/governor/offices
+      sha256: a23d41e8f5793970a381a4f3d1745b6c75bc159791252a0389b569836506eb6e
+      archived: elections/tn-2026-11/sources/enr-governor-offices-wayback.html
+    - title: Election Night Reporting, County Breakdown for Governor, Internet Archive copy of November 18, 2026
+      url: https://web.archive.org/web/20261118055604/https://elections.tn.gov/county-breakdown/Governor
+      sha256: aa8c911cd938b639df0b45d7aab8f4cb21e8fda0de0090ca41d19106bb2dfceb
+      archived: elections/tn-2026-11/sources/enr-county-breakdown-governor-wayback.html
+    - title: Tennessee election night reporting site, retrieved December 23, 2026
+      url: https://www.elections.tn.gov/
+      sha256: 8fe1004f86355fccc26150c8281ab256f8f214da17bedbb678f55e695899be5b
+      archived: elections/tn-2026-11/sources/elections-tn-gov.html
+measures:
+  - code: "Constitutional Amendment #1"
+    ballot_title: Constitutional Amendment #1
+    ballot_question: "Shall Article I, Section 15 of the Constitution of Tennessee be amended by deleting the following: That all prisoners shall be bailable by sufficient sureties, unless for capital offences, when the proof is evident, or the presumption great. And the privilege of the writ of Habeas Corpus shall not be suspended, unless when in case of rebellion or invasion, the General Assembly shall declare the public safety requires it. and substituting instead the following: (a) All prisoners shall be bailable by sufficient sureties unless for the following when the proof is evident or the presumption great: (1) A capital offense; (2) An act of terrorism; (3) Second degree murder; (4) Aggravated rape of a child; (5) Aggravated rape; (6) Grave torture; and (7) Any other offense for which, as of November 3, 2026, a defendant, if convicted, could not be released prior to the expiration of at least eighty-five percent of the entire sentence imposed. (b) In any case in which bail for an offense listed in subsection (a) is granted or denied before conviction, the judge or magistrate shall place in the record the judge's or magistrate's reasons for granting or denying bail. (c) The privilege of the writ of Habeas Corpus shall not be suspended, unless when in case of rebellion or invasion, the General Assembly shall declare the public safety requires it."
+    yes_votes: 1331554
+    no_votes: 651751
+    total_votes: 1983305
+    outcome: passed
+    in_project_election: true
+    measure_id: TN-2026-A1
+    note: Results by Office dated December 1, 2026 prints Yes 1,331,554, No 651,751, and Total Votes 1,983,305. It does not print a percent. The county STATE TOTALS and the precinct spreadsheet match those figures. Yes is more than No. Yes is also more than half of the final unofficial governor total of 2,102,474. Official governor results are not posted until certification by the General Assembly in January 2027.
+  - code: "Constitutional Amendment #2"
+    ballot_title: Constitutional Amendment #2
+    ballot_question: "Shall Article II, Section 28 of the Constitution of the State of Tennessee be amended by deleting the following language from the first sentence: In accordance with the following provisions, all property real, personal or mixed shall be subject to taxation, but the Legislature and substituting instead the following: In accordance with the following provisions, all property real, personal, or mixed shall be subject to taxation, but the Legislature shall not levy, authorize, or otherwise permit any state tax upon such property, and the Legislature"
+    yes_votes: 1334764
+    no_votes: 665146
+    total_votes: 1999910
+    outcome: passed
+    in_project_election: true
+    measure_id: TN-2026-A2
+    note: Results by Office dated December 1, 2026 prints Yes 1,334,764, No 665,146, and Total Votes 1,999,910. It does not print a percent. The county STATE TOTALS and the precinct spreadsheet match those figures. Yes is more than No. Yes is also more than half of the final unofficial governor total of 2,102,474. Official governor results are not posted until certification by the General Assembly in January 2027.
+  - code: "Constitutional Amendment #3"
+    ballot_title: Constitutional Amendment #3
+    ballot_question: "Shall Article I, Section 35 of the Constitution of Tennessee be amended by deleting the section in its entirety and substituting the following: Section 35. That to preserve and protect the rights of victims of crime to justice and due process throughout the criminal and juvenile justice systems, a victim, as defined by law and which may be expanded by the General Assembly, shall have the following rights, which shall be protected: (1) The right to be treated with fairness for the victim's safety and dignity; (2) The right, upon request, to reasonable notice of all public criminal proceedings and all public juvenile delinquency proceedings involving the accused; (3) The right to be present at all public criminal proceedings and all public juvenile delinquency proceedings involving the accused; (4) The right upon request to be heard in any proceeding involving release, plea, sentencing, disposition, and parole, as well as any public proceeding when relevant during which a right of the victim is implicated; (5) The right to be heard and informed of all parole procedures, to participate in the parole process, to provide information to the parole authority to be considered before the parole of the offender, and to be notified, upon request, of the parole or other release of the offender; (6) The right to be free from harassment, intimidation, and abuse throughout the criminal justice system, including reasonable protection, as defined by the General Assembly, from the accused or any person acting on behalf of the accused; (7) The right, upon request, to reasonable notice of any release, transfer, or escape of the accused or convicted person; (8) The right to full and timely restitution from the offender; (9) The right to a speedy trial or disposition and a prompt and final conclusion of the case after the conviction or sentence; (10) The right to be informed of the minimum sentence the offender will serve in custody and the scheduled release date; (11) The right to have the safety of the victim, the victim's family, and the general public considered before any parole or other post-judgment release decision is made; (12) The right, upon request, to confer with the prosecution; and (13) The right to be fully informed of all rights afforded to crime victims. A victim may assert the rights enumerated in this section, not as a party, but in the manner further provided by the General Assembly protecting the victim's right to standing. The General Assembly has the authority to enact substantive and procedural laws to further define, implement, preserve, and protect the rights guaranteed to victims by this section. This section must be interpreted to preserve and protect the rights of all persons to due process. This section, or any law enacted under this section, does not create a basis for vacating a conviction. This section does not restrict the powers of the District Attorney General or the inherent authority of the court. Other than as provided in the preceding paragraph, this section does not create a cause of action or claim for damages against the state or a political subdivision of the state; an officer, employee, or agent of the state or of any of its political subdivisions; or an officer or employee of the court."
+    yes_votes: 1527117
+    no_votes: 480820
+    total_votes: 2007937
+    outcome: passed
+    in_project_election: true
+    measure_id: TN-2026-A3
+    note: Results by Office dated December 1, 2026 prints Yes 1,527,117, No 480,820, and Total Votes 2,007,937. It does not print a percent. The county STATE TOTALS and the precinct spreadsheet match those figures. Yes is more than No. Yes is also more than half of the final unofficial governor total of 2,102,474. Official governor results are not posted until certification by the General Assembly in January 2027.

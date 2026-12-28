@@ -1,0 +1,39 @@
+id: nd-2026-11
+name: North Dakota, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: nd
+  name: North Dakota
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# official source in sources/.
+# Constitutional Measure No. 1 is House Concurrent Resolution 3003, filed with the
+# Secretary of State. The Secretary of State Measures on Ballot page links that
+# resolution as the Full Text of Measure.
+# Initiated Constitutional Measure No. 2 is the initiated petition PDF the same
+# page links as the Full Text of Measure. The petition title is a summary and is
+# not sent to a model. Ballot language is the ballot label below and is never
+# sent to a model.
+# The June 9, 2026 primary Constitutional Measure No. 1, Senate Concurrent
+# Resolution 4007, is a different election and is not included.
+# Senate Concurrent Resolution 4008, a legislative term-limits amendment that
+# session laws listed for the 2026 general election, was declared void and kept
+# off the November ballot. It is not included.
+measures:
+- file: elections/nd-2026-11/measures/ND-2026-CM1.json
+  code: Constitutional Measure No. 1
+  ballot_label: "Constitutional Measure No. 1 (House Concurrent Resolution No. 3003, 2025 Session Laws, Ch. 614) This constitutional measure would amend and reenact section 9 of article III and section 16 of article IV of the Constitution of North Dakota. The proposed amendment would require constitutional amendments submitted to the electors, by resolution adopted by the legislative assembly proposing a constitutional amendment and each initiative petition and measure proposing a constitutional amendment, to receive an affirmative vote of at least sixty percent of those voting on the question for enactment. The estimated fiscal impact of this measure is none. Yes – Means you approve the measure as summarized above. No – Means you reject the measure as summarized above."
+  jurisdiction: nd
+  kind: amendment
+  source_name: House Concurrent Resolution No. 3003, filed with the North Dakota Secretary of State
+- file: elections/nd-2026-11/measures/ND-2026-CM2.json
+  code: Initiated Constitutional Measure No. 2
+  ballot_label: "Initiated Constitutional Measure No. 2 This initiated measure amendment would amend and add a new section to article VIII of the North Dakota Constitution. It would mandate all public school districts, public schools, and public charter schools to provide one breakfast and one lunch each school day to enrolled students at no cost to the student, parent, or guardians. It would allow nonpublic schools, Bureau of Indian Education schools, and other tribal schools the option to provide the same. It would require the State of North Dakota to reimburse school districts and schools at one hundred percent of the current rates used by the state for free meals, and the rate shall be adjusted annually for inflation. It would require the legislative assembly to identify a source of funds for reimbursement and if a source of funds is unable to be identified, reimbursement funds would be appropriated from the legacy earnings fund. This amendment would supersede any other part of the constitution that conflicts with it. The estimated fiscal impact of this measure is a $124.3 million to $134.3 million increase in ongoing biennial expenditures for the 2027–2029 biennium and will be adjusted for inflation every year after that. Yes – Means you approve the measure as summarized above. No – Means you reject the measure as summarized above."
+  jurisdiction: nd
+  kind: amendment
+  source_name: Initiated constitutional measure relating to school meals, full text, North Dakota Secretary of State

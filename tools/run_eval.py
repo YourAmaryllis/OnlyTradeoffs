@@ -10,9 +10,19 @@ parsed from the text reply and checked by validate_output.py. A rejected attempt
 is retried (up to --retries) and every attempt, accepted or not, is saved
 (DESIGN.md §5.7).
 
-The official path is the xAI API only. --provider vertex and --provider bedrock
-remain available so a visitor can rerun a published bundle with their own keys;
-pipeline.py refuses them for official election runs.
+The official path defaults to the xAI API. --provider vertex and --provider bedrock
+remain available so a visitor can rerun a published bundle with their own keys.
+--provider grokbuild saves a reply a Grok Build worker already wrote and does not
+call an API. pipeline.py refuses vendors other than the official Grok target.
+
+Providers:
+  openai    xAI API by default: --base-url and an API key from the env var named
+            by --key-env (https://api.x.ai/v1, XAI_API_KEY).
+  grokbuild Offline Grok Build worker. Reads a reply file (--reply, or --replies
+            for a long measure's parts). No HTTP call and no API key.
+  bedrock   AWS Bedrock Converse API. Uses --aws-profile / AWS_PROFILE and --region.
+  vertex    Google Vertex AI (google-genai). Uses application-default credentials,
+            --gcp-project, --gcp-location.
 
 Long measures (more than --part-words words) are evaluated in parts: runs of consecutive
 clauses, each its own call with the full text as context and prompts/part-v1.md saying which
@@ -82,7 +92,16 @@ def call_openai(a, system, user):
                                                 "model_version": r.model}
 
 
-CALL = {"bedrock": call_bedrock, "vertex": call_vertex, "openai": call_openai}
+def call_grokbuild(a, system, user):
+    """Return a reply a Grok Build worker already wrote. Does not call a network API."""
+    reply = getattr(a, "_reply_path", None) or a.reply
+    if not reply:
+        raise RuntimeError("grokbuild requires --reply, or --replies with one file per part")
+    text = Path(reply).read_text()
+    return text, {"model_version": a.model, "offline": "grok-build", "stop_reason": "offline"}
+
+
+CALL = {"bedrock": call_bedrock, "vertex": call_vertex, "openai": call_openai, "grokbuild": call_grokbuild}
 TRANSIENT = re.compile(r"429|RESOURCE_EXHAUSTED|Throttling|TooManyRequests|503|UNAVAILABLE|overloaded|timed? ?out", re.I)
 
 
@@ -197,6 +216,11 @@ def run_parts(a, measure, clist, out_dir, seed, parts):
             print(f"{stem}: reusing {reuse.name}")
             files.append(reuse)
             continue
+        if a.provider == "grokbuild":
+            replies = [p.strip() for p in (a.replies or "").split(",") if p.strip()]
+            if len(replies) != n:
+                raise SystemExit(f"grokbuild: --replies needs {n} files for this split, got {len(replies)}")
+            a._reply_path = replies[k - 1]
         ok, path = attempt_loop(a, measure, clist, out_dir, seed, (k, n, ids), stem)
         if not ok:
             print(f"seed {seed}: part {k}/{n} did not pass; not merging")
@@ -240,6 +264,8 @@ def main():
     ap.add_argument("--gcp-location", default="global")
     ap.add_argument("--base-url", default=BASE_URL)
     ap.add_argument("--key-env", default=KEY_ENV)
+    ap.add_argument("--reply", help="grokbuild: JSON file of one whole-measure reply")
+    ap.add_argument("--replies", help="grokbuild: comma-separated JSON files, one per part, in part order")
     a = ap.parse_args()
 
     measure = json.loads(Path(a.measure).read_text())
@@ -249,7 +275,14 @@ def main():
     ok = 0
     out_dir.mkdir(parents=True, exist_ok=True)
     words = sum(len(c["text"].split()) for c in measure["clauses"])
-    parts = parts_of(measure, a.part_words) if words > a.part_words else None
+    # A grokbuild --reply is already a whole-measure output, so it is not split.
+    # --replies follows the same part split as an API run.
+    if a.provider == "grokbuild" and a.reply and not a.replies:
+        parts = None
+    else:
+        parts = parts_of(measure, a.part_words) if words > a.part_words else None
+    if a.provider == "grokbuild" and parts and not a.replies:
+        raise SystemExit("grokbuild: this measure splits into parts; pass --replies with one file per part")
     if parts:
         print(f"{measure['measure_id']}: {words} words -> {len(parts)} parts")
     for seed in range(a.first_seed, a.first_seed + a.runs):

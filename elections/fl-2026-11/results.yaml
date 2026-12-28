@@ -1,0 +1,173 @@
+# Official statewide results for Florida's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from Florida Election Watch, which labels the pages
+# "Official Election Results" for the November 3, 2026 General Election.
+# The Amendments page prints Yes for Approval, No for Rejection, a percent,
+# and Total for each statewide amendment. Yes plus No equals the printed Total.
+# The percents below are the percents that page prints. Amendment 1 is printed
+# to one decimal place. Amendments 2 and 3 are printed to two decimal places.
+#
+# The 67 county rows on each Contest Results by County page sum to those
+# statewide Yes and No totals. The tab-delimited results file linked from the
+# Downloads page, RaceCode AMD, sums to the same Yes and No totals.
+#
+# The Election Watch timeline states that the Elections Canvassing Commission
+# meets on Tuesday, November 17, 2026, at 8:00 AM to certify the Official
+# Returns for the state. The Division of Elections hearings page, as archived,
+# still lists that meeting as "to be held" and does not post minutes. No
+# separately signed Elections Canvassing Commission certificate was found.
+# certified_on is the date the timeline names for that certification meeting.
+#
+# The precinct-level results page, last updated October 23, 2026, lists the
+# 2026 primary and two 2026 special-election files. It does not list a 2026
+# general-election precinct file. In the tab-delimited results file,
+# PrecinctsReporting is 0 for Alachua and Leon on the listed contests,
+# including these amendments. The county vote totals still match the county
+# result pages.
+#
+# Florida Constitution Article XI, Section 5(e): unless otherwise specifically
+# provided for elsewhere in the constitution, if the proposed amendment or
+# revision is approved by vote of at least sixty percent of the electors voting
+# on the measure, it shall be effective as an amendment. The Amendments page
+# prints "Amendments require 60% to pass" under each contest. The Division of
+# Elections constitutional amendments page states that a proposed amendment
+# requires at least 60% approval from voters to pass.
+#
+# Amendment 1 Yes is 40.9 percent, below 60 percent. The initiatives database
+# records Amendment 1 as Defeated.
+# Amendment 2 Yes is 58.21 percent. Yes is more than No, and Yes is below
+# 60 percent. The initiatives database records Amendment 2 as Defeated.
+# Amendment 3 Yes is 61.98 percent, at least 60 percent. The initiatives
+# database records Amendment 3 as Passed.
+
+election_id: fl-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-17
+collected_on: 2026-12-23
+authority: Florida Division of Elections
+certification:
+  officer: Florida Division of Elections
+  board: Elections Canvassing Commission
+  document_title: Florida Election Watch official election results, Amendments
+  press_release_url: https://floridaelectionwatch.gov/Amendments
+  note: Florida Election Watch labels the November 3, 2026 pages Official Election Results. The timeline states that the Elections Canvassing Commission meets on November 17, 2026, at 8:00 AM to certify the official returns. No separately signed certificate was found. The amendment totals are printed on the Amendments page.
+scope: statewide constitutional amendments only; county and local questions are not included
+pass_rule: At least sixty percent of the electors voting on the measure
+pass_rule_source: Florida Constitution Article XI, Section 5(e)
+sources:
+  results_page: https://floridaelectionwatch.gov/Amendments
+  ballot_text_page: https://files.floridados.gov/media/711369/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf
+  pass_rule_page: https://www.flsenate.gov/Laws/Constitution
+  files:
+    - title: Florida Election Watch Amendments, Official Election Results
+      url: https://floridaelectionwatch.gov/Amendments
+      sha256: a4a6966dd12ee7f95bf47e63aaed285882621d45f1b8ed0a2edb853aeebdc66c
+      archived: elections/fl-2026-11/sources/floridaelectionwatch-amendments.html
+    - title: Florida Election Watch home, Official Election Results
+      url: https://floridaelectionwatch.gov/
+      sha256: 996641edbd14d5dbb7e20070d877823640096a89b00623070dcc86a99ab4bb91
+      archived: elections/fl-2026-11/sources/floridaelectionwatch-home.html
+    - title: Florida Election Watch timeline for reporting and certification
+      url: https://floridaelectionwatch.gov/Timeline
+      sha256: 0085a24aa3b83232f0c596faf822f5e2ccb70cbe24f9426d6bd42e3dbd16a179
+      archived: elections/fl-2026-11/sources/floridaelectionwatch-timeline.html
+    - title: Florida Election Watch Downloads
+      url: https://floridaelectionwatch.gov/Downloads
+      sha256: e68213ffa7bab7610a565f266d204fbd03ce716318e3945f0492d79791436358
+      archived: elections/fl-2026-11/sources/floridaelectionwatch-downloads.html
+    - title: Amendment No. 1 contest results by county
+      url: https://floridaelectionwatch.gov/ContestResultsByCounty/900001
+      sha256: abba6d0c7d833fbb941ea37f8258f0c62242917480830fc3c5f21cb96f09a8c9
+      archived: elections/fl-2026-11/sources/floridaelectionwatch-amendment-1-county.html
+    - title: Amendment No. 2 contest results by county
+      url: https://floridaelectionwatch.gov/ContestResultsByCounty/900002
+      sha256: c76eafe3cafcf889f7ebae427f53ca147c74e00cb6e9a71860da8cd45d0cc047
+      archived: elections/fl-2026-11/sources/floridaelectionwatch-amendment-2-county.html
+    - title: Amendment No. 3 contest results by county
+      url: https://floridaelectionwatch.gov/ContestResultsByCounty/900003
+      sha256: 40edd62a4e5ac533c605654573aebcdf603fb01de123bd874e260ee2a00f53c2
+      archived: elections/fl-2026-11/sources/floridaelectionwatch-amendment-3-county.html
+    - title: 2026 General Election tab-delimited results
+      url: https://flelectionfiles.floridados.gov/enightfilespublic/20261103_ElecResultsFL.txt
+      sha256: 6da5bdddd2f6dbd05e5f20b3a0f9e35dd64ef969401ed27ff3d4cc708035da90
+      archived: elections/fl-2026-11/sources/20261103-elecresultsfl.txt
+    - title: 2026 proposed constitutional amendments booklet
+      url: https://files.floridados.gov/media/711369/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf
+      sha256: 8e718e527d45bc2b2ba3737ab3fa5ca80d58b11603ad9aef9a2cfcfecd875611
+      archived: elections/fl-2026-11/sources/eng-2026-booklet-constitutional-amendpub-updated-20260903.pdf
+    - title: Enrolled House Joint Resolution 5019
+      url: https://initiativepetitions.dos.fl.gov/InitiativeForms/FulltextPDF/10-108.pdf
+      sha256: b51f0be7210f011ca99ec4b64fa191fc3d647e67ae67da500da654e2fd70b587
+      archived: elections/fl-2026-11/sources/hjr5019-enrolled.pdf
+    - title: Enrolled Committee Substitute for House Joint Resolution 1215
+      url: https://initiativepetitions.dos.fl.gov/InitiativeForms/FulltextPDF/10-109.pdf
+      sha256: 409e605920570ef510c180926dd2e5c741d562fa36a1aaa6039fd5801149a0ae
+      archived: elections/fl-2026-11/sources/hjr1215-enrolled.pdf
+    - title: Enrolled Committee Substitute for House Joint Resolution 1F
+      url: https://initiativepetitions.dos.fl.gov/InitiativeForms/FulltextPDF/10-110.pdf
+      sha256: b0f9bc4e83fd2d3acb5896138cf048eb09fb83ba0108653749726ca73c5c7bd6
+      archived: elections/fl-2026-11/sources/hjr1f-enrolled.pdf
+    - title: Attorney General revised ballot statement for Amendment 3
+      url: https://initiativepetitions.dos.fl.gov/InitiativeForms/FulltextPDF/10-110_AG.pdf
+      sha256: 996b6617fcb1ed819156f7b3d9590ccef1e0d31982e15e1cdef6dc9e3c72ccad
+      archived: elections/fl-2026-11/sources/hjr1f-ag-title-summary.pdf
+    - title: Division of Elections constitutional amendments page
+      url: https://dos.fl.gov/elections/laws-rules/constitutional-amendmentsinitiatives/
+      sha256: 1fcb5ee365d6aad2adfcd6194eaf46613fdc6d56a5f125df06c94ba3bfaaddd2
+      archived: elections/fl-2026-11/sources/dos-constitutional-amendments.html
+    - title: Division of Elections hearings and public meetings
+      url: https://dos.fl.gov/elections/hearings-public-meetings-and-workshops/
+      sha256: 9f69bd24da0bc068e5b7cb8ea530821bf8f29bae605dd637ecd240a8a8309da9
+      archived: elections/fl-2026-11/sources/dos-hearings-public-meetings.html
+    - title: Florida Constitution
+      url: https://www.flsenate.gov/Laws/Constitution
+      sha256: 5cb6689560510156e67b2d7b0c65740cb07623fde49f9ee517990dc965d66449
+      archived: elections/fl-2026-11/sources/florida-constitution.html
+    - title: 2026 initiatives that made the ballot
+      url: https://constitutionalinitiatives.dos.fl.gov/
+      sha256: 21184b3b53e21a7d7e5919aaf3b575302ac35cdb1d9c9843788bcdfe57683095
+      archived: elections/fl-2026-11/sources/initiatives-2026-made-ballot.html
+    - title: Precinct-level election results
+      url: https://dos.fl.gov/elections/data-statistics/elections-data/precinct-level-election-results/
+      sha256: 98b4ed573f80ef816bbe33c1f2ae737ec69871b8801ab753735115d91145e19f
+      archived: elections/fl-2026-11/sources/dos-precinct-level-election-results.html
+measures:
+  - code: Amendment No. 1
+    ballot_title: Budget Stabilization Fund
+    ballot_question: Yes for Approval / No for Rejection
+    yes_votes: 3174295
+    no_votes: 4586161
+    yes_percent: 40.9
+    no_percent: 59.1
+    total_votes: 7760456
+    outcome: defeated
+    in_project_election: true
+    measure_id: FL-2026-A1
+    note: The official Amendments page labels the choices Yes for Approval and No for Rejection and prints 40.9% and 59.1%. Yes plus No is 7,760,456, the printed Total. Yes is below 60 percent of the votes cast on the measure. The initiatives database records the amendment as Defeated.
+  - code: Amendment No. 2
+    ballot_title: Exemption of Tangible Personal Property on Agricultural Land From Taxation
+    ballot_question: Yes for Approval / No for Rejection
+    yes_votes: 4547646
+    no_votes: 3264960
+    yes_percent: 58.21
+    no_percent: 41.79
+    total_votes: 7812606
+    outcome: defeated
+    in_project_election: true
+    measure_id: FL-2026-A2
+    note: The official Amendments page labels the choices Yes for Approval and No for Rejection and prints 58.21% and 41.79%. Yes plus No is 7,812,606, the printed Total. Yes is more than No, and Yes is below 60 percent of the votes cast on the measure. The initiatives database records the amendment as Defeated.
+  - code: Amendment No. 3
+    ballot_title: Increased Homestead Exemption; Lower Cap On Increases In Non-Homestead Property Assessments
+    ballot_question: Yes for Approval / No for Rejection
+    yes_votes: 4922977
+    no_votes: 3020085
+    yes_percent: 61.98
+    no_percent: 38.02
+    total_votes: 7943062
+    outcome: approved
+    in_project_election: true
+    measure_id: FL-2026-A3
+    note: The official Amendments page labels the choices Yes for Approval and No for Rejection and prints 61.98% and 38.02%. Yes plus No is 7,943,062, the printed Total. Yes is at least 60 percent of the votes cast on the measure. The initiatives database records the amendment as Passed.

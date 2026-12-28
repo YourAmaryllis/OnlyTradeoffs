@@ -1,0 +1,8 @@
+Import log for issue-3-sjr-15.pdf (sha256 77bbd722f11c971d70393f056b7a20a6f203484a0993f13ce47810d3063adb9f)
+Source: https://sos.arkansas.gov/uploads/elections/Issue_No._3_SJR_15_of_2026_.pdf
+Tool: manual extract from the Secretary of State Issue No. 3 PDF. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this notice.
+Retrieval: downloaded on 2026-12-24 from the Secretary of State Initiatives and Referenda page.
+The PDF prints stricken language and underlined language. The clauses put stricken words in square brackets and leave insertions unmarked.
+The notice heading, popular name, and ballot title were kept out of the clauses. That wording is the ballot label in election.yaml.
+The engrossed SJR 15 PDF is archived as sjr15-engrossed.pdf and matches the proposed constitutional text. The engrossed PDF also prints Section 10, the ballot title and popular name; that section is not in the clauses.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.

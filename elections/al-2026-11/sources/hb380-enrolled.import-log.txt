@@ -1,0 +1,9 @@
+Import log for hb380-enrolled.pdf (sha256 875d37e5c7d9db56086f533741f8f185cec66d3ce430f401c0461dab9e0a4995)
+Source: https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB380-enr.pdf
+Tool: manual extract from the archived enrolled House Bill 380. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled bill.
+The enrolled PDF prints new constitutional text. It does not print stricken or underlined words in the proposed amendment.
+The ballot description printed in Section 2 was kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label.
+The line numbers, page headers, page numbers, signature lines, and the House and Senate certification blocks were kept out of the clauses.
+The Secretary of State act scan at https://arc-sos.state.al.us/ucp/L2116402.AI1.pdf is archived as act-2026-378.pdf.
+The August 26, 2026 certification lists this act as Statewide Amendment 2.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.

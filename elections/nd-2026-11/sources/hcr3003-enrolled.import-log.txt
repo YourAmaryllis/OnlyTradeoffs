@@ -1,0 +1,26 @@
+Import log for hcr3003-enrolled.pdf (sha256 0ef5f96be2fb0edf5bc73d0a5d44ffa73574b85e872cf115f777c9405a65bdca)
+Source: https://www.sos.nd.gov/sites/www/files/documents/services/leg-bills/2025-69/house-res/3003.pdf
+Tool: manual extract from the archived Secretary of State PDF of House Concurrent Resolution No. 3003. The PDF is a scan with no text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled concurrent resolution.
+Retrieval: downloaded on 2026-12-23 from the official Secretary of State URL. The Measures on Ballot page links this file both as House Concurrent Resolution 3003 and as Full Text of Measure.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/nd-2026-11/sources/2025-session-laws-constitutional-amendments-proposed.pdf (2025 Session Laws Chapter 614; text-layer reprint of HCR 3003; the proposed Section 9 and Section 16 words match the scan)
+- elections/nd-2026-11/sources/ballot-language-2026-general-measure1.pdf
+- elections/nd-2026-11/sources/analysis-2026-general-measure1.pdf
+- elections/nd-2026-11/sources/2026-general-measure-guide.pdf
+- elections/nd-2026-11/sources/sos-measures-ballot.html
+- elections/nd-2026-11/sources/nd-constitution-article-iii.pdf
+- elections/nd-2026-11/sources/nd-constitution-article-iv.pdf
+- elections/nd-2026-11/sources/2026-primary-measure-guide.pdf (June 9, 2026 primary; excluded)
+
+kept the resolution title, the statement of intent, the resolving clause, the submission sentence, SECTION 1, proposed Article III Section 9, SECTION 2, and proposed Article IV Section 16
+the assembly heading, sponsor lines, page number, signature block, and filing stamp kept out of the clauses
+ballot language kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+the scan prints added words underlined and deleted words struck through; deletions are kept in square brackets, and added words are kept without underline marks
+layout spacing collapsed to single spaces; line breaks in the scan were joined
+the scan and the session-law reprint both print "apply hereto to" with "hereto" struck and "to" added; the clause keeps "[hereto] to"
+the scan prints Section 16 with "and if" struck, a new "If", "and if" struck, "a majority" struck, a new "If at least sixty percent", "thereon" struck, and "upon" added; the clause keeps those deletions in square brackets
+HCR 3003 was filed April 17, 2025, and its proposed Section 9 and Section 16 do not include the single-subject sentences added by the June 9, 2026 primary amendment. The clauses follow the official full text submitted as HCR 3003, not the constitution as later amended
+2025 Session Laws Chapter 614 notes that HCR 3003 would be measure No. 2 on the 2026 general election ballot. After a court order kept a term-limits amendment off that ballot, the Secretary of State listed HCR 3003 as Constitutional Measure No. 1
+Clauses follow the enrolled resolution's own order.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The official results file labels the contest Constitutional Measure No. 1 relating to the threshold for approving a constitutional amendment from a simple majority to sixty percent.

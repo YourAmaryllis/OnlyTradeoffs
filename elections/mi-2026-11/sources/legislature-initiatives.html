@@ -1,0 +1,1271 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <title>Initiatives - Michigan Legislature</title>
+
+        <link rel="shortcut icon" href="/images/favicon.png">
+
+        <link rel="stylesheet" href="/lib/bootstrap/dist/css/bootstrap.min.css" />
+        <link rel="stylesheet" href="/css/site.css?v=8hGFZyIpDhOvbwduAFfXEcJ5wpqq21vYqMxGm7fiX10" />
+        <link rel="stylesheet" href="/css/forms.css?v=EBOZzsLggL7ckwxH18P3qh5q2aTccGDiT3TKAyLVfi4" />
+
+            <link rel="stylesheet" href="/css/light.css?v=TUIdzbTkw9djqx5UAJnglPCqMCD4KVTpLMsOLFFf0QU" />
+
+        <script src="/lib/jquery/dist/jquery.min.js"></script>
+        <script src="/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="/js/site.js?v=qB3LUUXdzEa_61d20S94OojrZ6EDC9QNsBSYwwcSNjY"></script>
+
+        <script type="text/javascript">
+            let prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+            let prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
+            let theme = "light";
+            let userSetTheme = "False";
+
+            if (navigator.cookieEnabled && userSetTheme == "False" && ((theme == "dark" && prefersLight) || (theme == "light" && prefersDark)))
+            {
+                window.location.href = "/Home/ToggleTheme?ReturnUrl=%2FBills%2FInitiatives";
+            }
+        </script>
+
+        <noscript b-99ebu3icm7>
+            <style>
+                .collapsible+div {
+                    display: block;
+                }
+            </style>
+        </noscript>
+    </head>
+
+    <body>
+        <header b-99ebu3icm7 style="display:unset; z-index:1000;">
+
+            <div b-99ebu3icm7>
+                <a b-99ebu3icm7 href="#main" class="skipLink">Skip to content</a>
+            </div>
+
+            <div b-99ebu3icm7 class="banner">
+
+                <div b-99ebu3icm7 class="banner-center">
+                    <h1 b-99ebu3icm7>
+                        <a b-99ebu3icm7 href="/">Michigan Legislature</a>
+                    </h1>
+                    <div b-99ebu3icm7 style="font-size:large">
+                        <span b-99ebu3icm7 class="desktop">
+                            Michigan Compiled Laws Complete Through PA 114 of 2026 and includes Initiated Law 1 of 2026
+                        </span>
+                        <span b-99ebu3icm7 class="mobile">
+                            MCL Complete Through PA 114 of 2026; IL 1 of 2026
+                        </span>
+                    </div>
+                </div>
+                <div b-99ebu3icm7 class="banner-bottom">
+                    <div b-99ebu3icm7 class="banner-left">
+                        <span b-99ebu3icm7 class="small desktop">
+                            Senate adjourned until Wednesday, January 13, 2027 12:00 PM
+                        </span>
+                        <span b-99ebu3icm7 class="small mobile">
+                            Senate adjourned until 01/13/27 12:00 PM
+                        </span>
+                    </div>
+                    <div b-99ebu3icm7 class="banner-right">
+                        <span b-99ebu3icm7 class="small desktop">
+                            House adjourned until Wednesday, January 13, 2027 12:00 PM
+                        </span>
+                        <span b-99ebu3icm7 class="small mobile">
+                            House adjourned until 01/13/27 12:00 PM
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+
+            <nav b-99ebu3icm7 class="navbar navbar-expand-sm navbar-toggleable-sm navbar-dark mb-3">
+                <div b-99ebu3icm7 class="container-fluid">
+
+                    <button b-99ebu3icm7 class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                            aria-expanded="false" aria-label="Toggle navigation">
+                        <span b-99ebu3icm7 class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div b-99ebu3icm7 class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                        <ul b-99ebu3icm7 class="navbar-nav flex-grow-1">
+                            <li b-99ebu3icm7 class="nav-item">
+                                <a class="nav-link text-light" href="/">Home</a>
+                            </li>
+
+                            <li b-99ebu3icm7 class="nav-item dropdown">
+                                <a b-99ebu3icm7 class="nav-link text-light dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Legislature</a>
+                                <ul b-99ebu3icm7 class="dropdown-menu">
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Search/LegDocSearch">Legislative Document Search</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Bills">Bills</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Bills/Resolutions">Resolutions</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Bills/JointResolutions">Joint Resolutions</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Bills/ConcurrentResolutions">Concurrent Resolutions</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Legislature/Calendars">Calendars</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Committees">Committees</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Committees/CBRs">Committee Bill Records</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Committees/Meetings">Committee Meetings</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Bills/Initiatives">Initiatives/Alternative Measures</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Legislature/Journals">Journals</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Legislature/Legislators">Legislators</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Laws/PublicActs">Public and Local Acts (Signed Bills)</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Legislature/RulesAndSchedules">Rules and Schedules</a></li>
+                                </ul>
+                            </li>
+
+                            <li b-99ebu3icm7 class="nav-item dropdown">
+                                <a b-99ebu3icm7 class="nav-link text-light dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Laws</a>
+                                <ul b-99ebu3icm7 class="dropdown-menu">
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Laws/MCLSearch">MCL Search</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Laws/PAMCLSearch">Public Act MCL Search</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Laws/Constitution">Michigan Constitution</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Laws/ChapterIndex">MCL Chapter Index</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Laws/ExecutiveOrders">Executive Orders</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Laws/ExecutiveReorgs">Executive Reorganization Orders</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Laws/MCLTablesAndAppropriationActs">MCL Tables and Appropriation Acts</a></li>
+                                </ul>
+                            </li>
+
+                            <li b-99ebu3icm7 class="nav-item dropdown">
+                                <a b-99ebu3icm7 class="nav-link text-light dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">More</a>
+                                <ul b-99ebu3icm7 class="dropdown-menu">
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Legislature/Archives">Archives</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Legislature/HistoricalDocuments">Historical Documents</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Home/ListServerSignUp">Committee Meeting Notifications</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Legislature/Directory">Legislative Directory</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Legislature/MichiganManuals">Michigan Manuals</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Home/Publications">Publications</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Home/RelatedSites">Related Sites</a></li>
+                                    <li b-99ebu3icm7><a class="dropdown-item" href="/Home/Help">Help</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <div b-99ebu3icm7 class="d-flex">
+                            <ul b-99ebu3icm7 class="navbar-nav flex-grow-1">
+
+                                <li b-99ebu3icm7 class="nav-item">
+                                        <a b-99ebu3icm7 class="nav-link text-light" title="Toggle Theme" href="/Home/ToggleTheme?ReturnUrl=%2FBills%2FInitiatives"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#FFFFFF" alt="Toggle Theme" title="" class="bi bi-brightness-high-fill" viewBox="0 0 16 16">  <path d="M12 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0M8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0m0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13m8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5M3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8m10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0m-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0m9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707M4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708"/></svg></a>
+                            </li>
+
+                                    <li b-99ebu3icm7 class="nav-item">
+                                            <a b-99ebu3icm7 class="nav-link text-light" href="/Account/SignUp?ReturnUrl=%2FBills%2FInitiatives">Sign Up</a>
+                                    </li>
+                                    <li b-99ebu3icm7 class="nav-item">
+                                            <a b-99ebu3icm7 class="nav-link text-light" href="/Account/LogIn?ReturnUrl=%2FBills%2FInitiatives">Log In</a>
+                                    </li>
+                            </ul>
+                        </div>
+
+                    </div>
+
+                </div>
+            </nav>
+        </header>
+
+        <main b-99ebu3icm7 id="main" class="container pb-3">
+            
+<h1>Initiatives</h1>
+
+<div class="row">
+    <div class="col-sm-12 col-md-6 col-lg-6">
+        <h2>What is an Initiative?</h2>
+        <p>
+            An initiative is a proposal to amend state law that the people of this state invoke by petition. The initiative process is
+            detailed in section 9 of article 2 of the state constitution of 1963, which provides, in part:
+        </p>
+        <p><em>
+             Any law proposed by initiative petition shall be either enacted or rejected by the legislature without change or amendment
+             within 40 session days from the time such petition is received by the legislature.
+        </em></p>
+        <p><em>
+             If any law proposed by such petition shall be enacted by the legislature it shall be subject to referendum, as hereinafter
+             provided. If the law so proposed is not enacted by the legislature within the 40 days, the state officer authorized by law
+             shall submit such proposed law to the people for approval or rejection at the next general election. The legislature may
+             reject any measure so proposed by initiative petition and propose a different measure upon the same subject by a yea and nay
+             vote upon separate roll calls, and in such event both measures shall be submitted by such state officer to the electors for
+             approval or rejection at the next general election.
+        </em></p>
+    </div>
+
+    <div class="col-sm-12 col-md-6 col-lg-6">
+        <h2>What is an Alternative Measure?</h2>
+        <p><em>
+            If the Legislature rejects a law proposed by initiative petition, the Legislature may propose a different ("alternative")
+            measure upon the same subject as provided in Article 2, Section 9, of the Michigan Constitution of 1963. An alternative
+            measure shall be labeled "Alternative Measure No. ___ to a law proposed by Initiative Petition". An alternative measure
+            shall not be considered for a second reading in either house unless a law proposed by initiative petition has been rejected
+            by a house. An alternative measure shall require a majority vote of the members elected and serving in each house for
+            adoption, and the vote shall be by record roll call.
+        </em></p>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-12">
+        <h2 class="collapsible open"><a href="javascript:void(0)">2026</a></h2>
+        <div>
+            <h5>
+                <a href="https://legislature.mi.gov/documents/2025-2026/initiative/MMOP%20Text.pdf">
+                    An initiation of legislation to amend 1976 PA 388, entitled "Michigan campaign finance act," (MCL 169.201 to 169.282) by amending sections
+                    1, 3, 5, 6, 9, 44, 47, and 51, (MCL 169.201, 169.203, 169.205, 169.206, 169.209, 169.244, 169.247, and 169.251), as amended, and by adding sections 30a and 30b.
+                </a>
+            </h5>
+
+            <span><a href="http://legislature.mi.gov/documents/2025-2026/initiative/November 2026 - Ballot Proposal 26-2.pdf">Senate Fiscal Agency Analysis</a></span><br />
+            <span><a href="http://legislature.mi.gov/documents/2025-2026/initiative/Ballot_Proposal_2_of_2026.pdf">House Fiscal Agency Analysis</a></span><br />
+            
+            <h6 style="margin-bottom:2px;margin-top:6px;">History</h6>
+            <table class="table table-striped table-sm">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Journal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>7/29/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-SJ-07-29-064">Senate Journal No. 64, p. 1397</a></td>
+                        <td>RECEIVED FROM SECRETARY OF STATE ON 7/27/2026 @ 1:47 PM</td>
+                    </tr>
+                    <tr>
+                        <td>7/29/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-HJ-07-29-060">House Journal No. 60, p. 1608</a></td>
+                        <td>Received from the Secretary of State on July 27 @ 1:28 p.m.</td>
+                    </tr>
+                    <tr>
+                        <td>7/29/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-SJ-07-29-064">Senate Journal No. 64, p. 1397</a></td>
+                        <td>REFERRED TO THE COMMITTTEE ON GOVERNMENT OPERATIONS</td>
+                    </tr>
+                    <tr>
+                        <td>7/29/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-HJ-07-29-060">House Journal No. 60, p. 1608</a></td>
+                        <td>Read a first time.</td>
+                    </tr>
+                    <tr>
+                        <td>7/29/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-HJ-07-29-060">House Journal No. 60, p. 1608</a></td>
+                        <td>Referred to the Committee on Government Operations</td>
+                    </tr>
+
+                    <tr>
+                        <td>8/25/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-HJ-08-25-062">House Journal No. 62, p. ?</a></td>
+                        <td>rule suspended</td>
+                    </tr>
+                    <tr>
+                        <td>8/25/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-HJ-08-25-062">House Journal No. 62, p. ?</a></td>
+                        <td>motion to discharge committee approved</td>
+                    </tr>
+                    <tr>
+                        <td>8/25/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-HJ-08-25-062">House Journal No. 62, p. ?</a></td>
+                        <td>placed on second reading</td>
+                    </tr>
+                    <tr>
+                        <td>8/25/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-HJ-08-25-062">House Journal No. 62, p. ?</a></td>
+                        <td>read a second time</td>
+                    </tr>
+                    <tr>
+                        <td>8/25/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-HJ-08-25-062">House Journal No. 62, p. ?</a></td>
+                        <td>placed on third reading</td>
+                    </tr>
+                    <tr>
+                        <td>8/25/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-HJ-08-25-062">House Journal No. 62, p. ?</a></td>
+                        <td>placed on immediate passage</td>
+                    </tr>
+                    <tr>
+                        <td>8/25/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-HJ-08-25-062">House Journal No. 62, p. ?</a></td>
+                        <td>read a third time</td>
+                    </tr>
+                    <tr>
+                        <td>8/25/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-HJ-08-25-062">House Journal No. 62, p. ?</a></td>
+                        <td>passed; given immediate effect Roll Call #343 Yeas 77 Nays 26</td>
+                    </tr>
+                    <tr>
+                        <td>8/25/2026</td>
+                        <td><a href="https://legislature.mi.gov/Home/Document?objectName=2026-HJ-08-25-062">House Journal No. 62, p. ?</a></td>
+                        <td>referred to the Clerk for depositing with the Secretary of State</td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+        </div>
+        <h2 class="collapsible"><a href="javascript:void(0)">2021</a></h2>
+        <div>
+            <h5>
+                <a href="http://legislature.mi.gov/documents/2021-2022/initiative/UnlockMichiganIPText.pdf">
+                    An initiation of legislation to repeal 1945 PA 302, entitled "An act authorizing the governor to proclaim a state of
+                    emergency, and to prescribe the powers and duties of the governor with respect thereto; and to prescribe penalties,"
+                    (MCL 10.31 to 10.33)
+                </a>
+                (PA 77 of 2021)
+            </h5>
+            <span><a href="http://legislature.mi.gov/documents/2021-2022/initiative/RepealEmergencyPowersGovernorActPA77of2021sfaAnalysis.pdf">Senate Fiscal Agency Analysis</a></span><br />
+            <span><a href="http://legislature.mi.gov/documents/2021-2022/initiative/EmergencyPowersInitiative.pdf">House Fiscal Agency Analysis</a></span><br />
+            <h6 style="margin-bottom:2px;margin-top:6px;">History</h6>
+            <table class="table table-striped table-sm">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Journal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>7/15/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/Senate/pdf/2021-SJ-07-15-061.pdf">Senate Journal No. 61</a></td>
+                        <td>RECEIVED FROM SECRETARY OF STATE ON 7/14/2021 @ 8:58 AM</td>
+                    </tr>
+                    <tr>
+                        <td>7/15/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/Senate/pdf/2021-SJ-07-15-061.pdf">Senate Journal No. 61</a></td>
+                        <td>RULES SUSPENDED FOR IMMEDIATE CONSIDERATION</td>
+                    </tr>
+                    <tr>
+                        <td>7/15/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/Senate/pdf/2021-SJ-07-15-061.pdf">Senate Journal No. 61</a></td>
+                        <td>PLACED ON ORDER OF THIRD READING</td>
+                    </tr>
+                    <tr>
+                        <td>7/15/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/Senate/pdf/2021-SJ-07-15-061.pdf">Senate Journal No. 61</a></td>
+                        <td>ROLL CALL #341 YEAS 20 NAYS 15 EXCUSED 1 NOT VOTING 0</td>
+                    </tr>
+                    <tr>
+                        <td>7/15/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/Senate/pdf/2021-SJ-07-15-061.pdf">Senate Journal No. 61</a></td>
+                        <td>ADOPTED</td>
+                    </tr>
+                    <tr>
+                        <td>7/15/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/Senate/pdf/2021-SJ-07-15-061.pdf">Senate Journal No. 61</a></td>
+                        <td>IMMEDIATE EFFECT DEFEATED</td>
+                    </tr>
+                    <tr>
+                        <td>7/15/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/Senate/pdf/2021-SJ-07-15-061.pdf">Senate Journal No. 61</a></td>
+                        <td>REFERRED TO SECRETARY FOR FILING WITH SECRETARY OF STATE</td>
+                    </tr>
+                    <tr>
+                        <td>7/27/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/Senate/pdf/2021-SJ-07-27-062.pdf">Senate Journal No. 62</a></td>
+                        <td>FILED WITH SECRETARY OF STATE 7/15/2021 @ 2:20 PM</td>
+                    </tr>
+                    <tr>
+                        <td>8/31/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/Senate/pdf/2021-SJ-08-31-064.pdf">Senate Journal No. 64</a></td>
+                        <td>ASSIGNED PA 0077’21</td>
+                    </tr>
+
+                    <tr>
+                        <td>7/14/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/House/pdf/2021-HJ-07-14-065.pdf">House Journal No. 65</a></td>
+                        <td>Received from Secretary of State on July 14 @ 8:53 a.m.</td>
+                    </tr>
+                    <tr>
+                        <td>7/21/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/House/pdf/2021-HJ-07-21-067.pdf">House Journal No. 67</a></td>
+                        <td>Read a first time</td>
+                    </tr>
+                    <tr>
+                        <td>7/21/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/House/pdf/2021-HJ-07-21-067.pdf">House Journal No. 67</a></td>
+                        <td>Placed on second reading</td>
+                    </tr>
+                    <tr>
+                        <td>7/21/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/House/pdf/2021-HJ-07-21-067.pdf">House Journal No. 67</a></td>
+                        <td>Read a second time</td>
+                    </tr>
+                    <tr>
+                        <td>7/21/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/House/pdf/2021-HJ-07-21-067.pdf">House Journal No. 67</a></td>
+                        <td>Placed on third reading</td>
+                    </tr>
+                    <tr>
+                        <td>7/21/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/House/pdf/2021-HJ-07-21-067.pdf">House Journal No. 67</a></td>
+                        <td>Placed on immediate passage</td>
+                    </tr>
+                    <tr>
+                        <td>7/21/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/House/pdf/2021-HJ-07-21-067.pdf">House Journal No. 67</a></td>
+                        <td>Read a third time</td>
+                    </tr>
+                    <tr>
+                        <td>7/21/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/House/pdf/2021-HJ-07-21-067.pdf">House Journal No. 67</a></td>
+                        <td>Roll Call #419 Yeas 60 Nays 48</td>
+                    </tr>
+                    <tr>
+                        <td>7/21/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/House/pdf/2021-HJ-07-21-067.pdf">House Journal No. 67</a></td>
+                        <td>Referred to the Clerk for depositing with the Secretary of State</td>
+                    </tr>
+                    <tr>
+                        <td>8/17/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/House/pdf/2021-HJ-08-17-068.pdf">House Journal No. 68</a></td>
+                        <td>Filed with Secretary of State on 7/21/2021 @3:50 P.M.</td>
+                    </tr>
+                    <tr>
+                        <td>9/09/2021</td>
+                        <td><a href="http://legislature.mi.gov/documents/2021-2022/Journal/House/pdf/2021-HJ-09-09-071.pdf">House Journal No. 71</a></td>
+                        <td>Assigned PA 77'21</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-12">
+        <h2 class="collapsible"><a href="javascript:void(0)">2018</a></h2>
+        <div>
+            <h5>
+                <a href="http://legislature.mi.gov/documents/2017-2018/initiative/pdf/MichiganOneFairWageFinal.pdf">
+                        An initiation of legislation to enact the Improved Workforce Opportunity Wage Act which would fix minimum wages for employees
+                        within this state; prohibit wage discrimination; provide for a wage deviation board; provide for the administration and
+                        enforcement of the act; prescribe penalties for the violation of the act; and supersede certain acts and parts of acts
+                        including 2014 PA 138.
+                </a>
+                (PA 337 of 2018)
+            </h5>
+            <span><a href="http://legislature.mi.gov/documents/2017-2018/initiative/pdf/WorkforceOpportunityWageActPA337of2018sfaAnalysis.pdf">Senate Fiscal Agency Analysis</a></span><br />
+            <span><a href="http://legislature.mi.gov/documents/2017-2018/initiative/pdf/MinimumWageInitiativeAnalysis.pdf">House Fiscal Agency Analysis</a></span><br />
+            <h6 style="margin-bottom:2px;margin-top:6px;">History</h6>
+            <table class="table table-striped table-sm">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Journal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>Received from Secretary of State on August 27, 2018 @9:20 a.m.</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>read a first time</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>placed on second reading</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>read a second time</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>advanced to third reading</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>placed on immediate passage</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>read a third time</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>passed; Roll Call # 559 Yeas 78 Nays 28</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>Referred to the Clerk for depositing with the Secretary of State</td>
+                    </tr>
+                    <tr>
+                        <td>9/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-06-062.pdf">House Journal No. 62</a></td>
+                        <td>Filed with Secretary of State on 9/6/2018 @10:30 A.M.</td>
+                    </tr>
+                    <tr>
+                        <td>11/07/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-11-07-070.pdf">House Journal No. 70</a></td>
+                        <td>Assigned PA 337’18</td>
+                    </tr>
+
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-05-064.pdf">Senate Journal No. 64, p. 1627</a></td>
+                        <td>RECEIVED FROM SECRETARY OF STATE ON 8/27/2018 @ 9:09 AM</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-05-064.pdf">Senate Journal No. 64, p. 1638</a></td>
+                        <td>RULES SUSPENDED FOR IMMEDIATE CONSIDERATION</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-05-064.pdf">Senate Journal No. 64, p. 1638</a></td>
+                        <td>PLACED ON ORDER OF THIRD READING</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-05-064.pdf">Senate Journal No. 64, p. 1639</a></td>
+                        <td>ROLL CALL # 556 YEAS 24 NAYS 13 EXCUSED 0 NOT VOTING 0</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-05-064.pdf">Senate Journal No. 64, p. 1639</a></td>
+                        <td>REFERRED TO SECRETARY FOR FILING WITH SECRETARY OF STATE</td>
+                    </tr>
+                    <tr>
+                        <td>9/25/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-25-065.pdf">Senate Journal No. 65, p. 1661</a></td>
+                        <td>FILED WITH SECRETARY OF STATE 9/5/2018 @ 11:45 A.M.</td>
+                    </tr>
+                    <tr>
+                        <td>9/25/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-26-066.pdf">Senate Journal No. 66, p. 1673</a></td>
+                        <td>ASSIGNED PA 337'18</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h5>
+                <a href="http://legislature.mi.gov/documents/2017-2018/initiative/pdf/MITimeToCareFINAL.pdf">
+                    MI Time to Care petition
+                </a>
+                (PA 338 of 2018)
+            </h5>
+            <span><a href="http://legislature.mi.gov/documents/2017-2018/initiative/pdf/EarnedSickTimeActPA338of2018sfaAnalysis.pdf">Senate Fiscal Agency Analysis</a></span><br />
+            <span><a href="http://legislature.mi.gov/documents/2017-2018/initiative/pdf/SickTimeInitiativeHouseAnalysis.pdf">House Fiscal Agency Analysis</a></span><br />
+            <h6 style="margin-bottom:2px;margin-top:6px;">History</h6>
+            <table class="table table-striped table-sm">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Journal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>Received from Secretary of State on July 30, 2018 @9:00 a.m.</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>read a first time</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>placed on second reading</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>read a second time</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>advanced to third reading</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>placed on immediate passage</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>read a third time</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>passed; Roll Call # 560 Yeas 78 Nays 28</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-05-061.pdf">House Journal No. 61</a></td>
+                        <td>Referred to the Clerk for depositing with the Secretary of State</td>
+                    </tr>
+                    <tr>
+                        <td>9/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-09-06-062.pdf">House Journal No. 62</a></td>
+                        <td>Filed with Secretary of State on 9/6/2018 @10:32 A.M.</td>
+                    </tr>
+                    <tr>
+                        <td>10/17/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-10-17-069.pdf">House Journal No. 69</a></td>
+                        <td>Assigned PA 338’18</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-05-064.pdf">Senate Journal No. 64, p. 1622</a></td>
+                        <td>RECEIVED FROM SECRETARY OF STATE ON 7/30/2018 @ 9:12 AM</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-05-064.pdf">Senate Journal No. 64, p. 1638</a></td>
+                        <td>RULES SUSPENDED FOR IMMEDIATE CONSIDERATION</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-05-064.pdf">Senate Journal No. 64, p. 1638</a></td>
+                        <td>PLACED ON ORDER OF THIRD READING</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-05-064.pdf">Senate Journal No. 64, p. 1639</a></td>
+                        <td>ADOPTED</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-05-064.pdf">Senate Journal No. 64, p. 1639</a></td>
+                        <td>ROLL CALL #557 YEAS 24 NAYS 13 EXCUSED 0 NOT VOTING 0</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-05-064.pdf">Senate Journal No. 64, p. 1639</a></td>
+                        <td>REFERRED TO SECRETARY FOR FILING WITH SECRETARY OF STATE</td>
+                    </tr>
+                    <tr>
+                        <td>9/25/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-25-065.pdf">Senate Journal No. 65, p. 1661</a></td>
+                        <td>FILED WITH SECRETARY OF STATE 9/5/2018 @ 11:45 A.M.</td>
+                    </tr>
+                    <tr>
+                        <td>9/25/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-26-066.pdf">Senate Journal No. 66, p. 1673</a></td>
+                        <td>ASSIGNED PA 338'18</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h5>
+                <a href="http://legislature.mi.gov/documents/2017-2018/initiative/pdf/MarijuanaRegulation.pdf">
+                    An initiation of legislation to allow under state law the personal possession and use of marihuana by persons 21 years of age or older;
+                    to provide for the lawful cultivation and sale of marihuana and industrial hemp by persons 21 years of age or older; to permit the
+                    taxation of revenue derived from commercial marihuana facilities; to permit the promulgation of administrative rules; and to prescribe
+                    certain penalties for violations of this act.
+                </a>
+                (IL 1 of 2018)
+            </h5>
+            <span><a href="http://legislature.mi.gov/documents/2017-2018/initiative/pdf/Proposal18-1.pdf">Senate Fiscal Agency Analysis</a></span><br />
+            <span><a href="http://legislature.mi.gov/documents/2017-2018/initiative/pdf/MarijuanaInitiative.pdf">House Fiscal Agency Analysis</a></span><br />
+            <h6 style="margin-bottom:2px;margin-top:6px;">History</h6>
+            <table class="table table-striped table-sm">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Journal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>5/1/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-05-01-042.pdf">House Journal No. 42, p. 765</a></td>
+                        <td>Received from Secretary of State on 4/26/2018 @ 3:00 PM.</td>
+                    </tr>
+                    <tr>
+                        <td>5/1/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-05-01-042.pdf">House Journal No. 42, p. 765</a></td>
+                        <td>Read a first time  </td>
+                    </tr>
+                    <tr>
+                        <td>5/1/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-05-01-042.pdf">House Journal No. 42, p. 765</a></td>
+                        <td>Placed on second reading  </td>
+                    </tr>
+                    <tr>
+                        <td>5/1/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-05-01-042.pdf">Senate Journal No. 42, p. 658</a></td>
+                        <td>RECEIVED FROM SECRETARY OF STATE ON 4/26/2018 @ 2:45 PM.</td>
+                    </tr>
+                    <tr>
+                        <td>5/1/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-05-01-042.pdf">Senate Journal No. 42, p. 658</a></td>
+                        <td>REFERRED TO COMMITTEE ON GOVERNMENT OPERATIONS</td>
+                    </tr>
+                    <tr>
+                        <td>6/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-06-05-057.pdf">Senate Journal No. 57, p. 978</a></td>
+                        <td>DISCHARGE COMMITTEE APPROVED</td>
+                    </tr>
+                    <tr>
+                        <td>11/6/2018</td>
+                        <td>&nbsp;-</td>
+                        <td>Approved by voters 2,356,422 to 1,859,675</td>
+                    </tr>
+                    <tr>
+                        <td>11/26/2018</td>
+                        <td>&nbsp;-</td>
+                        <td>Results certified by Board of Canvassers, effective 12/6/2018</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h5>
+                <a href="http://legislature.mi.gov/documents/2017-2018/initiative/pdf/prevailingwage.pdf">
+                    An initiation of legislation to repeal 1965 PA 166, entitled "An act to require prevailing wages and fringe benefits on state projects;
+                    to establish the requirements and responsibilities of contracting agents and bidders; to prescribe penalties," (MCL 408.551 to 408.558);
+                    and to provide for an appropriation for related purposes.
+                </a>
+                (PA 171 of 2018)
+            </h5>
+            <span><a href="http://legislature.mi.gov/documents/2017-2018/initiative/pdf/PrevailingWageLawRepealPA171of2018sfaAnalysis.pdf">Senate Fiscal Agency Analysis</a></span><br />
+            <span><a href="http://legislature.mi.gov/documents/2017-2018/initiative/pdf/Prevailingwagerepealinitiative.pdf">House Fiscal Agency Analysis</a></span><br />
+            <h6 style="margin-bottom:2px;margin-top:6px;">History</h6>
+            <table class="table table-striped table-sm">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Journal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>6/1/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-06-05-056.pdf">House Journal No. 56, p. 1172</a></td>
+                        <td>Received from Secretary of State on 6/1/2018 @1:52 p.m.</td>
+                    </tr>
+                    <tr>
+                        <td>6/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-06-05-056.pdf">House Journal No. 56, p. 1172</a></td>
+                        <td>Read a first time</td>
+                    </tr>
+                    <tr>
+                        <td>6/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-06-05-056.pdf">House Journal No. 56, p. 1172</a></td>
+                        <td>Placed on second reading</td>
+                    </tr>
+
+                    <tr>
+                        <td>6/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-06-06-057.pdf">House Journal No. 57, p. 1237</a></td>
+                        <td>Read a second time</td>
+                    </tr>
+                    <tr>
+                        <td>6/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-06-06-057.pdf">House Journal No. 57, p. 1237</a></td>
+                        <td>Placed on third reading</td>
+                    </tr>
+                    <tr>
+                        <td>6/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-06-06-057.pdf">House Journal No. 57, p. 1237</a></td>
+                        <td>Placed on immediate passage</td>
+                    </tr>
+                    <tr>
+                        <td>6/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-06-06-057.pdf">House Journal No. 57, p. 1237</a></td>
+                        <td>Read a third time</td>
+                    </tr>
+                    <tr>
+                        <td>6/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-06-06-057.pdf">House Journal No. 57, p. 1237</a></td>
+                        <td>Passed, given immediate effect, Roll Call #453 56-53-0</td>
+                    </tr>
+                    <tr>
+                        <td>6/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-06-06-057.pdf">House Journal No. 57, p. 1237</a></td>
+                        <td>Referred to the Clerk for depositing with the Secretary of State</td>
+                    </tr>
+                    <tr>
+                        <td>6/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2018-HJ-06-07-058.pdf">House Journal No. 58, p. 1306</a></td>
+                        <td>Filed with Secretary of State on 6/6/2018 @3:54 P.M.</td>
+                    </tr>
+                    <tr>
+                        <td>8/15/2018
+                        </td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/House/pdf/2017-HJ-07-12-060.pdf">House Journal No. 60, p. 1935</a></td>
+                        <td>assigned PA 171'18 with immediate effect</td>
+                    </tr>
+                    <tr>
+                        <td>6/1/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-06-05-057.pdf">Senate Journal No. 57, p. 966</a></td>
+                        <td>RECEIVED FROM SECRETARY OF STATE ON 6/1/2018 @ 1:55 PM.</td>
+                    </tr>
+                    <tr>
+                        <td>6/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-06-05-057.pdf">Senate Journal No. 57, p. 970</a></td>
+                        <td>RULES SUSPENDED FOR IMMEDIATE CONSIDERATION</td>
+                    </tr>
+                    <tr>
+                        <td>6/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-06-05-057.pdf">Senate Journal No. 57, p. 970</a></td>
+                        <td>PLACED ON ORDER OF THIRD READING</td>
+                    </tr>
+                    <tr>
+                        <td>6/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-06-06-058.pdf">Senate Journal No. 58, p. 1003</a></td>
+                        <td>ROLL CALL # 409 YEAS 23 NAYS 14 EXCUSED 0 NOT VOTING 0</td>
+                    </tr>
+                    <tr>
+                        <td>6/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-06-06-058.pdf">Senate Journal No. 58, p. 1003</a></td>
+                        <td>ADOPTED</td>
+                    </tr>
+                    <tr>
+                        <td>6/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-06-06-058.pdf">Senate Journal No. 58, p. 1003</a></td>
+                        <td>GIVEN IMMEDIATE EFFECT</td>
+                    </tr>
+                    <tr>
+                        <td>6/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-06-06-058.pdf">Senate Journal No. 58, p. 1003</a></td>
+                        <td>ROLL CALL # 410 YEAS 25 NAYS 12 EXCUSED 0 NOT VOTING 0</td>
+                    </tr>
+                    <tr>
+                        <td>6/6/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-06-06-058.pdf">Senate Journal No. 58, p. 1003</a></td>
+                        <td>REFERRED TO SECRETARY FOR FILING WITH SECRETARY OF STATE</td>
+                    </tr>
+                    <tr>
+                        <td>6/7/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-06-07-059.pdf">Senate Journal No. 59, p. 1050</a></td>
+                        <td>FILED WITH SECRETARY OF STATE 6/6/2018 @ 2:15 PM</td>
+                    </tr>
+                    <tr>
+                        <td>9/5/2018</td>
+                        <td><a href="http://legislature.mi.gov/documents/2017-2018/Journal/Senate/pdf/2018-SJ-09-05-064.pdf">Senate Journal No. 64, p. 1635</a></td>
+                        <td>ASSIGNED PA 171'18 WITH IMMEDIATE EFFECT</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-12">
+        <h2 class="collapsible"><a href="javascript:void(0)">2014</a></h2>
+        <div>
+            <h5>
+                <a href="http://legislature.mi.gov/documents/2013-2014/initiative/pdf/initiativepetitionlanguage.pdf">
+                    An initiative of legislation to enact the Scientific Fish and Wildlife Conservation Act.
+                </a>
+                (PA 281 of 2014)
+            </h5>
+            <span><a href="http://legislature.mi.gov/documents/2013-2014/initiative/pdf/2013-SFA-PA281-N.pdf">Senate Fiscal Agency Analysis</a></span><br />
+            <span><a href="http://legislature.mi.gov/documents/2013-2014/initiative/pdf/Wolf_Hunt_Initiative.pdf">House Fiscal Agency Analysis</a></span><br />
+            <p class="red">
+                In Keep Michigan Wolves Protected v State of Michigan, an unpublished opinion issued November 22, 2016, (Docket No. 328604), the Michigan
+                Court of Appeals held that 2014 PA 281, which amended sections of the natural resources and environmental protection act, 1994 PA 451, MCL
+                324.101 to 324.90106, is unconstitutional as it violates the title-object clause of section 24 of article IV of the state constitution of 1963.
+            </p>
+            <h6 style="margin-bottom:2px;margin-top:6px;">History</h6>
+            <table class="table table-striped table-sm">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Journal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>8/27/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/House/pdf/2014-HJ-08-27-062.pdf">House Journal No. 62, p. 1634</a></td>
+                        <td>Received from Secretary of State on July 24, 2014 @4:37 p.m.</td>
+                    </tr>
+                    <tr>
+                        <td>8/27/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/House/pdf/2014-HJ-08-27-062.pdf">House Journal No. 62, p. 1637</a></td>
+                        <td>Read a first time</td>
+                    </tr>
+                    <tr>
+                        <td>8/27/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/House/pdf/2014-HJ-08-27-062.pdf">House Journal No. 62, p. 1637</a></td>
+                        <td>Placed on second reading</td>
+                    </tr>
+                    <tr>
+                        <td>8/27/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/House/pdf/2014-HJ-08-27-062.pdf">House Journal No. 62, p. 1637</a></td>
+                        <td>Read a second time</td>
+                    </tr>
+                    <tr>
+                        <td>8/27/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/House/pdf/2013-HJ-06-19-062.pdf">House Journal No. 62, p. 1638</a></td>
+                        <td>Placed on third reading</td>
+                    </tr>
+                    <tr>
+                        <td>8/27/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/House/pdf/2014-HJ-08-27-062.pdf">House Journal No. 62, p. 1638</a></td>
+                        <td>Read a third time</td>
+                    </tr>
+                    <tr>
+                        <td>8/27/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/House/pdf/2014-HJ-08-27-062.pdf">House Journal No. 62, p. 1638</a></td>
+                        <td>Passed, Roll Call #450 65-43-2</td>
+                    </tr>
+                    <tr>
+                        <td>8/27/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/House/pdf/2014-HJ-08-27-062.pdf">House Journal No. 62, p. 1638</a></td>
+                        <td>Referred to the Clerk for depositing with the Secretary of State</td>
+                    </tr>
+                    <tr>
+                        <td>9/9/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/House/pdf/2014-HJ-09-09-063.pdf">House Journal No. 63, p. 1667</a></td>
+                        <td>PA 281 assigned on 8/27/2014 at 3:42 p.m. </td>
+                    </tr>
+                    <tr>
+                        <td>8/13/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/Senate/pdf/2014-SJ-08-13-059.pdf">Senate Journal No. 59, p. 1560</a></td>
+                        <td>RECEIVED FROM SECRETARY OF STATE ON 7/24/2014 @ 5:05 PM.</td>
+                    </tr>
+                    <tr>
+                        <td>8/13/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/Senate/pdf/2014-SJ-08-13-059.pdf">Senate Journal No. 59, p. 1574</a></td>
+                        <td>RULES SUSPENDED FOR IMMEDIATE CONSIDERATION</td>
+                    </tr>
+                    <tr>
+                        <td>8/13/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/Senate/pdf/2014-SJ-08-13-059.pdf">Senate Journal No. 59, p. 1574</a></td>
+                        <td>PLACED ON ORDER OF THIRD READING</td>
+                    </tr>
+                    <tr>
+                        <td>8/13/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/Senate/pdf/2014-SJ-08-13-059.pdf">Senate Journal No. 59, p. 1575</a></td>
+                        <td>ADOPTED</td>
+                    </tr>
+                    <tr>
+                        <td>8/13/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/Senate/pdf/2014-SJ-08-13-059.pdf">Senate Journal No. 59, p. 1575</a></td>
+                        <td>ROLL CALL # 527 YEAS 23 NAYS 10 EXCUSED 5 NOT VOTING 0</td>
+                    </tr>
+                    <tr>
+                        <td>8/13/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/Senate/pdf/2014-SJ-08-13-059.pdf">Senate Journal No. 59, p. 1575</a></td>
+                        <td>REFERRED TO SECRETARY FOR FILING WITH SECRETARY OF STATE</td>
+                    </tr>
+                    <tr>
+                        <td>9/9/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/Senate/pdf/2014-SJ-09-09-060.pdf">Senate Journal No. 60, p. 1593</a></td>
+                        <td>FILED WITH SECRETARY OF STATE 8/14/2014 @ 3:14 PM</td>
+                    </tr>
+                    <tr>
+                        <td>9/9/2014</td>
+                        <td><a href="http://legislature.mi.gov/documents/2013-2014/Journal/Senate/pdf/2014-SJ-09-09-060.pdf">Senate Journal No. 60, P. 1592</a></td>
+                        <td>ASSIGNED PA 281'14</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-12">
+        <h2 class="collapsible"><a href="javascript:void(0)">2013</a></h2>
+        <div>
+            <h5>
+                <a href="http://legislature.mi.gov/documents/2013-2014/initiative/pdf/ActNo182of2013InitiationofLegislation.pdf">
+                     	Initiation of Legislation to enact the Abortion Insurance Opt-Out Act.
+                </a>
+                <a href="/documents/mcl/pdf/mcl-act-182-of-2013.pdf">
+                    (PA 182 of 2013)
+                </a>
+            </h5>
+            <h6 style="margin-bottom:2px;margin-top:6px;">History</h6>
+            <table class="table table-striped table-sm">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Journal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                    <td>12/3/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-HJ-12-03-101">House Journal No. 101 p. 1886</a></td>
+                        <td>Received from Secretary of State on December 2, 2013; read a first time and placed on Second Reading</td>
+                    </tr>
+                    <tr>
+                        <td>12/11/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-HJ-12-11-105">House Journal No. 105 p. 1986</a></td>
+                        <td>Read a second time</td>
+                    </tr>
+                    <tr>
+                        <td>12/11/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-HJ-12-11-105">House Journal No. 105 p. 1986</a></td>
+                        <td>Placed on Third Reading</td>
+                    </tr>
+                    <tr>
+                        <td>12/11/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-HJ-12-11-105">House Journal No. 105 p. 1986</a></td>
+                        <td>Read a third time</td>
+                    </tr>
+                    <tr>
+                        <td>12/11/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-HJ-12-11-105">House Journal No. 105 p. 1986</a></td>
+                        <td>Passed, given immediate effect, Roll Call #484 62-47-1</td>
+                    </tr>
+                    <tr>
+                        <td>12/11/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-HJ-12-11-105">House Journal No. 105 p. 1990</a></td>
+                        <td>Immediate effect defeated</td>
+                    </tr>
+                    <tr>
+                        <td>12/11/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-HJ-12-11-105">House Journal No. 105 p. 1991</a></td>
+                        <td>Referred to the Clerk for depositing with the Secretary of State</td>
+                    </tr>
+                    <tr>
+                        <td>12/12/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-HJ-12-31-108">House Journal No. 108 p. 2092</a></td>
+                        <td>PA 182 assigned on 12/12/2013 at 10:12 a.m.</td>
+                    </tr>
+                    <tr>
+                        <td>12/3/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-SJ-12-03-097">Senate Journal No. 97 p. 1849</a></td>
+                        <td>RECEIVED FROM SECRETARY OF STATE</td>
+                    </tr>
+                    <tr>
+                        <td>12/3/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-SJ-12-03-097">Senate Journal No. 97 p. 1857</a></td>
+                        <td>REFERRED TO COMMITTEE ON GOVERNMENT OPERATIONS</td>
+                    </tr>
+                    <tr>
+                        <td>12/11/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-SJ-12-11-101">Senate Journal No. 101 p. 1955</a></td>
+                        <td>DISCHARGE COMMITTEE APPROVED</td>
+                    </tr>
+                    <tr>
+                        <td>12/11/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-SJ-12-11-101">Senate Journal No. 101 p. 1956</a></td>
+                        <td>ADOPTED</td>
+                    </tr>
+                    <tr>
+                        <td>12/11/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-SJ-12-11-101">Senate Journal No. 101 p. 1956</a></td>
+                        <td>REFERRED TO SECRETARY FOR FILING WITH SECRETARY OF STATE</td>
+                    </tr>
+                    <tr>
+                        <td>12/13/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-SJ-12-13-103">Senate Journal No. 103 p. 2047</a></td>
+                        <td>FILED WITH SECRETARY OF STATE 12/12/2013 @ 12:11 PM</td>
+                    </tr>
+                    <tr>
+                        <td>12/31/2013</td>
+                        <td><a href="http://legislature.mi.gov/mileg.aspx?page=GetObject&objectname=2013-SJ-12-31-104">Senate Journal No. 104 p. 2049</a></td>
+                        <td>ASSIGNED PA 182'13 2013 ADDENDA</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-12">
+        <h2 class="collapsible"><a href="javascript:void(0)">2008</a></h2>
+        <div>
+            <h5>
+                An initiation of Legislation to allow under State Law the medical use of marihuana. (IL 1 of 2008)
+            </h5>
+            <h6 style="margin-bottom:2px;margin-top:6px;">History</h6>
+            <table class="table table-striped table-sm">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Journal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>3/5/2008</td>
+                        <td><a href="http://legislature.mi.gov/documents/2007-2008/Journal/House/htm/2008-HJ-03-05-022.htm#Initiative">House Journal No. 22</a></td>
+                        <td>The Initiative Petition was read a first time by its title and referred to the Committee on Judiciary.</td>
+                    </tr>
+                    <tr>
+                        <td>3/5/2008</td>
+                        <td><a href="http://legislature.mi.gov/documents/2007-2008/Journal/Senate/htm/2008-SJ-03-05-023.htm#Initiative">Senate Journal No. 23</a></td>
+                        <td>THE INITIATIVE PETITION WAS READ A FIRST AND SECOND TIME BY TITLE AND REFERRED TO THE COMMITTEE ON JUDICIARY.</td>
+                    </tr>
+                    <tr>
+                        <td>11/4/2008</td>
+                        <td>&nbsp;-</td>
+                        <td valign="top">Approved by voters 3,006,820 to 1,790,889</td>
+                    </tr>
+                    <tr>
+                        <td>11/4/2008</td>
+                        <td>&nbsp;-</td>
+                        <td valign="top">Results certified by Board of Canvassers, effective 12/4/2008</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-12">
+        <h2 class="collapsible"><a href="javascript:void(0)">2006</a></h2>
+        <div>
+            <h5>
+                An initiation of Legislation to amend 1979 PA 94, entitled "An act to make appropriations to aid in the support of the public schools and the
+                intermediate school districts of the state; to make appropriations for certain other purposes relating to education; to provide for the
+                disbursement of the appropriations; to supplement the school aid fund by the levy and collection of certain taxes; to authorize the issuance
+                of certain bonds and provide for the security of those bonds; to prescribe the powers and duties of certain state departments, the state board
+                of education, and certain other boards and officials; to create certain funds and provide for their expenditure; to prescribe penalties; and to
+                repeal acts and parts of acts." (MCL 388.1601 to 388.1772), by amending the title and section 11 (MCL 388.1611), the title as amended by 2003 PA
+                158, and section 11 as amended by 2004 PA 351, and by adding sections 12 and 147a.
+            </h5>
+            <h6 style="margin-bottom:2px;margin-top:6px;">History</h6>
+            <table class="table table-striped table-sm">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Journal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>6/6/2006</td>
+                        <td><a href="http://legislature.mi.gov/documents/2005-2006/Journal/House/pdf/2006-HJ-06-06-056.pdf#Initiative">House Journal No. 56</a></td>
+                        <td>The Initiative Petition was read a first time by its title and referred to the Committee on Appropriations.</td>
+                    </tr>
+                    <tr>
+                        <td>6/6/2006</td>
+                        <td><a href="http://legislature.mi.gov/documents/2005-2006/Journal/Senate/pdf/2006-SJ-06-06-055.pdf">Senate Journal No. 55</a></td>
+                        <td>THE INITIATIVE PETITION WAS READ A FIRST AND SECOND TIME BY TITLE AND REFERRED TO THE COMMITTEE ON GOVERNMENT OPERATIONS.</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h5>
+                An initiation of Legislation to repeal 1975 PA 228, entitled "Single Business Tax Act", certified by the Secretary of State July 28, 2006.
+                (PA 325 of 2006)
+            </h5>
+            <h6 style="margin-bottom:2px;margin-top:6px;">History</h6>
+            <table class="table table-striped table-sm">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Journal</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>8/9/2006</td>
+                        <td><a href="http://legislature.mi.gov/documents/2005-2006/Journal/House/htm/2006-HJ-08-09-071.htm#Initiative">House Journal No. 71</a></td>
+                        <td>passed; roll call # 897 yeas 64 nays 36</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td>The Initiative Petition was referred to the Clerk for depositing with the Secretary of State.</td>
+                    </tr>
+                    <tr>
+                        <td>8/16/2006</td>
+                        <td><a href="http://legislature.mi.gov/documents/2005-2006/Journal/House/htm/2006-HJ-08-16-072.htm#Initiative">House Journal No. 72</a></td>
+                        <td>assigned PA 325'06</td>
+                    </tr>
+                    <tr>
+                        <td>8/9/2006</td>
+                        <td><a href="http://legislature.mi.gov/documents/2005-2006/Journal/Senate/htm/2006-SJ-08-09-073.htm#Initiative">Senate Journal No. 73</a></td>
+                        <td>ADOPTED; ROLL CALL # 615 YEAS 22 NAYS 16 NOT VOTING 0</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td>THE INITIATIVE  PETITION WAS REFERRED TO THE SECRETARY FOR FILING WITH THE SECRETARY OF STATE.</td>
+                    </tr>
+                    <tr>
+                        <td>8/30/2006</td>
+                        <td><a href="http://legislature.mi.gov/documents/2005-2006/Journal/Senate/htm/2006-SJ-08-30-077.htm#Initiative">Senate Journal No. 77</a></td>
+                        <td>FILED WITH SECRETARY OF STATE 8/9/06 @ 4:06 PM</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td>ASSIGNED PA 325'06.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+        </main>
+
+        <footer b-99ebu3icm7 class="border-top footer text-muted">
+            <div b-99ebu3icm7 class="container text-center">
+                <div b-99ebu3icm7 class="row" style="padding-top: 15px;">
+                    <div b-99ebu3icm7 class="col-12">
+                        <div b-99ebu3icm7>
+                            <a href="/Home/AcceptableUse">Acceptable Use Policy</a>
+                            <span b-99ebu3icm7 class="delim"></span>
+                            <a href="/Home/Privacy">Privacy Policy</a>
+                            <span b-99ebu3icm7 class="delim"></span>
+                            <a href="/Home/DMCA">DMCA Policy</a>
+                            <span b-99ebu3icm7 class="delim"></span>
+                            <a href="/Home/CommentForm">Comment Form</a>
+                            <span b-99ebu3icm7 class="delim"></span>
+                            <a href="/Legislature/Directory">Legislative Directory</a>
+                            <span b-99ebu3icm7 class="delim"></span>
+                            <a href="/Home/Accessibility">Accessibility</a>
+                            <span b-99ebu3icm7 class="delim"></span>
+                            <a href="/Home/SiteMap">Site Map</a>
+                            <span b-99ebu3icm7 class="delim"></span>
+                            <a href="/Home/AutomatedDataCollectionPolicy">Automated Data Collection Policy and Resources</a>
+                        </div>
+                    </div>
+                </div>
+                <div b-99ebu3icm7 class="row" style="padding-bottom: 15px; padding-top: 10px;">
+                    <div b-99ebu3icm7 class="col-12">
+                        <div b-99ebu3icm7>
+                            <a b-99ebu3icm7 href="/documents/publications/RssFeeds/billupdate.xml"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#0264F7" class="bi bi-rss-fill" viewBox="0 0 16 16" alt="Bills Rss Feed" title="">  <path d="M2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H2zm1.5 2.5c5.523 0 10 4.477 10 10a1 1 0 1 1-2 0 8 8 0 0 0-8-8 1 1 0 0 1 0-2zm0 4a6 6 0 0 1 6 6 1 1 0 1 1-2 0 4 4 0 0 0-4-4 1 1 0 0 1 0-2zm.5 7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></svg> Bills</a>
+                            <span b-99ebu3icm7 class="delim"></span><a b-99ebu3icm7 href="/documents/publications/RssFeeds/comschedule.xml"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#0264F7" class="bi bi-rss-fill" viewBox="0 0 16 16" alt="Meetings Rss Feed" title="">  <path d="M2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H2zm1.5 2.5c5.523 0 10 4.477 10 10a1 1 0 1 1-2 0 8 8 0 0 0-8-8 1 1 0 0 1 0-2zm0 4a6 6 0 0 1 6 6 1 1 0 1 1-2 0 4 4 0 0 0-4-4 1 1 0 0 1 0-2zm.5 7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></svg> Meetings</a>
+                            <span b-99ebu3icm7 class="delim"></span><a b-99ebu3icm7 href="/documents/publications/RssFeeds/MCLupdate.xml"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#0264F7" class="bi bi-rss-fill" viewBox="0 0 16 16" alt="Laws Rss Feed" title="">  <path d="M2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H2zm1.5 2.5c5.523 0 10 4.477 10 10a1 1 0 1 1-2 0 8 8 0 0 0-8-8 1 1 0 0 1 0-2zm0 4a6 6 0 0 1 6 6 1 1 0 1 1-2 0 4 4 0 0 0-4-4 1 1 0 0 1 0-2zm.5 7a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></svg> Laws</a>
+                        </div>
+                    </div>
+                </div>
+                <div b-99ebu3icm7 class="row">
+                    <p b-99ebu3icm7>
+                        The Michigan Legislature Website is a free service of the Legislative Service Bureau in cooperation with the Michigan Legislative Council, the Michigan House
+                        of Representatives, the Michigan Senate, and the Library of Michigan. This site is intended to provide accurate and timely legislative information to the
+                        citizens of the State of Michigan and other interested parties. Additional historical documents can be found at
+                        <a b-99ebu3icm7 href="https://www.michigan.gov/libraryofmichigan">https://www.michigan.gov/libraryofmichigan</a>. The information obtained from this site is not intended to replace
+                        official versions of that information and is subject to revision. The Legislature presents this information, without warranties, express or implied, regarding
+                        the accuracy of the information, timeliness, or completeness. If you believe the information is inaccurate, out-of-date, or incomplete or if you have problems
+                        accessing or reading the information, please send your concerns to the appropriate agency using the online Comment Form in the bar above this text.
+                    </p>
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>

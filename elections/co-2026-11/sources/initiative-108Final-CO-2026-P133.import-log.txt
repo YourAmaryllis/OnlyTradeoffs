@@ -1,0 +1,24 @@
+Import log for initiative-108Final.pdf (sha256 bfe4cbdb98ce31ba7a2591cd50c1861995c2a0d2216212d26afcacf30cf45f9b)
+Source: https://www.coloradosos.gov/pubs/elections/Initiatives/titleBoard/filings/2025-2026/108Final.pdf
+Tool: pdfplumber word extract. Words on one visual line were joined with a space. A hyphen at the end of a line was kept and the next line was joined without a space.
+Filing headers, page numbers, and bill signature furniture were removed. Capitalization printed in the official PDF was kept, including all-caps new statutory or constitutional language.
+Where the official PDF draws a line through deleted words, those words are kept and enclosed in square brackets. Added words are not bracketed.
+Ballot titles, Blue Book analyses, fiscal statements, and campaign arguments were not used as clauses.
+Clauses follow the measure's own sequential SECTION numbering. A constitutional heading cited inside a section, such as SECTION 44 in Amendment 86, was kept inside that section.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The ballot label is stored in election.yaml and is not sent to a model.
+Retrieval: live coloradosos.gov returned a Cloudflare challenge from this workspace. The archived PDF bytes were taken from the Internet Archive capture https://web.archive.org/web/20261204084502id_/https://www.coloradosos.gov/pubs/elections/Initiatives/titleBoard/filings/2025-2026/108Final.pdf.
+PDF pages: 1
+p1 furniture removed: 'CDOS Received: July 25, 2025 12:44 P.M. CH 2025-2026 #108 - Final Text'
+p1 furniture removed: '2025-2026 #108 Penalties for human trafficking of a minor FINAL'
+p1 strikeout marked: '[or]'
+p1 strikeout marked: '(b) Human trafficking of a minor for sexual servitude is a class [2] 1 felony. The court shall sentence'
+p1 strikeout marked: 'a person convicted of such a class [2] 1 felony to the department of corrections for a term of [at least the]'
+p1 strikeout marked: '[minimum of the presumptive range for a class 2 felony,] LIFE IN PRISON WITHOUT PAROLE OR RELEASE, as'
+Strikeout spans marked with square brackets: 5. The official PDF draws a line through deleted words. The text layer keeps those words; brackets record the deletion the way other November 2026 imports record printed deletions.
+Strikeout spans joined across line breaks: 1.
+Clauses: 4. Words: 336.
+  CO P133 Enacting: 11 words
+  CO P133 Sec. 1: 89 words
+  CO P133 Sec. 2: 212 words
+  CO P133 Sec. 3: 24 words

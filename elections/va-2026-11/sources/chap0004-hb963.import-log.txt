@@ -1,0 +1,16 @@
+Import log for chap0004-hb963.pdf (sha256 7df038180f661a20efc36d0c84b237c20ee25eeb2b7d618206dbe945d2e457d0)
+Source: https://lis.blob.core.windows.net/files/1169221.PDF
+Tool: manual extract from the archived chapter HTML. The PDF is the official chaptered Acts of Assembly file linked from the Legislative Information System. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Virginia chapter.
+Retrieval: downloaded on 2026-12-23 from the LIS blob host. The chapter HTML at https://lis.blob.core.windows.net/files/1169222.HTML prints the same act. Struck words are marked with <s>, and new words are marked with <em class=new>.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/va-2026-11/sources/chap0004-hb963.html
+- elections/va-2026-11/sources/elect-question pages and the November 2026 amendments list
+
+kept the chapter caption, title, bill number, approval date, enacting clause, Section 1, the proposed constitutional text, Section 2 without the quoted ballot question, and the expense sentence
+the HTML marks each deleted word with its own <s> tag; consecutive struck words were joined into one square-bracketed span, and inserted words were left unmarked
+a space is kept between [As prescribed by law, no] and (2), matching the space the HTML prints after the struck words
+the ballot question printed after Section 2 kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+non-breaking spaces after section signs and in other layout positions were replaced with ordinary spaces
+layout spacing collapsed to single spaces; paragraph breaks in the HTML were kept as separate clauses
+Clauses follow the chapter's own order.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.

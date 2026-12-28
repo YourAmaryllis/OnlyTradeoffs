@@ -1,0 +1,29 @@
+id: ut-2026-11
+name: Utah, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: ut
+  name: Utah
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# official source in sources/ (enrolled House Joint Resolution 10 and enrolled
+# Senate Joint Resolution 2, which print the proposed constitutional text
+# submitted to the voters).
+measures:
+- file: elections/ut-2026-11/measures/UT-2026-A.json
+  code: Constitutional Amendment A
+  ballot_label: "Shall the Utah Constitution be amended to change how proposed constitutional amendments are published, requiring publication for 60 days immediately before the general election in a manner established by state law instead of in newspapers? If voters approve Constitutional Amendment A, state statute would change to require the Lieutenant Governor to publish the full text of all proposed constitutional amendments and other ballot questions from the Legislature, on the Utah Public Notice Website and on the Lieutenant Governor's website for 60 days immediately before the general election."
+  jurisdiction: ut
+  kind: amendment
+  source_name: Enrolled House Joint Resolution 10, Utah State Legislature
+- file: elections/ut-2026-11/measures/UT-2026-B.json
+  code: Constitutional Amendment B
+  ballot_label: "Shall the Utah Constitution be amended to require that citizen-proposed laws that increase taxes compared to existing law be approved by at least 60% of voters, instead of a simple majority?"
+  jurisdiction: ut
+  kind: amendment
+  source_name: Enrolled Senate Joint Resolution 2, Utah State Legislature

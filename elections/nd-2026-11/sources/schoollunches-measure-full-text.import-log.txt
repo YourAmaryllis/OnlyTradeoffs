@@ -1,0 +1,22 @@
+Import log for schoollunches-measure-full-text.pdf (sha256 5efd841fe0a0aaed163b9d3c33ca0eddc002e6735263b0d218f34332c029a689)
+Source: https://www.sos.nd.gov/sites/default/files/documents/elections/measures/schoollunches-measure-full-text.pdf
+Tool: manual extract from the archived Secretary of State PDF. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this North Dakota initiative petition.
+Retrieval: downloaded on 2026-12-23 from the official Secretary of State URL linked as Full Text of Measure for Constitutional Measure 2.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/nd-2026-11/sources/ballot-language-2026-general-measure2.pdf
+- elections/nd-2026-11/sources/analysis-2026-general-measure2.pdf
+- elections/nd-2026-11/sources/schoollunches-fiscal-impact.pdf
+- elections/nd-2026-11/sources/2026-general-measure-guide.pdf
+- elections/nd-2026-11/sources/sos-measures-ballot.html
+- elections/nd-2026-11/sources/nd-constitution-article-iii.pdf
+- elections/nd-2026-11/sources/nd-constitution-article-viii.pdf
+
+kept the enacting clause, SECTION 1, and new Article VIII Section 7 subsections 1 through 11
+the petition cover, sponsoring-committee names and addresses, petition title, signature pages, and circulator affidavit kept out of the clauses; the petition title is a summary, and models are not sent a summary
+ballot language kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+layout spacing collapsed to single spaces; line breaks in the PDF were joined
+the PDF prints the new section as added text; the clauses keep those words and do not add underline marks
+subsection 1 prints em dashes around the nonpublic-school and tribal-school clause; those dashes are kept
+Clauses follow the measure's own numbering: the enacting clause, SECTION 1, and subsections 1 through 11.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The official results file labels the contest Initiated Constitutional Measure No. 2 relating to funding of school lunches. The Secretary of State Measures on Ballot page labels it Constitutional Measure 2. The code in election.yaml is Initiated Constitutional Measure No. 2, matching the official ballot language.

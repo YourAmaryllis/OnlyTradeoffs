@@ -1,0 +1,171 @@
+# Certified statewide results for Missouri's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-24 from the Secretary of State official results PDF for the
+# General Election of November 3, 2026. The Board of Canvassers certified the
+# November general election results on December 4, 2026, including statewide
+# ballot measures. The board named in the certification release is Secretary of
+# State Denny Hoskins, Cole County Circuit Judge Chris Limbaugh, and Associate
+# Cole County Circuit Judge Emily Fretwell.
+#
+# The official results PDF prints YES, NO, and Total by county and jurisdiction,
+# and a Total row for each statewide measure. It does not print a percent.
+# Percents below are YES and NO as shares of YES plus NO, rounded to two
+# decimals. The 116 jurisdiction rows on each measure sum to the printed Total.
+# The PDF does not print a statewide ballots-cast figure on the measure pages
+# opened here, so ballots_cast is omitted.
+#
+# Live www.sos.mo.gov requests returned a Cloudflare challenge on 2026-12-24.
+# The official results PDF, the ballot-measures page, the certification release,
+# and the Secretary of State petition files were saved from Internet Archive
+# captures of the official URLs. The truly agreed joint-resolution and House
+# Bill PDFs were downloaded from the House and Senate document hosts.
+#
+# Passage for a constitutional amendment proposed by the general assembly or by
+# the initiative: if a majority of the votes cast thereon is in favor, the
+# amendment takes effect at the end of thirty days after the election
+# (Mo. Const. art. XII, sec. 2(b)). An initiative measure takes effect when
+# approved by a majority of the votes cast thereon (Mo. Const. art. III, sec. 51).
+# A measure referred to the people takes effect when approved by a majority of
+# the votes cast thereon, and not otherwise (Mo. Const. art. III, sec. 52(b)).
+# Amendment 3, Amendment 7, and Proposition A each received fewer YES votes than
+# NO votes. Amendment 6 and Amendment 8 each received more YES votes than NO
+# votes.
+#
+# The Revisor of Statutes pages fetched on 2026-12-24 print Article III,
+# Sections 54 through 59, effective December 3, 2026, adopted by initiative as
+# Constitutional Amendment 6. The same site does not print Article I,
+# Section 36(a), or Article IV, Section 15(a). Article VII, Section 15 was not
+# confirmed as the Amendment 8 text on the page opened here.
+
+election_id: mo-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-12-04
+collected_on: 2026-12-24
+authority: Missouri Board of Canvassers; compiled by the Secretary of State
+certification:
+  officer: Denny Hoskins, Secretary of State
+  board: Board of Canvassers
+  document_title: OFFICIAL RESULTS, General Election - November 3, 2026
+  press_release_url: https://www.sos.mo.gov/default.aspx?PageId=10693
+  note: The Secretary of State release dated December 4, 2026 states that the Board of Canvassers convened that day to certify election results for the November general election, including statewide ballot measures. The official results PDF prints the measure totals.
+scope: statewide Amendments 3, 6, 7, and 8, and Proposition A; August 4, 2026 amendments and local questions are not included
+pass_rule: A majority of the votes cast on the measure
+pass_rule_source: Missouri Constitution Article XII, section 2(b), for Amendments 3, 6, 7, and 8; Article III, section 51, for an initiative measure; Article III, section 52(b), for Proposition A
+sources:
+  results_page: https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf
+  ballot_text_page: https://www.sos.mo.gov/petitions/2026BallotMeasures
+  canvass_page: https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf
+  pass_rule_page: https://revisor.mo.gov/main/OneSection.aspx?constit=y&section=XII%202(b)
+  files:
+    - title: OFFICIAL RESULTS, General Election - November 3, 2026
+      url: https://www.sos.mo.gov/CMSImages/ElectionResultsStatistics/ActualResults-November32026.pdf
+      sha256: c95b4349ef1fd71665c071b683efb4f962c9b6c60d5bc200b1b9e9bf45acd6e2
+      archived: elections/mo-2026-11/sources/official-results-november-3-2026.pdf
+    - title: Secretary of State 2026 Ballot Measures page
+      url: https://www.sos.mo.gov/petitions/2026BallotMeasures
+      sha256: e18d9adf9a8e231736dea27012511f81e2215e27aa56c54d04cdf57e45c3d1a6
+      archived: elections/mo-2026-11/sources/sos-2026-ballot-measures.html
+    - title: Board of Canvassers Certifies November General Election Results
+      url: https://www.sos.mo.gov/default.aspx?PageId=10693
+      sha256: 10c1d6a352a8ee36d220476f3c70f68a9e6ea013cf254a45e2b5c30a66eb922a
+      archived: elections/mo-2026-11/sources/board-certifies-2026-12-04.html
+    - title: House Committee Substitute for House Joint Resolution No. 73, truly agreed and finally passed
+      url: https://documents.house.mo.gov/billtracking/bills251/hlrbillspdf/2454H.05T.pdf
+      sha256: bf88473926e3edba3013c1dbbc672a8c75716d79eec01ddaf9035d7a2ab9a16d
+      archived: elections/mo-2026-11/sources/hcs-hjr73-tat.pdf
+    - title: Initiative petition 2026-106
+      url: https://www.sos.mo.gov/CMSImages/Elections/Petitions/2026-106.pdf
+      sha256: 3c0c07092ed012a8d74c54c184f1aee3a9e0d9c2c6993dd84667bbf9ba37ca15
+      archived: elections/mo-2026-11/sources/initiative-2026-106.pdf
+    - title: Senate Substitute for Senate Committee Substitute for Senate Joint Resolution No. 95, truly agreed and finally passed
+      url: https://www.senate.mo.gov/26info/pdf-bill/tat/SJR95.pdf
+      sha256: cd9468cfff8e54020969f93c59fc6f42113a27b0cf35fe12e9e1e99da8232261
+      archived: elections/mo-2026-11/sources/ss-scs-sjr95-tat.pdf
+    - title: Conference Committee Substitute for House Committee Substitute for Senate Substitute for Senate Joint Resolution No. 87, truly agreed and finally passed
+      url: https://www.senate.mo.gov/26info/pdf-bill/tat/SJR87.pdf
+      sha256: 7761193333ccefd7e596e172efbb68ebe4f34125b375e021a3f5806943b7d9cf
+      archived: elections/mo-2026-11/sources/ccs-hcs-ss-sjr87-tat.pdf
+    - title: House Bill No. 1 (2025 Second Extraordinary Session), truly agreed and finally passed
+      url: https://documents.house.mo.gov/billtracking/bills254/hlrbillspdf/3344H.01T.pdf
+      sha256: c9a293bc153ec9fb66292a3de18287623fe9574e650279e93249db93161aef68
+      archived: elections/mo-2026-11/sources/hb1-2025-2nd-extraordinary-tat.pdf
+    - title: Referendum petition 2026-R004, Proposition A full text scan
+      url: https://www.sos.mo.gov/CMSImages/Elections/Petitions/2026Referendums/2026-R004.pdf
+      sha256: 9dee6d6930290838347182c0ab9afb17bd1084e77f2db12ceb67580e6e65272a
+      archived: elections/mo-2026-11/sources/referendum-2026-r004.pdf
+    - title: Missouri Constitution Article XII, section 2(b)
+      url: https://revisor.mo.gov/main/OneSection.aspx?constit=y&section=XII%202(b)
+      sha256: fcd94830a9fd2e152b4ae1cd9a0035a88a1b47bb95af17ca0303a63fc9b1e1d7
+      archived: elections/mo-2026-11/sources/constitution-xii-2b.html
+    - title: Missouri Constitution Article III, section 51
+      url: https://revisor.mo.gov/main/OneSection.aspx?constit=y&section=III%2051
+      sha256: 6b77baf3a6e65d08bc53144959621a02ebc8703e1d9bd89237ebb05c1c48478c
+      archived: elections/mo-2026-11/sources/constitution-iii-51.html
+    - title: Missouri Constitution Article III, section 52(b)
+      url: https://revisor.mo.gov/main/OneSection.aspx?constit=y&section=III%2052(b)
+      sha256: 6d04d134195dff2061733bc41f3b381d261ade696b99dc624dab2042a002f425
+      archived: elections/mo-2026-11/sources/constitution-iii-52b.html
+measures:
+  - code: Amendment 3
+    ballot_title: Reproductive health care and gender transition procedures for minors
+    ballot_question: "Shall the Missouri Constitution be amended to: Repeal the 2024 voter-approved Amendment providing reproductive healthcare rights, including abortion through fetal viability; Allow abortions for rape and incest (under twelve-weeks’ gestation), emergencies, and fetal anomalies; Allow legislation regulating abortion; Ensure parental consent for minors’ abortions; Prohibit gender transition procedures for minors?"
+    yes_votes: 945365
+    no_votes: 1178101
+    yes_percent: 44.52
+    no_percent: 55.48
+    total_votes: 2123466
+    outcome: failed
+    in_project_election: true
+    measure_id: MO-2026-A3
+    note: The official results PDF labels the choices YES and NO and prints Total 945,365 YES, 1,178,101 NO, and 2,123,466. The 116 jurisdiction rows sum to that Total. Percents are calculated because the PDF does not print them. NO votes exceed YES votes, so the amendment did not receive a majority of the votes cast thereon.
+  - code: Amendment 6
+    ballot_title: Initiative and referendum powers
+    ballot_question: "Shall the Missouri Constitution be amended to: expand the initiative and referendum petition process by making it a fundamental right; allow courts to revise ballot summaries through lawsuits; prohibit the legislature from weakening initiative or referendum powers; prohibit the legislature from changing or repealing laws enacted through the initiative process, or passing laws similar to those rejected by referendum, without approval from at least 80% of both chambers; and preserve existing majority vote and signature requirements for initiative and referendum petitions?"
+    yes_votes: 1256830
+    no_votes: 839400
+    yes_percent: 59.96
+    no_percent: 40.04
+    total_votes: 2096230
+    outcome: passed
+    in_project_election: true
+    measure_id: MO-2026-A6
+    note: The official results PDF labels the choices YES and NO and prints Total 1,256,830 YES, 839,400 NO, and 2,096,230. The 116 jurisdiction rows sum to that Total. Percents are calculated because the PDF does not print them. YES votes are a majority of the votes cast on the amendment. The Revisor prints Article III, Sections 54 through 59, effective December 3, 2026.
+  - code: Amendment 7
+    ballot_title: Show-Me Prosperity Fund
+    ballot_question: "Shall the Missouri Constitution be amended to establish a permanent public endowment fund to support state government instead of taxing Missouri residents, prohibit the General Assembly from appropriating or diverting the fund, and eliminate state-imposed taxes once the fund generates sufficient revenue to replace them?"
+    yes_votes: 819784
+    no_votes: 1256901
+    yes_percent: 39.48
+    no_percent: 60.52
+    total_votes: 2076685
+    outcome: failed
+    in_project_election: true
+    measure_id: MO-2026-A7
+    note: The official results PDF labels the choices YES and NO and prints Total 819,784 YES, 1,256,901 NO, and 2,076,685. The 116 jurisdiction rows sum to that Total. Percents are calculated because the PDF does not print them. NO votes exceed YES votes, so the amendment did not receive a majority of the votes cast thereon.
+  - code: Amendment 8
+    ballot_title: Election of county sheriffs
+    ballot_question: "Shall the Missouri Constitution be amended to support law enforcement by preserving the right of citizens to elect a county sheriff, prohibiting the removal of a county sheriff except by a writ of quo warranto, and recognizing the office of sheriff as part of the administration of justice?"
+    yes_votes: 1058165
+    no_votes: 1016767
+    yes_percent: 51.00
+    no_percent: 49.00
+    total_votes: 2074932
+    outcome: passed
+    in_project_election: true
+    measure_id: MO-2026-A8
+    note: The official results PDF labels the choices YES and NO and prints Total 1,058,165 YES, 1,016,767 NO, and 2,074,932. The 116 jurisdiction rows sum to that Total. Percents are calculated because the PDF does not print them. YES votes are a majority of the votes cast on the amendment.
+  - code: Proposition A
+    ballot_title: Congressional district boundaries
+    ballot_question: "Do the people of the state of Missouri approve the act of the General Assembly entitled “House Bill No. 1 (2025 Second Extraordinary Session),” which repeals Missouri’s existing congressional plan, and replaces it with new congressional boundaries that keep more counties intact?"
+    yes_votes: 788504
+    no_votes: 1280872
+    yes_percent: 38.10
+    no_percent: 61.90
+    total_votes: 2069376
+    outcome: failed
+    in_project_election: true
+    measure_id: MO-2026-PA
+    note: The official results PDF labels the contest Statutory Amendment Proposition A and the choices YES and NO. It prints Total 788,504 YES, 1,280,872 NO, and 2,069,376. The 116 jurisdiction rows sum to that Total. Percents are calculated because the PDF does not print them. NO votes exceed YES votes, so the referred act was not approved by a majority of the votes cast thereon.

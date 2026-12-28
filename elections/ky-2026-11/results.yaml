@@ -1,0 +1,51 @@
+# Certified statewide results for Kentucky's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the State Board of Elections official certification.
+# The Board's 2026 results page posts this file as "2026 General Results -
+# Official Certification." The PDF itself is titled "Official 2026 General
+# Election Results" and ends the constitutional-amendment table with Total Votes.
+# The PDF does not print a certification date, a percent, or an outcome word.
+# Yes and No percents below are calculated from those certified totals.
+#
+# County rows in the same table sum to the printed Total Votes:
+# 120 counties, Yes 896,221, No 371,661.
+#
+# Kentucky Constitution Section 256: an amendment becomes part of the
+# Constitution if a majority of the votes cast for and against it are for it.
+# Yes received more votes than No.
+
+election_id: ky-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: null
+collected_on: 2026-12-23
+authority: Kentucky State Board of Elections
+certification:
+  officer: Michael G. Adams, Secretary of State
+  document_title: Official 2026 General Election Results
+  note: The certification PDF prints the statewide totals. It does not print the date the board certified them.
+scope: statewide constitutional amendment only; county and local questions are not included
+pass_rule: A majority of the votes cast for and against the amendment
+pass_rule_source: Kentucky Constitution Section 256
+sources:
+  results_page: https://elect.ky.gov/results/2020-2029/Pages/2026.aspx
+  ballot_text_page: https://www.sos.ky.gov/elections/Pages/Constitutional-Amendments.aspx
+  files:
+    - title: 2026 General Certification of Vote Totals Final
+      url: https://elect.ky.gov/results/2020-2029/Documents/2026%20General%20Certification%20of%20Vote%20Totals%20Final.pdf
+      sha256: cf4feaf6f961885916594aef89aae71f42f277a56ba7ab45c0b5be5a845ee775
+      last_modified: 2026-12-08T19:10:08Z
+      archived: elections/ky-2026-11/sources/2026-general-certification-of-vote-totals-final.pdf
+measures:
+  - code: Constitutional Amendment 1
+    ballot_title: Are you in favor of limiting a Governor's ability to grant pardons or commute sentences by prohibiting him or her from granting pardons or commuting sentences during the time period beginning 60 days prior to the general election at which the Governor is elected, and ending when the Governor is sworn in for that term by amending the Constitution of Kentucky as stated below?
+    yes_votes: 896221
+    no_votes: 371661
+    yes_percent: 70.7
+    no_percent: 29.3
+    total_votes: 1267882
+    outcome: approved
+    in_project_election: true
+    measure_id: KY-2026-A1

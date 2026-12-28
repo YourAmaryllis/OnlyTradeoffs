@@ -1,0 +1,14 @@
+Import log for IL26-001-fulltext.pdf (sha256 7f5b248dd58f7d7fd48f6807ffb5816d5c7919d67203d95f1c2f8e18f1865be3)
+Source: https://www.sos.wa.gov/sites/default/files/2026-03/INITIATIVE%20IL26-001%20fulltext.pdf
+Tool: manual extract from the Secretary of State full-text PDF linked as "Full text of the Initiative" on https://www.sos.wa.gov/elections/voters/proposed-ballot-measure-information. tools/import_measure.py is built for California filings and was not used.
+Retrieval: downloaded on 2026-12-24. The PDF has a text layer. Page images were checked for the enacting clause and for the struck current-law block.
+The certification of measures lists this initiative to the legislature, with Initiative Measure No. IP26-645 and Initiative Measure No. IL26-638, and no other statewide measure.
+
+kept the act title, enacting clause, section lead-in, the amended RCW text, the struck current-law block, and new sections 2 through 4
+bill line numbers, page headers, and page numbers kept out of the clauses
+layout spacing collapsed to single spaces; line breaks were joined
+deleted current law is kept inside the measure text, marked with the bill draft's triple parentheses, because the PDF text layer prints those markers around the struck block
+the filed text of the struck block prints "school ay" and "probably cause"; those words were left as printed after checking the page image
+the ballot title, explanatory statement, fiscal statement, and arguments kept out of the clauses; the ballot title is the ballot label in election.yaml and is never sent to a model
+Clauses follow the initiative's own section and subsection order.
+Current law was not attached separately. The initiative itself reprints the statute text it would delete. The other November 2026 state measure files also leave current_law null.

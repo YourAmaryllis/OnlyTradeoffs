@@ -1,0 +1,17 @@
+Import log for public-notice-sos.html (sha256 038cc0b223bd87b10e4caa8fa23badc1fc8beba7065d19eda51421a19a1eed45)
+Source: https://sos.wv.gov/article/secretary-warner-issues-public-notice-proposed-amendment-west-virginia-constitution-will
+Tool: manual extract from the archived Secretary of State public notice. tools/import_measure.py reads California legislative HTML and initiative PDFs, not this page.
+Related official files archived beside this page, not used as the clause text:
+- elections/wv-2026-11/sources/sjr9-sub1-enrolled.html (Committee Substitute for Senate Joint Resolution 9, enrolled; prints the same proposed section, with the article heading and "§1. Elections and Officers.")
+- elections/wv-2026-11/sources/sample-ballot-pendleton-2026-general.pdf (official sample ballot; prints Amendment No. 1, the summary of purpose, and FOR / AGAINST)
+- elections/wv-2026-11/sources/sos-role-clarification.html (Secretary of State note that one proposed amendment was on the November 2026 ballot)
+- elections/wv-2026-11/sources/wv-constitution.html (current published Article IV, Section 1, and Article XIV, Section 2; not attached as current_law)
+- elections/wv-2026-11/sources/2026-general-election-results-summary.json and 2026-general-election-results-summary.zip (Secretary of State results files linked from the 2026 General Election Results page; print FOR 342,330 and AGAINST 88,064)
+
+kept the section citation §4-1. and the proposed section text printed after "Full Text of the Amendment:"
+ballot title, summary of purpose, and FOR/AGAINST labels kept out of the clauses; the title and summary are the ballot label in election.yaml, and models are not sent the ballot label
+wrapping quotation marks around the title and the summary omitted from the ballot label
+layout spacing inside the proposed section collapsed to single spaces
+Clauses follow the public notice's own layout: the section citation, then the proposed section as one paragraph.
+Current law was not attached. The California, Kentucky, and Kansas November 2026 measure files also leave current_law null.
+The enrolled resolution's proposed section matches the public-notice text. Its heading uses "§1. Elections and Officers." The clauses follow the Secretary of State notice.

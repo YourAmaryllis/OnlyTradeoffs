@@ -1,0 +1,666 @@
+{
+  "manifest": {
+    "measure_id": "CO-2026-P137",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 3,
+    "concern_order": [
+      "C73",
+      "C81",
+      "C76",
+      "C22",
+      "C34",
+      "C30",
+      "C39",
+      "C41",
+      "C05",
+      "C29",
+      "C13",
+      "C51",
+      "C68",
+      "C54",
+      "C14",
+      "C45",
+      "C74",
+      "C36",
+      "C71",
+      "C40",
+      "C10",
+      "C17",
+      "C11",
+      "C83",
+      "C38",
+      "C50",
+      "C75",
+      "C46",
+      "C27",
+      "C19",
+      "C67",
+      "C12",
+      "C26",
+      "C80",
+      "C53",
+      "C06",
+      "C20",
+      "C64",
+      "C78",
+      "C31",
+      "C77",
+      "C23",
+      "C48",
+      "C33",
+      "C65",
+      "C16",
+      "C61",
+      "C52",
+      "C03",
+      "C32",
+      "C43",
+      "C09",
+      "C04",
+      "C79",
+      "C37",
+      "C01",
+      "C70",
+      "C56",
+      "C59",
+      "C49",
+      "C47",
+      "C08",
+      "C35",
+      "C63",
+      "C18",
+      "C44",
+      "C55",
+      "C60",
+      "C21",
+      "C24",
+      "C58",
+      "C28",
+      "C69",
+      "C02",
+      "C07",
+      "C72",
+      "C66",
+      "C82",
+      "C42",
+      "C15",
+      "C57",
+      "C62",
+      "C25"
+    ],
+    "sha256": {
+      "measure": "b8d7437a0e3b129ee6f0f9abf7a41515ab365781a3ad2f9dba5c12c4711f7abf",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "0d1ef5fc5e59e5f138b67a951cd5e1bd0b5a69959ff86e74bee6e79fbcdd2987"
+    }
+  },
+  "prompt_file": "CO-2026-P137.run3.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T11:38:35.167586+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"CO-2026-P137\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"CO P137 Enacting\",\n      \"text\": \"This clause is the enacting statement of the people.\"\n    },\n    {\n      \"clause_id\": \"CO P137 Sec. 1\",\n      \"text\": \"The clause creates a voter-approved retention and dedication of sporting-goods sales-tax revenue.\"\n    },\n    {\n      \"clause_id\": \"CO P137 Sec. 2\",\n      \"text\": \"The clause creates a wildfire and water fund and sets transfers.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"CO P137 Sec. 1\",\n          \"quote\": \"WITHOUT RAISING TAXES OR CHANGING THE COST OF SPORTING GOODS AND EQUIPMENT\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause states that the dedication does not raise taxes or the cost of the goods.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"CO P137 Sec. 1\",\n          \"quote\": \"THE STATE TREASURER SHALL TRANSFER FROM THE GENERAL FUND\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause moves money into a fund for stated public purposes.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"CO P137 Sec. 1\",\n          \"quote\": \"SHALL SUPPLEMENT, NOT SUPPLANT, EXISTING FUNDING\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The dedicated split locks spending to listed funds and bars using it to replace existing funding.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"CO P137 Sec. 1\",\n          \"quote\": \"FORTY-SEVEN AND FIVE-TENTHS PERCENT TO THE GREAT OUTDOORS COLORADO TRUST FUND\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause guarantees shares of the retained revenue to named funds.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"CO P137 Sec. 1\",\n          \"quote\": \"LEGISLATIVE COUNCIL STAFF SHALL DETERMINE THE AMOUNT OF WILDFIRE AND CONSERVATION REVENUE\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause requires a public revenue determination by legislative staff.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"CO P137 Sec. 1\",\n          \"quote\": \"FAMILY AFFORDABILITY TAX CREDIT\",\n          \"effect\": \"supports\",\n          \"why\": \"The retained amount is reduced if keeping it would cut the family affordability tax credit.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"CO P137 Sec. 1\",\n          \"quote\": \"MORE CONSERVATION FUNDING IS NEEDED TO REDUCE THE RISK OF WILDFIRE AND CONSERVE AND PROTECT\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause dedicates retained revenue to conservation and wildfire protection.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"CO P137 Sec. 2\",\n          \"quote\": \"THE COLORADO WATER CONSERVATION BOARD CONSTRUCTION FUND\",\n          \"effect\": \"supports\",\n          \"why\": \"A share of the wildfire and water fund goes to a water construction fund.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"CO P137 Sec. 1\",\n      \"question_id\": \"Q2\",\n      \"answer\": \"The measure does not raise the sales-tax rate. It keeps revenue already collected and reduces money otherwise available for refunds or other general spending.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"CO P137 Sec. 1\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"Buyers of sporting goods still pay the existing sales tax. Conservation, wildfire, and outdoor programs receive the dedicated share.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"CO P137 Sec. 1\",\n      \"question_id\": \"Q8\",\n      \"answer\": \"The revenue amount is an estimate from census product codes and later forecasts, so administration depends on those calculations.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"CO P137 Sec. 1\",\n      \"flag_id\": \"F2\",\n      \"quote\": \"NOTWITHSTANDING ANY PROVISION OF LAW TO THE CONTRARY\",\n      \"note\": \"The retention rule overrides contrary law.\"\n    },\n    {\n      \"clause_id\": \"CO P137 Sec. 1\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"BASED ON THE UNITED STATES CENSUS BUREAU 2022 ECONOMIC CENSUS DATA\",\n      \"note\": \"The first-year amount depends on a staff calculation.\"\n    },\n    {\n      \"clause_id\": \"CO P137 Sec. 1\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"COMMENCING ON JULY 1, 2027\",\n      \"note\": \"Retention starts on a stated date.\"\n    },\n    {\n      \"clause_id\": \"CO P137 Sec. 2\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"WITH THE STATE FORESTER TO DETERMINE THE AMOUNT\",\n      \"note\": \"Later splits between funds depend on an official's choice.\"\n    }\n  ]\n}",
+  "parsed": {
+    "measure_id": "CO-2026-P137",
+    "restatements": [
+      {
+        "clause_id": "CO P137 Enacting",
+        "text": "This clause is the enacting statement of the people."
+      },
+      {
+        "clause_id": "CO P137 Sec. 1",
+        "text": "The clause creates a voter-approved retention and dedication of sporting-goods sales-tax revenue."
+      },
+      {
+        "clause_id": "CO P137 Sec. 2",
+        "text": "The clause creates a wildfire and water fund and sets transfers."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "CO P137 Sec. 1",
+            "quote": "WITHOUT RAISING TAXES OR CHANGING THE COST OF SPORTING GOODS AND EQUIPMENT",
+            "effect": "supports",
+            "why": "The clause states that the dedication does not raise taxes or the cost of the goods.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C02",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "CO P137 Sec. 1",
+            "quote": "THE STATE TREASURER SHALL TRANSFER FROM THE GENERAL FUND",
+            "effect": "supports",
+            "why": "The clause moves money into a fund for stated public purposes.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "CO P137 Sec. 1",
+            "quote": "SHALL SUPPLEMENT, NOT SUPPLANT, EXISTING FUNDING",
+            "effect": "conflicts",
+            "why": "The dedicated split locks spending to listed funds and bars using it to replace existing funding.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C74",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "CO P137 Sec. 1",
+            "quote": "FORTY-SEVEN AND FIVE-TENTHS PERCENT TO THE GREAT OUTDOORS COLORADO TRUST FUND",
+            "effect": "supports",
+            "why": "The clause guarantees shares of the retained revenue to named funds.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C75",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C19",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C76",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C20",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "CO P137 Sec. 1",
+            "quote": "LEGISLATIVE COUNCIL STAFF SHALL DETERMINE THE AMOUNT OF WILDFIRE AND CONSERVATION REVENUE",
+            "effect": "supports",
+            "why": "The clause requires a public revenue determination by legislative staff.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C21",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C77",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C78",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "CO P137 Sec. 1",
+            "quote": "FAMILY AFFORDABILITY TAX CREDIT",
+            "effect": "supports",
+            "why": "The retained amount is reduced if keeping it would cut the family affordability tax credit.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "CO P137 Sec. 1",
+            "quote": "MORE CONSERVATION FUNDING IS NEEDED TO REDUCE THE RISK OF WILDFIRE AND CONSERVE AND PROTECT",
+            "effect": "supports",
+            "why": "The clause dedicates retained revenue to conservation and wildfire protection.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "CO P137 Sec. 2",
+            "quote": "THE COLORADO WATER CONSERVATION BOARD CONSTRUCTION FUND",
+            "effect": "supports",
+            "why": "A share of the wildfire and water fund goes to a water construction fund.",
+            "certainty": "stated"
+          }
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "CO P137 Sec. 1",
+        "question_id": "Q2",
+        "answer": "The measure does not raise the sales-tax rate. It keeps revenue already collected and reduces money otherwise available for refunds or other general spending.",
+        "disputed": false
+      },
+      {
+        "clause_id": "CO P137 Sec. 1",
+        "question_id": "Q3",
+        "answer": "Buyers of sporting goods still pay the existing sales tax. Conservation, wildfire, and outdoor programs receive the dedicated share.",
+        "disputed": false
+      },
+      {
+        "clause_id": "CO P137 Sec. 1",
+        "question_id": "Q8",
+        "answer": "The revenue amount is an estimate from census product codes and later forecasts, so administration depends on those calculations.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "CO P137 Sec. 1",
+        "flag_id": "F2",
+        "quote": "NOTWITHSTANDING ANY PROVISION OF LAW TO THE CONTRARY",
+        "note": "The retention rule overrides contrary law."
+      },
+      {
+        "clause_id": "CO P137 Sec. 1",
+        "flag_id": "F3",
+        "quote": "BASED ON THE UNITED STATES CENSUS BUREAU 2022 ECONOMIC CENSUS DATA",
+        "note": "The first-year amount depends on a staff calculation."
+      },
+      {
+        "clause_id": "CO P137 Sec. 1",
+        "flag_id": "F6",
+        "quote": "COMMENCING ON JULY 1, 2027",
+        "note": "Retention starts on a stated date."
+      },
+      {
+        "clause_id": "CO P137 Sec. 2",
+        "flag_id": "F3",
+        "quote": "WITH THE STATE FORESTER TO DETERMINE THE AMOUNT",
+        "note": "Later splits between funds depend on an official's choice."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}

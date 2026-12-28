@@ -1,0 +1,85 @@
+id: la-2026-11
+name: Louisiana, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: la
+  name: Louisiana
+  type: state
+# Each measure file holds the clauses the models read, imported from the enrolled
+# Act linked by the Louisiana Secretary of State. The Secretary of State lists
+# ten proposed constitutional amendments on the November 3, 2026 ballot:
+# Amendment 1 (Act 39), Amendment 2 (Act 273), Amendment 3 (Act 271),
+# Amendment 4 (Act 414), Amendment 5 (Act 606), Amendment 6 (Act 274),
+# Amendment 7 (Act 607), Amendment 8 (Act 277), Amendment 9 (Act 220 of 2025),
+# and Amendment 10 (Act 272). The five May 16, 2026 amendments are a different
+# election and are not included. Parish, municipal, and other local propositions
+# on the November 3 ballot are not included.
+# Ballot labels are the propositions printed in the enrolled Acts and on the
+# Secretary of State list. They are never sent to a model. The Secretary of
+# State summaries are not the legal text and were not used as clauses.
+measures:
+- file: elections/la-2026-11/measures/LA-2026-A1.json
+  code: Amendment 1
+  ballot_label: "Do you support an amendment to allow the surviving spouse of a deceased veteran with a service-connected disability, who receives the additional property tax exemption, to make a one-time transfer of the additional property tax exemption to a subsequent qualifying property? (Effective January 1, 2027) (Amends Article VII, Section 21(K)(1))"
+  jurisdiction: la
+  kind: amendment
+  source_name: Enrolled Act No. 39 of the 2026 Regular Session, Louisiana Legislature
+- file: elections/la-2026-11/measures/LA-2026-A2.json
+  code: Amendment 2
+  ballot_label: "Do you support an amendment to allow a local taxing authority to continue to levy a lower millage rate without losing its ability to adjust to the maximum authorized millage rate from a prior year's reassessment? (Effective January 1, 2027) (Amends Article VII, Section 23(C))"
+  jurisdiction: la
+  kind: amendment
+  source_name: Enrolled Act No. 273 of the 2026 Regular Session, Louisiana Legislature
+- file: elections/la-2026-11/measures/LA-2026-A3.json
+  code: Amendment 3
+  ballot_label: "Do you support an amendment to prohibit a defendant from being released on any post-conviction bail if the defendant is convicted of an aggravated offense against a minor child? (Adds Article I, Section 18(C))"
+  jurisdiction: la
+  kind: amendment
+  source_name: Enrolled Act No. 271 of the 2026 Regular Session, Louisiana Legislature
+- file: elections/la-2026-11/measures/LA-2026-A4.json
+  code: Amendment 4
+  ballot_label: "Do you support an amendment to prohibit a person who has served more than one and one-half terms as governor from being elected as governor for any future term? (Amends Article IV, Section 3(B))"
+  jurisdiction: la
+  kind: amendment
+  source_name: Enrolled Act No. 414 of the 2026 Regular Session, Louisiana Legislature
+- file: elections/la-2026-11/measures/LA-2026-A5.json
+  code: Amendment 5
+  ballot_label: "Do you support an amendment to authorize a state retirement system to apply any nonrecurring state monies it receives to any of its unfunded accrued liability rather than requiring application to its oldest unfunded accrued liability? (Amends Article VII, Section 10(D)(2)(b)(iii))"
+  jurisdiction: la
+  kind: amendment
+  source_name: Enrolled Act No. 606 of the 2026 Regular Session, Louisiana Legislature
+- file: elections/la-2026-11/measures/LA-2026-A6.json
+  code: Amendment 6
+  ballot_label: "Do you support an amendment to authorize parishes and municipalities to extend an additional property tax exemption for property subject to the homestead exemption that is owned and occupied by a person who is at least sixty-five years of age and who qualifies for the special assessment level? (Effective January 1, 2028) (Adds Article VII, Section 21(P))"
+  jurisdiction: la
+  kind: amendment
+  source_name: Enrolled Act No. 274 of the 2026 Regular Session, Louisiana Legislature
+- file: elections/la-2026-11/measures/LA-2026-A7.json
+  code: Amendment 7
+  ballot_label: "Do you support an amendment to allow for the use of public funds by a political subdivision for the purpose of identifying, inventorying, removing or replacing drinking water utility service lines made of or affected by materials as specified or prescribed by the Lead and Copper Rule Improvements of the United States Environmental Protection Agency, promulgated October 30, 2024, or subsequent promulgation, on property owned by utility customers? (Amends Article VII, Section 14)"
+  jurisdiction: la
+  kind: amendment
+  source_name: Enrolled Act No. 607 of the 2026 Regular Session, Louisiana Legislature
+- file: elections/la-2026-11/measures/LA-2026-A8.json
+  code: Amendment 8
+  ballot_label: "Do you support an amendment to prohibit expropriation of property by a foreign adversary or an agent of a foreign adversary? (Amends Article I, Section 4(B)(4))"
+  jurisdiction: la
+  kind: amendment
+  source_name: Enrolled Act No. 277 of the 2026 Regular Session, Louisiana Legislature
+- file: elections/la-2026-11/measures/LA-2026-A9.json
+  code: Amendment 9
+  ballot_label: "Do you support an amendment to increase the maximum amount of income a person may receive and still qualify for the special assessment level for residential property receiving the homestead exemption? (Effective January 1, 2027) (Amends Article VII, Section 18(G)(1)(a)(ii))"
+  jurisdiction: la
+  kind: amendment
+  source_name: Enrolled Act No. 220 of the 2025 Regular Session, Louisiana Legislature
+- file: elections/la-2026-11/measures/LA-2026-A10.json
+  code: Amendment 10
+  ballot_label: "Do you support an amendment to allow property tax exemptions for blighted or derelict properties that have been rehabilitated, and to require the legislature to enact laws providing for administration of these exemptions? (Effective January 1, 2027) (Adds Article VII, Section 21(P))"
+  jurisdiction: la
+  kind: amendment
+  source_name: Enrolled Act No. 272 of the 2026 Regular Session, Louisiana Legislature

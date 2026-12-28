@@ -1,0 +1,170 @@
+# Certified statewide results for Arkansas's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-24 from the Arkansas Secretary of State official results
+# feed linked from the Secretary of State election-results page, and from the
+# Governor's proclamation of the ballot-measure results.
+#
+# The Secretary of State results page names the 2026 General Election &
+# Judicial Runoff as the official results site at arkansas.tally-enr.com.
+# The statewide contest file downloaded from the official results host is
+# marked isOfficial true, version v239, lastUpdated 2026-11-24T13:17:12.6324247Z
+# (November 24, 2026, 7:17 a.m. CT). It reports 2,768 of 2,768 precincts.
+# The matching FullDataFile.json on the same host has the same last-modified
+# time and IsOfficial true. That 55 MB file is identified by hash below and is
+# not stored in the repository. The four statewide issue contests from it are
+# archived.
+#
+# The official file prints FOR and AGAINST, a vote percent, and TotalVotes.
+# FOR plus AGAINST equals TotalVotes on each statewide issue. The 75 county
+# rows sum to those statewide FOR and AGAINST totals. Percents below are the
+# percents the official file prints.
+# Issue No. 1: FOR 598,428 (69.05%), AGAINST 268,196 (30.95%), total 866,624.
+# Issue No. 2: FOR 615,028 (70.77%), AGAINST 254,035 (29.23%), total 869,063.
+# Issue No. 3: FOR 420,406 (49.31%), AGAINST 432,164 (50.69%), total 852,570.
+# Issue No. 4: FOR 475,964 (56.37%), AGAINST 368,381 (43.63%), total 844,345.
+#
+# The Governor's proclamation, dated November 24, 2026, and posted November 30,
+# 2026, states that it is based on the certified tabulation submitted by
+# Secretary of State Cole Jester. It prints the same FOR, AGAINST, and Total
+# figures and declares Issues 1, 2, and 4 adopted and Issue 3 rejected. It does
+# not print a percent. The proclamation's Issue 4 AGAINST figure is printed
+# with a space as "368, 381"; the official results file prints 368,381.
+#
+# Turnout printed on the official statewide file: 1,856,404 registered voters
+# and 895,505 ballots cast (48.24%).
+#
+# Passage: each Issue 1, 2, and 3 resolving clause states that if a majority of
+# the electors voting thereon adopt the amendment, it becomes part of the
+# Constitution. Ark. Const. art. 5, § 1, Majority, as printed in the Secretary
+# of State 2025 election-laws volume, states that any measure submitted to the
+# people takes effect when approved by a majority of the votes cast upon such
+# measure. Ark. Const. art. 19, § 22 still prints that a legislatively proposed
+# amendment becomes part of the Constitution if a majority of the electors
+# voting at such election adopt it. The resolving clauses and the Governor's
+# proclamation apply the greater-FOR-than-AGAINST rule. Act 578, §§ 15-20-1518
+# and 15-20-1519, require a majority of the qualified electors voting on the
+# Issue 4 question. Ark. Code Ann. § 7-9-119(d) requires the Governor to
+# declare each measure adopted or rejected. Issues 1, 2, and 4 have more FOR
+# votes than AGAINST votes. Issue 3 has more AGAINST votes than FOR votes.
+# certified_on below is November 24, 2026.
+
+election_id: ar-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-24
+collected_on: 2026-12-24
+authority: Arkansas Secretary of State; proclamation by the Governor
+certification:
+  officer: Sarah Huckabee Sanders, Governor; certified tabulation submitted by Cole Jester, Secretary of State
+  board: Secretary of State tabulation certified to the Governor
+  document_title: Governor Sanders Declares Results of the November 3rd Ballot Measures
+  press_release_url: https://governor.arkansas.gov/news_post/governor-sanders-declares-results-of-the-november-3rd-ballot-measures/
+  note: The proclamation dated November 24, 2026 declares Issues 1, 2, and 4 adopted and Issue 3 rejected, based on the certified tabulation submitted by the Secretary of State. The official results file is marked official as of November 24, 2026.
+scope: statewide Issues 1 through 4 only; local questions on the same election are not included
+pass_rule: A majority of the votes cast on the measure
+pass_rule_source: Resolving clauses of Issues 1, 2, and 3; Ark. Const. art. 5, § 1, Majority; Act 578 §§ 15-20-1518 and 15-20-1519; Ark. Code Ann. § 7-9-119(d)
+sources:
+  results_page: https://sos.arkansas.gov/elections/research/election-results
+  ballot_text_page: https://sos.arkansas.gov/elections/initiatives-and-referenda/
+  canvass_page: https://results.tally-enr.com/results/arkansas/11b07106-031e-4d7c-911a-d01fb473d6dd/FullDataFile.json
+  pass_rule_page: https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf
+  files:
+    - title: Secretary of State Initiatives and Referenda page
+      url: https://sos.arkansas.gov/elections/initiatives-and-referenda/
+      sha256: ef0bb205cb68a741f28ec191529c7b94139ce8f4957a195e6e4859703e2b1cc9
+      archived: elections/ar-2026-11/sources/initiatives-and-referenda.html
+    - title: Secretary of State Issue No. 1, HJR 1018
+      url: https://sos.arkansas.gov/uploads/elections/Issue_No._1_HJR_1018_of_2026_.pdf_.pdf
+      sha256: a407233628beeaca047d8847d9625fa7871b729bf72abafa4993c5ceb8baee8e
+      archived: elections/ar-2026-11/sources/issue-1-hjr-1018.pdf
+    - title: Secretary of State Issue No. 2, SJR 11
+      url: https://sos.arkansas.gov/uploads/elections/Issue_No._2_SJR_11_of_2026_.pdf
+      sha256: e466c5ebd03fe5e6b4b9ee18397e3725cd6452d9685b59c696361b546e38905e
+      archived: elections/ar-2026-11/sources/issue-2-sjr-11.pdf
+    - title: Secretary of State Issue No. 3, SJR 15
+      url: https://sos.arkansas.gov/uploads/elections/Issue_No._3_SJR_15_of_2026_.pdf
+      sha256: 77bbd722f11c971d70393f056b7a20a6f203484a0993f13ce47810d3063adb9f
+      archived: elections/ar-2026-11/sources/issue-3-sjr-15.pdf
+    - title: Secretary of State Issue No. 4 notice, Act 578
+      url: https://sos.arkansas.gov/uploads/elections/Issue_No._4_Act_578_of_2026_.pdf
+      sha256: 55046ad3bcd40b0297973b1c1154053eb47ca672f3df688105537a7e49601416
+      archived: elections/ar-2026-11/sources/issue-4-act-578-notice.pdf
+    - title: Act 578 of 2025, searchable
+      url: https://webftp.blr.arkansas.gov/Home/FTPDocument?path=ACTS%2F2025R%2FPublic%2FSearchable%2FACT578.pdf
+      sha256: 14eedc61866198937aa2b353c807f82a2c8150755272e1369d028cf3e6975006
+      archived: elections/ar-2026-11/sources/act578-searchable.pdf
+    - title: Act 578 of 2025
+      url: https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT578.pdf
+      sha256: 487560ef9d4a6785aba873189c1cdbcb19e90320b4d0e8e728645e1f74906daa
+      archived: elections/ar-2026-11/sources/act578.pdf
+    - title: Official statewide contest results, November 3, 2026
+      url: https://enr-results-api.totalresults.com/Contest/GetContestResults?cId=arkansas&electionID=11b07106-031e-4d7c-911a-d01fb473d6dd&contestType=Statewide
+      sha256: b34dc2ccf65d018ec331726238eba8fafa6c5f654178d6e12b7b96bd451e30a0
+      archived: elections/ar-2026-11/sources/statewide-contests.json
+    - title: Official FullDataFile.json, statewide issue contests extracted
+      url: https://results.tally-enr.com/results/arkansas/11b07106-031e-4d7c-911a-d01fb473d6dd/FullDataFile.json
+      sha256: 137a79c5316d53c6caade0b4369f9dd01f812aa937a55c30da437ea1e449a8fa
+      archived: elections/ar-2026-11/sources/fulldatafile-statewide-issues.json
+    - title: Governor proclamation of the November 3, 2026 ballot measures
+      url: https://governor.arkansas.gov/news_post/governor-sanders-declares-results-of-the-november-3rd-ballot-measures/
+      sha256: d25c8ff1de3bf96e5ab5d359aa2bed218d64a6d94b31577340d8117f78d0699d
+      archived: elections/ar-2026-11/sources/governor-ballot-measures-proclamation.html
+    - title: Election Laws of Arkansas and Constitution of the State of Arkansas, 2025 Edition
+      url: https://www.sos.arkansas.gov/uploads/elections/Arkansas_Election_Laws_and_Constitution_2025_Edition.pdf
+      sha256: 3e3015d49a0d6ae09a728578c0bdefd2a91437c18de12a7e3c834c2f82d5d833
+      archived: elections/ar-2026-11/sources/arkansas-election-laws-and-constitution-2025.pdf
+    - title: Secretary of State election results page
+      url: https://sos.arkansas.gov/elections/research/election-results
+      sha256: 49157486504a083b116c2e044eb6e51976bbc3bd5e51beeb1edb61733a084390
+      archived: elections/ar-2026-11/sources/sos-election-results.html
+measures:
+  - code: Issue No. 1
+    ballot_title: The Citizens Only Voting Amendment
+    ballot_question: "A Constitutional Amendment to be Known as \"The Citizens Only Voting Amendment\" and Providing That Only a Citizen of the United States Meeting the Qualifications of an Elector Under the Arkansas Constitution May Vote in an Election in this State."
+    yes_votes: 598428
+    no_votes: 268196
+    yes_percent: 69.05
+    no_percent: 30.95
+    total_votes: 866624
+    outcome: approved
+    in_project_election: true
+    measure_id: AR-2026-I1
+    note: The official results file prints FOR ISSUE NO. 1 598,428 (69.05%) and AGAINST ISSUE NO. 1 268,196 (30.95%), TotalVotes 866,624, 2,768 of 2,768 precincts. The 75 county rows sum to those FOR and AGAINST totals. The Governor declared Issue No. 1 adopted. yes_votes is FOR. no_votes is AGAINST.
+  - code: Issue No. 2
+    ballot_title: Right to keep and bear arms
+    ballot_question: "A Constitutional Amendment to Amend Arkansas Constitution, Article 2, § 5, to Protect the Right to Keep and Bear Arms."
+    yes_votes: 615028
+    no_votes: 254035
+    yes_percent: 70.77
+    no_percent: 29.23
+    total_votes: 869063
+    outcome: approved
+    in_project_election: true
+    measure_id: AR-2026-I2
+    note: The official results file prints FOR ISSUE NO. 2 615,028 (70.77%) and AGAINST ISSUE NO. 2 254,035 (29.23%), TotalVotes 869,063, 2,768 of 2,768 precincts. The 75 county rows sum to those FOR and AGAINST totals. The Governor declared Issue No. 2 adopted. yes_votes is FOR. no_votes is AGAINST.
+  - code: Issue No. 3
+    ballot_title: Economic development districts
+    ballot_question: "A Constitutional Amendment Concerning Economic Development in the State of Arkansas; and Authorizing the General Assembly to Provide for the Creation of Economic Development Districts Within Cities, Counties, or Cooperative Areas to Promote Economic Development Within the Economic Development District."
+    yes_votes: 420406
+    no_votes: 432164
+    yes_percent: 49.31
+    no_percent: 50.69
+    total_votes: 852570
+    outcome: rejected
+    in_project_election: true
+    measure_id: AR-2026-I3
+    note: The official results file prints FOR ISSUE NO. 3 420,406 (49.31%) and AGAINST ISSUE NO. 3 432,164 (50.69%), TotalVotes 852,570, 2,768 of 2,768 precincts. The 75 county rows sum to those FOR and AGAINST totals. The Governor declared Issue No. 3 rejected. yes_votes is FOR. no_votes is AGAINST.
+  - code: Issue No. 4
+    ballot_title: Arkansas Water, Waste Disposal, and Pollution Abatement Facilities Financing Act of 2025
+    ballot_question: "Shall the Arkansas Natural Resources Commission be authorized to issue general obligation bonds under the authority of the Arkansas Water, Waste Disposal, and Pollution Abatement Facilities Financing Act of 2025, for the financing and refinancing of the development of water, waste disposal, water pollution control, abatement and prevention, drainage, irrigation, flood control, and wetlands and aquatic resources projects to serve the citizens of the State of Arkansas, in total principal amount not to exceed five hundred million dollars ($500,000,000), with no more than one hundred sixty-five million dollars ($165,000,000) in total principal amount of such bonds to be issued to finance and refinance the development of irrigation facilities, in series from time to time in principal amounts not to exceed, without prior approval of the General Assembly, sixty million dollars ($60,000,000) in any two-year period beginning on July 1 of each odd-numbered year, which bonds shall be secured by a pledge of the full faith and credit of the State of Arkansas?"
+    yes_votes: 475964
+    no_votes: 368381
+    yes_percent: 56.37
+    no_percent: 43.63
+    total_votes: 844345
+    outcome: approved
+    in_project_election: true
+    measure_id: AR-2026-I4
+    note: The official results file prints FOR ISSUE NO. 4 475,964 (56.37%) and AGAINST ISSUE NO. 4 368,381 (43.63%), TotalVotes 844,345, 2,768 of 2,768 precincts. The 75 county rows sum to those FOR and AGAINST totals. The Governor declared Issue No. 4 adopted. yes_votes is FOR. no_votes is AGAINST.

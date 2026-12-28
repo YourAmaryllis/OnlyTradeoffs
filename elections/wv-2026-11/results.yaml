@@ -1,0 +1,70 @@
+# Official statewide results for West Virginia's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Secretary of State 2026 General Election Results
+# files. The Secretary of State elections page links those results. The summary
+# CSV prints Amendment No. 1 FOR and AGAINST, with 55 of 55 areas reporting.
+# The results site last updated those files on 2026-12-14. The files do not print
+# the word "certified" or a certification date. A Secretary of State certification
+# release for this general election was not found on sos.wv.gov.
+#
+# FOR and AGAINST votes sum to 430,394. The CSV percents are 79.54 and 20.46.
+# The same CSV prints 1,210,385 registered voters and 465,425 ballots cast.
+# County rows in the detail XML sum to the same FOR and AGAINST totals:
+# 55 counties, 1,642 precincts, FOR 342,330, AGAINST 88,064.
+#
+# West Virginia Constitution Article XIV, Section 2: if a majority of the
+# qualified voters voting on the question ratify the amendment, it is in force
+# from the time of ratification. FOR received more votes than AGAINST.
+
+election_id: wv-2026-11
+election_date: 2026-11-03
+status: official
+certified_on: null
+collected_on: 2026-12-23
+authority: West Virginia Secretary of State
+certification:
+  officer: Kris Warner, Secretary of State
+  document_title: 2026 General Election Results
+  note: The Secretary of State elections page links these results. The archived summary files were last updated on December 14, 2026, at 4:47 p.m. Eastern. They do not print a certification date. The vote totals below are the totals in those files.
+scope: statewide constitutional amendment only; county and local questions are not included
+pass_rule: A majority of the qualified voters voting on the question
+pass_rule_source: West Virginia Constitution Article XIV, Section 2
+sources:
+  results_page: https://sos.wv.gov/elections
+  results_site: https://results.enr.clarityelections.com/WV/127496/web.345435/#/summary
+  ballot_text_page: https://sos.wv.gov/article/secretary-warner-issues-public-notice-proposed-amendment-west-virginia-constitution-will
+  pass_rule_page: https://www.wvlegislature.gov/WVCODE/WV_CON.cfm
+  files:
+    - title: 2026 General Election Results summary CSV
+      url: https://results.enr.clarityelections.com/WV/127496/387804/reports/summary.zip
+      sha256: 495724196b432ec59f28b9b83a375d8c8b8e0649b9ca37aed6d5cbe98c6cde7e
+      last_modified: 2026-12-14T21:46:03Z
+      archived: elections/wv-2026-11/sources/2026-general-election-results-summary.zip
+    - title: 2026 General Election Results summary JSON
+      url: https://results.enr.clarityelections.com/WV/127496/387804/json/en/summary.json
+      sha256: 5577bc124e627b5c94383bcfe3f6b9c7ad94f2a300f379493f0f2a85eaa762de
+      last_modified: 2026-12-14T21:46:13Z
+      archived: elections/wv-2026-11/sources/2026-general-election-results-summary.json
+    - title: 2026 General Election Results election settings
+      url: https://results.enr.clarityelections.com/WV/127496/387804/json/en/electionsettings.json
+      sha256: c2a567f79fabdedb13b2bdbf8fd7dced1c7e56d1a82346b304d1b660af1eda7a
+      last_modified: 2026-12-14T21:47:03Z
+      archived: elections/wv-2026-11/sources/2026-general-election-results-electionsettings.json
+    - title: 2026 General Election Results detail XML
+      url: https://results.enr.clarityelections.com/WV/127496/387804/reports/detailxml.zip
+      sha256: a433922456d9ef29b2e5397124264d9c6a6537dc10a60e0f25ad135df78d5870
+      archived: elections/wv-2026-11/sources/2026-general-election-results-detailxml.zip
+measures:
+  - code: Amendment No. 1
+    ballot_title: Amendment No. 1: Citizenship Requirement to Vote in West Virginia Elections Amendment
+    yes_votes: 342330
+    no_votes: 88064
+    yes_percent: 79.54
+    no_percent: 20.46
+    total_votes: 430394
+    outcome: approved
+    in_project_election: true
+    measure_id: WV-2026-A1
+    note: The results files label the two choices FOR and AGAINST. yes_votes is FOR. no_votes is AGAINST.

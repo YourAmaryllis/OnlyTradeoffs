@@ -1,6 +1,6 @@
 # Only Tradeoffs
 
-Evaluates the official text of US ballot measures clause by clause against a fixed, label-free list of concerns, and shows for every concern whether the text supports it, conflicts with it, or both, with the exact words. It also shows who funds, supports, and opposes each measure, kept apart from the text analysis. No verdicts, no scores, no recommendations. Official evaluation is an offline batch on one pinned Grok model (`grok-4.7`) through the xAI API, three seeds. The public site is static and never calls a model. Everything needed to rerun an evaluation is published.
+Evaluates the official text of US ballot measures clause by clause against a fixed, label-free list of concerns, and shows for every concern whether the text supports it, conflicts with it, or both, with the exact words. It also shows who funds, supports, and opposes each measure, kept apart from the text analysis. Those funders come from official campaign-finance filings, collected separately from the model evaluation. The official model never receives them. How to collect them is in `tools/CAMPAIGN_COLLECTION.md`. No verdicts, no scores, no recommendations. Official evaluation is an offline batch on one pinned Grok model (`grok-4.7`) through the xAI API, three seeds. The public site is static and never calls a model. Everything needed to rerun an evaluation is published.
 
 Start with `DESIGN.md`.
 
@@ -26,8 +26,10 @@ python3 tools/coverage_audit.py research           # research/coverage-audit.md
 python3 tools/build_concerns.py                     # concerns/v1-draft.yaml
 python3 tools/build_prompt.py <measure.json> --seed 1 [--paste]
 python3 tools/validate_output.py <measure.json> <output.json>
-python3 tools/run_eval.py <measure.json>            # official: xAI API, grok-4.7, 3 seeds
+python3 tools/run_eval.py <measure.json>            # official default: xAI API, grok-4.7, 3 seeds
 python3 tools/pipeline.py run <election-id>         # same official target, every measure
+python3 tools/run_eval.py <measure.json> --provider grokbuild --model grok-4.7 --reply reply.json
+# grokbuild reads a JSON file a Grok Build worker already wrote. It does not call an API.
 python3 tools/run_batch.py <measures...> --jobs 6
 python3 tools/bias_check.py expand | compare
 python3 tools/build_portable.py                     # dist/portable/

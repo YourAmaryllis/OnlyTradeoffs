@@ -1,0 +1,163 @@
+# Certified statewide results for Montana's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Montana Secretary of State canvass titled
+# "2026 STATEWIDE GENERAL ELECTION CANVASS". The canvass prints Yes and No by
+# county and a statewide Total for each measure. It does not print a percent
+# for CI-132, CI-133, or I-194. yes_percent and no_percent are omitted because
+# the canvass does not print them.
+#
+# Statewide totals printed on the canvass:
+# CI-132 Yes 328,131 No 152,897. Yes plus No is 481,028.
+# CI-133 Yes 308,582 No 163,205. Yes plus No is 471,787.
+# I-194 Yes 307,109 No 161,339. Yes plus No is 468,448.
+# The 56 county Yes and No rows on the canvass sum to those printed totals.
+#
+# The canvass voting-information page prints Total 728 precincts, 808,939
+# registered voters, 494,042 votes cast, and 61.07 percent turnout. It does not
+# print undervotes or overvotes for the three measures.
+#
+# The Secretary of State results site prints the same Yes and No totals. Its
+# home page prints "Results last updated: 12/10/2026 12:06:14 PM MT". Each
+# measure page prints Precincts Fully: 727 / 728. The same site prints
+# statewide precincts fully reported as 728 and still carries a write-in
+# disclaimer that calls some write-in figures unofficial. The canvass, not that
+# results page, is the certified source used here.
+#
+# The archived canvass PDF does not print a certification date or a signature
+# block. MCA 13-15-502 requires the board of state canvassers to meet within
+# 27 days after the election. Twenty-seven days after November 3, 2026 is
+# November 30, 2026. certified_on below uses that statutory outer date. An
+# Internet Archive snapshot of the canvass PDF is timestamped December 3, 2026,
+# so the canvass file existed by that date. No separate signed proclamation
+# PDF was archived.
+#
+# Passage:
+# Constitutional initiatives CI-132 and CI-133: Montana Constitution Article
+# XIV, Section 9. If approved by a majority voting thereon, the amendment
+# becomes part of the constitution.
+# Statutory initiative I-194: MCA 13-27-503. The secretary of state files a
+# statement of the canvass giving the votes for and against each statewide
+# ballot issue and the effective date of each issue approved by a majority of
+# those voting on the issue. MCA 13-15-507: the board shall proclaim the
+# adoption or rejection of ballot issues.
+# Each Yes total is more than half of Yes plus No.
+#
+# Effective dates, from the measure text and MCA 13-27-105:
+# CI-132 states no effective date. Article XIV, Section 9, and MCA 13-27-105(2)
+# make an approved constitutional initiative effective July 1 following
+# approval, unless the amendment provides otherwise. That date is July 1, 2027.
+# CI-133 Section 3: effective on approval by the electorate.
+# I-194 Section 14: effective January 1, 2027. MCA 13-27-105(1) says a
+# statutory initiative that delegates rulemaking authority is effective no
+# sooner than October 1 following approval. January 1, 2027 is after
+# October 1, 2026.
+
+election_id: mt-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-30
+collected_on: 2026-12-23
+authority: Montana Secretary of State
+certification:
+  officer: Montana Secretary of State, as secretary of the board of state canvassers
+  board: Board of state canvassers (state auditor, superintendent of public instruction, and attorney general)
+  document_title: 2026 STATEWIDE GENERAL ELECTION CANVASS
+  press_release_url: https://sosmt.gov/docs/31/post-election/78074/2026-general-election-state-canvass
+  note: The archived canvass is headed MONTANA SECRETARY OF STATE and 2026 STATEWIDE GENERAL ELECTION CANVASS. It prints county Yes and No rows and a statewide Total for CI-132, CI-133, and I-194. The PDF does not print a meeting date. MCA 13-15-502 requires the board to meet within 27 days after the election, which is November 30, 2026. MCA 13-15-507 requires the board to proclaim adoption or rejection of ballot issues. The Secretary of State results site prints the same measure totals and a last-updated stamp of December 10, 2026, 12:06:14 PM MT.
+scope: statewide ballot issues only; judicial retention questions and other contests on the same canvass are not included
+pass_rule: A majority voting on the issue. Constitutional initiatives pass if approved by a majority voting thereon. Statewide ballot issues are approved by a majority of those voting on the issue.
+pass_rule_source: Montana Constitution Article XIV, Section 9; MCA 13-27-503; MCA 13-15-507
+sources:
+  results_page: https://electionresults.mt.gov/ResultsSW.aspx?type=BQ
+  ballot_text_page: https://sosmt.gov/elections/vip/
+  canvass_page: https://sosmt.gov/docs/31/post-election/78074/2026-general-election-state-canvass
+  pass_rule_page: https://mca.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html
+  files:
+    - title: 2026 Statewide General Election Canvass
+      url: https://sosmt.gov/wp-content/uploads/wpfd/preview_files/2026-General-Election-State-Canvass(da3adaf606ca4192b8d335998841e8e5).pdf
+      sha256: 38df9892b8fc1903b6dc0a155c65847f01b94c4c2a878055af61f1d33d166188
+      archived: elections/mt-2026-11/sources/2026-general-election-state-canvass.pdf
+    - title: Secretary of State ballot-question results page
+      url: https://electionresults.mt.gov/ResultsSW.aspx?type=BQ
+      sha256: 430025a9c0263aaa9ad2661fa79f2ebc6a0c1bada783df675a9286b344aa02e7
+      archived: elections/mt-2026-11/sources/electionresults-ballot-questions.html
+    - title: Secretary of State results home page
+      url: https://electionresults.mt.gov/
+      sha256: d986e33a303fdc4b7d7f62f44614557489cfa3605368f40151e72e9a1645d31d
+      archived: elections/mt-2026-11/sources/electionresults-home.html
+    - title: Secretary of State county ballot-question results page
+      url: https://electionresults.mt.gov/ResultsSW.aspx?type=BQ
+      sha256: bde9a1ba17f33e1f2102af48c60a164884909b9644e8c5a37e1fa5e4b36f3f55
+      archived: elections/mt-2026-11/sources/electionresults-ballot-questions-county.html
+    - title: CI-132 ballot language and complete text
+      url: https://sosmt.gov/wp-content/uploads/wpfd/preview_files/CI-132(3a70e31b2fe58baa619ffb1d9b23c8ff).pdf
+      sha256: 3a0da0af08f6197d4f6224bed60ba97b2a46fe2a386e1f573052dff36b2c1f92
+      archived: elections/mt-2026-11/sources/ci-132-ballot-language.pdf
+    - title: CI-133 ballot language and complete text
+      url: https://sosmt.gov/wp-content/uploads/wpfd/preview_files/CI-133(ba9d97da675a9f26f24b5f9e333b35b7).pdf
+      sha256: fe9a5389f8370ce5d48eaf7aae602d3e7ed0132026e3dc3dd56ffc4f0b581169
+      archived: elections/mt-2026-11/sources/ci-133-ballot-language.pdf
+    - title: I-194 ballot language and complete text
+      url: https://sosmt.gov/wp-content/uploads/wpfd/preview_files/I-194(d4249530242056d948420c5212f6f750).pdf
+      sha256: ddc232c3ae1ca964a9ad328cbdec24ba6bd8e4b80fbc0a8d7f41fa97ed5bd197
+      archived: elections/mt-2026-11/sources/i-194-ballot-language.pdf
+    - title: Montana Constitution Article XIV, Section 9
+      url: https://mca.legmt.gov/bills/mca/title_0000/article_0140/part_0010/section_0090/0000-0140-0010-0090.html
+      sha256: 64f25b7477e765c0ff8955b5c02044c7684c411f30ca107e92cf0e00ed6563b9
+      archived: elections/mt-2026-11/sources/montana-constitution-article-xiv-section-9.html
+    - title: Montana Constitution Article III, Section 4
+      url: https://mca.legmt.gov/bills/mca/title_0000/article_0030/part_0010/section_0040/0000-0030-0010-0040.html
+      sha256: 343b5f7ebce9c2b5525b6ec3ff0e7dc53c4aa0a784f6188abc08c0abb884d986
+      archived: elections/mt-2026-11/sources/montana-constitution-article-iii-section-4.html
+    - title: MCA 13-27-503, Determination of result of election
+      url: https://mca.legmt.gov/bills/mca/title_0130/chapter_0270/part_0050/section_0030/0130-0270-0050-0030.html
+      sha256: fe0ef146a1e11dc203ac260760b3e3cc3d4a39ebf8578986ac6cf241d60ede9a
+      archived: elections/mt-2026-11/sources/mca-13-27-503.html
+    - title: MCA 13-27-105, Effective date of statewide initiative and statewide referendum issues
+      url: https://mca.legmt.gov/bills/mca/title_0130/chapter_0270/part_0010/section_0050/0130-0270-0010-0050.html
+      sha256: a04b88eda1e5308d8f3d32027e6471eb4c71243171417db9005b34d281b81c7a
+      archived: elections/mt-2026-11/sources/mca-13-27-105.html
+    - title: MCA 13-15-502, Composition and meeting of board of state canvassers
+      url: https://mca.legmt.gov/bills/mca/title_0130/chapter_0150/part_0050/section_0020/0130-0150-0050-0020.html
+      sha256: 90fed23ea0eb3c2805c2e6072e8521228cff19af5d7be5257ea622e3fc9e949d
+      archived: elections/mt-2026-11/sources/mca-13-15-502.html
+    - title: MCA 13-15-507, Declaration, proclamation, and certification of results
+      url: https://mca.legmt.gov/bills/mca/title_0130/chapter_0150/part_0050/section_0070/0130-0150-0050-0070.html
+      sha256: 201e83b94d9a1c6865f0dbfbdae73b807e309e68d56a9db0c2e4ec276427530c
+      archived: elections/mt-2026-11/sources/mca-13-15-507.html
+measures:
+  - code: CI-132
+    ballot_title: "CI-132 CONSTITUTIONAL INITIATIVE NO. 132"
+    ballot_question: "CI-132 amends the Montana Constitution to require that judicial elections remain nonpartisan."
+    yes_votes: 328131
+    no_votes: 152897
+    total_votes: 481028
+    ballots_cast: 494042
+    outcome: approved
+    in_project_election: true
+    measure_id: MT-2026-CI132
+    note: The canvass labels the choices Yes and No and prints Yes 328,131 and No 152,897. It does not print a percent. total_votes is Yes plus No. ballots_cast is the canvass total of votes cast, 494,042. Yes is a majority of those voting thereon. The amendment states no effective date, so Article XIV, Section 9, and MCA 13-27-105(2) make it effective July 1, 2027, unless a later official statement sets another date.
+  - code: CI-133
+    ballot_title: "CI-133 CONSTITUTIONAL INITIATIVE NO. 133"
+    ballot_question: "The Montana constitution reserves to the people the powers of initiative and referendum. CI-133 amends the constitution to secure this fundamental right from interference by the government."
+    yes_votes: 308582
+    no_votes: 163205
+    total_votes: 471787
+    ballots_cast: 494042
+    outcome: approved
+    in_project_election: true
+    measure_id: MT-2026-CI133
+    note: The canvass labels the choices Yes and No and prints Yes 308,582 and No 163,205. It does not print a percent. total_votes is Yes plus No. ballots_cast is the canvass total of votes cast, 494,042. Yes is a majority of those voting thereon. Section 3 of the amendment states that it is effective on approval by the electorate.
+  - code: I-194
+    ballot_title: "I-194 INITIATIVE NO. 194"
+    ballot_question: "I-194, if passed, limits the powers of artificial persons to those powers necessary or convenient as provided by law."
+    yes_votes: 307109
+    no_votes: 161339
+    total_votes: 468448
+    ballots_cast: 494042
+    outcome: approved
+    in_project_election: true
+    measure_id: MT-2026-I194
+    note: The canvass labels the choices Yes and No and prints Yes 307,109 and No 161,339. It does not print a percent. total_votes is Yes plus No. ballots_cast is the canvass total of votes cast, 494,042. Yes is a majority of those voting on the issue. Section 14 states that, if approved, the act is effective January 1, 2027.

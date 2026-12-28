@@ -1,0 +1,622 @@
+{
+  "manifest": {
+    "measure_id": "MI-2026-P1",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 3,
+    "concern_order": [
+      "C73",
+      "C81",
+      "C76",
+      "C22",
+      "C34",
+      "C30",
+      "C39",
+      "C41",
+      "C05",
+      "C29",
+      "C13",
+      "C51",
+      "C68",
+      "C54",
+      "C14",
+      "C45",
+      "C74",
+      "C36",
+      "C71",
+      "C40",
+      "C10",
+      "C17",
+      "C11",
+      "C83",
+      "C38",
+      "C50",
+      "C75",
+      "C46",
+      "C27",
+      "C19",
+      "C67",
+      "C12",
+      "C26",
+      "C80",
+      "C53",
+      "C06",
+      "C20",
+      "C64",
+      "C78",
+      "C31",
+      "C77",
+      "C23",
+      "C48",
+      "C33",
+      "C65",
+      "C16",
+      "C61",
+      "C52",
+      "C03",
+      "C32",
+      "C43",
+      "C09",
+      "C04",
+      "C79",
+      "C37",
+      "C01",
+      "C70",
+      "C56",
+      "C59",
+      "C49",
+      "C47",
+      "C08",
+      "C35",
+      "C63",
+      "C18",
+      "C44",
+      "C55",
+      "C60",
+      "C21",
+      "C24",
+      "C58",
+      "C28",
+      "C69",
+      "C02",
+      "C07",
+      "C72",
+      "C66",
+      "C82",
+      "C42",
+      "C15",
+      "C57",
+      "C62",
+      "C25"
+    ],
+    "sha256": {
+      "measure": "c0fa8b50f3a5ddaf100340b54689ae316988a335b14734c8e0b31702313aa61f",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "6b281b689bb16c1e2a3caad3bb6447468e9698df78f3ee0fb5dc1f74b6981d24"
+    }
+  },
+  "prompt_file": "MI-2026-P1.run3.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T05:46:29.756271+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"MI-2026-P1\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"MI P1 title\",\n      \"text\": \"The title calls the measure a proposal to convene a constitutional convention that would draft a general revision of the state constitution.\"\n    },\n    {\n      \"clause_id\": \"MI P1 question\",\n      \"text\": \"Voters are asked whether elected delegates shall meet in 2027, draft a general revision of the State Constitution, and present that revision to the state's voters to approve or reject.\"\n    }\n  ],\n  \"values\": [\n    {\"value_id\": \"C01\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C02\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C03\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C73\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C04\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C05\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C06\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C74\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C07\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C08\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C09\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C10\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C11\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C12\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C13\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C14\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C15\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C16\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C17\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C18\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C75\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C19\", \"result\": \"supports\", \"evidence\": [\n      {\"clause_id\": \"MI P1 question\", \"quote\": \"a convention of elected delegates\", \"effect\": \"supports\", \"why\": \"The revision would be drafted by elected delegates rather than by an appointed body.\", \"certainty\": \"stated\"},\n      {\"clause_id\": \"MI P1 question\", \"quote\": \"the state’s voters for their approval or rejection\", \"effect\": \"supports\", \"why\": \"The drafted revision is submitted to the state's voters for approval or rejection.\", \"certainty\": \"stated\"}\n    ]},\n    {\"value_id\": \"C76\", \"result\": \"conflicts\", \"evidence\": [\n      {\"clause_id\": \"MI P1 question\", \"quote\": \"a convention of elected delegates\", \"effect\": \"conflicts\", \"why\": \"The revision would be drafted by elected delegates rather than by an appointed body.\", \"certainty\": \"stated\"},\n      {\"clause_id\": \"MI P1 question\", \"quote\": \"the state’s voters for their approval or rejection\", \"effect\": \"conflicts\", \"why\": \"The drafted revision is submitted to the state's voters for approval or rejection.\", \"certainty\": \"stated\"}\n    ]},\n    {\"value_id\": \"C20\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C21\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C77\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C22\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C23\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C78\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C24\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C25\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C26\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C27\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C28\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C29\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C30\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C31\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C32\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C33\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C34\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C35\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C36\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C37\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C38\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C39\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C40\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C41\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C42\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C43\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C79\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C44\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C45\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C68\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C80\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C46\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C47\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C81\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C48\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C67\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C49\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C66\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C50\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C51\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C71\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C52\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C53\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C54\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C55\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C56\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C57\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C58\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C59\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C60\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C61\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C72\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C62\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C69\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C82\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C70\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C83\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C63\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C64\", \"result\": \"none\", \"evidence\": []},\n    {\"value_id\": \"C65\", \"result\": \"none\", \"evidence\": []}\n  ],\n  \"analysis\": [\n    {\"clause_id\": \"MI P1 question\", \"question_id\": \"Q1\", \"answer\": \"Current law was not provided. The question asks whether elected delegates shall convene in 2027 and draft a general revision for the state's voters to approve or reject.\", \"disputed\": false},\n    {\"clause_id\": \"MI P1 question\", \"question_id\": \"Q6\", \"answer\": \"The question places drafting with elected delegates and the final decision with the state's voters.\", \"disputed\": false},\n    {\"clause_id\": \"MI P1 title\", \"question_id\": \"Q9\", \"answer\": \"The title proposes convening a convention. The question provides that a drafted revision is presented for approval or rejection. The text states no sunset date for the question.\", \"disputed\": false}\n  ],\n  \"flags\": [\n    {\"clause_id\": \"MI P1 question\", \"flag_id\": \"F6\", \"quote\": \"convened in 2027\", \"note\": \"The only date in the question is the year 2027.\"},\n    {\"clause_id\": \"MI P1 title\", \"flag_id\": \"F1\", \"quote\": \"general revision of the state constitution\", \"note\": \"General revision is used and is not defined in the title.\"},\n    {\"clause_id\": \"MI P1 question\", \"flag_id\": \"F5\", \"quote\": \"draft a general revision of the State Constitution\", \"note\": \"The measure text contains no severability clause.\"}\n  ]\n}\n",
+  "parsed": {
+    "measure_id": "MI-2026-P1",
+    "restatements": [
+      {
+        "clause_id": "MI P1 title",
+        "text": "The title calls the measure a proposal to convene a constitutional convention that would draft a general revision of the state constitution."
+      },
+      {
+        "clause_id": "MI P1 question",
+        "text": "Voters are asked whether elected delegates shall meet in 2027, draft a general revision of the State Constitution, and present that revision to the state's voters to approve or reject."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C02",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C75",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C19",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "MI P1 question",
+            "quote": "a convention of elected delegates",
+            "effect": "supports",
+            "why": "The revision would be drafted by elected delegates rather than by an appointed body.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MI P1 question",
+            "quote": "the state’s voters for their approval or rejection",
+            "effect": "supports",
+            "why": "The drafted revision is submitted to the state's voters for approval or rejection.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C76",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "MI P1 question",
+            "quote": "a convention of elected delegates",
+            "effect": "conflicts",
+            "why": "The revision would be drafted by elected delegates rather than by an appointed body.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "MI P1 question",
+            "quote": "the state’s voters for their approval or rejection",
+            "effect": "conflicts",
+            "why": "The drafted revision is submitted to the state's voters for approval or rejection.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C20",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C21",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C77",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C78",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "MI P1 question",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The question asks whether elected delegates shall convene in 2027 and draft a general revision for the state's voters to approve or reject.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MI P1 question",
+        "question_id": "Q6",
+        "answer": "The question places drafting with elected delegates and the final decision with the state's voters.",
+        "disputed": false
+      },
+      {
+        "clause_id": "MI P1 title",
+        "question_id": "Q9",
+        "answer": "The title proposes convening a convention. The question provides that a drafted revision is presented for approval or rejection. The text states no sunset date for the question.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "MI P1 question",
+        "flag_id": "F6",
+        "quote": "convened in 2027",
+        "note": "The only date in the question is the year 2027."
+      },
+      {
+        "clause_id": "MI P1 title",
+        "flag_id": "F1",
+        "quote": "general revision of the state constitution",
+        "note": "General revision is used and is not defined in the title."
+      },
+      {
+        "clause_id": "MI P1 question",
+        "flag_id": "F5",
+        "quote": "draft a general revision of the State Constitution",
+        "note": "The measure text contains no severability clause."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}

@@ -1,0 +1,28 @@
+id: hi-2026-11
+name: Hawaii, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: hi
+  name: Hawaii
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# official source in sources/ (Senate Bill 121 and Senate Bill 3219 HD3 CD1,
+# which print the proposed constitutional text submitted to the voters).
+measures:
+- file: elections/hi-2026-11/measures/HI-2026-Q1.json
+  code: Question 1
+  ballot_label: "Shall the Constitution of the State of Hawaii be amended to allow the Senate more time to consider and act on the appointments of justices and judges, by increasing the timeframe from thirty days to sixty days for appointments made between April 1 and December 31 when the senate is not in regular session or is about to adjourn the regular session?"
+  jurisdiction: hi
+  kind: amendment
+  source_name: Senate Bill 121, Hawaii State Legislature, 2025
+- file: elections/hi-2026-11/measures/HI-2026-Q2.json
+  code: Question 2
+  ballot_label: "Shall the Hawaii State Constitution be amended to direct the legislature to authorize the counties to issue resilient infrastructure for shelter and equity bonds to fund public improvements in designated districts, repaid solely by future growth in property tax revenues within those districts, not by increasing real property tax rates, where such bonds are excluded from the counties’ debt limit and are subject to accountability and oversight requirements as may be provided by law?"
+  jurisdiction: hi
+  kind: amendment
+  source_name: Senate Bill 3219 HD3 CD1, Hawaii State Legislature, 2026

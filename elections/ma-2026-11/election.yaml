@@ -1,0 +1,76 @@
+id: ma-2026-11
+name: Massachusetts, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: ma
+  name: Massachusetts
+  type: state
+# Each measure file holds the clauses the models read. The Secretary of the
+# Commonwealth lists nine binding statewide questions for the November 3, 2026
+# State Election: Questions 1-8 are laws proposed by initiative petition, and
+# Question 9 is a referendum on an existing law. Non-binding public-policy
+# questions and local questions on the same ballot are not included.
+# Clauses come from the full text printed in the official 2026 Information for
+# Voters booklet, not from the Attorney General summaries or the campaign
+# arguments. Ballot labels are the official question titles from that booklet.
+# They are never sent to a model.
+measures:
+- file: elections/ma-2026-11/measures/MA-2026-Q1.json
+  code: Question 1
+  ballot_label: Expanding the Public Records Law
+  jurisdiction: ma
+  kind: initiative
+  source_name: 2026 Information for Voters, Question 1 full text of the proposed law
+- file: elections/ma-2026-11/measures/MA-2026-Q2.json
+  code: Question 2
+  ballot_label: Collective Bargaining for CPCS Employees
+  jurisdiction: ma
+  kind: initiative
+  source_name: 2026 Information for Voters, Question 2 full text of the proposed law
+- file: elections/ma-2026-11/measures/MA-2026-Q3.json
+  code: Question 3
+  ballot_label: State Primary Elections
+  jurisdiction: ma
+  kind: initiative
+  source_name: 2026 Information for Voters, Question 3 full text of the proposed law
+- file: elections/ma-2026-11/measures/MA-2026-Q4.json
+  code: Question 4
+  ballot_label: Election Day Registration
+  jurisdiction: ma
+  kind: initiative
+  source_name: 2026 Information for Voters, Question 4 full text of the proposed law
+- file: elections/ma-2026-11/measures/MA-2026-Q5.json
+  code: Question 5
+  ballot_label: State Revenue Limit & Rebate
+  jurisdiction: ma
+  kind: initiative
+  source_name: 2026 Information for Voters, Question 5 full text of the proposed law
+- file: elections/ma-2026-11/measures/MA-2026-Q6.json
+  code: Question 6
+  ballot_label: Natural Resource Conservation Fund
+  jurisdiction: ma
+  kind: initiative
+  source_name: 2026 Information for Voters, Question 6 full text of the proposed law
+- file: elections/ma-2026-11/measures/MA-2026-Q7.json
+  code: Question 7
+  ballot_label: Single Family Homes
+  jurisdiction: ma
+  kind: initiative
+  source_name: 2026 Information for Voters, Question 7 full text of the proposed law
+- file: elections/ma-2026-11/measures/MA-2026-Q8.json
+  code: Question 8
+  ballot_label: Prohibit Retail Sale of Adult Recreational Use Marijuana
+  jurisdiction: ma
+  kind: initiative
+  source_name: 2026 Information for Voters, Question 8 full text of the proposed law
+- file: elections/ma-2026-11/measures/MA-2026-Q9.json
+  code: Question 9
+  ballot_label: Firearms Regulation
+  jurisdiction: ma
+  kind: referendum
+  source_name: 2026 Information for Voters, Question 9 full text of the existing law

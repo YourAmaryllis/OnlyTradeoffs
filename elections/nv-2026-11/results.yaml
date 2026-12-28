@@ -1,0 +1,118 @@
+# Certified statewide results for Nevada's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the State of Nevada 2026 Official General Election
+# Returns. The cover states that this is the official abstract of the votes cast
+# at the November 3, 2026 General Election, as canvassed by the Justices of the
+# Supreme Court on Tuesday, November 24, 2026, Carson City, Nevada. The
+# Secretary of State certification page states that Francisco V. Aguilar
+# certifies the abstract as true and correct. The last page is the Supreme Court
+# certificate, dated the 24th day of November, 2026.
+#
+# The canvass prints Yes, No, a percent, and county votes for each statewide
+# question. County rows for the 17 counties sum to the printed statewide totals.
+# Question 6: Yes 678,152 (63.57%), No 388,571 (36.43%), Yes plus No 1,066,723.
+# Question 7: Yes 667,463 (62.14%), No 406,720 (37.86%), Yes plus No 1,074,183.
+# The percents below are the percents the canvass prints.
+#
+# The canvass footnote says percentages use received counts and are rounded
+# independently. The turnout page prints 2,103,563 registered voters, turnout
+# 1,103,949, and 52.48%. Those ballot-question Yes-plus-No totals are lower than
+# turnout.
+#
+# Nevada Constitution Article 19, Section 2(4): an initiated constitutional
+# amendment must be approved by a majority of the voters voting on the question
+# at two successive general elections. If the second majority approves, it
+# becomes part of the Constitution upon completion of the canvass of votes by
+# the Supreme Court. Both questions were on the ballot for the second time after
+# approval in 2024. Each Yes total is a majority of the votes cast on that
+# question.
+#
+# The election-night summary page still reads "Unofficial results" and
+# "Prepared Nov 4, 2026 1:55 PM Pacific," and it prints lower totals:
+# Question 6 Yes 601,533 and No 348,347; Question 7 Yes 595,823 and No 360,657.
+# Those figures are not the certified canvass. The silverstateelection.nv.gov
+# results page reads "Official results," last updated Dec 17, 6:57 PM UTC, and
+# prints the same Question 6 and Question 7 totals as the canvass.
+#
+# The Legislature's codified Constitution already prints the proposed Article 1
+# Section 25 and Article 2 Sections 1B and 1C, each marked effective November 24,
+# 2026, if approved at the 2026 General Election. That codified wording differs
+# in places from the full text printed in the Ballot Question Guide. The measure
+# files follow the guide.
+
+election_id: nv-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-24
+collected_on: 2026-12-23
+authority: Nevada Secretary of State
+certification:
+  officer: Francisco V. Aguilar, Secretary of State
+  board: Justices of the Supreme Court of the State of Nevada, acting as a State Board of Canvassers
+  document_title: State of Nevada 2026 Official General Election Returns
+  press_release_url: https://www.nvsos.gov/elections/election-information/2026-election-information
+  note: The official abstract states that the votes were canvassed by the Justices of the Supreme Court on Tuesday, November 24, 2026, in Carson City. The Secretary of State certifies the abstract. The Supreme Court certificate is dated November 24, 2026. The statewide ballot-question totals are printed on the canvass page headed Statewide Ballot Questions.
+scope: statewide constitutional questions only; county and city questions in the Ballot Question Guide are not included
+pass_rule: Approval by a majority of the voters voting on the question at this general election, after approval at the preceding general election
+pass_rule_source: Nevada Constitution Article 19, Section 2(4)
+sources:
+  results_page: https://www.nvsos.gov/elections/election-information/2026-election-information
+  ballot_text_page: https://www.nvsos.gov/home/showpublisheddocument/20519/639233354596030000
+  ballot_question_page: https://www.nvsos.gov/home/showpublisheddocument/20519/639233354596030000
+  pass_rule_page: https://www.leg.state.nv.us/const/nvconst.html
+  files:
+    - title: 2026 Official General Election Returns
+      url: https://www.nvsos.gov/home/showpublisheddocument/22548/639317976743400000
+      sha256: cecfb0dbc00f4818e3999177d769b02c4fe242c1df24b007e5da58207ea02787
+      archived: elections/nv-2026-11/sources/2026-official-general-election-returns.pdf
+    - title: 2026 Ballot Question Guide
+      url: https://www.nvsos.gov/home/showpublisheddocument/20519/639233354596030000
+      sha256: 710b9fbe075963bfd05cd800a0c21f0252d6d56906465e6f8a489e836de7ba99
+      archived: elections/nv-2026-11/sources/2026-ballot-question-guide.pdf
+    - title: 2026 Election Information
+      url: https://www.nvsos.gov/elections/election-information/2026-election-information
+      sha256: 276ab34be93e94250e318399037ec914f302a02fbd5a00988437c9234c1fd482
+      archived: elections/nv-2026-11/sources/2026-election-information.html
+    - title: Secretary of State news index
+      url: https://www.nvsos.gov/sos/sos-information/news-23
+      sha256: ff736caf939a853669a176c14161a55bb6a97bd8f9e2c73a12f51e6f52661539
+      archived: elections/nv-2026-11/sources/sos-news.html
+    - title: Nevada Election Results, 2026 General Election
+      url: https://silverstateelection.nv.gov/
+      sha256: ce72c16e2adcdc946f6ec55ebf4f6e87530d61b588622297d7bcfcb0e88daa50
+      archived: elections/nv-2026-11/sources/silverstateelection-2026-general.html
+    - title: 2026 General Election Results, unofficial summary prepared November 4, 2026
+      url: https://www.nvsos.gov/SOSelectionPages/2026StateWideGeneral/ElectionSummary.aspx
+      sha256: 0eb5f2ea6e0741bcb4de60036c2a1f7da2e1bf68e255a2698d624935a5b773c2
+      archived: elections/nv-2026-11/sources/2026-election-summary-unofficial-nov4.html
+    - title: Nevada Constitution
+      url: https://www.leg.state.nv.us/const/nvconst.html
+      sha256: 726067b645f47709f00c2cf23ee6a514f7fc64381fd6c1f6eb0b1f48b31c51cc
+      archived: elections/nv-2026-11/sources/nv-constitution.html
+measures:
+  - code: Question 6
+    ballot_title: "Question 6"
+    ballot_question: "Should the Nevada Constitution be amended to create an individual’s fundamental right to an abortion, without interference by state or local governments, whenever the abortion is performed by a qualified healthcare professional until fetal viability or when necessary to protect the health or life of the pregnant individual at any point during the pregnancy?"
+    yes_votes: 678152
+    no_votes: 388571
+    yes_percent: 63.57
+    no_percent: 36.43
+    total_votes: 1066723
+    outcome: approved
+    in_project_election: true
+    measure_id: NV-2026-Q6
+    note: The canvass labels the choices Yes and No and prints the percents. yes_percent and no_percent are those printed percents. Yes plus No is 1,066,723. This was the second successive general-election vote. Yes is a majority of the votes cast on the question.
+  - code: Question 7
+    ballot_title: "Question 7"
+    ballot_question: "Should the Nevada Constitution be amended to require voters to either present photo identification to verify their identity when voting in-person or to provide certain personal information to verify their identity when voting by mail ballot?"
+    yes_votes: 667463
+    no_votes: 406720
+    yes_percent: 62.14
+    no_percent: 37.86
+    total_votes: 1074183
+    outcome: approved
+    in_project_election: true
+    measure_id: NV-2026-Q7
+    note: The canvass labels the choices Yes and No and prints the percents. yes_percent and no_percent are those printed percents. Yes plus No is 1,074,183. This was the second successive general-election vote. Yes is a majority of the votes cast on the question.

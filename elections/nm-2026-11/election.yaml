@@ -1,0 +1,69 @@
+id: nm-2026-11
+name: New Mexico, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: nm
+  name: New Mexico
+  type: state
+# Each measure file holds the clauses the models read. The Secretary of State
+# 2026 voter guide and the statewide questions publication list four
+# constitutional amendments and three general-obligation bond questions for the
+# November 3, 2026 general election. Judicial retention questions and local
+# questions on the same ballot are not included.
+# Amendment clauses come from the enrolled final joint resolutions. Bond
+# clauses come from the final text of House Bill 248, the 2026 Capital Projects
+# General Obligation Bond Act. Each bond measure keeps that question's project
+# list. The other questions' projects stay in the archived act.
+# The voter guide prints a six-month party-change rule for Amendment 3 and a
+# 2028 submission date for Amendment 4. The enrolled resolutions print twelve
+# months and the next general election. The enrolled text is used.
+# Ballot labels are the official questions printed by the Secretary of State.
+# They are never sent to a model.
+measures:
+- file: elections/nm-2026-11/measures/NM-2026-CA1.json
+  code: Constitutional Amendment 1
+  ballot_label: "Proposing an amendment to Article 4, Section 22 of the Constitution of New Mexico to require the governor to provide veto messages on all bills vetoed in whole or in part and to provide that all bills passed by the legislature and not acted on by the governor will become law."
+  jurisdiction: nm
+  kind: amendment
+  source_name: House Joint Resolution 2, 2025 regular session, final version
+- file: elections/nm-2026-11/measures/NM-2026-CA2.json
+  code: Constitutional Amendment 2
+  ballot_label: "Proposing to amend Article 7, Section 1 of the Constitution of New Mexico to remove the requirement that school elections be separate from partisan elections."
+  jurisdiction: nm
+  kind: amendment
+  source_name: Senate Joint Resolution 1, 2026 regular session, final version
+- file: elections/nm-2026-11/measures/NM-2026-CA3.json
+  code: Constitutional Amendment 3
+  ballot_label: "Proposing an amendment to Article 12, Section 13 of the Constitution of New Mexico to establish nominating committees to provide lists of nominees to the governor for appointment of nonstudent members to the boards of regents of state educational institutions; providing that student members of boards of regents shall be appointed from a list provided by an elected student governing body of the institution; providing that, except for a student member, members of the boards of regents shall not have changed their political party registration in the twelve months preceding appointment."
+  jurisdiction: nm
+  kind: amendment
+  source_name: House Joint Resolution 1, 2026 regular session, final version
+- file: elections/nm-2026-11/measures/NM-2026-CA4.json
+  code: Constitutional Amendment 4
+  ballot_label: "Proposing to amend Article 4, Section 10 of the Constitution of New Mexico to allow legislative compensation that is limited to the median household income for New Mexico, to require legislative compensation to be reduced if the median household income for New Mexico falls, to allow legislative compensation to be increased only if the median household income for New Mexico rises and to provide for delayed implementation."
+  jurisdiction: nm
+  kind: amendment
+  source_name: House Joint Resolution 5, 2026 regular session, final version
+- file: elections/nm-2026-11/measures/NM-2026-BQ1.json
+  code: Bond Question 1
+  ballot_label: "The 2026 Capital Projects General Obligation Bond Act authorizes the issuance and sale of senior citizen facility improvement, construction and equipment acquisition bonds. Shall the state be authorized to issue general obligation bonds in an amount not to exceed twenty-one million five hundred eighty-two thousand two hundred thirteen dollars ($21,582,213) to make capital expenditures for certain senior citizen facility improvement, construction and equipment acquisition projects and provide for a general property tax imposition and levy for the payment of principal of, interest on and expenses incurred in connection with the issuance of the bonds and the collection of the tax as permitted by law?"
+  jurisdiction: nm
+  kind: bond
+  source_name: House Bill 248, 2026 regular session, final version, Chapter 65
+- file: elections/nm-2026-11/measures/NM-2026-BQ2.json
+  code: Bond Question 2
+  ballot_label: "The 2026 Capital Projects General Obligation Bond Act authorizes the issuance and sale of library acquisition bonds. Shall the state be authorized to issue general obligation bonds in an amount not to exceed nineteen million three hundred twenty-four thousand one hundred eighty-eight dollars ($19,324,188) to make capital expenditures for academic, public school, public and tribal library resource acquisitions and provide for a general property tax imposition and levy for the payment of principal of, interest on and expenses incurred in connection with the issuance of the bonds and the collection of the tax as permitted by law?"
+  jurisdiction: nm
+  kind: bond
+  source_name: House Bill 248, 2026 regular session, final version, Chapter 65
+- file: elections/nm-2026-11/measures/NM-2026-BQ3.json
+  code: Bond Question 3
+  ballot_label: "The 2026 Capital Projects General Obligation Bond Act authorizes the issuance and sale of higher education, special schools and tribal schools capital improvement and acquisition bonds. Shall the state be authorized to issue general obligation bonds in an amount not to exceed three hundred fifty-two million two hundred twenty five thousand three hundred seventy-nine dollars ($352,225,379) to make capital expenditures for certain higher education, special schools and tribal schools capital improvements and acquisitions and provide for a general property tax imposition and levy for the payment of principal of, interest on and expenses incurred in connection with the issuance of the bonds and the collection of the tax as permitted by law?"
+  jurisdiction: nm
+  kind: bond
+  source_name: House Bill 248, 2026 regular session, final version, Chapter 65

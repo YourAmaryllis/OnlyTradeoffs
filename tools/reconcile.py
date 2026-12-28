@@ -37,7 +37,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from official import SLUG as OFFICIAL_SLUG  # noqa: E402
+from official import MODEL, SLUG as OFFICIAL_SLUG  # noqa: E402
+
+# Saved official Grok runs may be xAI API runs or the offline Grok Build batch
+# already stored in runs/. Prefer the API slug when both exist.
+GROK_SLUGS = (OFFICIAL_SLUG, f"grokbuild__{MODEL}")
 
 
 def same_prompt(manifest, hashes):
@@ -102,9 +106,10 @@ def model_positions(seeds):
 
 
 def published_runs(runs):
-    """Prefer the official Grok runs. Keep earlier runs only when those are absent."""
-    if OFFICIAL_SLUG in runs:
-        return {OFFICIAL_SLUG: runs[OFFICIAL_SLUG]}
+    """Prefer saved Grok runs. Keep earlier runs only when no Grok run is present."""
+    for slug in GROK_SLUGS:
+        if slug in runs:
+            return {slug: runs[slug]}
     return runs
 
 

@@ -1,0 +1,44 @@
+id: va-2026-11
+name: Virginia, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: va
+  name: Virginia
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# chaptered Acts of Assembly that submitted the amendment to the voters.
+# Chapter 2 (House Bill 781) is Question 1, Chapter 1 (House Bill 612) is
+# Question 2, and Chapter 4 (House Bill 963) is Question 3. Identical Senate
+# bills were also chaptered: Chapter 3 (Senate Bill 449), Chapter 819
+# (Senate Bill 311), and Chapter 5 (Senate Bill 6).
+# The Department of Elections list of November 2026 proposed constitutional
+# amendments and local referenda names these three statewide questions and no
+# other statewide question. Local referenda on that list are not included.
+# The April 21, 2026 redistricting amendment was a different election and is
+# not included.
+# Ballot labels are the questions printed on the Department of Elections
+# question pages. They are never sent to a model.
+measures:
+- file: elections/va-2026-11/measures/VA-2026-Q1.json
+  code: Proposed Constitutional Amendment Question 1
+  ballot_label: "Question: Should the Constitution of Virginia be amended to (i) protect the freedom to make personal decisions about prenatal care, childbirth, postpartum care, birth control, abortion, miscarriage management, and fertility care; (ii) protect doctors, nurses, and patients from being punished for these decisions; and (iii) allow for restrictions on access to abortion during the third trimester of pregnancy except when the patient's health is at risk or the pregnancy cannot survive?"
+  jurisdiction: va
+  kind: amendment
+  source_name: Chapter 2 of the 2026 Acts of Assembly, House Bill 781, Virginia General Assembly
+- file: elections/va-2026-11/measures/VA-2026-Q2.json
+  code: Proposed Constitutional Amendment Question 2
+  ballot_label: "Question: Should the Constitution of Virginia be amended to (i) remove the ban on same-sex marriage; (ii) affirm that two adults may marry regardless of sex, gender, or race; and (iii) require all legally valid marriages to be treated equally under the law?"
+  jurisdiction: va
+  kind: amendment
+  source_name: Chapter 1 of the 2026 Acts of Assembly, House Bill 612, Virginia General Assembly
+- file: elections/va-2026-11/measures/VA-2026-Q3.json
+  code: Proposed Constitutional Amendment Question 3
+  ballot_label: "Question: Should the Constitution of Virginia be amended (i) to provide for the fundamental right to vote in the Commonwealth, (ii) to revise the qualifications of voters so that a person convicted of a felony is not entitled to vote during his period of incarceration but is automatically invested with the right to vote upon release from incarceration, and (iii) to update the existing prohibition on voting by persons found to be mentally incompetent to instead apply to persons who have been found to lack the capacity to understand the act of voting?"
+  jurisdiction: va
+  kind: amendment
+  source_name: Chapter 4 of the 2026 Acts of Assembly, House Bill 963, Virginia General Assembly

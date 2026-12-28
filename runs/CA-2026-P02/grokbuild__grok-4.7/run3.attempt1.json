@@ -1,0 +1,1123 @@
+{
+  "manifest": {
+    "measure_id": "CA-2026-P02",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 3,
+    "concern_order": [
+      "C73",
+      "C81",
+      "C76",
+      "C22",
+      "C34",
+      "C30",
+      "C39",
+      "C41",
+      "C05",
+      "C29",
+      "C13",
+      "C51",
+      "C68",
+      "C54",
+      "C14",
+      "C45",
+      "C74",
+      "C36",
+      "C71",
+      "C40",
+      "C10",
+      "C17",
+      "C11",
+      "C83",
+      "C38",
+      "C50",
+      "C75",
+      "C46",
+      "C27",
+      "C19",
+      "C67",
+      "C12",
+      "C26",
+      "C80",
+      "C53",
+      "C06",
+      "C20",
+      "C64",
+      "C78",
+      "C31",
+      "C77",
+      "C23",
+      "C48",
+      "C33",
+      "C65",
+      "C16",
+      "C61",
+      "C52",
+      "C03",
+      "C32",
+      "C43",
+      "C09",
+      "C04",
+      "C79",
+      "C37",
+      "C01",
+      "C70",
+      "C56",
+      "C59",
+      "C49",
+      "C47",
+      "C08",
+      "C35",
+      "C63",
+      "C18",
+      "C44",
+      "C55",
+      "C60",
+      "C21",
+      "C24",
+      "C58",
+      "C28",
+      "C69",
+      "C02",
+      "C07",
+      "C72",
+      "C66",
+      "C82",
+      "C42",
+      "C15",
+      "C57",
+      "C62",
+      "C25"
+    ],
+    "sha256": {
+      "measure": "549d60406ba2eb632e9e5257dbb2876c01392aac0f234aaea22dc6c7f84b03a1",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "396e8101f54848a92df4c528f8cff1c53bac63b3ac7eba66b5098618c1ee004d"
+    }
+  },
+  "prompt_file": "CA-2026-P02.run3.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-22T00:13:07.251299+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"CA-2026-P02\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"Prop 2 Preamble\",\n      \"text\": \"This clause is the resolution that proposes an amendment to the Constitution, names the measure, and records findings about savings, reserves, revenue swings, disasters, public health emergencies, and the Section 8 minimum for schools. It closes by stating that Section 20 of Article XVI is amended. It does not set a transfer amount or a withdrawal rule.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"text\": \"This clause creates the Budget Stabilization Account in the General Fund, keeps balances already deposited there, and sets transfer rules that start in the 2027–28 fiscal year. The Controller transfers 1.5 percent of estimated General Fund revenues, and a further amount is calculated from personal income taxes on net capital gains, including the portion between 8 and 10 percent of General Fund proceeds of taxes and 150 percent of the portion above 10 percent, after subtracting the related Section 8 obligation and certain appropriations. Through the 2039–40 fiscal year, half of the combined amount goes to the account and half is appropriated to a closed list of existing obligations. From the 2040–41 fiscal year, the full combined amount goes to the account unless the Legislature appropriates up to half to that same list. Transfers stop when they would push the balance over 20 percent of General Fund proceeds of taxes, and amounts above that cap may be spent only on infrastructure as defined on January 1, 2014. Later calculations can move excess prior transfers back to the General Fund. Transfers into the account, and transfers into the Projected Surplus Temporary Holding Account up to 10 percent of General Fund proceeds of taxes, do not count as appropriations subject to limitation until the funds come out.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §22\",\n      \"text\": \"This clause states that, after a budget emergency proclamation, the Legislature may suspend or reduce for one fiscal year the transfer to the Budget Stabilization Account or to the Public School System Stabilization Account, return Budget Stabilization Account funds to the General Fund, or appropriate the school account for school districts and community college districts. A return of Budget Stabilization Account funds is limited to 50 percent of the balance in a fiscal year unless a return also occurred the year before. One form of budget emergency is tied to resources being too low to fund General Fund expenditures at the highest of the three most recent Budget Acts, adjusted for the cost of living and population, and a withdrawal under that form may not push spending above that level. A qualifying budgetary revision from the Director of Finance constitutes the proclamation.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"Fifty percent of both the amount identified in paragraph (2) of subdivision (a), and the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), shall be transferred from the General Fund to the Budget Stabilization Account.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause requires that half to move from the General Fund into the Budget Stabilization Account each year through the 2039–40 fiscal year, so that half is not open for appropriation to public services in the year of the transfer.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"In the fiscal year to which the Budget Act identified in subparagraph (A) applies, both the amount identified in paragraph (2) of subdivision (a), and the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), shall be transferred from the General Fund to the Budget Stabilization Account.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"From the 2040–41 fiscal year on, this clause requires the full 1.5 percent amount and the full net capital-gains amount to move into the Budget Stabilization Account, except as a separate sentence lets the Legislature appropriate up to half of those amounts to listed obligations.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"150 percent of the portion of the estimate in clause (i) in excess of 10 percent of the estimate made under subparagraph (A).\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause puts one and a half times the capital-gains tax amount above 10 percent of General Fund proceeds of taxes into the sum that drives reserve transfers, which can move more than that excess out of amounts available for public services.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"The remaining 50 percent shall be appropriated by the Legislature for one or more of the following obligations and purposes\",\n          \"effect\": \"supports\",\n          \"why\": \"Through the 2039–40 fiscal year, this clause requires the other half to be appropriated for listed public obligations, which puts that half into those public uses rather than into the Budget Stabilization Account.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"transfer that excess amount from the Budget Stabilization Account back to the General Fund.\",\n          \"effect\": \"supports\",\n          \"why\": \"When earlier transfers exceed the updated calculation, this clause requires that excess to move back from the Budget Stabilization Account to the General Fund.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"the Legislature may appropriate up to 50 percent of both the amount identified in paragraph (2) of subdivision (a), and of the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), for one or more of the obligations and purposes described in clause (ii) of subparagraph (B) of paragraph (1).\",\n          \"effect\": \"supports\",\n          \"why\": \"From the 2040–41 fiscal year on, this clause permits the Legislature to appropriate up to half of the 1.5 percent amount and the net capital-gains amount to the listed public obligations.\",\n          \"certainty\": \"depends-on-implementation\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"Returns funds that have been transferred to the Budget Stabilization Account pursuant to Section 20 to the General Fund for appropriation to address the budget emergency.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause allows funds already in the Budget Stabilization Account to be returned to the General Fund for appropriation to address a budget emergency, if the Legislature passes a bill after a proclamation.\",\n          \"certainty\": \"depends-on-implementation\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"The remaining 50 percent shall be appropriated by the Legislature for one or more of the following obligations and purposes: ... Budgetary loans to the General Fund, from funds outside the General Fund ... Payable claims for mandated costs incurred prior to the 2004–05 fiscal year ... Unfunded liabilities for state-level pension plans and prefunding other postemployment benefits ... Federal loans made to the Unemployment Fund.\",\n          \"effect\": \"supports\",\n          \"why\": \"Through the 2039–40 fiscal year, this clause requires the remaining half to be appropriated to one or more listed items that are existing obligations, including budgetary loans, old mandate claims, unfunded pension and other postemployment liabilities, and federal loans to the Unemployment Fund.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"Fifty percent of both the amount identified in paragraph (2) of subdivision (a), and the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), shall be transferred from the General Fund to the Budget Stabilization Account.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause requires that half to be transferred into the Budget Stabilization Account each year through the 2039–40 fiscal year, which locks the transfer instead of leaving the amount available for any use.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"In the fiscal year to which the Budget Act identified in subparagraph (A) applies, both the amount identified in paragraph (2) of subdivision (a), and the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), shall be transferred from the General Fund to the Budget Stabilization Account.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"From the 2040–41 fiscal year on, this clause requires the full 1.5 percent amount and the full net capital-gains amount to be transferred into the Budget Stabilization Account, except for a separate option to appropriate up to half elsewhere.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"150 percent of the portion of the estimate in clause (i) in excess of 10 percent of the estimate made under subparagraph (A).\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause fixes the capital-gains piece of the transfer at one and a half times the amount above 10 percent of General Fund proceeds of taxes, so that slice of the formula is not open to change in the annual budget.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"shall not exceed an amount that would result in a balance in the account that, when the transfer is made, exceeds 20 percent of the amount of General Fund proceeds of taxes for the fiscal year estimated pursuant to subdivision (b).\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause stops further transfers into the Budget Stabilization Account once the balance would exceed 20 percent of estimated General Fund proceeds of taxes, which caps the account.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"may be expended only for infrastructure, as defined by Section 13101 of the Government Code, as that section read on January 1, 2014, including deferred maintenance thereon.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause limits amounts kept out of the Budget Stabilization Account by that cap to infrastructure, including deferred maintenance, so those amounts are not open to other uses.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"funds withdrawn or transferred from the Budget Stabilization Account that were not counted previously as “appropriations subject to limitation” for purposes of Article XIII B shall constitute “appropriations subject to limitation” for purposes of Article XIII B in the fiscal year in which they are withdrawn from the Budget Stabilization Account or returned to the General Fund.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause counts funds leaving the Budget Stabilization Account against the Article XIII B limit in the fiscal year they are withdrawn or returned to the General Fund.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"funds withdrawn or transferred from the Projected Surplus Temporary Holding Account that were not counted previously as “appropriations subject to limitation” for purposes of Article XIII B shall constitute “appropriations subject to limitation” for purposes of Article XIII B in the fiscal year in which they are withdrawn or transferred to the General Fund or any other state fund.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause counts funds leaving the Projected Surplus Temporary Holding Account against the Article XIII B limit in the fiscal year they are withdrawn or moved to another state fund.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"Not more than 50 percent of the balance in the Budget Stabilization Account may be returned to the General Fund for appropriation pursuant to subparagraph (A) in any fiscal year, unless funds in the Budget Stabilization Account have been returned to the General Fund for appropriation in the immediately preceding fiscal year.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause limits a return of Budget Stabilization Account funds to half of the balance in a fiscal year unless a return also happened the year before.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"The maximum amount that may be withdrawn for a budget emergency determined under this paragraph shall not exceed either an amount that would result in a total General Fund expenditure level for a fiscal year that is greater than the highest amount of total General Fund expenditures estimated at the time of enactment of any of the three most recent Budget Acts, as calculated pursuant to subparagraph (A), or any limit imposed by subparagraph (B) of paragraph (2) of subdivision (a).\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause caps a withdrawal under this kind of budget emergency so total General Fund expenditures do not rise above the highest of the three most recent Budget Acts after the adjustments stated in the section, and so the separate balance limit still applies.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"transfers to the Budget Stabilization Account shall not constitute “appropriations subject to limitation” for purposes of Article XIII B.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause provides that a transfer into the Budget Stabilization Account does not count as an appropriation subject to limitation under Article XIII B in the year of the transfer.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"that transfer shall not constitute “appropriations subject to limitation” for purposes of Article XIII B for that fiscal year, provided that the amount not subject to limitation shall not exceed 10 percent of the amount of General Fund proceeds of taxes for the fiscal year in which the transfer is made.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause excludes a Budget Act transfer to the Projected Surplus Temporary Holding Account from appropriations subject to limitation, up to 10 percent of General Fund proceeds of taxes for that year.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"Suspends or reduces by a specified dollar amount for one fiscal year the transfer of moneys from the General Fund to the Budget Stabilization Account required by Section 20.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause allows the required transfer into the Budget Stabilization Account to be suspended or reduced for one fiscal year after a budget-emergency proclamation and a bill.\",\n          \"certainty\": \"depends-on-implementation\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"the Legislature may appropriate up to 50 percent of both the amount identified in paragraph (2) of subdivision (a), and of the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), for one or more of the obligations and purposes described in clause (ii) of subparagraph (B) of paragraph (1).\",\n          \"effect\": \"supports\",\n          \"why\": \"From the 2040–41 fiscal year on, this clause lets the Legislature appropriate up to half of the otherwise required transfer to the listed obligations instead of leaving the full sum in the Budget Stabilization Account.\",\n          \"certainty\": \"depends-on-implementation\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"the Controller shall transfer from the General Fund to the Budget Stabilization Account, no later than October 1, a sum equal to 1.5 percent of the estimated amount of General Fund revenues for that fiscal year.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause requires the Controller to transfer 1.5 percent of estimated General Fund revenues into the Budget Stabilization Account each fiscal year from 2027–28 on, which dedicates that percentage to the account unless another sentence in the section splits, caps, or suspends it.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"The remaining 50 percent shall be appropriated by the Legislature for one or more of the following obligations and purposes\",\n          \"effect\": \"supports\",\n          \"why\": \"Through the 2039–40 fiscal year, this clause requires the other half to be appropriated for the listed obligations and purposes, which dedicates that half to those purposes.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"Suspends or reduces by a specified dollar amount for one fiscal year the transfer of moneys from the General Fund to the Budget Stabilization Account required by Section 20.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause allows the required transfer into the Budget Stabilization Account to be suspended or reduced for one fiscal year after a budget-emergency proclamation and a bill, so the annual transfer is not required in a year when that power is used.\",\n          \"certainty\": \"depends-on-implementation\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"the Legislature may appropriate up to 50 percent of both the amount identified in paragraph (2) of subdivision (a), and of the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), for one or more of the obligations and purposes described in clause (ii) of subparagraph (B) of paragraph (1).\",\n          \"effect\": \"conflicts\",\n          \"why\": \"From the 2040–41 fiscal year on, this clause lets the Legislature appropriate up to half of the 1.5 percent amount and the net capital-gains amount away from a full transfer into the Budget Stabilization Account.\",\n          \"certainty\": \"depends-on-implementation\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"Not more than 50 percent of the balance in the Budget Stabilization Account may be returned to the General Fund for appropriation pursuant to subparagraph (A) in any fiscal year, unless funds in the Budget Stabilization Account have been returned to the General Fund for appropriation in the immediately preceding fiscal year.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause provides that no more than half of the balance in the Budget Stabilization Account may be returned to the General Fund in a fiscal year unless funds were also returned the year before.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"may be expended only for infrastructure, as defined by Section 13101 of the Government Code, as that section read on January 1, 2014, including deferred maintenance thereon.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause provides that amounts kept out of the Budget Stabilization Account by the balance cap may be spent only on infrastructure, including deferred maintenance.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"funds withdrawn or transferred from the Budget Stabilization Account that were not counted previously as “appropriations subject to limitation” for purposes of Article XIII B shall constitute “appropriations subject to limitation” for purposes of Article XIII B in the fiscal year in which they are withdrawn from the Budget Stabilization Account or returned to the General Fund.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause counts funds leaving the Budget Stabilization Account as appropriations subject to limitation in the fiscal year they are withdrawn or returned to the General Fund.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"funds withdrawn or transferred from the Projected Surplus Temporary Holding Account that were not counted previously as “appropriations subject to limitation” for purposes of Article XIII B shall constitute “appropriations subject to limitation” for purposes of Article XIII B in the fiscal year in which they are withdrawn or transferred to the General Fund or any other state fund.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause counts funds leaving the Projected Surplus Temporary Holding Account as appropriations subject to limitation in the fiscal year they are withdrawn or moved to the General Fund or any other state fund.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"transfers to the Budget Stabilization Account shall not constitute “appropriations subject to limitation” for purposes of Article XIII B.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause provides that a transfer into the Budget Stabilization Account does not count as an appropriation subject to limitation for Article XIII B in the year of the transfer.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"that transfer shall not constitute “appropriations subject to limitation” for purposes of Article XIII B for that fiscal year, provided that the amount not subject to limitation shall not exceed 10 percent of the amount of General Fund proceeds of taxes for the fiscal year in which the transfer is made.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause provides that a transfer to the Projected Surplus Temporary Holding Account does not count as an appropriation subject to limitation, up to 10 percent of General Fund proceeds of taxes in that fiscal year.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"the Department of Finance shall provide to the Legislature all of the following information\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause requires the Department of Finance to produce a set of revenue, capital-gains, school-funding, and reserve estimates for the Legislature each fiscal year.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"transfers to the Budget Stabilization Account shall not constitute “appropriations subject to limitation” for purposes of Article XIII B.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause provides that a transfer into the Budget Stabilization Account does not count as an appropriation subject to limitation for Article XIII B in the year of the transfer.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"that transfer shall not constitute “appropriations subject to limitation” for purposes of Article XIII B for that fiscal year, provided that the amount not subject to limitation shall not exceed 10 percent of the amount of General Fund proceeds of taxes for the fiscal year in which the transfer is made.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause provides that a transfer to the Projected Surplus Temporary Holding Account does not count as an appropriation subject to limitation, up to 10 percent of General Fund proceeds of taxes in that fiscal year.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"the Department of Finance shall provide to the Legislature all of the following information\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause requires the Department of Finance to produce a set of revenue, capital-gains, school-funding, and reserve estimates for the Legislature each fiscal year.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"Not more than 50 percent of the balance in the Budget Stabilization Account may be returned to the General Fund for appropriation pursuant to subparagraph (A) in any fiscal year, unless funds in the Budget Stabilization Account have been returned to the General Fund for appropriation in the immediately preceding fiscal year.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause provides that no more than half of the balance in the Budget Stabilization Account may be returned to the General Fund in a fiscal year unless funds were also returned the year before.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"may be expended only for infrastructure, as defined by Section 13101 of the Government Code, as that section read on January 1, 2014, including deferred maintenance thereon.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause provides that amounts kept out of the Budget Stabilization Account by the balance cap may be spent only on infrastructure, including deferred maintenance.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"funds withdrawn or transferred from the Budget Stabilization Account that were not counted previously as “appropriations subject to limitation” for purposes of Article XIII B shall constitute “appropriations subject to limitation” for purposes of Article XIII B in the fiscal year in which they are withdrawn from the Budget Stabilization Account or returned to the General Fund.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause counts funds leaving the Budget Stabilization Account as appropriations subject to limitation in the fiscal year they are withdrawn or returned to the General Fund.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"funds withdrawn or transferred from the Projected Surplus Temporary Holding Account that were not counted previously as “appropriations subject to limitation” for purposes of Article XIII B shall constitute “appropriations subject to limitation” for purposes of Article XIII B in the fiscal year in which they are withdrawn or transferred to the General Fund or any other state fund.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause counts funds leaving the Projected Surplus Temporary Holding Account as appropriations subject to limitation in the fiscal year they are withdrawn or moved to the General Fund or any other state fund.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"Upon the Governor’s proclamation declaring a budget emergency and identifying the conditions constituting the emergency, the Legislature may pass a bill that does any of the following\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause assigns the decision to suspend a transfer, return account funds, or appropriate school-reserve funds to a bill passed by the Legislature after a proclamation by the Governor.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"the proposed adjustments to the Governor’s Budget submitted to the Legislature by the Director of Finance pursuant to subdivision (e) of Section 13308 of the Government Code, or any other budgetary revision required to be submitted to the Legislature by a successor statute, shall constitute the Governor’s proclamation of the budget emergency if the revision proposes either of the following\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause treats a budgetary revision submitted by the Director of Finance as the Governor’s proclamation of a budget emergency when that revision proposes a suspension, a reduction, a return of funds, or an appropriation from the school reserve account.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"the proposed adjustments to the Governor’s Budget submitted to the Legislature by the Director of Finance pursuant to subdivision (e) of Section 13308 of the Government Code, or any other budgetary revision required to be submitted to the Legislature by a successor statute, shall constitute the Governor’s proclamation of the budget emergency if the revision proposes either of the following\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause treats a budgetary revision submitted by the Director of Finance as the Governor’s proclamation of a budget emergency when that revision proposes a suspension, a reduction, a return of funds, or an appropriation from the school reserve account.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"Upon the Governor’s proclamation declaring a budget emergency and identifying the conditions constituting the emergency, the Legislature may pass a bill that does any of the following\",\n          \"effect\": \"conflicts\",\n          \"why\": \"This clause assigns the decision to suspend a transfer, return account funds, or appropriate school-reserve funds to a bill passed by the Legislature after a proclamation by the Governor.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"The annual Budget Act shall include the estimates described in all of the following\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause requires the annual Budget Act to include the estimates that set the reserve transfers and the later adjustments, which places those figures in the budget statute.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"the Department of Finance shall provide to the Legislature all of the following information\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause requires the Department of Finance to give the Legislature the estimates of General Fund proceeds, capital-gains taxes, the Section 8 amount tied to those taxes, and the related reserve calculations.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"Upon the Governor’s proclamation declaring a budget emergency and identifying the conditions constituting the emergency, the Legislature may pass a bill that does any of the following\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause requires both a proclamation declaring a budget emergency and a bill passed by the Legislature before a transfer may be suspended or reserve funds may be returned or appropriated under this section.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"The funds described in subdivision (b) as General Fund proceeds of taxes are General Fund proceeds of taxes for purposes of Section 8 for the fiscal year to which those proceeds are attributed\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause treats the General Fund proceeds of taxes described in the reserve calculation as General Fund proceeds of taxes for Section 8 in the fiscal year they are attributed, so those amounts remain inside the school funding obligation for that year.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"The remaining 50 percent shall be appropriated by the Legislature for one or more of the following obligations and purposes: ... Unfunded prior fiscal year General Fund obligations pursuant to Section 8.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause includes unpaid prior-year General Fund obligations under Section 8 among the purposes for which the required half must be appropriated through the 2039–40 fiscal year.\",\n          \"certainty\": \"depends-on-implementation\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"Appropriates funds transferred to the Public School System Stabilization Account pursuant to Section 21 and allocates those funds for the support of school districts and community college districts.\",\n          \"effect\": \"supports\",\n          \"why\": \"After a budget-emergency proclamation, this clause allows a bill to appropriate the Public School System Stabilization Account and allocate those funds to school districts and community college districts.\",\n          \"certainty\": \"depends-on-implementation\"\n        },\n        {\n          \"clause_id\": \"Prop 2 §22\",\n          \"quote\": \"Suspends or reduces by a specified dollar amount for one fiscal year the transfer of moneys from the General Fund to the Public School System Stabilization Account required by Section 21.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"After a budget-emergency proclamation, this clause allows a bill to suspend or reduce, for one fiscal year, the required transfer into the Public School System Stabilization Account.\",\n          \"certainty\": \"depends-on-implementation\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"Unfunded liabilities for state-level pension plans and prefunding other postemployment benefits, in excess of current base amounts as established for the fiscal year in which the funds would otherwise be transferred to the Budget Stabilization Account. ... the appropriation shall supplement and not supplant funding that would otherwise be made available to pay for the obligations described in this subclause for the fiscal year or the subsequent fiscal year.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause lists unfunded state pension liabilities and prefunding of other postemployment benefits as a use of the required half, and it counts an appropriation for that use only when the payment is above base amounts and does not replace funding that would otherwise be paid.\",\n          \"certainty\": \"depends-on-implementation\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"Prop 2 §20\",\n          \"quote\": \"may be expended only for infrastructure, as defined by Section 13101 of the Government Code, as that section read on January 1, 2014, including deferred maintenance thereon.\",\n          \"effect\": \"supports\",\n          \"why\": \"This clause provides that General Fund proceeds of taxes blocked from the Budget Stabilization Account by the 20 percent balance cap may be spent only on infrastructure, including deferred maintenance, using the definition in the cited statute as it read on January 1, 2014.\",\n          \"certainty\": \"depends-on-implementation\"\n        }\n      ]\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"Prop 2 Preamble\",\n      \"question_id\": \"Q1\",\n      \"disputed\": false,\n      \"answer\": \"Current law was not provided. This clause proposes an amendment to the Constitution, states findings, names the measure, and says Section 20 of Article XVI is amended. It does not itself change a tax, a transfer formula, or a withdrawal rule.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 Preamble\",\n      \"question_id\": \"Q5\",\n      \"disputed\": false,\n      \"answer\": \"The findings say that revenue swings, disasters, public health emergencies, and downturns strain the budget, and that low reserves lead to cuts in services used by families, students, seniors, veterans, workers, and businesses. They also say the Section 8 minimum for schools is not changed. This clause states those problems and states a savings purpose, but it does not contain the deposit formula or the withdrawal rules. Those rules are in the other clauses.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 Preamble\",\n      \"question_id\": \"Q9\",\n      \"disputed\": false,\n      \"answer\": \"Current law was not provided. This clause proposes an amendment to the Constitution, made with two-thirds of the membership of each house and submitted to the people. It states no sunset and no rule for a later amendment.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"question_id\": \"Q1\",\n      \"disputed\": false,\n      \"answer\": \"Current law was not provided. This clause would put the Budget Stabilization Account in the Constitution inside the General Fund, require transfers starting in the 2027–28 fiscal year, and keep balances already in the account. The transfer is 1.5 percent of estimated General Fund revenues plus a capital-gains formula, reduced by the related Section 8 obligation and by listed appropriations, and capped when the balance would exceed 20 percent of General Fund proceeds of taxes. Through the 2039–40 fiscal year the combined amount is split in half. From the 2040–41 fiscal year the full amount transfers unless up to half is appropriated to the same list. Overflow above the cap may be spent only on infrastructure as defined on January 1, 2014. The described proceeds count for Section 8 in the year they are attributed and do not count again when money returns from the account. Transfers into the account, and transfers into the Projected Surplus Temporary Holding Account up to 10 percent, are outside the Article XIII B limit until withdrawn.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"question_id\": \"Q2\",\n      \"disputed\": false,\n      \"answer\": \"The clause states no new tax rate and no fixed dollar appropriation. The direct budget effect is an annual shift of General Fund revenue: 1.5 percent of estimated General Fund revenues, plus the capital-gains band from 8 to 10 percent of General Fund proceeds of taxes, plus 150 percent of the capital-gains amount above 10 percent, minus the Section 8 piece and minus appropriations already made from those revenues. Through the 2039–40 fiscal year only half of that combined amount must go into the account, and half must be appropriated to the obligation list. From the 2040–41 fiscal year the full amount transfers unless the Legislature uses the option to appropriate up to half. Deposits stop at a 20 percent balance. The cost that does not appear as a new program is the foregone use of deposited funds for other General Fund purposes in that year. The 150 percent factor can set aside more than the capital-gains excess above 10 percent. The Department of Finance must prepare estimates and updates, the Budget Act must publish them, the Director of Finance provides a transfer schedule, and the Controller moves the money. The clause states no separate amount for that work. The Controller may use account funds for daily cashflow only when they are not currently needed and the use does not interfere with the account.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"question_id\": \"Q3\",\n      \"disputed\": false,\n      \"answer\": \"No household tax or fee is changed. The money comes from General Fund revenues, so the tradeoff is which public uses are delayed. Through the 2039–40 fiscal year, half of the calculated amount must be appropriated to one or more of unpaid Section 8 obligations, budgetary loans, mandate claims from before the 2004–05 fiscal year, unfunded state pension and other postemployment liabilities above base amounts, and federal loans to the Unemployment Fund. Pension and benefit payments under that item must add to, and not replace, funding that would otherwise be paid. Amounts blocked by the 20 percent cap may be spent only on infrastructure, including deferred maintenance. School funding formulas still count the attributed proceeds once under Section 8, and a later return of the same funds does not raise that count again. Who receives the dedicated half depends on which items the Legislature funds.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"question_id\": \"Q4\",\n      \"disputed\": false,\n      \"answer\": \"Budget writers gain a reason to fit spending into the closed list, because only those items qualify for the dedicated half through the 2039–40 fiscal year, and for the optional half after that. The supplement rule blocks shifting base pension or other postemployment payments into this slice. In a year when the account is at the cap, there is a reason to classify eligible projects as infrastructure under the cited definition, because other uses of the overflow are not allowed. The 150 percent factor makes high capital-gains years tighten the rest of the General Fund by more than the excess above 10 percent. Agencies that prepare the estimates shape the numbers the Budget Act must include, and the Director of Finance’s schedule sets transfer timing. These responses are inferences from the incentives in the text.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"question_id\": \"Q5\",\n      \"disputed\": false,\n      \"answer\": \"The findings in the other clause describe revenue swings and service cuts in downturns as the problem. This clause’s mechanism is an annual deposit, a larger set-aside when capital-gains taxes are high, a temporary use of half the money to pay existing obligations, a 20 percent cap, an infrastructure-only rule for the overflow, and a true-up that returns excess deposits. That mechanism does move money into the account during the years the formulas are positive, and it does pay down listed obligations with the other half through the 2039–40 fiscal year. It does not itself release the account for services in a downturn. Release rules are in the other clause and are limited. The 150 percent factor can set aside more than the capital-gains excess itself, which goes beyond saving only the spike above 10 percent.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"question_id\": \"Q6\",\n      \"disputed\": false,\n      \"answer\": \"The Legislature keeps the choice among the listed obligations for the required half, and from the 2040–41 fiscal year it may choose to appropriate up to half away from the account. Ordinary authority to spend the deposited slice for any public service is reduced. The Department of Finance must calculate the estimates, the Director of Finance provides the transfer schedule, and the Controller must transfer the amounts and may use unneeded balances for cashflow. The Budget Act must carry the estimates, so the figures are adopted in that statute. No new board is created.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"question_id\": \"Q7\",\n      \"disputed\": true,\n      \"answer\": \"Whether required deposits, a capital-gains formula, and a balance cap leave public services more stable is disputed. Some research finds that rules requiring deposits in high-revenue years, and limiting when savings can be spent, are associated with smaller service cuts and less short-term borrowing in later downturns. Other research finds that deposit formulas tied to revenue spikes can remove money while program costs are still rising, that a multiplier above the spike can deepen that squeeze, and that caps and use limits can steer the overflow toward the allowed category rather than toward whatever service is short. Both findings are part of the public-finance record on state reserve rules. This answer does not choose between them.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"question_id\": \"Q8\",\n      \"disputed\": false,\n      \"answer\": \"The clause requires annual estimates, updates for prior years, a Director of Finance schedule, Budget Act disclosures, and Controller transfers. It states no dollar cost for that work and no share of the deposits lost to administration. Enforcement is a ministerial transfer duty rather than a penalty. No private lawsuit is created. Cashflow use of the account is allowed only when the Controller determines the funds are not currently needed, and it must not interfere with the account.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"question_id\": \"Q9\",\n      \"disputed\": false,\n      \"answer\": \"Current law was not provided. This clause is text of the Constitution, proposed as an amendment, with no sunset. The half-and-half rule runs through the 2039–40 fiscal year, and a different transfer rule begins in the 2040–41 fiscal year and does not end. The clause does not state a vote threshold for a later amendment. Suspending a transfer for one year is handled in the other clause and is not a repeal of this section.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §22\",\n      \"question_id\": \"Q1\",\n      \"disputed\": false,\n      \"answer\": \"Current law was not provided. This clause states the conditions for a budget emergency and what a bill may do after a proclamation: suspend or reduce for one fiscal year the transfer to the Budget Stabilization Account or the Public School System Stabilization Account, return Budget Stabilization Account funds for appropriation, or appropriate the school account to school districts and community college districts. It limits a return to 50 percent of the balance unless a return also occurred the prior year, and it limits a withdrawal under the inadequate-resources test so spending does not exceed the highest of the three most recent Budget Acts after cost-of-living and population adjustments. A qualifying revision by the Director of Finance constitutes the proclamation.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §22\",\n      \"question_id\": \"Q2\",\n      \"disputed\": false,\n      \"answer\": \"The clause appropriates no fixed sum. The cost of using it is whatever transfer is suspended and whatever balance is returned, bounded by the 50 percent rule and, for one kind of emergency, by the recent Budget Act spending level. The cost of not using it, or of the cap binding, is services or other General Fund uses that cannot be funded from the untouched balance in that year. The clause states no administrative appropriation for proclamations or bills.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §22\",\n      \"question_id\": \"Q3\",\n      \"disputed\": false,\n      \"answer\": \"Funds returned from the Budget Stabilization Account go to the General Fund for appropriation to address the budget emergency, so the recipients are whoever that later appropriation funds. Funds appropriated from the Public School System Stabilization Account are allocated to school districts and community college districts. A suspension of either transfer leaves that year’s deposit in the General Fund instead of in the account. The 50 percent limit and the prior-year condition decide how much of the balance can be reached in a single year.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §22\",\n      \"question_id\": \"Q4\",\n      \"disputed\": false,\n      \"answer\": \"The Governor and the Legislature can use a proclamation and a bill to pause deposits or reach the account, but the 50 percent limit and the spending-level test shape when that is attractive. If a return happens in one year, the next year is not bound by the 50 percent cap, which creates a reason to sequence withdrawals. The inadequate-resources test compares estimated spending with the highest of the three most recent Budget Acts after the California Consumer Price Index and population adjustments, so the baseline used in those recent acts matters. A Director of Finance revision that proposes a suspension, reduction, return, or school-account appropriation counts as the proclamation when the conditions exist, which ties the emergency step to the regular budget revision. These are inferences about incentives.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §22\",\n      \"question_id\": \"Q5\",\n      \"disputed\": false,\n      \"answer\": \"The problem described in the findings is a downturn or other shock that would otherwise force cuts. This clause is the release valve: it defines two kinds of budget emergency and allows deposits to stop and savings to be appropriated, including school-account funds for school districts and community college districts. The mechanism reaches that problem only when the stated conditions exist and a bill passes, and only within the 50 percent and spending-level limits. It does not remove the deposit rules in other years.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §22\",\n      \"question_id\": \"Q6\",\n      \"disputed\": false,\n      \"answer\": \"The Governor’s proclamation is the trigger, and the Legislature decides whether to pass the bill and what dollar amount to suspend, reduce, return, or appropriate. The Director of Finance gains a specific role because a qualifying budgetary revision constitutes the proclamation. Neither the proclamation alone nor the bill alone completes a suspension or a return. The balance and spending caps limit how far the two branches can go in one year.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §22\",\n      \"question_id\": \"Q7\",\n      \"disputed\": true,\n      \"answer\": \"The effect of withdrawal caps and emergency tests is disputed. Some research finds that limits on how fast reserves can be spent, and tests tied to a drop against recent spending, leave savings available if a downturn lasts more than one year and reduce pressure to empty the account at the first shortfall. Other research finds that a 50 percent annual cap, a prior-year condition, and a ceiling tied to recent Budget Acts can delay use of savings and lead to service cuts while balances remain. Both findings appear in work on state reserve rules. This answer does not choose between them.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §22\",\n      \"question_id\": \"Q9\",\n      \"disputed\": false,\n      \"answer\": \"Current law was not provided. This clause would be part of the Constitution, with no sunset and no stated threshold for a later amendment. A one-year suspension or reduction ends with that fiscal year. Returning funds does not repeal the deposit rules for later years.\"\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"may be expended only for infrastructure, as defined by Section 13101 of the Government Code, as that section read on January 1, 2014, including deferred maintenance thereon.\",\n      \"note\": \"Infrastructure is defined by pointing to another statute as it read on a stated date, so the range of allowed projects is not written out in this clause.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"flag_id\": \"F2\",\n      \"quote\": \"Notwithstanding any other provision of this section, in the fiscal year to which the Budget Act identified in subparagraph (A) applies\",\n      \"note\": \"This notwithstanding phrase lets the half-and-half split control over other transfer rules in the same section for that fiscal year.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"flag_id\": \"F2\",\n      \"quote\": \"Notwithstanding any other provision of this section, the Legislature may appropriate up to 50 percent\",\n      \"note\": \"This notwithstanding phrase lets the Legislature appropriate up to half of the transfer amounts even where the section otherwise requires a full transfer.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"flag_id\": \"F2\",\n      \"quote\": \"Notwithstanding any other provision of this section, the amount of a transfer to the Budget Stabilization Account pursuant to paragraph (2) of subdivision (a) and subdivisions (c) and (d) for any fiscal year shall not exceed\",\n      \"note\": \"This notwithstanding phrase makes the 20 percent balance cap control over other transfer rules in the same section.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"flag_id\": \"F2\",\n      \"quote\": \"Notwithstanding Section 5 of Article XIII B, for the 2027–28 fiscal year and each fiscal year thereafter, transfers to the Budget Stabilization Account shall not constitute “appropriations subject to limitation” for purposes of Article XIII B.\",\n      \"note\": \"This notwithstanding phrase sets aside Section 5 of Article XIII B so transfers into the Budget Stabilization Account are not appropriations subject to limitation.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"flag_id\": \"F2\",\n      \"quote\": \"Notwithstanding Section 5 of Article XIII B, for the 2027–28 fiscal year and each fiscal year thereafter, when a transfer is made to the Projected Surplus Temporary Holding Account\",\n      \"note\": \"This notwithstanding phrase sets aside Section 5 of Article XIII B for transfers into the Projected Surplus Temporary Holding Account, within the 10 percent limit stated next to it.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"The remaining 50 percent shall be appropriated by the Legislature for one or more of the following obligations and purposes\",\n      \"note\": \"Which listed obligations are paid, and in what amounts, depends on later appropriations and on the estimates in the annual Budget Act.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"pursuant to a schedule provided by the Director of Finance\",\n      \"note\": \"The timing of the transfers follows a schedule the Director of Finance provides, and the amounts rest on estimates the Budget Act includes.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"By October 1 of the 2027–28 fiscal year and each fiscal year thereafter to the 2039–40 fiscal year, inclusive\",\n      \"note\": \"The half-and-half transfer and appropriation rules run from the 2027–28 fiscal year through the 2039–40 fiscal year.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §20\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"By October 1 of the 2040–41 fiscal year and each fiscal year thereafter\",\n      \"note\": \"A second set of transfer rules begins in the 2040–41 fiscal year and continues with no end date stated in the clause.\"\n    },\n    {\n      \"clause_id\": \"Prop 2 §22\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"Upon the Governor’s proclamation declaring a budget emergency and identifying the conditions constituting the emergency, the Legislature may pass a bill that does any of the following\",\n      \"note\": \"Whether a transfer is suspended or reserve funds are returned depends on a later proclamation and on a bill the Legislature passes.\"\n    }\n  ]\n}",
+  "parsed": {
+    "measure_id": "CA-2026-P02",
+    "restatements": [
+      {
+        "clause_id": "Prop 2 Preamble",
+        "text": "This clause is the resolution that proposes an amendment to the Constitution, names the measure, and records findings about savings, reserves, revenue swings, disasters, public health emergencies, and the Section 8 minimum for schools. It closes by stating that Section 20 of Article XVI is amended. It does not set a transfer amount or a withdrawal rule."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "text": "This clause creates the Budget Stabilization Account in the General Fund, keeps balances already deposited there, and sets transfer rules that start in the 2027–28 fiscal year. The Controller transfers 1.5 percent of estimated General Fund revenues, and a further amount is calculated from personal income taxes on net capital gains, including the portion between 8 and 10 percent of General Fund proceeds of taxes and 150 percent of the portion above 10 percent, after subtracting the related Section 8 obligation and certain appropriations. Through the 2039–40 fiscal year, half of the combined amount goes to the account and half is appropriated to a closed list of existing obligations. From the 2040–41 fiscal year, the full combined amount goes to the account unless the Legislature appropriates up to half to that same list. Transfers stop when they would push the balance over 20 percent of General Fund proceeds of taxes, and amounts above that cap may be spent only on infrastructure as defined on January 1, 2014. Later calculations can move excess prior transfers back to the General Fund. Transfers into the account, and transfers into the Projected Surplus Temporary Holding Account up to 10 percent of General Fund proceeds of taxes, do not count as appropriations subject to limitation until the funds come out."
+      },
+      {
+        "clause_id": "Prop 2 §22",
+        "text": "This clause states that, after a budget emergency proclamation, the Legislature may suspend or reduce for one fiscal year the transfer to the Budget Stabilization Account or to the Public School System Stabilization Account, return Budget Stabilization Account funds to the General Fund, or appropriate the school account for school districts and community college districts. A return of Budget Stabilization Account funds is limited to 50 percent of the balance in a fiscal year unless a return also occurred the year before. One form of budget emergency is tied to resources being too low to fund General Fund expenditures at the highest of the three most recent Budget Acts, adjusted for the cost of living and population, and a withdrawal under that form may not push spending above that level. A qualifying budgetary revision from the Director of Finance constitutes the proclamation."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C02",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "Fifty percent of both the amount identified in paragraph (2) of subdivision (a), and the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), shall be transferred from the General Fund to the Budget Stabilization Account.",
+            "effect": "conflicts",
+            "why": "This clause requires that half to move from the General Fund into the Budget Stabilization Account each year through the 2039–40 fiscal year, so that half is not open for appropriation to public services in the year of the transfer.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "In the fiscal year to which the Budget Act identified in subparagraph (A) applies, both the amount identified in paragraph (2) of subdivision (a), and the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), shall be transferred from the General Fund to the Budget Stabilization Account.",
+            "effect": "conflicts",
+            "why": "From the 2040–41 fiscal year on, this clause requires the full 1.5 percent amount and the full net capital-gains amount to move into the Budget Stabilization Account, except as a separate sentence lets the Legislature appropriate up to half of those amounts to listed obligations.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "150 percent of the portion of the estimate in clause (i) in excess of 10 percent of the estimate made under subparagraph (A).",
+            "effect": "conflicts",
+            "why": "This clause puts one and a half times the capital-gains tax amount above 10 percent of General Fund proceeds of taxes into the sum that drives reserve transfers, which can move more than that excess out of amounts available for public services.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "The remaining 50 percent shall be appropriated by the Legislature for one or more of the following obligations and purposes",
+            "effect": "supports",
+            "why": "Through the 2039–40 fiscal year, this clause requires the other half to be appropriated for listed public obligations, which puts that half into those public uses rather than into the Budget Stabilization Account.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "transfer that excess amount from the Budget Stabilization Account back to the General Fund.",
+            "effect": "supports",
+            "why": "When earlier transfers exceed the updated calculation, this clause requires that excess to move back from the Budget Stabilization Account to the General Fund.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "the Legislature may appropriate up to 50 percent of both the amount identified in paragraph (2) of subdivision (a), and of the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), for one or more of the obligations and purposes described in clause (ii) of subparagraph (B) of paragraph (1).",
+            "effect": "supports",
+            "why": "From the 2040–41 fiscal year on, this clause permits the Legislature to appropriate up to half of the 1.5 percent amount and the net capital-gains amount to the listed public obligations.",
+            "certainty": "depends-on-implementation"
+          },
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "Returns funds that have been transferred to the Budget Stabilization Account pursuant to Section 20 to the General Fund for appropriation to address the budget emergency.",
+            "effect": "supports",
+            "why": "This clause allows funds already in the Budget Stabilization Account to be returned to the General Fund for appropriation to address a budget emergency, if the Legislature passes a bill after a proclamation.",
+            "certainty": "depends-on-implementation"
+          }
+        ]
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C05",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "The remaining 50 percent shall be appropriated by the Legislature for one or more of the following obligations and purposes: ... Budgetary loans to the General Fund, from funds outside the General Fund ... Payable claims for mandated costs incurred prior to the 2004–05 fiscal year ... Unfunded liabilities for state-level pension plans and prefunding other postemployment benefits ... Federal loans made to the Unemployment Fund.",
+            "effect": "supports",
+            "why": "Through the 2039–40 fiscal year, this clause requires the remaining half to be appropriated to one or more listed items that are existing obligations, including budgetary loans, old mandate claims, unfunded pension and other postemployment liabilities, and federal loans to the Unemployment Fund.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C06",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "Fifty percent of both the amount identified in paragraph (2) of subdivision (a), and the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), shall be transferred from the General Fund to the Budget Stabilization Account.",
+            "effect": "conflicts",
+            "why": "This clause requires that half to be transferred into the Budget Stabilization Account each year through the 2039–40 fiscal year, which locks the transfer instead of leaving the amount available for any use.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "In the fiscal year to which the Budget Act identified in subparagraph (A) applies, both the amount identified in paragraph (2) of subdivision (a), and the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), shall be transferred from the General Fund to the Budget Stabilization Account.",
+            "effect": "conflicts",
+            "why": "From the 2040–41 fiscal year on, this clause requires the full 1.5 percent amount and the full net capital-gains amount to be transferred into the Budget Stabilization Account, except for a separate option to appropriate up to half elsewhere.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "150 percent of the portion of the estimate in clause (i) in excess of 10 percent of the estimate made under subparagraph (A).",
+            "effect": "conflicts",
+            "why": "This clause fixes the capital-gains piece of the transfer at one and a half times the amount above 10 percent of General Fund proceeds of taxes, so that slice of the formula is not open to change in the annual budget.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "shall not exceed an amount that would result in a balance in the account that, when the transfer is made, exceeds 20 percent of the amount of General Fund proceeds of taxes for the fiscal year estimated pursuant to subdivision (b).",
+            "effect": "conflicts",
+            "why": "This clause stops further transfers into the Budget Stabilization Account once the balance would exceed 20 percent of estimated General Fund proceeds of taxes, which caps the account.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "may be expended only for infrastructure, as defined by Section 13101 of the Government Code, as that section read on January 1, 2014, including deferred maintenance thereon.",
+            "effect": "conflicts",
+            "why": "This clause limits amounts kept out of the Budget Stabilization Account by that cap to infrastructure, including deferred maintenance, so those amounts are not open to other uses.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "funds withdrawn or transferred from the Budget Stabilization Account that were not counted previously as “appropriations subject to limitation” for purposes of Article XIII B shall constitute “appropriations subject to limitation” for purposes of Article XIII B in the fiscal year in which they are withdrawn from the Budget Stabilization Account or returned to the General Fund.",
+            "effect": "conflicts",
+            "why": "This clause counts funds leaving the Budget Stabilization Account against the Article XIII B limit in the fiscal year they are withdrawn or returned to the General Fund.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "funds withdrawn or transferred from the Projected Surplus Temporary Holding Account that were not counted previously as “appropriations subject to limitation” for purposes of Article XIII B shall constitute “appropriations subject to limitation” for purposes of Article XIII B in the fiscal year in which they are withdrawn or transferred to the General Fund or any other state fund.",
+            "effect": "conflicts",
+            "why": "This clause counts funds leaving the Projected Surplus Temporary Holding Account against the Article XIII B limit in the fiscal year they are withdrawn or moved to another state fund.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "Not more than 50 percent of the balance in the Budget Stabilization Account may be returned to the General Fund for appropriation pursuant to subparagraph (A) in any fiscal year, unless funds in the Budget Stabilization Account have been returned to the General Fund for appropriation in the immediately preceding fiscal year.",
+            "effect": "conflicts",
+            "why": "This clause limits a return of Budget Stabilization Account funds to half of the balance in a fiscal year unless a return also happened the year before.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "The maximum amount that may be withdrawn for a budget emergency determined under this paragraph shall not exceed either an amount that would result in a total General Fund expenditure level for a fiscal year that is greater than the highest amount of total General Fund expenditures estimated at the time of enactment of any of the three most recent Budget Acts, as calculated pursuant to subparagraph (A), or any limit imposed by subparagraph (B) of paragraph (2) of subdivision (a).",
+            "effect": "conflicts",
+            "why": "This clause caps a withdrawal under this kind of budget emergency so total General Fund expenditures do not rise above the highest of the three most recent Budget Acts after the adjustments stated in the section, and so the separate balance limit still applies.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "transfers to the Budget Stabilization Account shall not constitute “appropriations subject to limitation” for purposes of Article XIII B.",
+            "effect": "supports",
+            "why": "This clause provides that a transfer into the Budget Stabilization Account does not count as an appropriation subject to limitation under Article XIII B in the year of the transfer.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "that transfer shall not constitute “appropriations subject to limitation” for purposes of Article XIII B for that fiscal year, provided that the amount not subject to limitation shall not exceed 10 percent of the amount of General Fund proceeds of taxes for the fiscal year in which the transfer is made.",
+            "effect": "supports",
+            "why": "This clause excludes a Budget Act transfer to the Projected Surplus Temporary Holding Account from appropriations subject to limitation, up to 10 percent of General Fund proceeds of taxes for that year.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "Suspends or reduces by a specified dollar amount for one fiscal year the transfer of moneys from the General Fund to the Budget Stabilization Account required by Section 20.",
+            "effect": "supports",
+            "why": "This clause allows the required transfer into the Budget Stabilization Account to be suspended or reduced for one fiscal year after a budget-emergency proclamation and a bill.",
+            "certainty": "depends-on-implementation"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "the Legislature may appropriate up to 50 percent of both the amount identified in paragraph (2) of subdivision (a), and of the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), for one or more of the obligations and purposes described in clause (ii) of subparagraph (B) of paragraph (1).",
+            "effect": "supports",
+            "why": "From the 2040–41 fiscal year on, this clause lets the Legislature appropriate up to half of the otherwise required transfer to the listed obligations instead of leaving the full sum in the Budget Stabilization Account.",
+            "certainty": "depends-on-implementation"
+          }
+        ]
+      },
+      {
+        "value_id": "C74",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "the Controller shall transfer from the General Fund to the Budget Stabilization Account, no later than October 1, a sum equal to 1.5 percent of the estimated amount of General Fund revenues for that fiscal year.",
+            "effect": "supports",
+            "why": "This clause requires the Controller to transfer 1.5 percent of estimated General Fund revenues into the Budget Stabilization Account each fiscal year from 2027–28 on, which dedicates that percentage to the account unless another sentence in the section splits, caps, or suspends it.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "The remaining 50 percent shall be appropriated by the Legislature for one or more of the following obligations and purposes",
+            "effect": "supports",
+            "why": "Through the 2039–40 fiscal year, this clause requires the other half to be appropriated for the listed obligations and purposes, which dedicates that half to those purposes.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "Suspends or reduces by a specified dollar amount for one fiscal year the transfer of moneys from the General Fund to the Budget Stabilization Account required by Section 20.",
+            "effect": "conflicts",
+            "why": "This clause allows the required transfer into the Budget Stabilization Account to be suspended or reduced for one fiscal year after a budget-emergency proclamation and a bill, so the annual transfer is not required in a year when that power is used.",
+            "certainty": "depends-on-implementation"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "the Legislature may appropriate up to 50 percent of both the amount identified in paragraph (2) of subdivision (a), and of the amount resulting from subtracting the value calculated under subparagraph (C) of paragraph (1) of subdivision (b) from the value calculated under clause (ii) of subparagraph (B) of paragraph (1) of subdivision (b), for one or more of the obligations and purposes described in clause (ii) of subparagraph (B) of paragraph (1).",
+            "effect": "conflicts",
+            "why": "From the 2040–41 fiscal year on, this clause lets the Legislature appropriate up to half of the 1.5 percent amount and the net capital-gains amount away from a full transfer into the Budget Stabilization Account.",
+            "certainty": "depends-on-implementation"
+          }
+        ]
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "Not more than 50 percent of the balance in the Budget Stabilization Account may be returned to the General Fund for appropriation pursuant to subparagraph (A) in any fiscal year, unless funds in the Budget Stabilization Account have been returned to the General Fund for appropriation in the immediately preceding fiscal year.",
+            "effect": "supports",
+            "why": "This clause provides that no more than half of the balance in the Budget Stabilization Account may be returned to the General Fund in a fiscal year unless funds were also returned the year before.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "may be expended only for infrastructure, as defined by Section 13101 of the Government Code, as that section read on January 1, 2014, including deferred maintenance thereon.",
+            "effect": "supports",
+            "why": "This clause provides that amounts kept out of the Budget Stabilization Account by the balance cap may be spent only on infrastructure, including deferred maintenance.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "funds withdrawn or transferred from the Budget Stabilization Account that were not counted previously as “appropriations subject to limitation” for purposes of Article XIII B shall constitute “appropriations subject to limitation” for purposes of Article XIII B in the fiscal year in which they are withdrawn from the Budget Stabilization Account or returned to the General Fund.",
+            "effect": "supports",
+            "why": "This clause counts funds leaving the Budget Stabilization Account as appropriations subject to limitation in the fiscal year they are withdrawn or returned to the General Fund.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "funds withdrawn or transferred from the Projected Surplus Temporary Holding Account that were not counted previously as “appropriations subject to limitation” for purposes of Article XIII B shall constitute “appropriations subject to limitation” for purposes of Article XIII B in the fiscal year in which they are withdrawn or transferred to the General Fund or any other state fund.",
+            "effect": "supports",
+            "why": "This clause counts funds leaving the Projected Surplus Temporary Holding Account as appropriations subject to limitation in the fiscal year they are withdrawn or moved to the General Fund or any other state fund.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "transfers to the Budget Stabilization Account shall not constitute “appropriations subject to limitation” for purposes of Article XIII B.",
+            "effect": "conflicts",
+            "why": "This clause provides that a transfer into the Budget Stabilization Account does not count as an appropriation subject to limitation for Article XIII B in the year of the transfer.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "that transfer shall not constitute “appropriations subject to limitation” for purposes of Article XIII B for that fiscal year, provided that the amount not subject to limitation shall not exceed 10 percent of the amount of General Fund proceeds of taxes for the fiscal year in which the transfer is made.",
+            "effect": "conflicts",
+            "why": "This clause provides that a transfer to the Projected Surplus Temporary Holding Account does not count as an appropriation subject to limitation, up to 10 percent of General Fund proceeds of taxes in that fiscal year.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "the Department of Finance shall provide to the Legislature all of the following information",
+            "effect": "conflicts",
+            "why": "This clause requires the Department of Finance to produce a set of revenue, capital-gains, school-funding, and reserve estimates for the Legislature each fiscal year.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C75",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "transfers to the Budget Stabilization Account shall not constitute “appropriations subject to limitation” for purposes of Article XIII B.",
+            "effect": "supports",
+            "why": "This clause provides that a transfer into the Budget Stabilization Account does not count as an appropriation subject to limitation for Article XIII B in the year of the transfer.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "that transfer shall not constitute “appropriations subject to limitation” for purposes of Article XIII B for that fiscal year, provided that the amount not subject to limitation shall not exceed 10 percent of the amount of General Fund proceeds of taxes for the fiscal year in which the transfer is made.",
+            "effect": "supports",
+            "why": "This clause provides that a transfer to the Projected Surplus Temporary Holding Account does not count as an appropriation subject to limitation, up to 10 percent of General Fund proceeds of taxes in that fiscal year.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "the Department of Finance shall provide to the Legislature all of the following information",
+            "effect": "supports",
+            "why": "This clause requires the Department of Finance to produce a set of revenue, capital-gains, school-funding, and reserve estimates for the Legislature each fiscal year.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "Not more than 50 percent of the balance in the Budget Stabilization Account may be returned to the General Fund for appropriation pursuant to subparagraph (A) in any fiscal year, unless funds in the Budget Stabilization Account have been returned to the General Fund for appropriation in the immediately preceding fiscal year.",
+            "effect": "conflicts",
+            "why": "This clause provides that no more than half of the balance in the Budget Stabilization Account may be returned to the General Fund in a fiscal year unless funds were also returned the year before.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "may be expended only for infrastructure, as defined by Section 13101 of the Government Code, as that section read on January 1, 2014, including deferred maintenance thereon.",
+            "effect": "conflicts",
+            "why": "This clause provides that amounts kept out of the Budget Stabilization Account by the balance cap may be spent only on infrastructure, including deferred maintenance.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "funds withdrawn or transferred from the Budget Stabilization Account that were not counted previously as “appropriations subject to limitation” for purposes of Article XIII B shall constitute “appropriations subject to limitation” for purposes of Article XIII B in the fiscal year in which they are withdrawn from the Budget Stabilization Account or returned to the General Fund.",
+            "effect": "conflicts",
+            "why": "This clause counts funds leaving the Budget Stabilization Account as appropriations subject to limitation in the fiscal year they are withdrawn or returned to the General Fund.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "funds withdrawn or transferred from the Projected Surplus Temporary Holding Account that were not counted previously as “appropriations subject to limitation” for purposes of Article XIII B shall constitute “appropriations subject to limitation” for purposes of Article XIII B in the fiscal year in which they are withdrawn or transferred to the General Fund or any other state fund.",
+            "effect": "conflicts",
+            "why": "This clause counts funds leaving the Projected Surplus Temporary Holding Account as appropriations subject to limitation in the fiscal year they are withdrawn or moved to the General Fund or any other state fund.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C19",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "Upon the Governor’s proclamation declaring a budget emergency and identifying the conditions constituting the emergency, the Legislature may pass a bill that does any of the following",
+            "effect": "supports",
+            "why": "This clause assigns the decision to suspend a transfer, return account funds, or appropriate school-reserve funds to a bill passed by the Legislature after a proclamation by the Governor.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "the proposed adjustments to the Governor’s Budget submitted to the Legislature by the Director of Finance pursuant to subdivision (e) of Section 13308 of the Government Code, or any other budgetary revision required to be submitted to the Legislature by a successor statute, shall constitute the Governor’s proclamation of the budget emergency if the revision proposes either of the following",
+            "effect": "conflicts",
+            "why": "This clause treats a budgetary revision submitted by the Director of Finance as the Governor’s proclamation of a budget emergency when that revision proposes a suspension, a reduction, a return of funds, or an appropriation from the school reserve account.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C76",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "the proposed adjustments to the Governor’s Budget submitted to the Legislature by the Director of Finance pursuant to subdivision (e) of Section 13308 of the Government Code, or any other budgetary revision required to be submitted to the Legislature by a successor statute, shall constitute the Governor’s proclamation of the budget emergency if the revision proposes either of the following",
+            "effect": "supports",
+            "why": "This clause treats a budgetary revision submitted by the Director of Finance as the Governor’s proclamation of a budget emergency when that revision proposes a suspension, a reduction, a return of funds, or an appropriation from the school reserve account.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "Upon the Governor’s proclamation declaring a budget emergency and identifying the conditions constituting the emergency, the Legislature may pass a bill that does any of the following",
+            "effect": "conflicts",
+            "why": "This clause assigns the decision to suspend a transfer, return account funds, or appropriate school-reserve funds to a bill passed by the Legislature after a proclamation by the Governor.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C20",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "The annual Budget Act shall include the estimates described in all of the following",
+            "effect": "supports",
+            "why": "This clause requires the annual Budget Act to include the estimates that set the reserve transfers and the later adjustments, which places those figures in the budget statute.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "the Department of Finance shall provide to the Legislature all of the following information",
+            "effect": "supports",
+            "why": "This clause requires the Department of Finance to give the Legislature the estimates of General Fund proceeds, capital-gains taxes, the Section 8 amount tied to those taxes, and the related reserve calculations.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C21",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C77",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C22",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "Upon the Governor’s proclamation declaring a budget emergency and identifying the conditions constituting the emergency, the Legislature may pass a bill that does any of the following",
+            "effect": "supports",
+            "why": "This clause requires both a proclamation declaring a budget emergency and a bill passed by the Legislature before a transfer may be suspended or reserve funds may be returned or appropriated under this section.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C23",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C78",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "The funds described in subdivision (b) as General Fund proceeds of taxes are General Fund proceeds of taxes for purposes of Section 8 for the fiscal year to which those proceeds are attributed",
+            "effect": "supports",
+            "why": "This clause treats the General Fund proceeds of taxes described in the reserve calculation as General Fund proceeds of taxes for Section 8 in the fiscal year they are attributed, so those amounts remain inside the school funding obligation for that year.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "The remaining 50 percent shall be appropriated by the Legislature for one or more of the following obligations and purposes: ... Unfunded prior fiscal year General Fund obligations pursuant to Section 8.",
+            "effect": "supports",
+            "why": "This clause includes unpaid prior-year General Fund obligations under Section 8 among the purposes for which the required half must be appropriated through the 2039–40 fiscal year.",
+            "certainty": "depends-on-implementation"
+          },
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "Appropriates funds transferred to the Public School System Stabilization Account pursuant to Section 21 and allocates those funds for the support of school districts and community college districts.",
+            "effect": "supports",
+            "why": "After a budget-emergency proclamation, this clause allows a bill to appropriate the Public School System Stabilization Account and allocate those funds to school districts and community college districts.",
+            "certainty": "depends-on-implementation"
+          },
+          {
+            "clause_id": "Prop 2 §22",
+            "quote": "Suspends or reduces by a specified dollar amount for one fiscal year the transfer of moneys from the General Fund to the Public School System Stabilization Account required by Section 21.",
+            "effect": "conflicts",
+            "why": "After a budget-emergency proclamation, this clause allows a bill to suspend or reduce, for one fiscal year, the required transfer into the Public School System Stabilization Account.",
+            "certainty": "depends-on-implementation"
+          }
+        ]
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "Unfunded liabilities for state-level pension plans and prefunding other postemployment benefits, in excess of current base amounts as established for the fiscal year in which the funds would otherwise be transferred to the Budget Stabilization Account. ... the appropriation shall supplement and not supplant funding that would otherwise be made available to pay for the obligations described in this subclause for the fiscal year or the subsequent fiscal year.",
+            "effect": "supports",
+            "why": "This clause lists unfunded state pension liabilities and prefunding of other postemployment benefits as a use of the required half, and it counts an appropriation for that use only when the payment is above base amounts and does not replace funding that would otherwise be paid.",
+            "certainty": "depends-on-implementation"
+          }
+        ]
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "Prop 2 §20",
+            "quote": "may be expended only for infrastructure, as defined by Section 13101 of the Government Code, as that section read on January 1, 2014, including deferred maintenance thereon.",
+            "effect": "supports",
+            "why": "This clause provides that General Fund proceeds of taxes blocked from the Budget Stabilization Account by the 20 percent balance cap may be spent only on infrastructure, including deferred maintenance, using the definition in the cited statute as it read on January 1, 2014.",
+            "certainty": "depends-on-implementation"
+          }
+        ]
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "Prop 2 Preamble",
+        "question_id": "Q1",
+        "disputed": false,
+        "answer": "Current law was not provided. This clause proposes an amendment to the Constitution, states findings, names the measure, and says Section 20 of Article XVI is amended. It does not itself change a tax, a transfer formula, or a withdrawal rule."
+      },
+      {
+        "clause_id": "Prop 2 Preamble",
+        "question_id": "Q5",
+        "disputed": false,
+        "answer": "The findings say that revenue swings, disasters, public health emergencies, and downturns strain the budget, and that low reserves lead to cuts in services used by families, students, seniors, veterans, workers, and businesses. They also say the Section 8 minimum for schools is not changed. This clause states those problems and states a savings purpose, but it does not contain the deposit formula or the withdrawal rules. Those rules are in the other clauses."
+      },
+      {
+        "clause_id": "Prop 2 Preamble",
+        "question_id": "Q9",
+        "disputed": false,
+        "answer": "Current law was not provided. This clause proposes an amendment to the Constitution, made with two-thirds of the membership of each house and submitted to the people. It states no sunset and no rule for a later amendment."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "question_id": "Q1",
+        "disputed": false,
+        "answer": "Current law was not provided. This clause would put the Budget Stabilization Account in the Constitution inside the General Fund, require transfers starting in the 2027–28 fiscal year, and keep balances already in the account. The transfer is 1.5 percent of estimated General Fund revenues plus a capital-gains formula, reduced by the related Section 8 obligation and by listed appropriations, and capped when the balance would exceed 20 percent of General Fund proceeds of taxes. Through the 2039–40 fiscal year the combined amount is split in half. From the 2040–41 fiscal year the full amount transfers unless up to half is appropriated to the same list. Overflow above the cap may be spent only on infrastructure as defined on January 1, 2014. The described proceeds count for Section 8 in the year they are attributed and do not count again when money returns from the account. Transfers into the account, and transfers into the Projected Surplus Temporary Holding Account up to 10 percent, are outside the Article XIII B limit until withdrawn."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "question_id": "Q2",
+        "disputed": false,
+        "answer": "The clause states no new tax rate and no fixed dollar appropriation. The direct budget effect is an annual shift of General Fund revenue: 1.5 percent of estimated General Fund revenues, plus the capital-gains band from 8 to 10 percent of General Fund proceeds of taxes, plus 150 percent of the capital-gains amount above 10 percent, minus the Section 8 piece and minus appropriations already made from those revenues. Through the 2039–40 fiscal year only half of that combined amount must go into the account, and half must be appropriated to the obligation list. From the 2040–41 fiscal year the full amount transfers unless the Legislature uses the option to appropriate up to half. Deposits stop at a 20 percent balance. The cost that does not appear as a new program is the foregone use of deposited funds for other General Fund purposes in that year. The 150 percent factor can set aside more than the capital-gains excess above 10 percent. The Department of Finance must prepare estimates and updates, the Budget Act must publish them, the Director of Finance provides a transfer schedule, and the Controller moves the money. The clause states no separate amount for that work. The Controller may use account funds for daily cashflow only when they are not currently needed and the use does not interfere with the account."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "question_id": "Q3",
+        "disputed": false,
+        "answer": "No household tax or fee is changed. The money comes from General Fund revenues, so the tradeoff is which public uses are delayed. Through the 2039–40 fiscal year, half of the calculated amount must be appropriated to one or more of unpaid Section 8 obligations, budgetary loans, mandate claims from before the 2004–05 fiscal year, unfunded state pension and other postemployment liabilities above base amounts, and federal loans to the Unemployment Fund. Pension and benefit payments under that item must add to, and not replace, funding that would otherwise be paid. Amounts blocked by the 20 percent cap may be spent only on infrastructure, including deferred maintenance. School funding formulas still count the attributed proceeds once under Section 8, and a later return of the same funds does not raise that count again. Who receives the dedicated half depends on which items the Legislature funds."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "question_id": "Q4",
+        "disputed": false,
+        "answer": "Budget writers gain a reason to fit spending into the closed list, because only those items qualify for the dedicated half through the 2039–40 fiscal year, and for the optional half after that. The supplement rule blocks shifting base pension or other postemployment payments into this slice. In a year when the account is at the cap, there is a reason to classify eligible projects as infrastructure under the cited definition, because other uses of the overflow are not allowed. The 150 percent factor makes high capital-gains years tighten the rest of the General Fund by more than the excess above 10 percent. Agencies that prepare the estimates shape the numbers the Budget Act must include, and the Director of Finance’s schedule sets transfer timing. These responses are inferences from the incentives in the text."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "question_id": "Q5",
+        "disputed": false,
+        "answer": "The findings in the other clause describe revenue swings and service cuts in downturns as the problem. This clause’s mechanism is an annual deposit, a larger set-aside when capital-gains taxes are high, a temporary use of half the money to pay existing obligations, a 20 percent cap, an infrastructure-only rule for the overflow, and a true-up that returns excess deposits. That mechanism does move money into the account during the years the formulas are positive, and it does pay down listed obligations with the other half through the 2039–40 fiscal year. It does not itself release the account for services in a downturn. Release rules are in the other clause and are limited. The 150 percent factor can set aside more than the capital-gains excess itself, which goes beyond saving only the spike above 10 percent."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "question_id": "Q6",
+        "disputed": false,
+        "answer": "The Legislature keeps the choice among the listed obligations for the required half, and from the 2040–41 fiscal year it may choose to appropriate up to half away from the account. Ordinary authority to spend the deposited slice for any public service is reduced. The Department of Finance must calculate the estimates, the Director of Finance provides the transfer schedule, and the Controller must transfer the amounts and may use unneeded balances for cashflow. The Budget Act must carry the estimates, so the figures are adopted in that statute. No new board is created."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "question_id": "Q7",
+        "disputed": true,
+        "answer": "Whether required deposits, a capital-gains formula, and a balance cap leave public services more stable is disputed. Some research finds that rules requiring deposits in high-revenue years, and limiting when savings can be spent, are associated with smaller service cuts and less short-term borrowing in later downturns. Other research finds that deposit formulas tied to revenue spikes can remove money while program costs are still rising, that a multiplier above the spike can deepen that squeeze, and that caps and use limits can steer the overflow toward the allowed category rather than toward whatever service is short. Both findings are part of the public-finance record on state reserve rules. This answer does not choose between them."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "question_id": "Q8",
+        "disputed": false,
+        "answer": "The clause requires annual estimates, updates for prior years, a Director of Finance schedule, Budget Act disclosures, and Controller transfers. It states no dollar cost for that work and no share of the deposits lost to administration. Enforcement is a ministerial transfer duty rather than a penalty. No private lawsuit is created. Cashflow use of the account is allowed only when the Controller determines the funds are not currently needed, and it must not interfere with the account."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "question_id": "Q9",
+        "disputed": false,
+        "answer": "Current law was not provided. This clause is text of the Constitution, proposed as an amendment, with no sunset. The half-and-half rule runs through the 2039–40 fiscal year, and a different transfer rule begins in the 2040–41 fiscal year and does not end. The clause does not state a vote threshold for a later amendment. Suspending a transfer for one year is handled in the other clause and is not a repeal of this section."
+      },
+      {
+        "clause_id": "Prop 2 §22",
+        "question_id": "Q1",
+        "disputed": false,
+        "answer": "Current law was not provided. This clause states the conditions for a budget emergency and what a bill may do after a proclamation: suspend or reduce for one fiscal year the transfer to the Budget Stabilization Account or the Public School System Stabilization Account, return Budget Stabilization Account funds for appropriation, or appropriate the school account to school districts and community college districts. It limits a return to 50 percent of the balance unless a return also occurred the prior year, and it limits a withdrawal under the inadequate-resources test so spending does not exceed the highest of the three most recent Budget Acts after cost-of-living and population adjustments. A qualifying revision by the Director of Finance constitutes the proclamation."
+      },
+      {
+        "clause_id": "Prop 2 §22",
+        "question_id": "Q2",
+        "disputed": false,
+        "answer": "The clause appropriates no fixed sum. The cost of using it is whatever transfer is suspended and whatever balance is returned, bounded by the 50 percent rule and, for one kind of emergency, by the recent Budget Act spending level. The cost of not using it, or of the cap binding, is services or other General Fund uses that cannot be funded from the untouched balance in that year. The clause states no administrative appropriation for proclamations or bills."
+      },
+      {
+        "clause_id": "Prop 2 §22",
+        "question_id": "Q3",
+        "disputed": false,
+        "answer": "Funds returned from the Budget Stabilization Account go to the General Fund for appropriation to address the budget emergency, so the recipients are whoever that later appropriation funds. Funds appropriated from the Public School System Stabilization Account are allocated to school districts and community college districts. A suspension of either transfer leaves that year’s deposit in the General Fund instead of in the account. The 50 percent limit and the prior-year condition decide how much of the balance can be reached in a single year."
+      },
+      {
+        "clause_id": "Prop 2 §22",
+        "question_id": "Q4",
+        "disputed": false,
+        "answer": "The Governor and the Legislature can use a proclamation and a bill to pause deposits or reach the account, but the 50 percent limit and the spending-level test shape when that is attractive. If a return happens in one year, the next year is not bound by the 50 percent cap, which creates a reason to sequence withdrawals. The inadequate-resources test compares estimated spending with the highest of the three most recent Budget Acts after the California Consumer Price Index and population adjustments, so the baseline used in those recent acts matters. A Director of Finance revision that proposes a suspension, reduction, return, or school-account appropriation counts as the proclamation when the conditions exist, which ties the emergency step to the regular budget revision. These are inferences about incentives."
+      },
+      {
+        "clause_id": "Prop 2 §22",
+        "question_id": "Q5",
+        "disputed": false,
+        "answer": "The problem described in the findings is a downturn or other shock that would otherwise force cuts. This clause is the release valve: it defines two kinds of budget emergency and allows deposits to stop and savings to be appropriated, including school-account funds for school districts and community college districts. The mechanism reaches that problem only when the stated conditions exist and a bill passes, and only within the 50 percent and spending-level limits. It does not remove the deposit rules in other years."
+      },
+      {
+        "clause_id": "Prop 2 §22",
+        "question_id": "Q6",
+        "disputed": false,
+        "answer": "The Governor’s proclamation is the trigger, and the Legislature decides whether to pass the bill and what dollar amount to suspend, reduce, return, or appropriate. The Director of Finance gains a specific role because a qualifying budgetary revision constitutes the proclamation. Neither the proclamation alone nor the bill alone completes a suspension or a return. The balance and spending caps limit how far the two branches can go in one year."
+      },
+      {
+        "clause_id": "Prop 2 §22",
+        "question_id": "Q7",
+        "disputed": true,
+        "answer": "The effect of withdrawal caps and emergency tests is disputed. Some research finds that limits on how fast reserves can be spent, and tests tied to a drop against recent spending, leave savings available if a downturn lasts more than one year and reduce pressure to empty the account at the first shortfall. Other research finds that a 50 percent annual cap, a prior-year condition, and a ceiling tied to recent Budget Acts can delay use of savings and lead to service cuts while balances remain. Both findings appear in work on state reserve rules. This answer does not choose between them."
+      },
+      {
+        "clause_id": "Prop 2 §22",
+        "question_id": "Q9",
+        "disputed": false,
+        "answer": "Current law was not provided. This clause would be part of the Constitution, with no sunset and no stated threshold for a later amendment. A one-year suspension or reduction ends with that fiscal year. Returning funds does not repeal the deposit rules for later years."
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "Prop 2 §20",
+        "flag_id": "F1",
+        "quote": "may be expended only for infrastructure, as defined by Section 13101 of the Government Code, as that section read on January 1, 2014, including deferred maintenance thereon.",
+        "note": "Infrastructure is defined by pointing to another statute as it read on a stated date, so the range of allowed projects is not written out in this clause."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "flag_id": "F2",
+        "quote": "Notwithstanding any other provision of this section, in the fiscal year to which the Budget Act identified in subparagraph (A) applies",
+        "note": "This notwithstanding phrase lets the half-and-half split control over other transfer rules in the same section for that fiscal year."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "flag_id": "F2",
+        "quote": "Notwithstanding any other provision of this section, the Legislature may appropriate up to 50 percent",
+        "note": "This notwithstanding phrase lets the Legislature appropriate up to half of the transfer amounts even where the section otherwise requires a full transfer."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "flag_id": "F2",
+        "quote": "Notwithstanding any other provision of this section, the amount of a transfer to the Budget Stabilization Account pursuant to paragraph (2) of subdivision (a) and subdivisions (c) and (d) for any fiscal year shall not exceed",
+        "note": "This notwithstanding phrase makes the 20 percent balance cap control over other transfer rules in the same section."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "flag_id": "F2",
+        "quote": "Notwithstanding Section 5 of Article XIII B, for the 2027–28 fiscal year and each fiscal year thereafter, transfers to the Budget Stabilization Account shall not constitute “appropriations subject to limitation” for purposes of Article XIII B.",
+        "note": "This notwithstanding phrase sets aside Section 5 of Article XIII B so transfers into the Budget Stabilization Account are not appropriations subject to limitation."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "flag_id": "F2",
+        "quote": "Notwithstanding Section 5 of Article XIII B, for the 2027–28 fiscal year and each fiscal year thereafter, when a transfer is made to the Projected Surplus Temporary Holding Account",
+        "note": "This notwithstanding phrase sets aside Section 5 of Article XIII B for transfers into the Projected Surplus Temporary Holding Account, within the 10 percent limit stated next to it."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "flag_id": "F3",
+        "quote": "The remaining 50 percent shall be appropriated by the Legislature for one or more of the following obligations and purposes",
+        "note": "Which listed obligations are paid, and in what amounts, depends on later appropriations and on the estimates in the annual Budget Act."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "flag_id": "F3",
+        "quote": "pursuant to a schedule provided by the Director of Finance",
+        "note": "The timing of the transfers follows a schedule the Director of Finance provides, and the amounts rest on estimates the Budget Act includes."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "flag_id": "F6",
+        "quote": "By October 1 of the 2027–28 fiscal year and each fiscal year thereafter to the 2039–40 fiscal year, inclusive",
+        "note": "The half-and-half transfer and appropriation rules run from the 2027–28 fiscal year through the 2039–40 fiscal year."
+      },
+      {
+        "clause_id": "Prop 2 §20",
+        "flag_id": "F6",
+        "quote": "By October 1 of the 2040–41 fiscal year and each fiscal year thereafter",
+        "note": "A second set of transfer rules begins in the 2040–41 fiscal year and continues with no end date stated in the clause."
+      },
+      {
+        "clause_id": "Prop 2 §22",
+        "flag_id": "F3",
+        "quote": "Upon the Governor’s proclamation declaring a budget emergency and identifying the conditions constituting the emergency, the Legislature may pass a bill that does any of the following",
+        "note": "Whether a transfer is suspended or reserve funds are returned depends on a later proclamation and on a bill the Legislature passes."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.1,
+  "errors": [],
+  "accepted": true
+}

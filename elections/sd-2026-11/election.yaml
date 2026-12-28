@@ -1,0 +1,46 @@
+id: sd-2026-11
+name: South Dakota, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: sd
+  name: South Dakota
+  type: state
+# Each measure file holds the clauses the models read, imported from the enrolled
+# joint resolution. The Secretary of State 2026 ballot-questions page lists four
+# statewide measures on the November 3, 2026 general election ballot:
+# Constitutional Amendment I (HJR 5001), Constitutional Amendment J (SJR 503),
+# Constitutional Amendment K (SJR 505), and Constitutional Amendment L (HJR 5003).
+# Questions that were only approved for circulation, and local questions, are
+# not included.
+# Ballot labels are the Attorney General titles printed in the Secretary of State
+# pamphlet. They are never sent to a model.
+measures:
+- file: elections/sd-2026-11/measures/SD-2026-I.json
+  code: Constitutional Amendment I
+  ballot_label: "An Amendment to the South Dakota Constitution that Repeals Expanded Medicaid Coverage if Federal Funding for the Program Drops below 90%."
+  jurisdiction: sd
+  kind: amendment
+  source_name: Enrolled 2025 House Joint Resolution 5001, South Dakota Legislature
+- file: elections/sd-2026-11/measures/SD-2026-J.json
+  code: Constitutional Amendment J
+  ballot_label: "An Amendment to the South Dakota Constitution Clarifying that an Individual Must Be a Citizen of the United States to be Eligible to Vote."
+  jurisdiction: sd
+  kind: amendment
+  source_name: Enrolled 2025 Senate Joint Resolution 503, South Dakota Legislature
+- file: elections/sd-2026-11/measures/SD-2026-K.json
+  code: Constitutional Amendment K
+  ballot_label: "An Amendment to the South Dakota Constitution Establishing the Trust for Unclaimed Property Fund."
+  jurisdiction: sd
+  kind: amendment
+  source_name: Enrolled 2025 Senate Joint Resolution 505, South Dakota Legislature
+- file: elections/sd-2026-11/measures/SD-2026-L.json
+  code: Constitutional Amendment L
+  ballot_label: "An Amendment to the South Dakota Constitution Requiring that a Proposed Constitutional Amendment or Revision Receive an Affirmative Vote of Sixty Percent of the Votes Cast."
+  jurisdiction: sd
+  kind: amendment
+  source_name: Enrolled 2025 House Joint Resolution 5003, South Dakota Legislature

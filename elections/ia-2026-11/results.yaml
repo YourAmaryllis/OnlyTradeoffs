@@ -1,0 +1,76 @@
+# Certified statewide results for Iowa's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Secretary of State 2026 General Election Canvass
+# Summary. The State Board of Canvassers certified the 2026 General Election on
+# 2026-11-24. The canvass prints Yes, No, under votes, and over votes. It does
+# not print a combined Yes-and-No total or a percent. Yes and No votes sum to
+# 1,223,744. Percents below are calculated from those certified totals.
+#
+# County rows on canvass pages 210 through 219 sum to the printed Total:
+# 99 counties, Yes 688,127, No 535,617, under votes 158,138, over votes 633,
+# total 1,382,515.
+#
+# The Winner List prints Constitutional Amendment 1 as Yes. The certification
+# release and the Turnout Report print 1,382,511 ballots cast. The amendment
+# canvass total is 1,382,515. Those two statewide ballot counts are left as
+# each official file prints them.
+#
+# Iowa Constitution Article X, Section 1: an amendment becomes part of the
+# Constitution if the people approve and ratify it by a majority of the electors
+# qualified to vote for members of the general assembly, voting thereon. Yes
+# received more votes than No.
+
+election_id: ia-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-24
+collected_on: 2026-12-23
+authority: Iowa Secretary of State
+certification:
+  officer: Paul D. Pate, Secretary of State
+  board: Iowa State Board of Canvassers
+  document_title: Iowa State Board of Canvassers certifies 2026 Midterm Election results
+  press_release_url: https://sos.iowa.gov/news-resources/iowa-state-board-canvassers-certifies-2026-midterm-election-results
+  note: The certification release states that the Iowa State Board of Canvassers officially certified the results of the 2026 General Election on November 24, 2026. The amendment totals are printed in the canvass summary, not in that release. The canvass itself is dated 11/24/2026.
+scope: statewide constitutional amendment only; county and local questions are not included
+pass_rule: A majority of the electors qualified to vote for members of the general assembly, voting thereon
+pass_rule_source: Iowa Constitution Article X, Section 1
+sources:
+  results_page: https://sos.iowa.gov/iowans/election-results-statistics
+  ballot_text_page: https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SJR11_EnrolledBill.pdf
+  ballot_summary_page: https://www.legis.iowa.gov/docs/aco/bulletincontent/06-24-2026.Regulatory%20Analysis_1780517797265.pdf
+  pass_rule_page: https://www.legis.iowa.gov/docs/publications/ICP/1023054.pdf
+  files:
+    - title: 2026 General Election Canvass Summary
+      url: https://sos.iowa.gov/sites/default/files/2026-12/1.%20Canvass%20Summary.pdf
+      sha256: 2bb98c5e75dc28e8ad8032aee6b739038b90c4ea88d42ca78114efefc0ed92b6
+      archived: elections/ia-2026-11/sources/2026-general-election-canvass-summary.pdf
+    - title: State of Iowa Winner List, 2026 General Election
+      url: https://sos.iowa.gov/sites/default/files/2026-12/2.%20WinnerReport.pdf
+      sha256: 49aa7221282b3916c48405b86a3adbc8b0deef266cae9c4c052f14674047479c
+      archived: elections/ia-2026-11/sources/2026-general-election-winner-list.pdf
+    - title: 2026 General Election Turnout Report
+      url: https://sos.iowa.gov/sites/default/files/2026-12/3.%20TurnoutReport.pdf
+      sha256: af6a0dac72c5c51082bc9897ee54f2fc9a40a0006ba9171d8777a0fa2ed75c74
+      archived: elections/ia-2026-11/sources/2026-general-election-turnout-report.pdf
+    - title: Iowa State Board of Canvassers certifies 2026 Midterm Election results
+      url: https://sos.iowa.gov/news-resources/iowa-state-board-canvassers-certifies-2026-midterm-election-results
+      sha256: ee5ea6b05049eb13a3b9958e02368b89d51d28641a89fc9db74eb09ef9849d07
+      archived: elections/ia-2026-11/sources/2026-11-24-state-board-of-canvassers-certifies.html
+measures:
+  - code: Constitutional Amendment 1
+    ballot_title: "Shall the following amendment to the Constitution be adopted?"
+    yes_votes: 688127
+    no_votes: 535617
+    yes_percent: 56.23
+    no_percent: 43.77
+    total_votes: 1223744
+    ballots_cast: 1382515
+    undervotes: 158138
+    overvotes: 633
+    outcome: approved
+    in_project_election: true
+    measure_id: IA-2026-A1
+    note: The canvass labels the two choices Yes and No. yes_percent and no_percent are Yes and No as shares of Yes plus No. ballots_cast is the amendment canvass total, which includes under votes and over votes.

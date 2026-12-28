@@ -1,0 +1,15 @@
+Import log for sjr0009.pdf (sha256 95cf370fc57a6749883fbd5d1d6f862d85045bf91e22a241e3a58205578f67d5)
+Source: https://publications.tnsosfiles.com/acts/114/resolutions/sjr0009.pdf
+Tool: manual extract from the enrolled Senate Joint Resolution No. 9. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Tennessee enrolled resolution.
+Retrieval: downloaded on 2026-12-23 from the publications host linked by the Secretary of State amendments page. The PDF is a scan. Its text layer is not reliable. Page images were read, and the operative constitutional language was checked against the question printed on https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/tn-2026-11/sources/hjr0094.pdf (first-passage House Joint Resolution No. 94, 113th General Assembly)
+- elections/tn-2026-11/sources/sos-proposed-constitutional-amendments.html
+- elections/tn-2026-11/sources/20261103ResultsbyCounty.pdf
+
+kept the resolution caption, sponsors, title, both whereas clauses, the resolving clause, the substituted Section 35 text, the assertion and limits paragraph, the no-damages paragraph, the submission clause, the clerk clause, and the adoption date
+signature images, page headers, page numbers, and the May 8, 2025 transmittal letter kept out of the clauses
+the ballot question and the Attorney General summary printed by the Secretary of State kept out of the clauses; the question is the ballot label in election.yaml, and models are not sent the ballot label
+layout spacing collapsed to single spaces; line breaks in the scan were joined
+Clauses follow the enrolled resolution's own order.
+Current law was not attached. The other November 2026 state measure files also leave current_law null. The resolution deletes Article I, Section 35 in its entirety and substitutes the new section; it does not quote the deleted section.

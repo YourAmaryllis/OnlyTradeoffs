@@ -1,0 +1,9 @@
+Import log for issue-1-hjr-1018.pdf (sha256 a407233628beeaca047d8847d9625fa7871b729bf72abafa4993c5ceb8baee8e)
+Source: https://sos.arkansas.gov/uploads/elections/Issue_No._1_HJR_1018_of_2026_.pdf_.pdf
+Tool: manual extract from the Secretary of State Issue No. 1 PDF. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this notice.
+Retrieval: downloaded on 2026-12-24 from the Secretary of State Initiatives and Referenda page.
+The PDF prints stricken language and underlined language. Thin filled rectangles mark those spans. The clauses put stricken words in square brackets and leave insertions unmarked.
+The notice heading, popular name, and ballot title were kept out of the clauses. That wording is the ballot label in election.yaml, and models are not sent the ballot label.
+The resolving clause, Sections 1 through 3, and the proposed Article 3, § 1 text are the clauses.
+The engrossed HJR 1018 PDF is archived as hjr1018-engrossed.pdf and matches the proposed constitutional text. The engrossed PDF also prints Section 4, the ballot title and popular name; that section is not in the Secretary of State notice and is not in the clauses.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.

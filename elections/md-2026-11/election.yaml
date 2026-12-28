@@ -1,0 +1,45 @@
+id: md-2026-11
+name: Maryland, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: md
+  name: Maryland
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# chaptered Act of the General Assembly. Chapter 155 is Question 1, Chapter 878
+# is Question 2, and Chapter 881 is Question 3.
+# Question 1's Section 1 statutory changes are contingent on ratification of the
+# constitutional amendment in Section 2, so the clauses keep the full chapter.
+# The State Board of Elections amendment-text PDF prints marked-up constitutional
+# excerpts. Those excerpts are archived. They are not the clause source.
+# The Question 1 excerpt omits "STATE INSTITUTIONS OF HIGHER EDUCATION" and
+# "INCLUDING HIGHER EDUCATION" that Chapter 155 prints in Article III, Section 52.
+# Ballot labels are the questions printed on the certified Allegany County
+# general-election ballot and on the State Board ballot-questions page. They
+# are never sent to a model. Question 3's certified ballot uses the wording
+# ordered on September 3, 2026. Chapter 881 still prints an earlier sample
+# question.
+measures:
+- file: elections/md-2026-11/measures/MD-2026-Q1.json
+  code: Question 1
+  ballot_label: "Providing that each budget submitted by the Governor shall include proposed expenditures necessary to implement wages, hours, fringe benefits, health benefits, and other terms and conditions of employment in each collective bargaining memorandum of understanding with State employees, whether the State and State employees reached those terms and conditions by mutual agreement or through a neutral decider's order."
+  jurisdiction: md
+  kind: amendment
+  source_name: Chapter 155 of the Acts of 2026, House Bill 604, Maryland General Assembly
+- file: elections/md-2026-11/measures/MD-2026-Q2.json
+  code: Question 2
+  ballot_label: "Authorizing temporary substitute appointments to the Commission on Judicial Disabilities when a member is recused or disqualified, or when a member's term expires. In these situations, the Commission Chair may recall a former member of the Commission, or the Governor, at the request of the Commission Chair, may appoint a temporary substitute member or extend the term of a current member until a permanent replacement is appointed. Only individuals who meet the constitutional eligibility requirements may be recalled or appointed to the Commission."
+  jurisdiction: md
+  kind: amendment
+  source_name: Chapter 878 of the Acts of 2026, Senate Bill 933, Maryland General Assembly
+- file: elections/md-2026-11/measures/MD-2026-Q3.json
+  code: Question 3
+  ballot_label: "FOR the purpose of clarifying that certain requirements apply only to districts for the election of members of the Senate of Maryland and the House of Delegates; authorizing the General Assembly to grant original jurisdiction to the Supreme Court of Maryland to review the congressional districting plan of the State; and providing that nothing in the Maryland Constitution provides applicable criteria for the boundaries of a congressional districting plan."
+  jurisdiction: md
+  kind: amendment
+  source_name: Chapter 881 of the Acts of the Special Session of 2026, House Bill 2100, Maryland General Assembly

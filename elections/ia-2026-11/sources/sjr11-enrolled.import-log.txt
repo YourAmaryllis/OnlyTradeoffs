@@ -1,0 +1,24 @@
+Import log for sjr11-enrolled.pdf (sha256 145169291de4c0f495e2d9273ba33c76385a070940e832451effb8259bd79425)
+Source: https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SJR11_EnrolledBill.pdf
+Tool: manual extract from the archived enrolled Senate Joint Resolution 11. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled joint resolution.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/ia-2026-11/sources/ra-26-93-ballot-summary.pdf (Secretary of State regulatory analysis RA 26-93; prints the proposed ballot summary)
+- elections/ia-2026-11/sources/iowa-code-49.44.pdf (Iowa Code section 49.44; the state commissioner prepares the summary and assigns the measure number)
+- elections/ia-2026-11/sources/iowa-code-49.45.pdf (Iowa Code section 49.45; the ballot form "Shall the following amendment to the Constitution be adopted?")
+- elections/ia-2026-11/sources/2026-general-election-canvass-summary.pdf (official canvass; Constitutional Amendment 1, Yes 688,127 and No 535,617)
+- elections/ia-2026-11/sources/2026-general-election-winner-list.pdf (official winner list; Constitutional Amendment 1, Yes)
+- elections/ia-2026-11/sources/2026-general-election-turnout-report.pdf (official turnout report; 1,382,511 ballots cast)
+- elections/ia-2026-11/sources/2026-11-24-state-board-of-canvassers-certifies.html (State Board of Canvassers certification release, November 24, 2026)
+- elections/ia-2026-11/sources/election-results-statistics.html (Secretary of State election-results page that links the canvass, winner list, and turnout report)
+- elections/ia-2026-11/sources/iowa-constitution-codified.pdf (Iowa Constitution Article X, Section 1, the ratification rule; not attached as current_law)
+
+kept the proposing sentence that adds a new section to new Article XIII, the Article XIII heading, the Section 1 heading, and the five operative paragraphs of Section 1
+the transmittal letter, the joint-resolution title, the enacting words, Section 1's legislative lead-in, and Section 2 on submission to the electorate kept out of the clauses; Section 2 submits the amendment and is not part of the proposed constitutional text
+ballot question and the Secretary of State summary kept out of the clauses; they are the ballot label in election.yaml, and models are not sent the ballot label
+the Secretary of State pages searched on 2026-12-23 did not print the ballot question or the summary; the question is the form in Iowa Code section 49.45, and the summary is the text proposed in RA 26-93
+page furniture omitted: the letterhead, the filing stamp, "Senate Joint Resolution 11, p. 2", and the signature block
+layout spacing inside the amendment collapsed to single spaces; line breaks kept between the proposing sentence, the article heading, the section heading, and each operative paragraph
+the enrolled PDF prints a space before the period in "this section ." in the lawsuit paragraph and in the implementation paragraph; that spacing is kept as printed
+Clauses follow the proposed article's own order: the proposing sentence, Article XIII, the Section 1 heading, then the rate paragraph, the new-tax paragraph, the lawsuit paragraph, the bill-statement paragraph, and the implementation paragraph.
+Current law was not attached. The California, Kentucky, Kansas, West Virginia, and Wyoming November 2026 measure files also leave current_law null.
+The official canvass and winner list call the measure Constitutional Amendment 1. That is the code in election.yaml.

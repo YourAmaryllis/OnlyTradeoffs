@@ -1,0 +1,18 @@
+Import log for 2026-alaska-general-oep-region-1.pdf (sha256 bb990dd4923c821d1b834e7b6eeca9ba5a639926bef07b3c033caff0703a0044)
+Source: https://www.elections.alaska.gov/election/2026/General/OEPbooks/2026%20Alaska%20General%20VP_Region%201_ENG_web.pdf
+Tool: manual extract from the archived Division of Elections pamphlet. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Alaska pamphlet.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/ak-2026-11/sources/24ESEG-bill.pdf (petition bill scan; same concatenated section text, no strikethrough or underline)
+- elections/ak-2026-11/sources/24ESEG-updated-ballot-language.pdf (updated August 28, 2026 ballot title and summary)
+- elections/ak-2026-11/sources/24ESEG-ag-opinion.pdf (AGO No. 2025200007; states the bill does not use the usual amendment format)
+- elections/ak-2026-11/sources/2026-general-election-summary-official.pdf (official results; not sent to a model)
+- elections/ak-2026-11/sources/petition-status.html (Division petition status; not sent to a model)
+
+kept the initiative caption, the bill title, the enacting clause, and *Sec. 1 through *Sec. 91 as printed under Full Text of Proposed Law, pamphlet pages 70 through 97
+ballot language, the Legislative Affairs Agency summary, statements for and against, and the statement of costs kept out of the clauses; the ballot language is the ballot label in election.yaml, and models are not sent the ballot label
+running headers, the line "The text of this bill is presented as submitted by petition sponsors.", and page numbers omitted as page furniture
+layout spacing collapsed to single spaces; the line-break hyphen in "district-wide" kept
+The pamphlet prints the proposed law as submitted by the petition sponsors. For amendments, that printed text places current wording and restored wording in sequence, without brackets, italics, strikethrough, or underline. Section 1, for example, prints both "with the largest number of registered voters at the time of the preceding gubernatorial election" and "of which the Governor is a member". A 300 dpi render of the pamphlet page and the petition bill scan show the same concatenated wording and no deletion marks. The clauses keep that official printed text. They do not reconstruct a cleaned statute.
+Clauses follow the initiative's own numbering: the preamble, then *Sec. 1 through *Sec. 91.
+Current law was not attached. The other November 2026 measure files on main also leave current_law null.
+The August 18, 2026 primary Ballot Measure 1 is a different election and is not imported here.

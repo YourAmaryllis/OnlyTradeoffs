@@ -1,0 +1,10 @@
+Import log for hb511-enrolled.pdf (sha256 df97387cb8c466b8358042b03573dfc762654f40916994b47238f3374aed4a0b)
+Source: https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/HB511-enr.pdf
+Tool: manual extract from the archived enrolled House Bill 511. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled bill.
+The enrolled PDF does not print the enacting clause "BE IT ENACTED BY THE LEGISLATURE OF ALABAMA". That sentence was not added.
+The enrolled title says each public K-12 school shall conduct The Pledge of Allegiance. The certified ballot question says each public K-12 school shall recite The Pledge of Allegiance. The clauses follow the enrolled act. The ballot label follows the August 26, 2026 certification.
+The ballot description printed in Section 2 was kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label.
+The line numbers, page headers, page numbers, signature lines, and the House and Senate certification blocks were kept out of the clauses.
+The Secretary of State act scan at https://arc-sos.state.al.us/ucp/L2116401.AI1.pdf is archived as act-2026-379.pdf.
+The August 26, 2026 certification lists this act as Statewide Amendment 3.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.

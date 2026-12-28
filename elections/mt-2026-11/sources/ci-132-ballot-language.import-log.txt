@@ -1,0 +1,17 @@
+Import log for ci-132-ballot-language.pdf (sha256 3a0da0af08f6197d4f6224bed60ba97b2a46fe2a386e1f573052dff36b2c1f92)
+Source: https://sosmt.gov/wp-content/uploads/wpfd/preview_files/CI-132(3a70e31b2fe58baa619ffb1d9b23c8ff).pdf
+Tool: manual extract from the archived Secretary of State PDF. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this Secretary of State ballot-language PDF.
+Retrieval: on 2026-12-23 a direct download from sosmt.gov returned a Cloudflare challenge. The archived PDF is an Internet Archive capture of that official URL. Internet Archive CDX lists status 200 captures of the same URL from 2026-01-03 through 2026-11-16, all with digest 5DEP3VPB4DKTUYALPLBUMIC6S3VQJWLI. The complete text was checked against the COMPLETE TEXT printed in the 2026 Voter Information Pamphlet at https://sosmt.gov/wp-content/uploads/wpfd/preview_files/2026-Voter-Information-Pamphlet(4da3e0648bb79f45284a2c4d162c51cf).pdf, read from the official pamphlet URL. The pamphlet PDF bytes were not archived because the live download was blocked and no Internet Archive capture of that pamphlet URL was found.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/mt-2026-11/sources/2026-general-election-state-canvass.pdf
+- elections/mt-2026-11/sources/electionresults-ballot-questions.html
+- elections/mt-2026-11/sources/montana-constitution-article-xiv-section-9.html
+- elections/mt-2026-11/sources/montana-constitution-article-vii-section-8.html
+- elections/mt-2026-11/sources/mca-13-27-105.html
+
+kept the enacting clause, Section 1, and new Article VII section 12
+ballot language, the YES and NO lines, and the page heading kept out of the clauses; the ballot language is the ballot label in election.yaml, and models are not sent the ballot label
+layout spacing collapsed to single spaces
+Clauses follow the initiative's own numbering: the enacting clause, Section 1, and Section 12.
+Current law was not attached. The other November 2026 measure files also leave current_law null.
+The clauses follow the complete text printed on the Secretary of State ballot-language PDF.

@@ -1,0 +1,17 @@
+Import log for ajr102-enrolled.pdf (sha256 b8672e563643938a0578e1def2292afd1ba880ca531c94a47efe93e5bc742ad2)
+Source: https://docs.legis.wisconsin.gov/2025/related/enrolled/ajr102.pdf
+Tool: manual extract from the enrolled 2025 Assembly Joint Resolution 102 PDF. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this enrolled joint resolution.
+Retrieval: downloaded on 2026-12-24 from the Wisconsin Legislature enrolled-resolution PDF. The matching HTML page https://docs.legis.wisconsin.gov/2025/related/enrolled/ajr102 was also archived and matches the proposed constitutional subsections.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/wi-2026-11/sources/ajr102-enrolled.html
+- elections/wi-2026-11/sources/type-c-notice-final.pdf
+- elections/wi-2026-11/sources/type-c-notice-question-3-update.pdf
+- elections/wi-2026-11/sources/type-a-notice.pdf
+The Wisconsin Elections Commission Type A and Type C notices list this resolution as statewide Question 3 on the November 3, 2026 ballot. The enrolled resolution itself labels its ballot question Question 1.
+The Type C Final notice explanatory statement cites Wis. Const. art. I, § 18 for Question 3. The Type C Question 3 Update notice corrects that citation to § 27. The enrolled resolution creates section 27. The explanatory statements are summaries and are not clause text.
+kept the resolution caption, enrolled heading, relating-to title, resolving clause, whereas clause, Section 1, subsections (1) through (5), Section 2, the agreement and submission clauses, the ballot-statement lead-in, and the signature block
+the quoted ballot question kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+page headers, page numbers, and line breaks joined; layout spacing collapsed to single spaces
+the PDF prints curly quotation marks around governmental entity; the clause keeps those characters
+Clauses follow the enrolled resolution's own order.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.

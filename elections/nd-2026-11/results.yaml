@@ -1,0 +1,201 @@
+# Certified statewide results for North Dakota's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the North Dakota Secretary of State election-results
+# file for election 348. The file prints ElectionID 348 and IsOfficial true.
+# The HTTP Last-Modified stamp on that file is Fri, 27 Nov 2026 06:00:16 GMT.
+# The Secretary of State election-results page links
+# https://resultsnd.sos.nd.gov/#election=348 as General Election Official
+# Results - November 3, 2026.
+#
+# The Secretary of State news release dated Wednesday, November 18, 2026,
+# states that the State Canvassing Board certified the 2026 General Election
+# results that day, after the 53 county canvassing boards submitted their
+# results. The release prints 239,445 eligible voters cast ballots and a
+# statewide turnout of 39.8 percent. It does not print the measure Yes and No
+# totals. Those totals are printed in the official results file.
+#
+# The results file prints, for each statewide measure, ContestName, TotalVotes,
+# Yes and No TotalVotes, VotePercent, IsWinner, and 53 county rows. The 53
+# county Yes and No rows sum to the printed statewide totals.
+#
+# Constitutional Measure No. 1: Yes 101,798 (43.51%), No 132,169 (56.49%),
+# TotalVotes 233,967. No is printed IsWinner true.
+# Initiated Constitutional Measure No. 2: Yes 116,477 (49.4%), No 119,309
+# (50.6%), TotalVotes 235,786. No is printed IsWinner true.
+# The file prints Measure 1 percents to two decimal places and Measure 2
+# percents to one decimal place. Those printed percents are recorded below.
+# Yes plus No equals the printed TotalVotes on each contest.
+#
+# The results file TurnoutData prints RegisteredVoters 600,394, PrecinctsReporting
+# 358, TotalPrecincts 358, ReportingPercent 100, VotePercent 39.88, and
+# TotalBallotsCast 239,445. The certification release prints the same 239,445
+# ballots and 39.8 percent turnout. The Secretary of State election-results
+# page, read on 2026-12-23, printed 358 Precincts and 239,442 Ballots Cast
+# under Recent Election Results. That 239,442 figure is left as that page
+# prints it. ballots_cast below is the results-file TotalBallotsCast.
+#
+# The Measures on Ballot page, read on 2026-12-23, still said "View the
+# unofficial results" and still printed "The following information will be
+# added as it is available." The linked Full Text, ballot language, analysis,
+# and Measure 2 fiscal-impact files were present.
+#
+# results.sos.nd.gov/ResultsXML.aspx still prints older statewide contests,
+# including 2024 presidential names. Those figures are not the November 3,
+# 2026 canvass and are not used.
+#
+# Passage:
+# Constitutional Measure No. 1 is a legislatively referred constitutional
+# amendment. North Dakota Constitution Article IV, Section 16: if a majority
+# of the votes cast upon the question are in the affirmative, the amendment
+# is a part of this constitution. NDCC 16.1-15-48 requires the state
+# canvassing board to determine whether an amendment has been approved by a
+# majority of the electors voting thereon. The 2026 general-election measure
+# guide states that a majority vote would result in passage. Yes is not a
+# majority of Yes plus No.
+# Initiated Constitutional Measure No. 2 is an initiated constitutional
+# amendment. Article III, Section 9, states that all other provisions
+# relating to initiative measures apply to initiative measures for
+# constitutional amendments. Article III, Section 8: if a majority of votes
+# cast upon an initiated or a referred measure are affirmative, it shall be
+# deemed enacted. The same guide states that a majority vote would result
+# in passage. Yes is not a majority of Yes plus No.
+# NDCC 16.1-16-01 requires a recount when a question or measure is decided
+# by a margin not exceeding one-fourth of one percent of the total vote
+# cast for and against the question. Measure 2 No minus Yes is 2,832, which
+# is more than one-fourth of one percent of 235,786. Each contest prints an
+# empty Recounts list.
+#
+# The June 9, 2026 primary Constitutional Measure No. 1 is a different
+# election and is not included. Local city, county, and school measures
+# printed in the same results file are not included.
+
+election_id: nd-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-18
+collected_on: 2026-12-23
+authority: North Dakota Secretary of State
+certification:
+  officer: North Dakota State Canvassing Board
+  board: North Dakota State Canvassing Board
+  document_title: 2026 General Election official results, election 348
+  press_release_url: https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results
+  note: The Secretary of State news release dated November 18, 2026, states that the State Canvassing Board certified the 2026 General Election results that day. The official results file for election 348 prints IsOfficial true. The measure Yes and No totals are printed in that results file, not in the release.
+scope: statewide constitutional measures only; city, county, and school district measures printed in the same results file are not included
+pass_rule: A majority of the votes cast upon the question
+pass_rule_source: North Dakota Constitution Article IV, Section 16, for a legislatively referred amendment; Article III, Sections 8 and 9, for an initiated constitutional amendment; NDCC 16.1-15-48
+sources:
+  results_page: https://resultsnd.sos.nd.gov/#election=348
+  ballot_text_page: https://www.sos.nd.gov/elections/voter/ballot-measures/measures-ballot
+  ballot_language_page: https://www.sos.nd.gov/sites/default/files/documents/elections/measures/ballot-language-2026-general-measure1.pdf
+  pass_rule_page: https://ndlegis.gov/constit/a04.pdf
+  files:
+    - title: 2026 General Election FullDataFile, election 348
+      url: https://resultsnd.sos.nd.gov/results/north-dakota/348/FullDataFile.json
+      sha256: d52734dc20866118ecf49588bd1ed54236ec41b0e8523e30181bce31ec2f1f6b
+      archived: elections/nd-2026-11/sources/2026-general-fulldatafile.json
+    - title: resultsnd.sos.nd.gov appConfig
+      url: https://resultsnd.sos.nd.gov/appConfig.json
+      sha256: cc22458486df71be9e08f33d62a54186c59f591b148ca64bb0fbbe8cb76224bc
+      archived: elections/nd-2026-11/sources/resultsnd-appconfig.json
+    - title: State Canvassing Board Certifies 2026 General Election Results
+      url: https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results
+      sha256: 4a33b549ecf58beacc1baf0d1cb5db999ba8eccecf3307a7bed5e6343fab70ce
+      archived: elections/nd-2026-11/sources/sos-certifies-2026-general.html
+    - title: Secretary of State election results page
+      url: https://www.sos.nd.gov/elections/election-results
+      sha256: 7fd4bd36e64ee7b59cc95b031b6584b27696734ea357bb36587eb3944dd2a255
+      archived: elections/nd-2026-11/sources/sos-election-results.html
+    - title: Measures on Ballot
+      url: https://www.sos.nd.gov/elections/voter/ballot-measures/measures-ballot
+      sha256: 2c6134d0f19f9fb2781c01cd241a30a7e4a1607d1dd7afaf31c2c72caff96c62
+      archived: elections/nd-2026-11/sources/sos-measures-ballot.html
+    - title: House Concurrent Resolution No. 3003, enrolled
+      url: https://www.sos.nd.gov/sites/www/files/documents/services/leg-bills/2025-69/house-res/3003.pdf
+      sha256: 0ef5f96be2fb0edf5bc73d0a5d44ffa73574b85e872cf115f777c9405a65bdca
+      archived: elections/nd-2026-11/sources/hcr3003-enrolled.pdf
+    - title: Initiated constitutional measure relating to school meals, full text
+      url: https://www.sos.nd.gov/sites/default/files/documents/elections/measures/schoollunches-measure-full-text.pdf
+      sha256: 5efd841fe0a0aaed163b9d3c33ca0eddc002e6735263b0d218f34332c029a689
+      archived: elections/nd-2026-11/sources/schoollunches-measure-full-text.pdf
+    - title: Official ballot language, Constitutional Measure No. 1
+      url: https://www.sos.nd.gov/sites/default/files/documents/elections/measures/ballot-language-2026-general-measure1.pdf
+      sha256: 53697a05de8904c220a580007c227a4bba9953f4bce1ae701bc5e10e5689c280
+      archived: elections/nd-2026-11/sources/ballot-language-2026-general-measure1.pdf
+    - title: Official ballot language, Initiated Constitutional Measure No. 2
+      url: https://www.sos.nd.gov/sites/default/files/documents/elections/measures/ballot-language-2026-general-measure2.pdf
+      sha256: 00c787981f2ed372fd1ebae161920b11316b09e1b5c6837536e2203268cf667b
+      archived: elections/nd-2026-11/sources/ballot-language-2026-general-measure2.pdf
+    - title: Analysis of Constitutional Measure No. 1
+      url: https://www.sos.nd.gov/sites/default/files/documents/elections/measures/analysis-2026-general-measure1.pdf
+      sha256: ecb158cbea79ceb0843f72cc367556eab4679e1ce7a2a202a15c5ce0dae4bfd7
+      archived: elections/nd-2026-11/sources/analysis-2026-general-measure1.pdf
+    - title: Analysis of Initiated Constitutional Measure No. 2
+      url: https://www.sos.nd.gov/sites/default/files/documents/elections/measures/analysis-2026-general-measure2.pdf
+      sha256: 86aacb3774c12d752a1c254ea074a6a89c69fc73fa75990225089086de94ee57
+      archived: elections/nd-2026-11/sources/analysis-2026-general-measure2.pdf
+    - title: 2026 General Election ballot measure guide
+      url: https://www.sos.nd.gov/sites/default/files/documents/elections/2026-general-measure-guide.pdf
+      sha256: 0cdc1b1ec36b0497883c3aef17711e91158fd6dbc74ecb74050cb2f126666f5c
+      archived: elections/nd-2026-11/sources/2026-general-measure-guide.pdf
+    - title: Legislative Council fiscal impact, initiated school-meals measure
+      url: https://www.sos.nd.gov/sites/default/files/documents/elections/measures/schoollunches-fiscal-impact.pdf
+      sha256: e5e5a8d8f4597567ec21b91b3fe707d58cead01d4fbba7c76dc8d174d3f162e7
+      archived: elections/nd-2026-11/sources/schoollunches-fiscal-impact.pdf
+    - title: 2025 Session Laws, constitutional amendments proposed
+      url: https://ndlegis.gov/assembly/69-2025/session-laws/documents/cap.pdf
+      sha256: 4a153033e7987f0e002fe7e7073cfab306b8fd9d0e284ff8e79196761292772b
+      archived: elections/nd-2026-11/sources/2025-session-laws-constitutional-amendments-proposed.pdf
+    - title: North Dakota Constitution Article III
+      url: https://ndlegis.gov/constit/a03.pdf
+      sha256: e522d9e2a02104b258228ea3bd1234bb078d60b8dfd57d3bf2d647a0fbffdd0c
+      archived: elections/nd-2026-11/sources/nd-constitution-article-iii.pdf
+    - title: North Dakota Constitution Article IV
+      url: https://ndlegis.gov/constit/a04.pdf
+      sha256: ba76a60dc8d8848398b3ee2d8182fc0043024779b842d8c0096882df81a0d8a0
+      archived: elections/nd-2026-11/sources/nd-constitution-article-iv.pdf
+    - title: North Dakota Constitution Article VIII
+      url: https://ndlegis.gov/constit/a08.pdf
+      sha256: 9e8cd07f5f1b3103a5eb78530418d6f07add62281977ebc5d4ad7c191e9d7e6b
+      archived: elections/nd-2026-11/sources/nd-constitution-article-viii.pdf
+    - title: North Dakota Century Code chapter 16.1-15
+      url: https://ndlegis.gov/cencode/t16-1c15.pdf
+      sha256: a781559ffa97651e27cabf9b3093e68bc2239991dac1eecff8b0a0d77e5bc3b2
+      archived: elections/nd-2026-11/sources/ndcc-16.1-15.pdf
+    - title: North Dakota Century Code chapter 16.1-16
+      url: https://ndlegis.gov/cencode/t16-1c16.pdf
+      sha256: 906ba222b0375b674f97c1a1280de0b17390f328f0f0fbed50b932d7d4be286f
+      archived: elections/nd-2026-11/sources/ndcc-16.1-16.pdf
+    - title: 2026 Primary Election ballot measure guide
+      url: https://www.sos.nd.gov/sites/default/files/documents/elections/2026-primary-measure-guide.pdf
+      sha256: f1193e5278681fae97315fe048fba71a42c05656c6edb00b8921f8f6abd5cb30
+      archived: elections/nd-2026-11/sources/2026-primary-measure-guide.pdf
+measures:
+  - code: Constitutional Measure No. 1
+    ballot_title: "Constitutional Measure No. 1"
+    ballot_question: "This constitutional measure would amend and reenact section 9 of article III and section 16 of article IV of the Constitution of North Dakota. The proposed amendment would require constitutional amendments submitted to the electors, by resolution adopted by the legislative assembly proposing a constitutional amendment and each initiative petition and measure proposing a constitutional amendment, to receive an affirmative vote of at least sixty percent of those voting on the question for enactment."
+    yes_votes: 101798
+    no_votes: 132169
+    yes_percent: 43.51
+    no_percent: 56.49
+    total_votes: 233967
+    ballots_cast: 239445
+    outcome: defeated
+    in_project_election: true
+    measure_id: ND-2026-CM1
+    note: The official results file labels the choices Yes and No and prints VotePercent 43.51 and 56.49. Yes plus No equals TotalVotes 233967. The 53 county rows sum to those printed totals. No is printed IsWinner true. Yes is not a majority of the votes cast upon the question.
+  - code: Initiated Constitutional Measure No. 2
+    ballot_title: "Initiated Constitutional Measure No. 2"
+    ballot_question: "This initiated measure amendment would amend and add a new section to article VIII of the North Dakota Constitution. It would mandate all public school districts, public schools, and public charter schools to provide one breakfast and one lunch each school day to enrolled students at no cost to the student, parent, or guardians. It would allow nonpublic schools, Bureau of Indian Education schools, and other tribal schools the option to provide the same. It would require the State of North Dakota to reimburse school districts and schools at one hundred percent of the current rates used by the state for free meals, and the rate shall be adjusted annually for inflation. It would require the legislative assembly to identify a source of funds for reimbursement and if a source of funds is unable to be identified, reimbursement funds would be appropriated from the legacy earnings fund. This amendment would supersede any other part of the constitution that conflicts with it."
+    yes_votes: 116477
+    no_votes: 119309
+    yes_percent: 49.4
+    no_percent: 50.6
+    total_votes: 235786
+    ballots_cast: 239445
+    outcome: defeated
+    in_project_election: true
+    measure_id: ND-2026-CM2
+    note: The official results file labels the choices Yes and No and prints VotePercent 49.4 and 50.6. Yes plus No equals TotalVotes 235786. The 53 county rows sum to those printed totals. No is printed IsWinner true. Yes is not a majority of the votes cast upon the question. No minus Yes is 2832, which is more than one-fourth of one percent of the total vote cast for and against the question.

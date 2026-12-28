@@ -1,0 +1,28 @@
+id: nv-2026-11
+name: Nevada, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: nv
+  name: Nevada
+  type: state
+# Each measure file holds the clauses the models read, imported from the archived
+# official source in sources/ (2026 Ballot Question Guide, which prints the full
+# text of both statewide questions).
+measures:
+- file: elections/nv-2026-11/measures/NV-2026-Q6.json
+  code: Question 6
+  ballot_label: "Should the Nevada Constitution be amended to create an individual’s fundamental right to an abortion, without interference by state or local governments, whenever the abortion is performed by a qualified healthcare professional until fetal viability or when necessary to protect the health or life of the pregnant individual at any point during the pregnancy?"
+  jurisdiction: nv
+  kind: amendment
+  source_name: 2026 Ballot Question Guide, Nevada Secretary of State
+- file: elections/nv-2026-11/measures/NV-2026-Q7.json
+  code: Question 7
+  ballot_label: "Should the Nevada Constitution be amended to require voters to either present photo identification to verify their identity when voting in-person or to provide certain personal information to verify their identity when voting by mail ballot?"
+  jurisdiction: nv
+  kind: amendment
+  source_name: 2026 Ballot Question Guide, Nevada Secretary of State

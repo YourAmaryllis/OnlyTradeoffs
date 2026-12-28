@@ -1,0 +1,134 @@
+# Official statewide results for Oklahoma's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the Oklahoma State Election Board results site.
+# The live page prints OKLAHOMA STATE ELECTION BOARD Official Results, statewide
+# turnout 45.87 percent, and Server TLU 11/06/2026 06:26:09 PM. The page does
+# not print a registered-voter count or a ballots-cast count. Governor votes
+# total 1,120,930. That figure is not a ballots-cast count.
+#
+# Each state-question table prints Absentee Mail, Early Voting, Election Day,
+# Total Votes, and a percent. Both questions print 1984 of 1984 precincts
+# reporting. Yes plus No equals the printed Total. The percents below are the
+# percents the page prints.
+# State Question 845: Yes 294,462 (27.48%), No 777,246 (72.52%), Total 1,071,708.
+# State Question 847: Yes 493,467 (45.73%), No 585,734 (54.27%), Total 1,079,201.
+#
+# The statewide results export and the county results export match those totals.
+# The 77 county rows sum to the statewide Yes and No totals for each question.
+#
+# The State Election Board met on November 10, 2026. The minutes record that
+# Mignon Lambley moved to certify the results of the General Election, State
+# Question No. 845 Legislative Referendum No. 379, and State Question No. 847
+# Legislative Referendum No. 381 held on November 3, 2026. The motion passed
+# 3-0. The minutes do not print the Yes and No totals. Those totals are the
+# official results-page and export totals.
+#
+# Passage: Oklahoma Constitution Article XXIV, Section 1. If a majority of all
+# the electors voting on any proposed amendment at such election shall vote in
+# favor thereof, it shall thereby become a part of this Constitution. Neither
+# Yes total is a majority of Yes plus No on that question.
+#
+# Judicial retention questions and local questions on the same results page
+# are not included. State Question 848 is set for April 6, 2027, and is not
+# on this ballot. Earlier 2026 state questions are not included.
+
+election_id: ok-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-10
+collected_on: 2026-12-23
+authority: Oklahoma State Election Board
+certification:
+  officer: Oklahoma State Election Board
+  board: State Election Board
+  document_title: Minutes of the State Election Board, November 10, 2026
+  press_release_url: https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/november-general-election.html
+  note: The November 10, 2026 minutes record a 3-0 vote to certify the General Election, State Question No. 845, and State Question No. 847. The minutes do not print vote totals. The results page prints Official Results. The only as-of stamp found on that page is Server TLU 11/06/2026 06:26:09 PM.
+scope: statewide state questions only; judicial retention questions and local questions printed in the same results files are not included
+pass_rule: A majority of all the electors voting on the proposed amendment
+pass_rule_source: Oklahoma Constitution Article XXIV, Section 1
+sources:
+  results_page: https://results.okelections.gov/OKER/?elecDate=20261103
+  ballot_text_page: https://oklahoma.gov/sos/executive-legislative-records/legislative-branch/statewide-petitions-state-questions/proposed-questions.html
+  canvass_page: https://oklahoma.gov/content/dam/ok/en/elections/minutes/2026-minutes/minutes-11102026.pdf
+  pass_rule_page: https://oksenate.gov/sites/default/files/2022-05/oc24.pdf
+  files:
+    - title: Oklahoma State Election Board statewide results export, November 3, 2026
+      url: https://results.okelections.gov/OKER/?elecDate=20261103
+      sha256: 9e5251e74513d208a31847a2eec5a5fb6b1a9f0a90f9eef3d9c08a8c62da5230
+      archived: elections/ok-2026-11/sources/20261103_StateResults.csv
+    - title: Oklahoma State Election Board county results export, November 3, 2026
+      url: https://results.okelections.gov/OKER/?elecDate=20261103
+      sha256: a1fcb44f0327c2cc8fb2716f62eee14ad73d6be6bab49d5e2173dff3f0c6959b
+      archived: elections/ok-2026-11/sources/20261103_CountyResults_csv.zip
+    - title: Oklahoma State Election Board results page, November 3, 2026, rendered HTML
+      url: https://results.okelections.gov/OKER/?elecDate=20261103
+      sha256: 2240e9b4ec0531b2eaf7f98b3faca54cb5b6fddd06fbd3ea69dbc5d364668908
+      archived: elections/ok-2026-11/sources/results-20261103.html
+    - title: Minutes of the State Election Board, November 10, 2026
+      url: https://oklahoma.gov/content/dam/ok/en/elections/minutes/2026-minutes/minutes-11102026.pdf
+      sha256: 4b58148b625daf589316b88b99cbce7999a9fbc55d7264405f1ef9f25773820d
+      archived: elections/ok-2026-11/sources/minutes-11102026.pdf
+    - title: Agenda of the State Election Board, November 10, 2026
+      url: https://oklahoma.gov/content/dam/ok/en/elections/agendas/agendas-2026/agenda-20261110.pdf
+      sha256: 85aba5abc6cf29c8a1abdc0e65aa7a8ff32065b418c1baeac32f568f97476007
+      archived: elections/ok-2026-11/sources/agenda-20261110.pdf
+    - title: Proposed State Questions, Oklahoma Secretary of State
+      url: https://oklahoma.gov/sos/executive-legislative-records/legislative-branch/statewide-petitions-state-questions/proposed-questions.html
+      sha256: bab8ee439632b1ce09c3d84855028a61d03d605815e9821b10eb68dc07b27cb0
+      archived: elections/ok-2026-11/sources/proposed-questions.html
+    - title: Enrolled House Joint Resolution No. 1024
+      url: https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/hres/HJR1024%20ENR.PDF
+      sha256: 83caa991dbdae5741990470056fdefb4c63370f3a35a0774979a7c2a2a402c1c
+      archived: elections/ok-2026-11/sources/hjr1024-enrolled.pdf
+    - title: Enrolled Senate Joint Resolution No. 39
+      url: https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/sres/SJR39%20ENR.PDF
+      sha256: 3ec86aa1c49941fe63fc8435cf8278796a1824a6fb5a82832034f1cd43040d7c
+      archived: elections/ok-2026-11/sources/sjr39-enrolled.pdf
+    - title: Secretary of State packet, State Question 845
+      url: https://execleg.sos.ok.gov/documents/questions/845.pdf
+      sha256: bd1e208585bceb2a528989041a12f90dc4897198111e409e816270e82503c384
+      archived: elections/ok-2026-11/sources/sos-sq845.pdf
+    - title: Secretary of State packet, State Question 847
+      url: https://execleg.sos.ok.gov/documents/questions/847.pdf
+      sha256: 92850aea0ebdb4b7560025eba5ecaea720db6c0ab9c47461f72ce384ed545b5b
+      archived: elections/ok-2026-11/sources/sos-sq847.pdf
+    - title: Oklahoma Constitution Article XXIV
+      url: https://oksenate.gov/sites/default/files/2022-05/oc24.pdf
+      sha256: 871ef07c3766afbff52a9a51e4928840796c64498635ff082977b07f453b9dc3
+      archived: elections/ok-2026-11/sources/oklahoma-constitution-article-24.pdf
+    - title: Review of the results reporting issues in Cleveland and Comanche counties
+      url: https://oklahoma.gov/content/dam/ok/en/elections/election-results/2026-election-results/20261103-reporting-issues-review.pdf
+      sha256: ede6d0ffc294920957e23db6113aab82cbf800f7601e32025f98de3137356d66
+      archived: elections/ok-2026-11/sources/20261103-reporting-issues-review.pdf
+    - title: November 3, 2026 general election official results page, State Election Board
+      url: https://oklahoma.gov/elections/elections-results/election-results/2026-election-results/november-general-election.html
+      sha256: 5df4ffc0ae1c8ca5aeeca39dff0dabd61165f68e8e274aa49d36726ec46d48c1
+      archived: elections/ok-2026-11/sources/november-general-election.html
+measures:
+  - code: State Question 845
+    ballot_title: State Question No. 845, Legislative Referendum No. 379
+    ballot_question: "Shall the proposal be approved?"
+    yes_votes: 294462
+    no_votes: 777246
+    yes_percent: 27.48
+    no_percent: 72.52
+    total_votes: 1071708
+    outcome: defeated
+    in_project_election: true
+    measure_id: OK-2026-SQ845
+    note: The official results page labels the choices FOR THE PROPOSAL - YES and AGAINST THE PROPOSAL - NO and prints Yes 294,462 (27.48%), No 777,246 (72.52%), and Total 1,071,708. Yes plus No equals that total. The statewide export and the 77 county rows match those totals. Yes is not a majority of the electors voting on the amendment. The State Election Board certified the results on November 10, 2026.
+  - code: State Question 847
+    ballot_title: State Question No. 847, Legislative Referendum No. 381
+    ballot_question: "Shall the proposal be approved?"
+    yes_votes: 493467
+    no_votes: 585734
+    yes_percent: 45.73
+    no_percent: 54.27
+    total_votes: 1079201
+    outcome: defeated
+    in_project_election: true
+    measure_id: OK-2026-SQ847
+    note: The official results page labels the choices FOR THE PROPOSAL - YES and AGAINST THE PROPOSAL - NO and prints Yes 493,467 (45.73%), No 585,734 (54.27%), and Total 1,079,201. Yes plus No equals that total. The statewide export and the 77 county rows match those totals. Yes is not a majority of the electors voting on the amendment. The State Election Board certified the results on November 10, 2026.

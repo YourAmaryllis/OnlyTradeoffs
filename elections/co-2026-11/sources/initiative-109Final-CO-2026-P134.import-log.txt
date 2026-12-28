@@ -1,0 +1,23 @@
+Import log for initiative-109Final.pdf (sha256 c57bf9abd1c083ceb1e8a5ae55a292b5b4e52b33d5db1e67453a6a18c23a5854)
+Source: https://www.coloradosos.gov/pubs/elections/Initiatives/titleBoard/filings/2025-2026/109Final.pdf
+Tool: pdfplumber word extract. Words on one visual line were joined with a space. A hyphen at the end of a line was kept and the next line was joined without a space.
+Filing headers, page numbers, and bill signature furniture were removed. Capitalization printed in the official PDF was kept, including all-caps new statutory or constitutional language.
+Where the official PDF draws a line through deleted words, those words are kept and enclosed in square brackets. Added words are not bracketed.
+Ballot titles, Blue Book analyses, fiscal statements, and campaign arguments were not used as clauses.
+Clauses follow the measure's own sequential SECTION numbering. A constitutional heading cited inside a section, such as SECTION 44 in Amendment 86, was kept inside that section.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The ballot label is stored in election.yaml and is not sent to a model.
+Retrieval: live coloradosos.gov returned a Cloudflare challenge from this workspace. The archived PDF bytes were taken from the Internet Archive capture https://web.archive.org/web/20261204084409id_/https://www.coloradosos.gov/pubs/elections/Initiatives/titleBoard/filings/2025-2026/109Final.pdf.
+PDF pages: 3
+p1 furniture removed: 'CDOS Received: July 25, 2025 12:44 P.M. CH 2025-2026 #109 - Final Text'
+p1 furniture removed: '2025-2026 #109, concerning male and female participation in school sports'
+p1 furniture removed: '-1-'
+p2 furniture removed: '-2-'
+p3 furniture removed: '-3-'
+No strikeout lines were found in the PDF drawing layer.
+dropped 1 header lines before enacting clause
+Clauses: 4. Words: 833.
+  CO P134 Enacting: 11 words
+  CO P134 Sec. 1: 182 words
+  CO P134 Sec. 2: 627 words
+  CO P134 Sec. 3: 13 words

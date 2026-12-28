@@ -1,0 +1,317 @@
+# Certified statewide results for Louisiana's November 3, 2026 election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-24 from the Louisiana Secretary of State.
+# The Secretary of State election-dates file marks the November 3, 2026 election
+# ResultsOfficial 1. The December 12, 2026 election is listed separately and is
+# not marked official. Each statewide constitutional amendment reports 3,722 of
+# 3,722 precincts and 64 of 64 absentee units. The multiparish vote file prints
+# YES and NO counts and an Outcome of Approved or Defeated. It does not print a
+# percent. The 64 parish rows in each official parish CSV sum to those statewide
+# YES and NO counts. Percents below are YES and NO as shares of YES plus NO,
+# rounded half up to two decimals.
+#
+# The same vote file prints VoterCountQualified 2,975,700 and VoterCountVoted
+# 1,493,171 for each of these statewide amendments.
+#
+# The multiparish vote file prints VersionDateTime 1900-01-01T00:00:00 even
+# though the vote totals are populated. The candidates file prints WriteTime
+# 2026-12-02T21:01:05.310. A signed canvass PDF and the official-journal
+# promulgation required by R.S. 18:574(E) were not found. R.S. 18:574(E) requires
+# the Secretary of State to promulgate returns for proposed constitutional
+# amendments on or before the fourteenth day after the election. The fourteenth
+# day after November 3, 2026 was November 17, 2026. certified_on below is left
+# unset because that promulgation publication was not retrieved. status is
+# certified because the Secretary of State results site marks this election official.
+#
+# Passage: La. Const. art. XIII, § 1(C). If a majority of the electors voting on
+# the proposed amendment approve it, the governor shall proclaim its adoption, and
+# it shall become part of this constitution, effective twenty days after the
+# proclamation, unless the amendment provides otherwise. These ten amendments are
+# statewide. The extra parish or municipal majority rule applies only to an
+# amendment directly affecting not more than five parishes or municipalities.
+# Amendments 1, 3, 4, 6, 7, 8, and 9 each received more YES votes than NO votes.
+# Amendments 2, 5, and 10 each received more NO votes than YES votes. A governor's
+# proclamation of adoption was not found.
+
+election_id: la-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: null
+collected_on: 2026-12-24
+authority: Louisiana Secretary of State
+ballots_cast: 1493171
+registered_voters: 2975700
+certification:
+  officer: Louisiana Secretary of State
+  board: Louisiana Secretary of State
+  document_title: Official election results, November 3, 2026, Secretary of State graphical results
+  press_release_url: https://voterportal.sos.la.gov/graphical/
+  note: ElectionDates.htm marks the November 3, 2026 election ResultsOfficial 1. Each statewide amendment reports 3722 of 3722 precincts and 64 of 64 absentee units. The official-journal promulgation and a governor proclamation were not retrieved.
+scope: statewide constitutional amendments only; the May 16, 2026 amendments and local propositions are not included
+pass_rule: A majority of the electors voting on the proposed amendment
+pass_rule_source: La. Const. art. XIII, § 1(C)
+sources:
+  results_page: https://voterportal.sos.la.gov/graphical/
+  ballot_text_page: https://www.sos.la.gov/media/jo2die1s/proposed-constitutional-amendments-2026-nov.pdf
+  canvass_page: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/Votes_Multiparish.htm
+  pass_rule_page: https://senate.la.gov/Documents/Constitution/Article13.htm
+  files:
+    - title: Secretary of State list, Proposed Constitutional Amendments, November 3, 2026
+      url: https://www.sos.la.gov/media/jo2die1s/proposed-constitutional-amendments-2026-nov.pdf
+      sha256: cc60d4aac717bb761819109191482625168d78333abf27d69a95f9a8e68d954e
+      archived: elections/la-2026-11/sources/proposed-constitutional-amendments-2026-nov.pdf
+    - title: Secretary of State list, 2026 Proposed Constitutional Amendments, November 3, 2026
+      url: https://www.sos.la.gov/media/aclbo03w/proposed-constitutional-amendments-11-03-2026.pdf
+      sha256: 21a86412382c376400b21bce62e38ea1906fe88a9b09c01648a9cf0c1135fba2
+      archived: elections/la-2026-11/sources/proposed-constitutional-amendments-11-03-2026.pdf
+    - title: Secretary of State statements of proposed constitutional amendments, November 3, 2026
+      url: https://www.sos.la.gov/media/j2fjvpye/proposed-constitutional-amendments-2026-nov-summaries.pdf
+      sha256: cd66318258bd1f740a1d547524a4c231d33ee957d099b2feb453a943be4253b3
+      archived: elections/la-2026-11/sources/proposed-constitutional-amendments-2026-nov-summaries.pdf
+    - title: Secretary of State types of elections page
+      url: https://www.sos.la.gov/elections-voting/types-of-elections
+      sha256: 1dbd67000d71738693d0766c87a7740d79f03b9cbc36f7992ac0644e973905e0
+      archived: elections/la-2026-11/sources/sos-types-of-elections.html
+    - title: Secretary of State election results and statistics page
+      url: https://www.sos.la.gov/elections-voting/election-results-statistics
+      sha256: 7446b9f64c34d185155ed5d477f57184a78f3e13c3d5d5e401a52f4aa83d06a3
+      archived: elections/la-2026-11/sources/sos-election-results-statistics.html
+    - title: Secretary of State graphical election results page
+      url: https://voterportal.sos.la.gov/graphical/
+      sha256: 267325ddeb5ff66b054c031f16cd80779cc76ce79fe062383e0b205a58737115
+      archived: elections/la-2026-11/sources/sos-graphical-results.html
+    - title: Secretary of State graphical results configuration
+      url: https://voterportal.sos.la.gov/ElectionResults/GraphicalConfig
+      sha256: 7273408901f9fa764e46a8b2e554b92639c5abffd2ab556f1b436c3493f3e4a5
+      archived: elections/la-2026-11/sources/graphical-config.js
+    - title: Secretary of State election dates, including ResultsOfficial for November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=ElectionDates.htm
+      sha256: 2a9e9bc5cbb161e7893a2887cb7e859f55c73990f3e0f56dc4551f98c14183e7
+      archived: elections/la-2026-11/sources/election-dates.json
+    - title: Secretary of State election races, November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/ElectionRaces.htm
+      sha256: d21e3a56501ea293e0e5663878b9571b68d2138f628f1362f01b936e87e42dbc
+      archived: elections/la-2026-11/sources/election-races-20261103.json
+    - title: Secretary of State races and candidates, multiparish, November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/RacesCandidates_Multiparish.htm
+      sha256: 08cba5af304162cca857787dfe14a49183d16427eaebfa83e4b2ecffb9122d06
+      archived: elections/la-2026-11/sources/races-candidates-multiparish-20261103.json
+    - title: Secretary of State multiparish vote totals, November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/Votes_Multiparish.htm
+      sha256: aa7a9de961f5e5124c9547628e18a0583a25e83f38c54b918e035c3d6427f7c6
+      archived: elections/la-2026-11/sources/votes-multiparish-20261103.json
+    - title: Secretary of State parishes in the November 3, 2026 election
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/ParishesInElection.htm
+      sha256: 767a17f36704bb6636ce939cf668a1e427b380776b3b4ec45e61c36d77ae457a
+      archived: elections/la-2026-11/sources/parishes-in-election-20261103.json
+    - title: Louisiana Constitution Article XIII, Senate of Louisiana
+      url: https://senate.la.gov/Documents/Constitution/Article13.htm
+      sha256: d5a789ef6fdd6ad22e8aa317d7e0687c43e4efb2b99208853558d2a58eecb0c0
+      archived: elections/la-2026-11/sources/la-const-art13.html
+    - title: Louisiana Election Code compilation, January 2026, Secretary of State
+      url: https://www.sos.la.gov/media/oy5jhnk1/election-code.pdf
+      sha256: 83b8ddc826e8cb147cbc4a82c239d4554063739707f7a4079c876865a7bd1980
+      archived: elections/la-2026-11/sources/election-code.pdf
+    - title: Enrolled Act No. 39
+      url: https://legis.la.gov/legis/ViewDocument.aspx?d=1474006
+      sha256: 40d98f4f65511fbc3a0be311dcf1cd10983db18e9e5131091a116730d6288c9d
+      archived: elections/la-2026-11/sources/act-39-enrolled.pdf
+    - title: Enrolled Act No. 273
+      url: https://legis.la.gov/legis/ViewDocument.aspx?d=1475811
+      sha256: 8e40718c40cbd2b8457df11694c41a48020d93de12c2b34c07e616835bfb4fdb
+      archived: elections/la-2026-11/sources/act-273-enrolled.pdf
+    - title: Enrolled Act No. 271
+      url: https://legis.la.gov/legis/ViewDocument.aspx?d=1475809
+      sha256: a01b9a55fb20255d194281907cd6f430a955ec047c1d3bdb026f8b2b2707a458
+      archived: elections/la-2026-11/sources/act-271-enrolled.pdf
+    - title: Enrolled Act No. 414
+      url: https://legis.la.gov/legis/ViewDocument.aspx?d=1479667
+      sha256: f5c395efddc03dc4ee4f65cd51dc335b63e421e6a6ff0471d6dd2173141ee696
+      archived: elections/la-2026-11/sources/act-414-enrolled.pdf
+    - title: Enrolled Act No. 606
+      url: https://legis.la.gov/legis/ViewDocument.aspx?d=1480365
+      sha256: 233d005b83a53f50084283789a8f571d542813aee5cdffc31dc54e836d132832
+      archived: elections/la-2026-11/sources/act-606-enrolled.pdf
+    - title: Enrolled Act No. 274
+      url: https://legis.la.gov/legis/ViewDocument.aspx?d=1476071
+      sha256: 61df6cea863b010309cfc4249671ba887123cb5c3bf3fc3f992a7eb4fc5d5808
+      archived: elections/la-2026-11/sources/act-274-enrolled.pdf
+    - title: Enrolled Act No. 607
+      url: https://legis.la.gov/legis/ViewDocument.aspx?d=1480189
+      sha256: 585b235c0e24795ca21f8be93697257c344aea39cc279f3b7967f862bb7e1462
+      archived: elections/la-2026-11/sources/act-607-enrolled.pdf
+    - title: Enrolled Act No. 277
+      url: https://legis.la.gov/legis/ViewDocument.aspx?d=1476539
+      sha256: 4a4389541ba1542efc5c55cbba6a2d2d4a25da87e06abc73058f783681540d32
+      archived: elections/la-2026-11/sources/act-277-enrolled.pdf
+    - title: Enrolled Act No. 220
+      url: https://legis.la.gov/legis/ViewDocument.aspx?d=1425422
+      sha256: 1d69b81cee2eea94ac52059e3b5680fa9062059a82955036f42cc1bf8fcbc82f
+      archived: elections/la-2026-11/sources/act-220-enrolled.pdf
+    - title: Enrolled Act No. 272
+      url: https://legis.la.gov/legis/ViewDocument.aspx?d=1475810
+      sha256: 9caa8d173946366a11ee5bb6dd8f2cec8c0719b9e83d28a04f6c732168c8a138
+      archived: elections/la-2026-11/sources/act-272-enrolled.pdf
+    - title: Parish CSV, CA No. 1, November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByParish_13833.csv
+      sha256: cf56e06af0a231dc06118f6c27623d7a4210e73c15574a5690f36c2693b7db95
+      archived: elections/la-2026-11/sources/csv/ByParish_13833.csv
+    - title: Parish CSV, CA No. 2, November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByParish_13836.csv
+      sha256: 972953155d4d3aa351b3a59120146a6e8821fb455220badd550f38254361e139
+      archived: elections/la-2026-11/sources/csv/ByParish_13836.csv
+    - title: Parish CSV, CA No. 3, November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByParish_13834.csv
+      sha256: 1ca3d550db1249ebc223f00f544b7e062d3ad37f98d97c0be666949cb486182a
+      archived: elections/la-2026-11/sources/csv/ByParish_13834.csv
+    - title: Parish CSV, CA No. 4, November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByParish_13839.csv
+      sha256: 44010b4d71a164a9b7956599fc647b8b469c4a962ee634e3852eabd9ec0671ba
+      archived: elections/la-2026-11/sources/csv/ByParish_13839.csv
+    - title: Parish CSV, CA No. 5, November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByParish_13840.csv
+      sha256: 190fc46150b151f169f6d66ff63bf4124288b89e5041dc06ee413d396f78260f
+      archived: elections/la-2026-11/sources/csv/ByParish_13840.csv
+    - title: Parish CSV, CA No. 6, November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByParish_13837.csv
+      sha256: 9a74200b52c40f6ca4f7ee8bfe2d7d3a37aaebb91b39684e574f0bb440254cef
+      archived: elections/la-2026-11/sources/csv/ByParish_13837.csv
+    - title: Parish CSV, CA No. 7, November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByParish_13841.csv
+      sha256: ae256fe1e74a10ee4a6515ce97b895002ac07bfefcd640016c82bc07174f241d
+      archived: elections/la-2026-11/sources/csv/ByParish_13841.csv
+    - title: Parish CSV, CA No. 8, November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByParish_13838.csv
+      sha256: c3b58a9ba900d22b4a050c5ebe6e0ad788784cdc9afe38bba34719b3175cdf50
+      archived: elections/la-2026-11/sources/csv/ByParish_13838.csv
+    - title: Parish CSV, CA No. 9, November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByParish_13832.csv
+      sha256: 9c3d122ce46b9bed5ad04ffa675aec6c2e36215b2b5580e66ed715eb80d1389b
+      archived: elections/la-2026-11/sources/csv/ByParish_13832.csv
+    - title: Parish CSV, CA No. 10, November 3, 2026
+      url: https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261103/csv/ByParish_13835.csv
+      sha256: 6a6c65512a9e23ddf8aed673035a1e9f36069eece1244c629636f134c27d65d1
+      archived: elections/la-2026-11/sources/csv/ByParish_13835.csv
+measures:
+  - code: Amendment 1
+    ballot_title: Allows a one-time transfer of a property tax exemption for surviving spouse of a disabled veteran
+    ballot_question: "Do you support an amendment to allow the surviving spouse of a deceased veteran with a service-connected disability, who receives the additional property tax exemption, to make a one-time transfer of the additional property tax exemption to a subsequent qualifying property? (Effective January 1, 2027) (Amends Article VII, Section 21(K)(1))"
+    yes_votes: 1071821
+    no_votes: 371398
+    yes_percent: 74.27
+    no_percent: 25.73
+    total_votes: 1443219
+    outcome: approved
+    in_project_election: true
+    measure_id: LA-2026-A1
+    note: The official multiparish vote file prints YES 1,071,821, NO 371,398, and Outcome Approved. YES plus NO equals 1,443,219. The 64 parish CSV rows sum to the same YES and NO counts. The vote file does not print a percent. yes_percent and no_percent are YES and NO as shares of YES plus NO. Race ID 13833.
+  - code: Amendment 2
+    ballot_title: Allows taxing authority to continue lower millage rate without losing ability to adjust to max rate
+    ballot_question: "Do you support an amendment to allow a local taxing authority to continue to levy a lower millage rate without losing its ability to adjust to the maximum authorized millage rate from a prior year's reassessment? (Effective January 1, 2027) (Amends Article VII, Section 23(C))"
+    yes_votes: 596656
+    no_votes: 824812
+    yes_percent: 41.97
+    no_percent: 58.03
+    total_votes: 1421468
+    outcome: rejected
+    in_project_election: true
+    measure_id: LA-2026-A2
+    note: The official multiparish vote file prints YES 596,656, NO 824,812, and Outcome Defeated. YES plus NO equals 1,421,468. The 64 parish CSV rows sum to the same YES and NO counts. The vote file does not print a percent. yes_percent and no_percent are YES and NO as shares of YES plus NO. Race ID 13836.
+  - code: Amendment 3
+    ballot_title: Prohibits release on bail for defendants who have been convicted of certain offenses against a child
+    ballot_question: "Do you support an amendment to prohibit a defendant from being released on any post-conviction bail if the defendant is convicted of an aggravated offense against a minor child? (Adds Article I, Section 18(C))"
+    yes_votes: 972731
+    no_votes: 461882
+    yes_percent: 67.80
+    no_percent: 32.20
+    total_votes: 1434613
+    outcome: approved
+    in_project_election: true
+    measure_id: LA-2026-A3
+    note: The official multiparish vote file prints YES 972,731, NO 461,882, and Outcome Approved. YES plus NO equals 1,434,613. The 64 parish CSV rows sum to the same YES and NO counts. The vote file does not print a percent. yes_percent and no_percent are YES and NO as shares of YES plus NO. Race ID 13834.
+  - code: Amendment 4
+    ballot_title: Sets a lifetime term limit on a person who has served as governor more than one and one-half terms
+    ballot_question: "Do you support an amendment to prohibit a person who has served more than one and one-half terms as governor from being elected as governor for any future term? (Amends Article IV, Section 3(B))"
+    yes_votes: 801623
+    no_votes: 631679
+    yes_percent: 55.93
+    no_percent: 44.07
+    total_votes: 1433302
+    outcome: approved
+    in_project_election: true
+    measure_id: LA-2026-A4
+    note: The official multiparish vote file prints YES 801,623, NO 631,679, and Outcome Approved. YES plus NO equals 1,433,302. The 64 parish CSV rows sum to the same YES and NO counts. The vote file does not print a percent. yes_percent and no_percent are YES and NO as shares of YES plus NO. Race ID 13839.
+  - code: Amendment 5
+    ballot_title: Authorizes retirement systems to apply funds to any unfunded accrued liability, not only the oldest
+    ballot_question: "Do you support an amendment to authorize a state retirement system to apply any nonrecurring state monies it receives to any of its unfunded accrued liability rather than requiring application to its oldest unfunded accrued liability? (Amends Article VII, Section 10(D)(2)(b)(iii))"
+    yes_votes: 526852
+    no_votes: 875000
+    yes_percent: 37.58
+    no_percent: 62.42
+    total_votes: 1401852
+    outcome: rejected
+    in_project_election: true
+    measure_id: LA-2026-A5
+    note: The official multiparish vote file prints YES 526,852, NO 875,000, and Outcome Defeated. YES plus NO equals 1,401,852. The 64 parish CSV rows sum to the same YES and NO counts. The vote file does not print a percent. yes_percent and no_percent are YES and NO as shares of YES plus NO. Race ID 13840.
+  - code: Amendment 6
+    ballot_title: Authorizes extension of an additional property tax exemption for owners who are 65 or older
+    ballot_question: "Do you support an amendment to authorize parishes and municipalities to extend an additional property tax exemption for property subject to the homestead exemption that is owned and occupied by a person who is at least sixty-five years of age and who qualifies for the special assessment level? (Effective January 1, 2028) (Adds Article VII, Section 21(P))"
+    yes_votes: 900864
+    no_votes: 516528
+    yes_percent: 63.56
+    no_percent: 36.44
+    total_votes: 1417392
+    outcome: approved
+    in_project_election: true
+    measure_id: LA-2026-A6
+    note: The official multiparish vote file prints YES 900,864, NO 516,528, and Outcome Approved. YES plus NO equals 1,417,392. The 64 parish CSV rows sum to the same YES and NO counts. The vote file does not print a percent. yes_percent and no_percent are YES and NO as shares of YES plus NO. Race ID 13837.
+  - code: Amendment 7
+    ballot_title: Authorizes the use of public funds to identify, inventory, remove, or replace certain water lines
+    ballot_question: "Do you support an amendment to allow for the use of public funds by a political subdivision for the purpose of identifying, inventorying, removing or replacing drinking water utility service lines made of or affected by materials as specified or prescribed by the Lead and Copper Rule Improvements of the United States Environmental Protection Agency, promulgated October 30, 2024, or subsequent promulgation, on property owned by utility customers? (Amends Article VII, Section 14)"
+    yes_votes: 924795
+    no_votes: 492522
+    yes_percent: 65.25
+    no_percent: 34.75
+    total_votes: 1417317
+    outcome: approved
+    in_project_election: true
+    measure_id: LA-2026-A7
+    note: The official multiparish vote file prints YES 924,795, NO 492,522, and Outcome Approved. YES plus NO equals 1,417,317. The 64 parish CSV rows sum to the same YES and NO counts. The vote file does not print a percent. yes_percent and no_percent are YES and NO as shares of YES plus NO. Race ID 13841.
+  - code: Amendment 8
+    ballot_title: Prohibits expropriation of property by a foreign adversary or an agent of a foreign adversary
+    ballot_question: "Do you support an amendment to prohibit expropriation of property by a foreign adversary or an agent of a foreign adversary? (Amends Article I, Section 4(B)(4))"
+    yes_votes: 877475
+    no_votes: 535187
+    yes_percent: 62.11
+    no_percent: 37.89
+    total_votes: 1412662
+    outcome: approved
+    in_project_election: true
+    measure_id: LA-2026-A8
+    note: The official multiparish vote file prints YES 877,475, NO 535,187, and Outcome Approved. YES plus NO equals 1,412,662. The 64 parish CSV rows sum to the same YES and NO counts. The vote file does not print a percent. yes_percent and no_percent are YES and NO as shares of YES plus NO. Race ID 13838.
+  - code: Amendment 9
+    ballot_title: Increases the income limit to qualify for the special assessment level for a homestead exemption
+    ballot_question: "Do you support an amendment to increase the maximum amount of income a person may receive and still qualify for the special assessment level for residential property receiving the homestead exemption? (Effective January 1, 2027) (Amends Article VII, Section 18(G)(1)(a)(ii))"
+    yes_votes: 824244
+    no_votes: 592172
+    yes_percent: 58.19
+    no_percent: 41.81
+    total_votes: 1416416
+    outcome: approved
+    in_project_election: true
+    measure_id: LA-2026-A9
+    note: The official multiparish vote file prints YES 824,244, NO 592,172, and Outcome Approved. YES plus NO equals 1,416,416. The 64 parish CSV rows sum to the same YES and NO counts. The vote file does not print a percent. yes_percent and no_percent are YES and NO as shares of YES plus NO. Race ID 13832.
+  - code: Amendment 10
+    ballot_title: Allows property tax exemption of rehabilitated blighted property under conditions provided by law
+    ballot_question: "Do you support an amendment to allow property tax exemptions for blighted or derelict properties that have been rehabilitated, and to require the legislature to enact laws providing for administration of these exemptions? (Effective January 1, 2027) (Adds Article VII, Section 21(P))"
+    yes_votes: 659484
+    no_votes: 749477
+    yes_percent: 46.81
+    no_percent: 53.19
+    total_votes: 1408961
+    outcome: rejected
+    in_project_election: true
+    measure_id: LA-2026-A10
+    note: The official multiparish vote file prints YES 659,484, NO 749,477, and Outcome Defeated. YES plus NO equals 1,408,961. The 64 parish CSV rows sum to the same YES and NO counts. The vote file does not print a percent. yes_percent and no_percent are YES and NO as shares of YES plus NO. Race ID 13835.

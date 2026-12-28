@@ -1,0 +1,22 @@
+Import log for pr4-as-adopted-by-the-senate-official.pdf (sha256 07cd9f352872b54559e01e1c1548fa05ab6672340d1c2d187f759f58b6c5848a)
+Source: https://legislature.vermont.gov/Documents/2026/Docs/BILLS/PR0004/PR0004%20As%20adopted%20by%20the%20Senate%20Official.pdf
+Tool: manual extract from the archived Vermont General Assembly PDF of Proposal 4, as adopted by the Senate. The PDF has a text layer. tools/import_measure.py reads California legislative HTML and scanned Attorney General initiative PDFs, not this proposal.
+Retrieval: downloaded on 2026-12-23 from the official legislature URL linked from the PR.4 bill-status page as As Adopted By the Senate Official.
+Related official files archived beside this PDF, not used as the clause text:
+- elections/vt-2026-11/sources/2026-const-amendment-publication-notice.pdf
+- elections/vt-2026-11/sources/plainfield-sample-ballot.pdf
+- elections/vt-2026-11/sources/burlington-chi-15-sample-ballot.pdf
+- elections/vt-2026-11/sources/winooski-sample-ballot.pdf
+- elections/vt-2026-11/sources/proclamation-26-121-proposition-4.pdf
+- elections/vt-2026-11/sources/pr4-bill-status.html
+
+kept the proposal heading, Sec. 1 PURPOSE, subsections (a) and (b), Sec. 2, the Article 23 heading, the Article 23 text, Sec. 3 EFFECTIVE DATE, and the effective-date sentence
+the draft identifier VTLEG#376590v.1 kept out of the clauses
+ballot language kept out of the clauses; that wording is the ballot label in election.yaml, and models are not sent the ballot label
+layout spacing collapsed to single spaces; line breaks in the PDF were joined
+the PDF prints curly quotation marks around the Article 1 and Article 7 quotations, and a curly apostrophe in person’s; the clauses keep those characters
+the PDF text extraction joins PROPOSAL and 4 with no space; the clause heading is written PROPOSAL 4, matching the spaced heading used on the Proposal 3 PDF and on the ballot
+Clauses follow the adopted proposal’s own order.
+The proposal, the publication notice, and the ballot all say Article 23 would be added. After ratification the Governor enrolled Proposal 4 as Article 24. The clauses keep Article 23 as printed in the proposal submitted to the voters.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The canvassing committee report labels the contest Prop 4 - Adding Article 23 (Equality of Rights). The Governor’s enrollment release uses Proposition 4. The ballot and the legislature use Proposal 4.

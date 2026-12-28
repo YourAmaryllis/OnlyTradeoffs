@@ -1,0 +1,736 @@
+{
+  "manifest": {
+    "measure_id": "AZ-2026-P316",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 1,
+    "concern_order": [
+      "C05",
+      "C34",
+      "C32",
+      "C65",
+      "C63",
+      "C04",
+      "C72",
+      "C03",
+      "C35",
+      "C31",
+      "C58",
+      "C40",
+      "C56",
+      "C46",
+      "C18",
+      "C64",
+      "C45",
+      "C70",
+      "C83",
+      "C50",
+      "C08",
+      "C81",
+      "C19",
+      "C77",
+      "C68",
+      "C15",
+      "C37",
+      "C25",
+      "C44",
+      "C09",
+      "C20",
+      "C74",
+      "C33",
+      "C10",
+      "C06",
+      "C39",
+      "C61",
+      "C57",
+      "C17",
+      "C52",
+      "C59",
+      "C80",
+      "C76",
+      "C42",
+      "C30",
+      "C26",
+      "C78",
+      "C13",
+      "C28",
+      "C67",
+      "C41",
+      "C23",
+      "C82",
+      "C38",
+      "C21",
+      "C55",
+      "C53",
+      "C36",
+      "C49",
+      "C62",
+      "C02",
+      "C75",
+      "C54",
+      "C12",
+      "C24",
+      "C29",
+      "C69",
+      "C01",
+      "C47",
+      "C79",
+      "C73",
+      "C51",
+      "C11",
+      "C22",
+      "C43",
+      "C66",
+      "C48",
+      "C71",
+      "C14",
+      "C27",
+      "C07",
+      "C60",
+      "C16"
+    ],
+    "sha256": {
+      "measure": "b6b6191b5c60873313385a0b1fc7d9bbf55b756456a0f84de3ce610dfdc9a1d1",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "2be0444d64e81a5dfa8f0984e45d886fb28915cda38d2c46e730e661493c556a"
+    }
+  },
+  "prompt_file": "AZ-2026-P316.run1.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T10:53:22.863427+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"AZ-2026-P316\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"AZ P316 01\",\n      \"text\": \"The House and the Senate adopt the resolution.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 02\",\n      \"text\": \"The legislature refers the measure on municipal transaction privilege tax to the voters.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 03\",\n      \"text\": \"The act amends the municipal transaction privilege tax statute on food.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 04\",\n      \"text\": \"The legislature enacts the act.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 05\",\n      \"text\": \"The named tax section is amended to read as set out in the following clauses.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 06\",\n      \"text\": \"The section heading names the municipal tax, food, and an exemption.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 07\",\n      \"text\": \"If a local tax applies to food for home or on-premises consumption, the tax must be uniform across food items.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 08\",\n      \"text\": \"Local governments may not tax listed food sales, including home-consumption food after June 30, 2027, unless subsection C is met, and may not tax listed wholesale, packaging, and benefit purchases.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 09\",\n      \"text\": \"A local food tax on home consumption may continue or be adopted only under the stated voter-approval, rate-cap, and timing rules.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 10\",\n      \"text\": \"The act applies retroactively to from and after December 31, 2024.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 11\",\n      \"text\": \"The Secretary of State shall submit the proposition to the voters at the next general election.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 12\",\n      \"text\": \"The clause records passage by both chambers and filing with the Secretary of State.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P316 08\",\n          \"quote\": \"A city, town or other taxing jurisdiction may not levy a transaction privilege, sales, use, franchise or other similar tax or fee\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause bars a local tax or fee on the listed food sales.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P316 08\",\n          \"quote\": \"FROM AND AFTER JUNE 30, 2027, THE SALE OF FOOD ITEMS INTENDED FOR HUMAN CONSUMPTION\",\n          \"effect\": \"conflicts\",\n          \"why\": \"After the stated date, a local food tax is barred unless the conditions are met, which limits local revenue.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P316 07\",\n          \"quote\": \"the tax must be applied uniformly with respect to all food\",\n          \"effect\": \"supports\",\n          \"why\": \"A food tax that is imposed must apply uniformly to all food.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P316 09\",\n          \"quote\": \"MUST NOT OCCUR IN THE TWENTY-FOUR-MONTH PERIOD PRECEDING JUNE 30, 2027\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause locks a freeze period before the stated date.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P316 09\",\n          \"quote\": \"MAY NOT BE MORE THAN TWO PERCENT OF THE TAX BASE\",\n          \"effect\": \"supports\",\n          \"why\": \"Any allowed food tax is capped at two percent of the tax base.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P316 09\",\n          \"quote\": \"MUST BE APPROVED BY THE VOTERS OF THE CITY, TOWN OR OTHER TAXING JURISDICTION\",\n          \"effect\": \"supports\",\n          \"why\": \"Voters of the local jurisdiction must approve the listed adoption or increase.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P316 09\",\n          \"quote\": \"MUST BE APPROVED BY THE VOTERS OF THE CITY, TOWN OR OTHER TAXING JURISDICTION\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Voters of the local jurisdiction must approve the listed adoption or increase.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P316 09\",\n          \"quote\": \"MUST BE APPROVED BY THE VOTERS OF THE CITY, TOWN OR OTHER TAXING JURISDICTION\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Local adoption or increase of the food tax requires a local voter approval set by this statewide act.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P316 09\",\n          \"quote\": \"MUST BE APPROVED BY THE VOTERS OF THE CITY, TOWN OR OTHER TAXING JURISDICTION\",\n          \"effect\": \"supports\",\n          \"why\": \"Local adoption or increase of the food tax requires a local voter approval set by this statewide act.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"AZ P316 08\",\n          \"quote\": \"The sale of low or reduced-cost articles of food or drink to eligible elderly or homeless persons or persons with a disability\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause keeps a tax bar on listed low-cost food sales to eligible elderly persons.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"AZ P316 09\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. The clause sets voter approval, a rate cap, and a timing rule for a local food tax.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"AZ P316 08\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"Households buying food for home consumption avoid the barred local tax. Cities and towns lose that revenue unless the conditions are met.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"AZ P316 10\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The measure is a referred statute. The retroactivity clause reaches back to the stated date. A later statute could change it unless a referendum limit applies.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"AZ P316 09\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"Local voters gain a required approval role. Local councils lose a unilateral power to adopt or raise the food tax.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"AZ P316 09\",\n      \"question_id\": \"Q4\",\n      \"answer\": \"A city that wants food-tax revenue would need voter approval and must stay within the cap. Researchers disagree about how grocery taxes change prices and local budgets.\",\n      \"disputed\": true\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"AZ P316 10\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"This act applies retroactively to from and after December 31, 2024.\",\n      \"note\": \"The act applies retroactively after the stated date.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 08\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"FROM AND AFTER JUNE 30, 2027\",\n      \"note\": \"The home-consumption food tax ban is dated.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 09\",\n      \"flag_id\": \"F7\",\n      \"quote\": \"MAY NOT BE MORE THAN TWO PERCENT OF THE TAX BASE\",\n      \"note\": \"The rate cap limits a later increase.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 12\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"FILED IN THE OFFICE OF THE SECRETARY OF STATE JUNE 23, 2025.\",\n      \"note\": \"The printed clauses do not include a severability sentence.\"\n    },\n    {\n      \"clause_id\": \"AZ P316 09\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"MUST BE APPROVED BY THE VOTERS OF THE CITY, TOWN OR OTHER TAXING JURISDICTION\",\n      \"note\": \"A later local tax depends on a future local vote.\"\n    }\n  ]\n}",
+  "parsed": {
+    "measure_id": "AZ-2026-P316",
+    "restatements": [
+      {
+        "clause_id": "AZ P316 01",
+        "text": "The House and the Senate adopt the resolution."
+      },
+      {
+        "clause_id": "AZ P316 02",
+        "text": "The legislature refers the measure on municipal transaction privilege tax to the voters."
+      },
+      {
+        "clause_id": "AZ P316 03",
+        "text": "The act amends the municipal transaction privilege tax statute on food."
+      },
+      {
+        "clause_id": "AZ P316 04",
+        "text": "The legislature enacts the act."
+      },
+      {
+        "clause_id": "AZ P316 05",
+        "text": "The named tax section is amended to read as set out in the following clauses."
+      },
+      {
+        "clause_id": "AZ P316 06",
+        "text": "The section heading names the municipal tax, food, and an exemption."
+      },
+      {
+        "clause_id": "AZ P316 07",
+        "text": "If a local tax applies to food for home or on-premises consumption, the tax must be uniform across food items."
+      },
+      {
+        "clause_id": "AZ P316 08",
+        "text": "Local governments may not tax listed food sales, including home-consumption food after June 30, 2027, unless subsection C is met, and may not tax listed wholesale, packaging, and benefit purchases."
+      },
+      {
+        "clause_id": "AZ P316 09",
+        "text": "A local food tax on home consumption may continue or be adopted only under the stated voter-approval, rate-cap, and timing rules."
+      },
+      {
+        "clause_id": "AZ P316 10",
+        "text": "The act applies retroactively to from and after December 31, 2024."
+      },
+      {
+        "clause_id": "AZ P316 11",
+        "text": "The Secretary of State shall submit the proposition to the voters at the next general election."
+      },
+      {
+        "clause_id": "AZ P316 12",
+        "text": "The clause records passage by both chambers and filing with the Secretary of State."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AZ P316 08",
+            "quote": "A city, town or other taxing jurisdiction may not levy a transaction privilege, sales, use, franchise or other similar tax or fee",
+            "effect": "supports",
+            "why": "The clause bars a local tax or fee on the listed food sales.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C02",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "AZ P316 08",
+            "quote": "FROM AND AFTER JUNE 30, 2027, THE SALE OF FOOD ITEMS INTENDED FOR HUMAN CONSUMPTION",
+            "effect": "conflicts",
+            "why": "After the stated date, a local food tax is barred unless the conditions are met, which limits local revenue.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AZ P316 07",
+            "quote": "the tax must be applied uniformly with respect to all food",
+            "effect": "supports",
+            "why": "A food tax that is imposed must apply uniformly to all food.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "AZ P316 09",
+            "quote": "MUST NOT OCCUR IN THE TWENTY-FOUR-MONTH PERIOD PRECEDING JUNE 30, 2027",
+            "effect": "conflicts",
+            "why": "The clause locks a freeze period before the stated date.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AZ P316 09",
+            "quote": "MAY NOT BE MORE THAN TWO PERCENT OF THE TAX BASE",
+            "effect": "supports",
+            "why": "Any allowed food tax is capped at two percent of the tax base.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C75",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C19",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AZ P316 09",
+            "quote": "MUST BE APPROVED BY THE VOTERS OF THE CITY, TOWN OR OTHER TAXING JURISDICTION",
+            "effect": "supports",
+            "why": "Voters of the local jurisdiction must approve the listed adoption or increase.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C76",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "AZ P316 09",
+            "quote": "MUST BE APPROVED BY THE VOTERS OF THE CITY, TOWN OR OTHER TAXING JURISDICTION",
+            "effect": "conflicts",
+            "why": "Voters of the local jurisdiction must approve the listed adoption or increase.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C20",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C21",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "AZ P316 09",
+            "quote": "MUST BE APPROVED BY THE VOTERS OF THE CITY, TOWN OR OTHER TAXING JURISDICTION",
+            "effect": "conflicts",
+            "why": "Local adoption or increase of the food tax requires a local voter approval set by this statewide act.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C77",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AZ P316 09",
+            "quote": "MUST BE APPROVED BY THE VOTERS OF THE CITY, TOWN OR OTHER TAXING JURISDICTION",
+            "effect": "supports",
+            "why": "Local adoption or increase of the food tax requires a local voter approval set by this statewide act.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C78",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "AZ P316 08",
+            "quote": "The sale of low or reduced-cost articles of food or drink to eligible elderly or homeless persons or persons with a disability",
+            "effect": "supports",
+            "why": "The clause keeps a tax bar on listed low-cost food sales to eligible elderly persons.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "AZ P316 09",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The clause sets voter approval, a rate cap, and a timing rule for a local food tax.",
+        "disputed": false
+      },
+      {
+        "clause_id": "AZ P316 08",
+        "question_id": "Q3",
+        "answer": "Households buying food for home consumption avoid the barred local tax. Cities and towns lose that revenue unless the conditions are met.",
+        "disputed": false
+      },
+      {
+        "clause_id": "AZ P316 10",
+        "question_id": "Q9",
+        "answer": "The measure is a referred statute. The retroactivity clause reaches back to the stated date. A later statute could change it unless a referendum limit applies.",
+        "disputed": false
+      },
+      {
+        "clause_id": "AZ P316 09",
+        "question_id": "Q6",
+        "answer": "Local voters gain a required approval role. Local councils lose a unilateral power to adopt or raise the food tax.",
+        "disputed": false
+      },
+      {
+        "clause_id": "AZ P316 09",
+        "question_id": "Q4",
+        "answer": "A city that wants food-tax revenue would need voter approval and must stay within the cap. Researchers disagree about how grocery taxes change prices and local budgets.",
+        "disputed": true
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "AZ P316 10",
+        "flag_id": "F6",
+        "quote": "This act applies retroactively to from and after December 31, 2024.",
+        "note": "The act applies retroactively after the stated date."
+      },
+      {
+        "clause_id": "AZ P316 08",
+        "flag_id": "F6",
+        "quote": "FROM AND AFTER JUNE 30, 2027",
+        "note": "The home-consumption food tax ban is dated."
+      },
+      {
+        "clause_id": "AZ P316 09",
+        "flag_id": "F7",
+        "quote": "MAY NOT BE MORE THAN TWO PERCENT OF THE TAX BASE",
+        "note": "The rate cap limits a later increase."
+      },
+      {
+        "clause_id": "AZ P316 12",
+        "flag_id": "F5",
+        "quote": "FILED IN THE OFFICE OF THE SECRETARY OF STATE JUNE 23, 2025.",
+        "note": "The printed clauses do not include a severability sentence."
+      },
+      {
+        "clause_id": "AZ P316 09",
+        "flag_id": "F3",
+        "quote": "MUST BE APPROVED BY THE VOTERS OF THE CITY, TOWN OR OTHER TAXING JURISDICTION",
+        "note": "A later local tax depends on a future local vote."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}

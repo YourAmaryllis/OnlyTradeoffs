@@ -1,0 +1,733 @@
+{
+  "manifest": {
+    "measure_id": "LA-2026-A9",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 2,
+    "concern_order": [
+      "C01",
+      "C26",
+      "C58",
+      "C06",
+      "C79",
+      "C36",
+      "C03",
+      "C55",
+      "C16",
+      "C12",
+      "C51",
+      "C08",
+      "C05",
+      "C48",
+      "C18",
+      "C77",
+      "C82",
+      "C17",
+      "C32",
+      "C70",
+      "C40",
+      "C45",
+      "C65",
+      "C15",
+      "C57",
+      "C59",
+      "C31",
+      "C54",
+      "C11",
+      "C50",
+      "C25",
+      "C46",
+      "C33",
+      "C35",
+      "C76",
+      "C37",
+      "C60",
+      "C22",
+      "C78",
+      "C71",
+      "C80",
+      "C38",
+      "C20",
+      "C39",
+      "C69",
+      "C07",
+      "C43",
+      "C66",
+      "C68",
+      "C02",
+      "C13",
+      "C14",
+      "C64",
+      "C30",
+      "C63",
+      "C28",
+      "C56",
+      "C62",
+      "C21",
+      "C67",
+      "C61",
+      "C49",
+      "C24",
+      "C83",
+      "C73",
+      "C72",
+      "C29",
+      "C52",
+      "C81",
+      "C42",
+      "C53",
+      "C44",
+      "C47",
+      "C75",
+      "C04",
+      "C23",
+      "C27",
+      "C34",
+      "C19",
+      "C41",
+      "C09",
+      "C10",
+      "C74"
+    ],
+    "sha256": {
+      "measure": "1b700fbf6e8487ec2886d84498c3ad52dd7de7c160ce001c935d828c83b69286",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "b276f538c86f162e6c681e71b3a36998d7728117d6813352bb7b625d3a4e5911"
+    }
+  },
+  "prompt_file": "LA-2026-A9.run2.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T11:20:09.270654+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"LA-2026-A9\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"LA A9 01\",\n      \"text\": \"The clause identifies the act.\"\n    },\n    {\n      \"clause_id\": \"LA A9 02\",\n      \"text\": \"The clause identifies the bill number.\"\n    },\n    {\n      \"clause_id\": \"LA A9 03\",\n      \"text\": \"The clause lists the introducing members.\"\n    },\n    {\n      \"clause_id\": \"LA A9 04\",\n      \"text\": \"The clause describes what the proposed amendment covers and that it will go to the electors.\"\n    },\n    {\n      \"clause_id\": \"LA A9 05\",\n      \"text\": \"The clause provides that the electors will vote on the proposed amendment.\"\n    },\n    {\n      \"clause_id\": \"LA A9 06\",\n      \"text\": \"The clause prints a section label.\"\n    },\n    {\n      \"clause_id\": \"LA A9 07\",\n      \"text\": \"The clause prints a section label.\"\n    },\n    {\n      \"clause_id\": \"LA A9 08\",\n      \"text\": \"The clause shows that text is omitted.\"\n    },\n    {\n      \"clause_id\": \"LA A9 09\",\n      \"text\": \"The clause prints the heading for the special assessment level.\"\n    },\n    {\n      \"clause_id\": \"LA A9 10\",\n      \"text\": \"The clause sets out constitutional language included in the proposal.\"\n    },\n    {\n      \"clause_id\": \"LA A9 11\",\n      \"text\": \"The clause shows that text is omitted.\"\n    },\n    {\n      \"clause_id\": \"LA A9 12\",\n      \"text\": \"The clause sets the income limit for the special assessment, the married-filing-separately rule, the assessor's verification, the 2028 start for the index adjustment, and the rule that the taxing authority absorbs the decrease.\"\n    },\n    {\n      \"clause_id\": \"LA A9 13\",\n      \"text\": \"The clause shows that text is omitted.\"\n    },\n    {\n      \"clause_id\": \"LA A9 14\",\n      \"text\": \"The clause states the effective date of the amendment.\"\n    },\n    {\n      \"clause_id\": \"LA A9 15\",\n      \"text\": \"The clause sets the election date as November 3, 2026.\"\n    },\n    {\n      \"clause_id\": \"LA A9 16\",\n      \"text\": \"The clause directs that the ballot print a proposition for a yes or no vote.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"both\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"LA A9 12\",\n          \"quote\": \"shall not create any additional tax liability for other taxpayers in the taxing district\",\n          \"effect\": \"supports\",\n          \"why\": \"Other taxpayers are protected from an added liability caused by the decrease.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"LA A9 12\",\n          \"quote\": \"Beginning for the tax year [2026] 2028 and for each tax year thereafter\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Delaying the index start leaves the stated dollar limit unchanged until tax year 2028.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"LA A9 12\",\n          \"quote\": \"a decrease in the total amount of ad valorem tax collected by a taxing authority as a result of the special assessment level shall be absorbed by the taxing authority\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The lost collection stays with the taxing authority.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"LA A9 12\",\n          \"quote\": \"shall be prohibited from receiving the special assessment as provided in this Section\",\n          \"effect\": \"supports\",\n          \"why\": \"People over the income limit are barred from the special assessment.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"LA A9 12\",\n          \"quote\": \"shall be prohibited from receiving the special assessment as provided in this Section\",\n          \"effect\": \"conflicts\",\n          \"why\": \"People over the income limit are barred from the special assessment.\",\n          \"certainty\": \"likely\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"LA A9 12\",\n          \"quote\": \"For persons applying for the special assessment whose filing status is married filing separately, the adjusted gross income for purposes of this Section shall be determined by combining the adjusted gross income on both federal tax returns\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause uses a combined income rule for one filing status, which adds a separate calculation.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"LA A9 12\",\n          \"quote\": \"The assessor may establish an applicant's income eligibility for the special assessment level by verifying the applicant's federal adjusted gross income as reported on the Louisiana income tax return\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The assessor may check eligibility against the income reported on that return.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"LA A9 12\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. The bracketed year is the deletion. The income figure in the proposed text is one hundred fifty thousand dollars.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"LA A9 12\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"The income test decides who is barred. The lost collection stays with the taxing authority.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"LA A9 12\",\n      \"question_id\": \"Q4\",\n      \"answer\": \"Holding the limit until 2028 means income growth is measured against an unadjusted dollar amount in the intervening years.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"LA A9 12\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"The assessor gains a permitted way to check eligibility. The income limit itself is set in the text.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"LA A9 12\",\n      \"question_id\": \"Q7\",\n      \"answer\": \"Researchers disagree about assessment limits of this kind. One finding is a lasting drop in collections. Another is that later budgets absorb the drop. The text does not choose.\",\n      \"disputed\": true\n    },\n    {\n      \"clause_id\": \"LA A9 14\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"The amendment takes effect on January 1, 2027, and has no sunset.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"LA A9 14\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"shall become effective on January 1, 2027\",\n      \"note\": \"The clause sets the effective date and applies the amendment to later tax years.\"\n    },\n    {\n      \"clause_id\": \"LA A9 12\",\n      \"flag_id\": \"F2\",\n      \"quote\": \"Notwithstanding any provision of this constitution to the contrary\",\n      \"note\": \"The absorption rule overrides contrary constitutional provisions.\"\n    },\n    {\n      \"clause_id\": \"LA A9 12\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"The assessor may establish an applicant's income eligibility\",\n      \"note\": \"Verification is left to the assessor.\"\n    },\n    {\n      \"clause_id\": \"LA A9 12\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"Beginning for the tax year [2026] 2028\",\n      \"note\": \"The annual index adjustment starts in a later tax year than the deleted year.\"\n    },\n    {\n      \"clause_id\": \"LA A9 16\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"which proposition shall read as follows\",\n      \"note\": \"The text given has no severability clause.\"\n    }\n  ]\n}",
+  "parsed": {
+    "measure_id": "LA-2026-A9",
+    "restatements": [
+      {
+        "clause_id": "LA A9 01",
+        "text": "The clause identifies the act."
+      },
+      {
+        "clause_id": "LA A9 02",
+        "text": "The clause identifies the bill number."
+      },
+      {
+        "clause_id": "LA A9 03",
+        "text": "The clause lists the introducing members."
+      },
+      {
+        "clause_id": "LA A9 04",
+        "text": "The clause describes what the proposed amendment covers and that it will go to the electors."
+      },
+      {
+        "clause_id": "LA A9 05",
+        "text": "The clause provides that the electors will vote on the proposed amendment."
+      },
+      {
+        "clause_id": "LA A9 06",
+        "text": "The clause prints a section label."
+      },
+      {
+        "clause_id": "LA A9 07",
+        "text": "The clause prints a section label."
+      },
+      {
+        "clause_id": "LA A9 08",
+        "text": "The clause shows that text is omitted."
+      },
+      {
+        "clause_id": "LA A9 09",
+        "text": "The clause prints the heading for the special assessment level."
+      },
+      {
+        "clause_id": "LA A9 10",
+        "text": "The clause sets out constitutional language included in the proposal."
+      },
+      {
+        "clause_id": "LA A9 11",
+        "text": "The clause shows that text is omitted."
+      },
+      {
+        "clause_id": "LA A9 12",
+        "text": "The clause sets the income limit for the special assessment, the married-filing-separately rule, the assessor's verification, the 2028 start for the index adjustment, and the rule that the taxing authority absorbs the decrease."
+      },
+      {
+        "clause_id": "LA A9 13",
+        "text": "The clause shows that text is omitted."
+      },
+      {
+        "clause_id": "LA A9 14",
+        "text": "The clause states the effective date of the amendment."
+      },
+      {
+        "clause_id": "LA A9 15",
+        "text": "The clause sets the election date as November 3, 2026."
+      },
+      {
+        "clause_id": "LA A9 16",
+        "text": "The clause directs that the ballot print a proposition for a yes or no vote."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C01",
+        "result": "both",
+        "evidence": [
+          {
+            "clause_id": "LA A9 12",
+            "quote": "shall not create any additional tax liability for other taxpayers in the taxing district",
+            "effect": "supports",
+            "why": "Other taxpayers are protected from an added liability caused by the decrease.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "LA A9 12",
+            "quote": "Beginning for the tax year [2026] 2028 and for each tax year thereafter",
+            "effect": "conflicts",
+            "why": "Delaying the index start leaves the stated dollar limit unchanged until tax year 2028.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C02",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "LA A9 12",
+            "quote": "a decrease in the total amount of ad valorem tax collected by a taxing authority as a result of the special assessment level shall be absorbed by the taxing authority",
+            "effect": "conflicts",
+            "why": "The lost collection stays with the taxing authority.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C03",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "LA A9 12",
+            "quote": "shall be prohibited from receiving the special assessment as provided in this Section",
+            "effect": "supports",
+            "why": "People over the income limit are barred from the special assessment.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C73",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "LA A9 12",
+            "quote": "shall be prohibited from receiving the special assessment as provided in this Section",
+            "effect": "conflicts",
+            "why": "People over the income limit are barred from the special assessment.",
+            "certainty": "likely"
+          }
+        ]
+      },
+      {
+        "value_id": "C04",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "LA A9 12",
+            "quote": "For persons applying for the special assessment whose filing status is married filing separately, the adjusted gross income for purposes of this Section shall be determined by combining the adjusted gross income on both federal tax returns",
+            "effect": "conflicts",
+            "why": "The clause uses a combined income rule for one filing status, which adds a separate calculation.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C75",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C19",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C76",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C20",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C21",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C77",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C23",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C78",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "LA A9 12",
+            "quote": "The assessor may establish an applicant's income eligibility for the special assessment level by verifying the applicant's federal adjusted gross income as reported on the Louisiana income tax return",
+            "effect": "conflicts",
+            "why": "The assessor may check eligibility against the income reported on that return.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "LA A9 12",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The bracketed year is the deletion. The income figure in the proposed text is one hundred fifty thousand dollars.",
+        "disputed": false
+      },
+      {
+        "clause_id": "LA A9 12",
+        "question_id": "Q3",
+        "answer": "The income test decides who is barred. The lost collection stays with the taxing authority.",
+        "disputed": false
+      },
+      {
+        "clause_id": "LA A9 12",
+        "question_id": "Q4",
+        "answer": "Holding the limit until 2028 means income growth is measured against an unadjusted dollar amount in the intervening years.",
+        "disputed": false
+      },
+      {
+        "clause_id": "LA A9 12",
+        "question_id": "Q6",
+        "answer": "The assessor gains a permitted way to check eligibility. The income limit itself is set in the text.",
+        "disputed": false
+      },
+      {
+        "clause_id": "LA A9 12",
+        "question_id": "Q7",
+        "answer": "Researchers disagree about assessment limits of this kind. One finding is a lasting drop in collections. Another is that later budgets absorb the drop. The text does not choose.",
+        "disputed": true
+      },
+      {
+        "clause_id": "LA A9 14",
+        "question_id": "Q9",
+        "answer": "The amendment takes effect on January 1, 2027, and has no sunset.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "LA A9 14",
+        "flag_id": "F6",
+        "quote": "shall become effective on January 1, 2027",
+        "note": "The clause sets the effective date and applies the amendment to later tax years."
+      },
+      {
+        "clause_id": "LA A9 12",
+        "flag_id": "F2",
+        "quote": "Notwithstanding any provision of this constitution to the contrary",
+        "note": "The absorption rule overrides contrary constitutional provisions."
+      },
+      {
+        "clause_id": "LA A9 12",
+        "flag_id": "F3",
+        "quote": "The assessor may establish an applicant's income eligibility",
+        "note": "Verification is left to the assessor."
+      },
+      {
+        "clause_id": "LA A9 12",
+        "flag_id": "F6",
+        "quote": "Beginning for the tax year [2026] 2028",
+        "note": "The annual index adjustment starts in a later tax year than the deleted year."
+      },
+      {
+        "clause_id": "LA A9 16",
+        "flag_id": "F5",
+        "quote": "which proposition shall read as follows",
+        "note": "The text given has no severability clause."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}

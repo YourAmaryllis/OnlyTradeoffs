@@ -1,0 +1,31 @@
+id: mi-2026-11
+name: Michigan, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: mi
+  name: Michigan
+  type: state
+# Each measure file holds the clauses the models read. Proposal 2026-1 is the
+# automatic constitutional-convention question; the question itself is the
+# measure text, imported from the Secretary of State ballot-questions PDF.
+# Proposal 2026-2 is an initiated law; the clauses are the official initiated
+# statutory text. Ballot language is the ballot label below and is never sent
+# to a model.
+measures:
+- file: elections/mi-2026-11/measures/MI-2026-P1.json
+  code: Proposal 2026-1
+  ballot_label: "A proposal to convene a constitutional convention for the purpose of drafting a general revision of the state constitution. Shall a convention of elected delegates be convened in 2027 to draft a general revision of the State Constitution for presentation to the state’s voters for their approval or rejection?"
+  jurisdiction: mi
+  kind: referral
+  source_name: Proposal 2026-1, November 2026 ballot questions, Michigan Bureau of Elections
+- file: elections/mi-2026-11/measures/MI-2026-P2.json
+  code: Proposal 2026-2
+  ballot_label: "A proposed initiated law to prohibit campaign contributions from certain regulated utilities and government contractors and apply campaign finance laws and regulations to additional types of political communications. The proposal would: Prohibit regulated electric and gas utilities, contractors with over $250,000 annually in government contracts, and people and organizations with substantial connections to these utilities/contractors from making direct or indirect campaign contributions to those who run for or hold offices that impact them. Expand laws regulating spending on political communications, including those requiring disclosing donor information, to apply to communications clearly identifying candidates or ballot questions, even if they do not expressly advocate voting for/against them. Expressly apply the law requiring disclosure of who paid for political communications to internet political communications. Should this proposal be adopted?"
+  jurisdiction: mi
+  kind: initiative
+  source_name: Michiganders for Money out of Politics initiative petition, Michigan Secretary of State

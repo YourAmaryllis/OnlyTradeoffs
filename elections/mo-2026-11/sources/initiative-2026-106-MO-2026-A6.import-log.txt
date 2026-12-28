@@ -1,0 +1,11 @@
+Import log for initiative-2026-106.pdf (sha256 3c0c07092ed012a8d74c54c184f1aee3a9e0d9c2c6993dd84667bbf9ba37ca15)
+Source: https://www.sos.mo.gov/CMSImages/Elections/Petitions/2026-106.pdf
+Tool: manual extract from the Secretary of State initiative petition PDF linked as Amendment 6 full text on the 2026 Ballot Measures page. The PDF is a scan. tools/import_measure.py was not used.
+Retrieval: www.sos.mo.gov returned a Cloudflare challenge to automated requests on 2026-12-24. The petition PDF was saved from the Internet Archive capture of the official Secretary of State URL. The 2026 Ballot Measures page capture of 2026-11-12 names this file as the Amendment 6 full text. Petition 2026-084 and petition 2026-105 are earlier circulation drafts and were not used.
+Pages 2 and 3 of the scan print the proposed constitutional text. That text was read from the page images and checked against Tesseract output. Obvious OCR confusions (Article II for Article III, afier for after) were corrected to the words printed on the page image.
+The Revisor of Statutes pages for Article III, Sections 54 through 59, effective December 3, 2026, print the same adopted text and are archived. Revisor catchlines are editorial headings and were not added to the clauses.
+The petition cover, circulator affidavit, and signature lines are not the proposed law and were kept out of the clauses.
+Clauses follow the petition's section and subsection numbering.
+Clauses: 13. Words: 1180.
+Current law was not attached. The other November 2026 state measure files also leave current_law null.
+The ballot label is stored in election.yaml and is not sent to a model.

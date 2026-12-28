@@ -1,0 +1,171 @@
+# Certified statewide results for North Carolina's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-23 from the North Carolina State Board of Elections.
+# The State Board certified the election on November 24, 2026. The contest
+# abstract is titled November 03, 2026 General Election Results by Contest and
+# is dated Tuesday, November 24, 2026. Each page footer reads that date.
+#
+# The contest abstract prints For, Against, Total Votes, Election Day, Early
+# Voting, Abs Mail, and Provisional for each constitutional amendment. It does
+# not print a percent. For plus Against equals the printed Total Votes.
+# Constitutional Amendment - Require Photo ID for Voting: For 2,474,601, Against 1,676,595, total 4,151,196.
+# Constitutional Amendment - Maximum Income Tax Rate of 3.5%: For 2,571,379, Against 1,580,816, total 4,152,195.
+# Constitutional Amendment - Property Tax Levy Limit: For 2,503,666, Against 1,640,183, total 4,143,849.
+# The precinct results file, summing every county, precinct, and administrative
+# precinct row, matches those For and Against totals and the method columns.
+# The file prints no percent column.
+#
+# The Certification of the Results of the General Election Held on November 3,
+# 2026, dated November 24, 2026, lists each of the three amendments with the
+# winning choice For. The State Board press release of the same date says the
+# Board voted 5-0 to canvass the votes cast in all ballot items within its
+# jurisdiction and to authenticate the count in every ballot item, except
+# contests still under recount: N.C. District Attorney, District 21, and N.C.
+# House District 62. Those two contests are candidate races, not the amendments.
+# The contest and county abstracts are the redacted copies that omit those two
+# contests. certified_on below is November 24, 2026.
+#
+# The canvass report prints Total Registered Voters 7.9 million and Ballots
+# Cast over 4.2 million, a turnout of about 53.8%. The press release prints
+# more than 4.2 million voters and 53.8% turnout of registered voters. The
+# post-election audit report prints more than 4.2 million voters and about
+# 53.8% of more than 7.8 million voters eligible to vote. Those figures are
+# left as each official file prints them. Amendment totals are smaller than
+# ballots cast because some ballots have no vote on that question. The
+# abstracts do not print a blank-vote or undervote count.
+#
+# Passage: N.C. Const. art. XIII, § 4. If a majority of the votes cast thereon
+# are in favor of the proposed constitutional amendment, it becomes effective
+# January first next after ratification unless a different effective date is
+# prescribed in the act submitting the proposal. For is a majority of For plus
+# Against on each amendment. Each session law also states that a majority of
+# votes cast on the question is required, and that a prevailing amendment is
+# effective upon certification. Session Law 2026-4 adds that the income-tax
+# amendment applies to taxable years beginning on or after January 1, 2027.
+#
+# The statewide referendum list dated September 2, 2026 names these three
+# constitutional amendments and no other statewide question. Local questions
+# on county and municipal ballots are not included.
+
+election_id: nc-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-24
+collected_on: 2026-12-23
+authority: North Carolina State Board of Elections
+certification:
+  officer: North Carolina State Board of Elections
+  board: State Board of Elections
+  document_title: Certification of the Results of the General Election Held on November 3, 2026
+  press_release_url: https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections
+  note: The November 24, 2026 certification lists For as the prevailing choice on each of the three constitutional amendments. The contest abstract of the same date prints the For and Against totals. The press release says the Board certified the election except for two candidate contests still under recount.
+scope: statewide constitutional amendments only; local questions are not included
+pass_rule: A majority of the votes cast on the proposed constitutional amendment
+pass_rule_source: N.C. Const. art. XIII, § 4
+sources:
+  results_page: https://www.ncsbe.gov/results-data/election-results/historical-election-results-data
+  ballot_text_page: https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/2023-2024/SL2024-58.pdf
+  canvass_page: https://dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf
+  pass_rule_page: https://www.ncleg.gov/Laws/Constitution/Article13
+  files:
+    - title: State Composite Abstract Report by Contest, November 3, 2026
+      url: https://dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-Contest-redacted_NCH62_DA21_w.pdf
+      sha256: f90c39a1f0f966403baaa7382373946cc95c8d088bac102ea65a6c386c77c939
+      archived: elections/nc-2026-11/sources/state-composite-abstract-contest.pdf
+    - title: State Composite Abstract Report by County, November 3, 2026
+      url: https://dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Composite_Abstract_Report-County-redacted_NCH62_DA21_w.pdf
+      sha256: 6810bef51ce01560e85941d2ea95ebfe3715d25260cb3fe5e5b47e08a7c8b080
+      archived: elections/nc-2026-11/sources/state-composite-abstract-county.pdf
+    - title: Composite Statewide Abstract Report, November 3, 2026
+      url: https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/Composite_Statewide_Abstract_Report-redacted_NCH62_DA21_w.pdf
+      sha256: e5a446720f7c69de08601439d03a44875feed58422985cf1b058de318e13de7f
+      archived: elections/nc-2026-11/sources/composite-statewide-abstract.pdf
+    - title: Certification of the Results of the General Election Held on November 3, 2026
+      url: https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/State_Certification_of_Winner-redacted_NCH62_DA21.pdf
+      sha256: 76212fa9d31c211be53672ca5c96c259eb99c14a4ce6387dc794858b2d9802c8
+      archived: elections/nc-2026-11/sources/state-certification-of-winner.pdf
+    - title: 2026 General Election Canvass Report
+      url: https://dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/2026%20General%20Election%20Canvass%20Report.pdf
+      sha256: 9f54b2fb9c83a393b69a370289a1f126cdc7cad3b2d474656660ee56ec52c042
+      archived: elections/nc-2026-11/sources/2026-general-election-canvass-report.pdf
+    - title: State Board Unanimously Certifies Midterm Elections
+      url: https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections
+      sha256: ed8870c683e80c53181cefd865f7c4bd58d9f47830987a73411f300279cf1310
+      archived: elections/nc-2026-11/sources/ncsbe-certifies-2026-general.html
+    - title: Post-Election Audit Report for the General Election on November 3, 2026
+      url: https://s3.amazonaws.com/dl.ncsbe.gov/State_Board_Meeting_Docs/2026-11-24/Canvass/Post-Election_Audit_Report_November_2026.pdf
+      sha256: 80761fb637d8962fda5345e42b5ba69ae4977a15155fd226cddd83e5795c9b5c
+      archived: elections/nc-2026-11/sources/post-election-audit-report.pdf
+    - title: Precinct results file, November 3, 2026
+      url: https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip
+      sha256: 7a81f2d016dbf323b6fb56d589d9f4124bde0c21c0ba529110c0ac73b7f93131
+      archived: elections/nc-2026-11/sources/results-pct-20261103.zip
+    - title: Layout of the precinct results file
+      url: https://dl.ncsbe.gov/ENRS/layout_results_pct.txt
+      sha256: e8ed6e13b8fd786d9149dcb8b98fc3fc24892f96e438890ad4929cc81ebcc547
+      archived: elections/nc-2026-11/sources/layout-results-pct.txt
+    - title: Statewide referendum choices, November 3, 2026
+      url: https://dl.ncsbe.gov/Elections/2026/Candidate%20Filing/statewide_referendums_20261103.pdf
+      sha256: 69ccd53f9bb0cd06e80dae6da85906e9be68cced144c2e46df8a8973b35506a0
+      archived: elections/nc-2026-11/sources/statewide-referendums-20261103.pdf
+    - title: Session Law 2024-58, Senate Bill 921
+      url: https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/2023-2024/SL2024-58.pdf
+      sha256: e71e76b48e30855b887b77e82a9317bfbd66c5a6de8f76f045335ff63191324b
+      archived: elections/nc-2026-11/sources/sl2024-58.pdf
+    - title: Session Law 2026-4, Senate Bill 1080
+      url: https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/2025-2026/SL2026-4.pdf
+      sha256: 4665d5e695b2cae594b84e2ff81effb15e794f4d107276dcfc5306470cb5fd62
+      archived: elections/nc-2026-11/sources/sl2026-4.pdf
+    - title: Session Law 2026-5, House Bill 1089
+      url: https://www.ncleg.gov/EnactedLegislation/SessionLaws/PDF/2025-2026/SL2026-5.pdf
+      sha256: 620a2e91d9da4e705b6dfd23b1b3ea063a7f95898d9e09172dddeecc89d28aa3
+      archived: elections/nc-2026-11/sources/sl2026-5.pdf
+    - title: Constitution of North Carolina
+      url: https://www.ncleg.gov/EnactedLegislation/Constitution/NCConstitution.pdf
+      sha256: ff86a672242632f9fa212e0c36e0087e89afc03c56d25a4b5f7c79e564ef207a
+      archived: elections/nc-2026-11/sources/nc-constitution.pdf
+    - title: North Carolina Constitution, Article XIII
+      url: https://www.ncleg.gov/Laws/Constitution/Article13
+      sha256: 37e01f908584771ab92faef9747a72e80e87cda806a8be614af5f7fe86608e42
+      archived: elections/nc-2026-11/sources/nc-constitution-article-13.html
+    - title: Caswell County sample ballot, November 3, 2026
+      url: https://dl.ncsbe.gov/data/SampleBallots/2026-11-03/Caswell-20261103-SAMPLE-V-0001_B-ANDE_ANDERSON.pdf
+      sha256: 50189222826a6ef214a3aee50fa88191310db198d7c61420543c0b81e1958967
+      archived: elections/nc-2026-11/sources/caswell-sample-ballot.pdf
+    - title: Historical election results data page
+      url: https://www.ncsbe.gov/results-data/election-results/historical-election-results-data
+      sha256: 543bef69cdef9c668d418264f9f404cf65ede7323f88d3d29aac6196c6dc4aae
+      archived: elections/nc-2026-11/sources/ncsbe-historical-election-results.html
+measures:
+  - code: Constitutional Amendment - Require Photo ID for Voting
+    ballot_title: CONSTITUTIONAL AMENDMENT - REQUIRE PHOTO ID FOR VOTING
+    ballot_question: "Constitutional amendment to require all voters, not just those presenting to vote in person, to present photo identification before voting."
+    yes_votes: 2474601
+    no_votes: 1676595
+    total_votes: 4151196
+    outcome: passed
+    in_project_election: true
+    measure_id: NC-2026-ID
+    note: The contest abstract dated November 24, 2026 prints For 2,474,601 and Against 1,676,595, with Election Day, Early Voting, Abs Mail, and Provisional columns. It does not print a percent. For plus Against equals 4,151,196. The precinct results file matches those totals. The certification lists For as the prevailing choice. For is a majority of the votes cast on the question. Session Law 2024-58 makes the amendment effective upon certification.
+  - code: Constitutional Amendment - Maximum Income Tax Rate of 3.5%
+    ballot_title: CONSTITUTIONAL AMENDMENT - MAXIMUM INCOME TAX RATE OF 3.5%
+    ballot_question: "Constitutional amendment to keep the State income tax rate from being raised higher than three and one-half percent (3.5%)."
+    yes_votes: 2571379
+    no_votes: 1580816
+    total_votes: 4152195
+    outcome: passed
+    in_project_election: true
+    measure_id: NC-2026-TAX
+    note: The contest abstract dated November 24, 2026 prints For 2,571,379 and Against 1,580,816, with Election Day, Early Voting, Abs Mail, and Provisional columns. It does not print a percent. For plus Against equals 4,152,195. The precinct results file matches those totals. The certification lists For as the prevailing choice. For is a majority of the votes cast on the question. Session Law 2026-4 makes the amendment effective upon certification and applies it to taxable years beginning on or after January 1, 2027.
+  - code: Constitutional Amendment - Property Tax Levy Limit
+    ballot_title: CONSTITUTIONAL AMENDMENT - PROPERTY TAX LEVY LIMIT
+    ballot_question: "Constitutional amendment requiring limits on property tax increases by local governments."
+    yes_votes: 2503666
+    no_votes: 1640183
+    total_votes: 4143849
+    outcome: passed
+    in_project_election: true
+    measure_id: NC-2026-PT
+    note: The contest abstract dated November 24, 2026 prints For 2,503,666 and Against 1,640,183, with Election Day, Early Voting, Abs Mail, and Provisional columns. It does not print a percent. For plus Against equals 4,143,849. The precinct results file matches those totals. The certification lists For as the prevailing choice. For is a majority of the votes cast on the question. Session Law 2026-5 makes the amendment effective upon certification.

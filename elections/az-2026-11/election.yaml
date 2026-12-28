@@ -1,0 +1,78 @@
+id: az-2026-11
+name: Arizona, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: az
+  name: Arizona
+  type: state
+# Each measure file holds the clauses the models read, imported from the enrolled
+# concurrent resolution linked on the Arizona Legislature 2026 Ballot Measures
+# Analyses page. The Secretary of State ballot-measures page and the 2026
+# publicity pamphlet list eight statewide propositions on the November 3, 2026
+# general election ballot: Proposition 141 (SCR 1004, 2025), Proposition 142
+# (HCR 2044, 2026), Proposition 144 (HCR 2001, 2026), Proposition 316
+# (HCR 2021, 2025), Proposition 317 (HCR 2055, 2025), Proposition 318
+# (HCR 2003, 2026), Proposition 319 (SCR 1004, 2026), and Proposition 320
+# (SCR 1032, 2026). There is no Proposition 143 on that statewide list.
+# The Legislature analyses page also names HCR 2040, HCR 2048, and a citizen
+# initiative. Those items were not on the November 3, 2026 statewide ballot
+# and are not included. Judicial retention questions and local questions are
+# not included.
+# Ballot labels are the official descriptive titles printed in the Secretary of
+# State ballot-language PDF. They are never sent to a model. Legislative Council
+# analyses, pamphlet summaries, and campaign arguments are not the legal text
+# and were not used as clauses.
+measures:
+- file: elections/az-2026-11/measures/AZ-2026-P141.json
+  code: Proposition 141
+  ballot_label: "Prohibits taxes or fees based on vehicle miles traveled and laws monitoring or limiting vehicle miles traveled without consent."
+  jurisdiction: az
+  kind: amendment
+  source_name: Enrolled 2025 Senate Concurrent Resolution 1004, Arizona Legislature
+- file: elections/az-2026-11/measures/AZ-2026-P142.json
+  code: Proposition 142
+  ballot_label: "Adds further details to the constitutional prohibition against preferential treatment or discrimination by the state based on race, ethnicity, or other classes."
+  jurisdiction: az
+  kind: amendment
+  source_name: Enrolled 2026 House Concurrent Resolution 2044, Arizona Legislature
+- file: elections/az-2026-11/measures/AZ-2026-P144.json
+  code: Proposition 144
+  ballot_label: "Requires all voters, including voters who vote by mail, to show government-issued ID to vote in each election; makes other changes to election administration and campaign finance prohibitions."
+  jurisdiction: az
+  kind: amendment
+  source_name: Enrolled 2026 House Concurrent Resolution 2001, Arizona Legislature
+- file: elections/az-2026-11/measures/AZ-2026-P316.json
+  code: Proposition 316
+  ballot_label: "Retroactively prohibits local governments from adopting or increasing a tax on groceries without voter approval and sets a maximum rate of 2%."
+  jurisdiction: az
+  kind: referendum
+  source_name: Enrolled 2025 House Concurrent Resolution 2021, Arizona Legislature
+- file: elections/az-2026-11/measures/AZ-2026-P317.json
+  code: Proposition 317
+  ballot_label: "Declares that drug cartels are terrorist organizations; directs the Arizona Department of Homeland Security to do everything in its authority to address drug cartels."
+  jurisdiction: az
+  kind: referendum
+  source_name: Enrolled 2025 House Concurrent Resolution 2055, Arizona Legislature
+- file: elections/az-2026-11/measures/AZ-2026-P318.json
+  code: Proposition 318
+  ballot_label: "Requires all schools and athletic associations to designate athletic teams as male, female, or coed based on the biological sex of the athletes as defined at birth; prohibits these entities from authorizing use of private spaces not designated for a person’s sex."
+  jurisdiction: az
+  kind: referendum
+  source_name: Enrolled 2026 House Concurrent Resolution 2003, Arizona Legislature
+- file: elections/az-2026-11/measures/AZ-2026-P319.json
+  code: Proposition 319
+  ballot_label: "Prohibits state agencies and local governments from using photo enforcement systems for traffic enforcement unless provided by contract as of December 31, 2026; requires local governments to obtain voter approval to continue their use."
+  jurisdiction: az
+  kind: referendum
+  source_name: Enrolled 2026 Senate Concurrent Resolution 1004, Arizona Legislature
+- file: elections/az-2026-11/measures/AZ-2026-P320.json
+  code: Proposition 320
+  ballot_label: "Requires certain school districts to spend at least sixty percent of their operational spending on direct instructional expenses as defined by the Auditor General; reduces certain state funding for non-compliant districts."
+  jurisdiction: az
+  kind: referendum
+  source_name: Enrolled 2026 Senate Concurrent Resolution 1032, Arizona Legislature

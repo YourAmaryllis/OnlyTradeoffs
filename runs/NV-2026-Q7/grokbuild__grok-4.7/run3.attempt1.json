@@ -1,0 +1,848 @@
+{
+  "manifest": {
+    "measure_id": "NV-2026-Q7",
+    "prompt_version": "v1",
+    "concern_list_version": "1-draft.r4",
+    "concern_list_frozen": false,
+    "seed": 3,
+    "concern_order": [
+      "C73",
+      "C81",
+      "C76",
+      "C22",
+      "C34",
+      "C30",
+      "C39",
+      "C41",
+      "C05",
+      "C29",
+      "C13",
+      "C51",
+      "C68",
+      "C54",
+      "C14",
+      "C45",
+      "C74",
+      "C36",
+      "C71",
+      "C40",
+      "C10",
+      "C17",
+      "C11",
+      "C83",
+      "C38",
+      "C50",
+      "C75",
+      "C46",
+      "C27",
+      "C19",
+      "C67",
+      "C12",
+      "C26",
+      "C80",
+      "C53",
+      "C06",
+      "C20",
+      "C64",
+      "C78",
+      "C31",
+      "C77",
+      "C23",
+      "C48",
+      "C33",
+      "C65",
+      "C16",
+      "C61",
+      "C52",
+      "C03",
+      "C32",
+      "C43",
+      "C09",
+      "C04",
+      "C79",
+      "C37",
+      "C01",
+      "C70",
+      "C56",
+      "C59",
+      "C49",
+      "C47",
+      "C08",
+      "C35",
+      "C63",
+      "C18",
+      "C44",
+      "C55",
+      "C60",
+      "C21",
+      "C24",
+      "C58",
+      "C28",
+      "C69",
+      "C02",
+      "C07",
+      "C72",
+      "C66",
+      "C82",
+      "C42",
+      "C15",
+      "C57",
+      "C62",
+      "C25"
+    ],
+    "sha256": {
+      "measure": "3f5656873260afc4b3b6e1fb5ce6161e7bcb33e89e69ca9017e9d89f57aa43b3",
+      "concern_list": "4217a3fdffd181c9a3d74e233766f7bb52e9fc8f1b38ffaeebf201ba0283c528",
+      "system_prompt": "09d29f5ffcba4688ac4dfe9052f041802ba5d4f45d983d4c08a684b051aafe69",
+      "user_template": "419432791155047698cd48e2f473e7d37b3ff9cb498f1758e0757c2adc471965",
+      "schema": "d662c1f22369d3cd5542b22766e55b77f5aac10dc11e7de8586bcd69e293e82b",
+      "user_message": "64f82306cd82df9284ccbf595b0d8ca1982fdac13b62e711af95d20dafe1388d"
+    }
+  },
+  "prompt_file": "NV-2026-Q7.run3.prompt.json",
+  "provider": "grokbuild",
+  "model": "grok-4.7",
+  "attempt": 1,
+  "params": {
+    "max_tokens": 32000,
+    "temperature": null
+  },
+  "started_at": "2026-12-24T03:58:42.417597+00:00",
+  "meta": {
+    "model_version": "grok-4.7",
+    "offline": "grok-build",
+    "stop_reason": "offline"
+  },
+  "raw_text": "{\n  \"measure_id\": \"NV-2026-Q7\",\n  \"restatements\": [\n    {\n      \"clause_id\": \"NV Q7 Preamble\",\n      \"text\": \"The people of the state enact what follows.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Amend\",\n      \"text\": \"Section 1B and Section 1C are added to Article 2.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B\",\n      \"text\": \"Each voter must show photo identification to verify identity for in-person voting at early voting or on election day, before a ballot is provided. Identification must be current or expired no more than four years. A voter 70 or older may use identification expired for any period if it is otherwise valid.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B(1)\",\n      \"text\": \"A Nevada driver's license is listed as acceptable identification.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B(2)\",\n      \"text\": \"An identification card issued by Nevada, another state, or the US Government is listed.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B(3)\",\n      \"text\": \"An employee photo card from the US government, Nevada government, or a Nevada local government entity is listed.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B(4)\",\n      \"text\": \"A US passport is listed.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B(5)\",\n      \"text\": \"A US military identification card is listed.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B(6)\",\n      \"text\": \"A student photo card from a Nevada public college, university, or technical school is listed.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B(7)\",\n      \"text\": \"Tribal photo identification is listed.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B(8)\",\n      \"text\": \"A Nevada concealed firearms permit is listed.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B(9)\",\n      \"text\": \"Another government-issued photo identification may be used if the Legislature approves it.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. C\",\n      \"text\": \"A mail-in voter must enter one listed identifier beside the signature so election officials can verify identity.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. C(1)\",\n      \"text\": \"The voter may enter the last four digits of a Nevada driver's license number.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. C(2)\",\n      \"text\": \"If there is no Nevada driver's license, the voter enters the last four digits of a Social Security number.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. C(3)\",\n      \"text\": \"If there is neither number, the voter enters the county clerk's registration number.\"\n    }\n  ],\n  \"values\": [\n    {\n      \"value_id\": \"C73\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C81\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C76\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q7 Sec. 1B(9)\",\n          \"quote\": \"Other form of government-issued photo identification that the Legislature may approve.\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The list stays open to another government-issued photo identification only if the Legislature approves it. An appointed board is not given that approval.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C22\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C34\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C30\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C39\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C41\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C05\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C29\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C13\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C51\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C68\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C54\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C14\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C45\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C74\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C36\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C71\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C40\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C10\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C17\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C11\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C83\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C38\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C50\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C75\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q7 Sec. 1B\",\n          \"quote\": \"shall present photo identification\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause imposes a mandate on each in-person voter. That expands a government requirement.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"NV Q7 Sec. C\",\n          \"quote\": \"shall enter one of the following\",\n          \"effect\": \"supports\",\n          \"why\": \"The clause imposes a mandate on each mail-in voter. That expands a government requirement.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C46\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C27\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C19\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q7 Sec. 1B(9)\",\n          \"quote\": \"Other form of government-issued photo identification that the Legislature may approve.\",\n          \"effect\": \"supports\",\n          \"why\": \"The list stays open to another government-issued photo identification only if the Legislature approves it. Elected legislators hold that approval.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C67\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C12\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C26\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C80\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C53\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C06\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C20\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C64\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C78\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C31\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q7 Sec. C(2)\",\n          \"quote\": \"the last four digits of their Social Security number\",\n          \"effect\": \"conflicts\",\n          \"why\": \"A mail-in voter without a Nevada driver's license must enter the last four digits of a Social Security number. That puts personal data on the ballot return.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"NV Q7 Sec. 1B\",\n          \"quote\": \"present photo identification to verify their identity\",\n          \"effect\": \"conflicts\",\n          \"why\": \"Voting in person requires the voter to present photo identification. That discloses identity documents to the polling place.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"NV Q7 Sec. C(3)\",\n          \"quote\": \"the number provided by the county clerk when the voter registered to vote\",\n          \"effect\": \"conflicts\",\n          \"why\": \"A voter with neither a Nevada driver's license nor a Social Security number must enter the registration number from the county clerk. That places a government-issued personal number on the mail ballot.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C77\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q7 Sec. 1B\",\n          \"quote\": \"Each voter in Nevada shall present photo identification\",\n          \"effect\": \"supports\",\n          \"why\": \"The identification rule applies to each voter in the state. The rule is statewide.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"NV Q7 Sec. C\",\n          \"quote\": \"Each voter in Nevada who votes by mail-in ballot shall enter one of the following\",\n          \"effect\": \"supports\",\n          \"why\": \"The mail-ballot entry rule applies to each mail-in voter in the state. The rule is uniform statewide.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C23\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C48\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C33\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C65\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C16\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C61\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C52\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C03\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C32\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C43\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C09\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C04\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C79\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C37\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C01\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C70\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C56\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C59\",\n      \"result\": \"supports\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q7 Sec. 1B\",\n          \"quote\": \"before being provided a ballot\",\n          \"effect\": \"supports\",\n          \"why\": \"A voter must present photo identification to verify identity before receiving a ballot. That adds an identity-verification step.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"NV Q7 Sec. C\",\n          \"quote\": \"enter one of the following in the block provided next to the voter's signature for election officials to use in verifying the voter's identity\",\n          \"effect\": \"supports\",\n          \"why\": \"A mail-in voter must enter one of the listed identifiers so election officials can verify identity. That adds a verification step.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C49\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C47\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C08\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C35\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C63\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C18\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q7 Sec. 1B\",\n          \"quote\": \"shall present photo identification\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause imposes a mandate on each in-person voter. That adds a government requirement rather than removing one.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"NV Q7 Sec. C\",\n          \"quote\": \"shall enter one of the following\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The clause imposes a mandate on each mail-in voter. That adds a government requirement.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C44\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C55\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C60\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C21\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q7 Sec. 1B\",\n          \"quote\": \"Each voter in Nevada shall present photo identification\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The identification rule applies to each voter in the state. Local governments are not left to set a different in-person rule.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"NV Q7 Sec. C\",\n          \"quote\": \"Each voter in Nevada who votes by mail-in ballot shall enter one of the following\",\n          \"effect\": \"conflicts\",\n          \"why\": \"The mail-ballot entry rule applies to each mail-in voter in the state. Local governments are not given a different rule.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C24\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C58\",\n      \"result\": \"conflicts\",\n      \"evidence\": [\n        {\n          \"clause_id\": \"NV Q7 Sec. 1B\",\n          \"quote\": \"before being provided a ballot\",\n          \"effect\": \"conflicts\",\n          \"why\": \"A voter must present photo identification before receiving a ballot for in-person voting. That adds a step to voting.\",\n          \"certainty\": \"stated\"\n        },\n        {\n          \"clause_id\": \"NV Q7 Sec. C\",\n          \"quote\": \"enter one of the following in the block provided next to the voter's signature for election officials to use in verifying the voter's identity\",\n          \"effect\": \"conflicts\",\n          \"why\": \"A mail-in voter must enter one of the listed identifiers next to the signature. That adds a step to voting by mail.\",\n          \"certainty\": \"stated\"\n        }\n      ]\n    },\n    {\n      \"value_id\": \"C28\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C69\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C02\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C07\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C72\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C66\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C82\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C42\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C15\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C57\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C62\",\n      \"result\": \"none\",\n      \"evidence\": []\n    },\n    {\n      \"value_id\": \"C25\",\n      \"result\": \"none\",\n      \"evidence\": []\n    }\n  ],\n  \"analysis\": [\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. The clause requires photo identification before an in-person ballot is provided, and it states expiry rules.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"The step falls on each in-person voter. Voters 70 or older may use identification expired for any length of time if it is otherwise valid. The clause does not assign a cost.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B\",\n      \"question_id\": \"Q5\",\n      \"answer\": \"The clause says the identification is used to verify identity. It does not state evidence of a problem the step is measured against.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B\",\n      \"question_id\": \"Q6\",\n      \"answer\": \"The polling place checks identification before providing a ballot. The Legislature may approve a further form. Discretion over what counts as otherwise valid is not assigned.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B\",\n      \"question_id\": \"Q7\",\n      \"answer\": \"The clause states a rule, not a research finding. Studies of identification rules and turnout or fraud do not all reach the same result.\",\n      \"disputed\": true\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B\",\n      \"question_id\": \"Q9\",\n      \"answer\": \"This is proposed constitutional text with no sunset. A later repeal or change would require a further constitutional step.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. C\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. Mail-in voters must enter one listed identifier next to the signature.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. C\",\n      \"question_id\": \"Q8\",\n      \"answer\": \"Election officials are to use the entry to verify identity. The clause does not set the matching procedure or the staff time required.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. C(2)\",\n      \"question_id\": \"Q3\",\n      \"answer\": \"A mail-in voter without a Nevada driver's license enters the last four digits of a Social Security number. That voter places those digits on the return.\",\n      \"disputed\": false\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B(8)\",\n      \"question_id\": \"Q1\",\n      \"answer\": \"Current law was not provided. The item lists a Nevada concealed firearms permit as acceptable photo identification. It does not change who may hold such a permit.\",\n      \"disputed\": false\n    }\n  ],\n  \"flags\": [\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"so long as it is otherwise valid\",\n      \"note\": \"The clause does not define otherwise valid.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B(2)\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"Identification card issued by the State of Nevada, any other State, or the US Government\",\n      \"note\": \"The item does not say whether the card must include a photograph, while the opening rule requires photo identification.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B(9)\",\n      \"flag_id\": \"F3\",\n      \"quote\": \"that the Legislature may approve\",\n      \"note\": \"A further acceptable form depends on a later legislative approval.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"Each voter in Nevada shall present photo identification to verify their identity\",\n      \"note\": \"The section states no severability clause.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. C\",\n      \"flag_id\": \"F5\",\n      \"quote\": \"Each voter in Nevada who votes by mail-in ballot shall enter one of the following\",\n      \"note\": \"The mail-ballot section states no severability clause.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. 1B\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"during early voting or on election day\",\n      \"note\": \"The clause states no effective date and no phase-in.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. C\",\n      \"flag_id\": \"F6\",\n      \"quote\": \"who votes by mail-in ballot\",\n      \"note\": \"The clause states no effective date and no phase-in.\"\n    },\n    {\n      \"clause_id\": \"NV Q7 Sec. C(3)\",\n      \"flag_id\": \"F1\",\n      \"quote\": \"neither a Nevada driver's license or a Social Security number\",\n      \"note\": \"The clause does not say how officials treat a voter who has one of those numbers but does not possess the document.\"\n    }\n  ]\n}\n",
+  "parsed": {
+    "measure_id": "NV-2026-Q7",
+    "restatements": [
+      {
+        "clause_id": "NV Q7 Preamble",
+        "text": "The people of the state enact what follows."
+      },
+      {
+        "clause_id": "NV Q7 Amend",
+        "text": "Section 1B and Section 1C are added to Article 2."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B",
+        "text": "Each voter must show photo identification to verify identity for in-person voting at early voting or on election day, before a ballot is provided. Identification must be current or expired no more than four years. A voter 70 or older may use identification expired for any period if it is otherwise valid."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B(1)",
+        "text": "A Nevada driver's license is listed as acceptable identification."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B(2)",
+        "text": "An identification card issued by Nevada, another state, or the US Government is listed."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B(3)",
+        "text": "An employee photo card from the US government, Nevada government, or a Nevada local government entity is listed."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B(4)",
+        "text": "A US passport is listed."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B(5)",
+        "text": "A US military identification card is listed."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B(6)",
+        "text": "A student photo card from a Nevada public college, university, or technical school is listed."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B(7)",
+        "text": "Tribal photo identification is listed."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B(8)",
+        "text": "A Nevada concealed firearms permit is listed."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B(9)",
+        "text": "Another government-issued photo identification may be used if the Legislature approves it."
+      },
+      {
+        "clause_id": "NV Q7 Sec. C",
+        "text": "A mail-in voter must enter one listed identifier beside the signature so election officials can verify identity."
+      },
+      {
+        "clause_id": "NV Q7 Sec. C(1)",
+        "text": "The voter may enter the last four digits of a Nevada driver's license number."
+      },
+      {
+        "clause_id": "NV Q7 Sec. C(2)",
+        "text": "If there is no Nevada driver's license, the voter enters the last four digits of a Social Security number."
+      },
+      {
+        "clause_id": "NV Q7 Sec. C(3)",
+        "text": "If there is neither number, the voter enters the county clerk's registration number."
+      }
+    ],
+    "values": [
+      {
+        "value_id": "C73",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C81",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C76",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "NV Q7 Sec. 1B(9)",
+            "quote": "Other form of government-issued photo identification that the Legislature may approve.",
+            "effect": "conflicts",
+            "why": "The list stays open to another government-issued photo identification only if the Legislature approves it. An appointed board is not given that approval.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C22",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C34",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C30",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C39",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C41",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C05",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C29",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C13",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C51",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C68",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C54",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C14",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C45",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C74",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C36",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C71",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C40",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C10",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C17",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C11",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C83",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C38",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C50",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C75",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "NV Q7 Sec. 1B",
+            "quote": "shall present photo identification",
+            "effect": "supports",
+            "why": "The clause imposes a mandate on each in-person voter. That expands a government requirement.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "NV Q7 Sec. C",
+            "quote": "shall enter one of the following",
+            "effect": "supports",
+            "why": "The clause imposes a mandate on each mail-in voter. That expands a government requirement.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C46",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C27",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C19",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "NV Q7 Sec. 1B(9)",
+            "quote": "Other form of government-issued photo identification that the Legislature may approve.",
+            "effect": "supports",
+            "why": "The list stays open to another government-issued photo identification only if the Legislature approves it. Elected legislators hold that approval.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C67",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C12",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C26",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C80",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C53",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C06",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C20",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C64",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C78",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C31",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "NV Q7 Sec. C(2)",
+            "quote": "the last four digits of their Social Security number",
+            "effect": "conflicts",
+            "why": "A mail-in voter without a Nevada driver's license must enter the last four digits of a Social Security number. That puts personal data on the ballot return.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "NV Q7 Sec. 1B",
+            "quote": "present photo identification to verify their identity",
+            "effect": "conflicts",
+            "why": "Voting in person requires the voter to present photo identification. That discloses identity documents to the polling place.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "NV Q7 Sec. C(3)",
+            "quote": "the number provided by the county clerk when the voter registered to vote",
+            "effect": "conflicts",
+            "why": "A voter with neither a Nevada driver's license nor a Social Security number must enter the registration number from the county clerk. That places a government-issued personal number on the mail ballot.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C77",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "NV Q7 Sec. 1B",
+            "quote": "Each voter in Nevada shall present photo identification",
+            "effect": "supports",
+            "why": "The identification rule applies to each voter in the state. The rule is statewide.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "NV Q7 Sec. C",
+            "quote": "Each voter in Nevada who votes by mail-in ballot shall enter one of the following",
+            "effect": "supports",
+            "why": "The mail-ballot entry rule applies to each mail-in voter in the state. The rule is uniform statewide.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C23",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C48",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C33",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C65",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C16",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C61",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C52",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C03",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C32",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C43",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C09",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C04",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C79",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C37",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C01",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C70",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C56",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C59",
+        "result": "supports",
+        "evidence": [
+          {
+            "clause_id": "NV Q7 Sec. 1B",
+            "quote": "before being provided a ballot",
+            "effect": "supports",
+            "why": "A voter must present photo identification to verify identity before receiving a ballot. That adds an identity-verification step.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "NV Q7 Sec. C",
+            "quote": "enter one of the following in the block provided next to the voter's signature for election officials to use in verifying the voter's identity",
+            "effect": "supports",
+            "why": "A mail-in voter must enter one of the listed identifiers so election officials can verify identity. That adds a verification step.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C49",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C47",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C08",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C35",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C63",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C18",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "NV Q7 Sec. 1B",
+            "quote": "shall present photo identification",
+            "effect": "conflicts",
+            "why": "The clause imposes a mandate on each in-person voter. That adds a government requirement rather than removing one.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "NV Q7 Sec. C",
+            "quote": "shall enter one of the following",
+            "effect": "conflicts",
+            "why": "The clause imposes a mandate on each mail-in voter. That adds a government requirement.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C44",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C55",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C60",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C21",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "NV Q7 Sec. 1B",
+            "quote": "Each voter in Nevada shall present photo identification",
+            "effect": "conflicts",
+            "why": "The identification rule applies to each voter in the state. Local governments are not left to set a different in-person rule.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "NV Q7 Sec. C",
+            "quote": "Each voter in Nevada who votes by mail-in ballot shall enter one of the following",
+            "effect": "conflicts",
+            "why": "The mail-ballot entry rule applies to each mail-in voter in the state. Local governments are not given a different rule.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C24",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C58",
+        "result": "conflicts",
+        "evidence": [
+          {
+            "clause_id": "NV Q7 Sec. 1B",
+            "quote": "before being provided a ballot",
+            "effect": "conflicts",
+            "why": "A voter must present photo identification before receiving a ballot for in-person voting. That adds a step to voting.",
+            "certainty": "stated"
+          },
+          {
+            "clause_id": "NV Q7 Sec. C",
+            "quote": "enter one of the following in the block provided next to the voter's signature for election officials to use in verifying the voter's identity",
+            "effect": "conflicts",
+            "why": "A mail-in voter must enter one of the listed identifiers next to the signature. That adds a step to voting by mail.",
+            "certainty": "stated"
+          }
+        ]
+      },
+      {
+        "value_id": "C28",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C69",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C02",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C07",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C72",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C66",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C82",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C42",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C15",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C57",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C62",
+        "result": "none",
+        "evidence": []
+      },
+      {
+        "value_id": "C25",
+        "result": "none",
+        "evidence": []
+      }
+    ],
+    "analysis": [
+      {
+        "clause_id": "NV Q7 Sec. 1B",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The clause requires photo identification before an in-person ballot is provided, and it states expiry rules.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B",
+        "question_id": "Q3",
+        "answer": "The step falls on each in-person voter. Voters 70 or older may use identification expired for any length of time if it is otherwise valid. The clause does not assign a cost.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B",
+        "question_id": "Q5",
+        "answer": "The clause says the identification is used to verify identity. It does not state evidence of a problem the step is measured against.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B",
+        "question_id": "Q6",
+        "answer": "The polling place checks identification before providing a ballot. The Legislature may approve a further form. Discretion over what counts as otherwise valid is not assigned.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B",
+        "question_id": "Q7",
+        "answer": "The clause states a rule, not a research finding. Studies of identification rules and turnout or fraud do not all reach the same result.",
+        "disputed": true
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B",
+        "question_id": "Q9",
+        "answer": "This is proposed constitutional text with no sunset. A later repeal or change would require a further constitutional step.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q7 Sec. C",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. Mail-in voters must enter one listed identifier next to the signature.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q7 Sec. C",
+        "question_id": "Q8",
+        "answer": "Election officials are to use the entry to verify identity. The clause does not set the matching procedure or the staff time required.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q7 Sec. C(2)",
+        "question_id": "Q3",
+        "answer": "A mail-in voter without a Nevada driver's license enters the last four digits of a Social Security number. That voter places those digits on the return.",
+        "disputed": false
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B(8)",
+        "question_id": "Q1",
+        "answer": "Current law was not provided. The item lists a Nevada concealed firearms permit as acceptable photo identification. It does not change who may hold such a permit.",
+        "disputed": false
+      }
+    ],
+    "flags": [
+      {
+        "clause_id": "NV Q7 Sec. 1B",
+        "flag_id": "F1",
+        "quote": "so long as it is otherwise valid",
+        "note": "The clause does not define otherwise valid."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B(2)",
+        "flag_id": "F1",
+        "quote": "Identification card issued by the State of Nevada, any other State, or the US Government",
+        "note": "The item does not say whether the card must include a photograph, while the opening rule requires photo identification."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B(9)",
+        "flag_id": "F3",
+        "quote": "that the Legislature may approve",
+        "note": "A further acceptable form depends on a later legislative approval."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B",
+        "flag_id": "F5",
+        "quote": "Each voter in Nevada shall present photo identification to verify their identity",
+        "note": "The section states no severability clause."
+      },
+      {
+        "clause_id": "NV Q7 Sec. C",
+        "flag_id": "F5",
+        "quote": "Each voter in Nevada who votes by mail-in ballot shall enter one of the following",
+        "note": "The mail-ballot section states no severability clause."
+      },
+      {
+        "clause_id": "NV Q7 Sec. 1B",
+        "flag_id": "F6",
+        "quote": "during early voting or on election day",
+        "note": "The clause states no effective date and no phase-in."
+      },
+      {
+        "clause_id": "NV Q7 Sec. C",
+        "flag_id": "F6",
+        "quote": "who votes by mail-in ballot",
+        "note": "The clause states no effective date and no phase-in."
+      },
+      {
+        "clause_id": "NV Q7 Sec. C(3)",
+        "flag_id": "F1",
+        "quote": "neither a Nevada driver's license or a Social Security number",
+        "note": "The clause does not say how officials treat a voter who has one of those numbers but does not possess the document."
+      }
+    ]
+  },
+  "stripped_fences": false,
+  "normalized": [],
+  "seconds": 0.0,
+  "errors": [],
+  "accepted": true
+}

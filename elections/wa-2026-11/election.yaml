@@ -1,0 +1,39 @@
+id: wa-2026-11
+name: Washington, November 2026
+date: 2026-11-03
+status: draft
+synthetic: false
+pins:
+  prompt_version: v1
+  concern_list_version: 1-draft.r4
+jurisdictions:
+- id: wa
+  name: Washington
+  type: state
+# Each measure file holds the clauses the models read, imported from the
+# Secretary of State "Full text of the Initiative" PDF linked on the proposed
+# ballot measure information page. That page and the August 21, 2026
+# certification of measures list three statewide initiatives for the
+# November 3, 2026 ballot: IP26-645, IL26-001, and IL26-638.
+# Ballot labels are the English ballot titles in that certification. They are
+# never sent to a model.
+# Local measures on the same election are not included.
+measures:
+- file: elections/wa-2026-11/measures/WA-2026-IP645.json
+  code: Initiative Measure No. IP26-645
+  ballot_label: "Initiative Measure No. IP26-645 concerns state and local taxes. This measure would repeal a 9.9% tax on annual individual income over $1,000,000; prohibit taxes measured by individual income and taxes on individual income or the receipt of individual income; and define “income.” This measure would decrease funding for public K-12 education, higher education (including universities and community colleges), and human services (primarily healthcare). Should this measure be enacted into law?"
+  jurisdiction: wa
+  kind: initiative
+  source_name: Initiative Measure No. IP26-645, full text, Washington Secretary of State
+- file: elections/wa-2026-11/measures/WA-2026-IL001.json
+  code: Initiative Measure No. IL26-001
+  ballot_label: "Initiative Measure No. IL26-001 concerns parental rights relating to their children in public school. This measure would repeal amendments to a statute listing certain rights of parents and guardians of public-school children and re-enact the law as it was originally enacted by Initiative to the Legislature 2081. Should this measure be enacted into law?"
+  jurisdiction: wa
+  kind: initiative
+  source_name: Initiative Measure No. IL26-001, full text, Washington Secretary of State
+- file: elections/wa-2026-11/measures/WA-2026-IL638.json
+  code: Initiative Measure No. IL26-638
+  ballot_label: "Initiative Measure No. IL26-638 concerns participation in athletics at K-12 schools. This measure would prohibit students it defines as “biologically male” from competing in certain school athletic activities intended for female students only. It would require verification of biological sex by students’ healthcare providers. Should this measure be enacted into law?"
+  jurisdiction: wa
+  kind: initiative
+  source_name: Initiative Measure No. IL26-638, full text, Washington Secretary of State

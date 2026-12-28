@@ -1,0 +1,176 @@
+# Certified statewide results for South Dakota's November 3, 2026 general election.
+# These are official election returns. They are not model analysis, and they are
+# not sent to any evaluating model.
+#
+# Collected 2026-12-24 from the South Dakota Secretary of State.
+# SDCL 12-20-47 requires the Board of State Canvassers to open and examine the
+# county returns within seven days after the election. The Secretary of State
+# November 4, 2026 turnout release said official results would be available at
+# the conclusion of the state canvass on Tuesday, November 10, 2026.
+#
+# The archived canvass PDF is a scan. Page 1 is the certificate. It names the
+# Board of Canvassers as Robert Perry, Shirley Jameson-Fergel, Grant Flynn, and
+# Monae L. Johnson, and it is sworn and filed on November 10, 2026. The
+# certificate text refers to votes for the candidates. Page 22 of the same PDF
+# is the county table for Constitutional Amendments I, J, K, and L.
+#
+# Page 22 prints Yes and No for each county and a Total row. It does not print
+# a percent. The Total row, read from the scan, is:
+# Amendment I: Yes 131,203, No 165,420
+# Amendment J: Yes 183,766, No 114,928
+# Amendment K: Yes 178,579, No 114,481
+# Amendment L: Yes 126,176, No 171,362
+# Yes plus No is recorded as total_votes. Percents below are Yes and No as
+# shares of Yes plus No, rounded to two decimals.
+# Tesseract readings of the county rows were not reliable enough to re-add.
+# The same Yes and No totals are printed on the Secretary of State results site.
+#
+# The November 4 turnout release printed unofficial ballots cast of 310,298 and
+# turnout of 49.37 percent. The results site still prints Ballots Cast 310,298
+# and Registered Voters 628,563. The canvass certificate pages opened here do
+# not reprint those ballot-cast figures, so ballots_cast is omitted.
+#
+# Passage: S.D. Const. art. XXIII, § 3. Any constitutional amendment or revision
+# must be submitted to the voters and shall become a part of the Constitution
+# only when approved by a majority of the votes cast thereon. Amendment L, which
+# would have raised that threshold to sixty percent, did not receive a majority,
+# so the majority rule remains the rule that applied to these four amendments.
+# SDCL 2-1-12: each constitutional amendment approved by a majority of all votes
+# cast is effective on the first day of July after the completion of the official
+# canvass. The Secretary of State pamphlet prints the same effective-date rule.
+# certified_on below is November 10, 2026.
+
+election_id: sd-2026-11
+election_date: 2026-11-03
+status: certified
+certified_on: 2026-11-10
+collected_on: 2026-12-24
+authority: South Dakota Board of State Canvassers
+certification:
+  officer: Monae L. Johnson, Secretary of State
+  board: South Dakota Board of State Canvassers
+  document_title: State of South Dakota certificate and canvass, General Election, November 3, 2026
+  press_release_url: https://www.sdsos.gov/elections-voting/election-resources/election-history/2026_Election_History.aspx
+  note: The canvass certificate is sworn and filed on November 10, 2026. Vote totals below are the Total row on the canvass table for Constitutional Amendments I, J, K, and L. The certificate page refers to votes for the candidates; the amendment totals are on page 22 of the same canvass PDF.
+scope: statewide constitutional amendments only; questions approved only for circulation, and local questions, are not included
+pass_rule: A majority of the votes cast on the amendment
+pass_rule_source: S.D. Const. art. XXIII, § 3
+sources:
+  results_page: https://electionresults.sd.gov/resultsSW.aspx?type=BQ&map=CTY
+  ballot_text_page: https://www.sdsos.gov/elections-voting/election-resources/election-history/2026/2026-ballot-questions.aspx
+  canvass_page: https://www.sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+  pass_rule_page: https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
+  files:
+    - title: 2026 General Election State Canvass and Certificate
+      url: https://www.sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+      sha256: 9406805cb88883ce9b39aaf71cc266343419326a32cc9c7f4e2e67cba7a43855
+      archived: elections/sd-2026-11/sources/2026GeneralElectionStateCanvassandCertificate.pdf
+    - title: OCR notes for the canvass certificate and amendment table
+      url: https://www.sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf
+      sha256: 7d6c85f43ed5fd81f4123fb1cf796f40b16bd053c29cd16eca3024da8198d8d9
+      archived: elections/sd-2026-11/sources/canvass-certificate.ocr.txt
+    - title: Secretary of State results site, statewide ballot questions
+      url: https://electionresults.sd.gov/resultsSW.aspx?type=BQ&map=CTY
+      sha256: adfd3e5cda6d32fcbfc7d1f2b80d8e1ef9a46f0747b968074051e61228bd8c0b
+      archived: elections/sd-2026-11/sources/electionresults-bq.html
+    - title: Secretary of State November 4, 2026 turnout release
+      url: https://www.sdsos.gov/about-the-office/assets/Press%20Releases/GeneralElectionVoterTurnout2026.pdf
+      sha256: 4165f7a7c8f4fd39b18d5bfc5e158b896a1ad8a8d427fccef37d116b12b25430
+      archived: elections/sd-2026-11/sources/GeneralElectionVoterTurnout2026.pdf
+    - title: 2026 Ballot Question Pamphlet
+      url: https://www.sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/2026GeneralBQPamphletFINAL.pdf
+      sha256: c34d5aa3b050abc6e09862fbd851435bd27614420c3ac8e462c6fc9309533177
+      archived: elections/sd-2026-11/sources/2026GeneralBQPamphletFINAL.pdf
+    - title: Secretary of State 2026 ballot questions page
+      url: https://www.sdsos.gov/elections-voting/election-resources/election-history/2026/2026-ballot-questions.aspx
+      sha256: 8a85db3562c59cb4f9d027ebf62a784b7c23f3ae45f4d5f5675ff3ec0befb27b
+      archived: elections/sd-2026-11/sources/2026-ballot-questions.html
+    - title: Secretary of State 2026 election history page
+      url: https://www.sdsos.gov/elections-voting/election-resources/election-history/2026_Election_History.aspx
+      sha256: fd124389add97e2e61fe610b6a8b96b79839da67b9c83341c1d368dfc8353fda
+      archived: elections/sd-2026-11/sources/2026-election-history.html
+    - title: Enrolled 2025 House Joint Resolution 5001
+      url: https://mylrc.sdlegislature.gov/api/Documents/Bill/283708.pdf?Year=2025
+      sha256: 45bf5d97f6c6035b287b3926e0ac9be718151210a84a04297261ad91c5136dec
+      archived: elections/sd-2026-11/sources/hjr5001-enrolled.pdf
+    - title: Enrolled 2025 Senate Joint Resolution 503
+      url: https://mylrc.sdlegislature.gov/api/Documents/Bill/284225.pdf?Year=2025
+      sha256: 7c69905d8cc0d6b4489cce7b4d830bfedfea7f6e396bf594b6d480c0d20d2f02
+      archived: elections/sd-2026-11/sources/sjr503-enrolled.pdf
+    - title: Enrolled 2025 Senate Joint Resolution 505
+      url: https://mylrc.sdlegislature.gov/api/Documents/Bill/284191.pdf?Year=2025
+      sha256: 28f74802bf9fb5773623c61f15c1b8cb507dbc9b71cce615f8596938a18370a5
+      archived: elections/sd-2026-11/sources/sjr505-enrolled.pdf
+    - title: Enrolled 2025 House Joint Resolution 5003
+      url: https://mylrc.sdlegislature.gov/api/Documents/Bill/284377.pdf?Year=2025
+      sha256: 48ec7a7740ba92be22c64ac090f44eebc9bf7a57fba7ab9841ff43e2f85d1d07
+      archived: elections/sd-2026-11/sources/hjr5003-enrolled.pdf
+    - title: Attorney General final statement, Constitutional Amendment I
+      url: https://www.sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/HJR5001_Final_5.18.26.pdf
+      sha256: 392e530d455c7aca281298b4d846b988453a2425f1c2b5066fc946a07e99d0d4
+      archived: elections/sd-2026-11/sources/hjr5001-ag-final.pdf
+    - title: Attorney General final statement, Constitutional Amendment J
+      url: https://www.sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/SJR503_Final%20Form_5.14.26.pdf
+      sha256: 2f217bb7e5e56336edc9db0c784be72a5ec5862425bb4d1c4a68073fb1c12b2a
+      archived: elections/sd-2026-11/sources/sjr503-ag-final.pdf
+    - title: Attorney General final statement, Constitutional Amendment K
+      url: https://www.sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/SJR505_Final%20Form_5.15.26.pdf
+      sha256: a6ba0b2394240c3d5253b92eb62d166025c993efefb33030e5b19247d38b7ca8
+      archived: elections/sd-2026-11/sources/sjr505-ag-final.pdf
+    - title: Attorney General final statement, Constitutional Amendment L
+      url: https://www.sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Ballot%20Question%20Information/2026%20Ballot%20Question%20Files/2026%20BQ/HJR5003_Final_5.19.26.pdf
+      sha256: ecbaf0705e79a60f8720e02a9544ec23bf0149bd616fb1ba37b5b61b08336765
+      archived: elections/sd-2026-11/sources/hjr5003-ag-final.pdf
+    - title: South Dakota Constitution, Secretary of State compilation dated May 12, 2026
+      url: https://sdsos.gov/general-information/about-state-south-dakota/docs/2026_South_Dakota_Constitution_20260512.pdf
+      sha256: a0b494106e2a2bebbbd65b55f00fc0be0f8742c8023f6f070e1652ec04b5996a
+      archived: elections/sd-2026-11/sources/2026_South_Dakota_Constitution_20260512.pdf
+measures:
+  - code: Constitutional Amendment I
+    ballot_title: Constitutional Amendment I
+    ballot_question: "An Amendment to the South Dakota Constitution that Repeals Expanded Medicaid Coverage if Federal Funding for the Program Drops below 90%."
+    yes_votes: 131203
+    no_votes: 165420
+    yes_percent: 44.23
+    no_percent: 55.77
+    total_votes: 296623
+    outcome: failed
+    in_project_election: true
+    measure_id: SD-2026-I
+    note: The canvass Total row prints Yes 131,203 and No 165,420. Yes plus No equals 296,623. The canvass does not print a percent. Yes is not a majority of the votes cast on the amendment. The Secretary of State results site prints the same Yes and No totals.
+  - code: Constitutional Amendment J
+    ballot_title: Constitutional Amendment J
+    ballot_question: "An Amendment to the South Dakota Constitution Clarifying that an Individual Must Be a Citizen of the United States to be Eligible to Vote."
+    yes_votes: 183766
+    no_votes: 114928
+    yes_percent: 61.52
+    no_percent: 38.48
+    total_votes: 298694
+    outcome: passed
+    in_project_election: true
+    measure_id: SD-2026-J
+    note: The canvass Total row prints Yes 183,766 and No 114,928. Yes plus No equals 298,694. The canvass does not print a percent. Yes is a majority of the votes cast on the amendment. The Secretary of State results site prints the same Yes and No totals.
+  - code: Constitutional Amendment K
+    ballot_title: Constitutional Amendment K
+    ballot_question: "An Amendment to the South Dakota Constitution Establishing the Trust for Unclaimed Property Fund."
+    yes_votes: 178579
+    no_votes: 114481
+    yes_percent: 60.94
+    no_percent: 39.06
+    total_votes: 293060
+    outcome: passed
+    in_project_election: true
+    measure_id: SD-2026-K
+    note: The canvass Total row prints Yes 178,579 and No 114,481. Yes plus No equals 293,060. The canvass does not print a percent. Yes is a majority of the votes cast on the amendment. The Secretary of State results site prints the same Yes and No totals.
+  - code: Constitutional Amendment L
+    ballot_title: Constitutional Amendment L
+    ballot_question: "An Amendment to the South Dakota Constitution Requiring that a Proposed Constitutional Amendment or Revision Receive an Affirmative Vote of Sixty Percent of the Votes Cast."
+    yes_votes: 126176
+    no_votes: 171362
+    yes_percent: 42.41
+    no_percent: 57.59
+    total_votes: 297538
+    outcome: failed
+    in_project_election: true
+    measure_id: SD-2026-L
+    note: The canvass Total row prints Yes 126,176 and No 171,362. Yes plus No equals 297,538. The canvass does not print a percent. Yes is not a majority of the votes cast on the amendment. The Secretary of State results site prints the same Yes and No totals. Because this amendment failed, Article XXIII, § 3 continues to require a majority of the votes cast.
