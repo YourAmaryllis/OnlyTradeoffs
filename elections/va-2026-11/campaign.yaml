@@ -2,23 +2,25 @@
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
 # Names and amounts come from the cited official filing. Nothing here is invented.
 # Committees are Virginia referendum committees whose statement of organization is dated 11/03/2026, is statewide, and whose purpose text names reproductive freedom, marriage, restoration of rights, or Question 1, 2, or 3.
-# Virginia Catholic Conference, LLC is left out because its purpose text does not name one of those questions.
+# Virginia Catholic Conference, LLC was rechecked on 2026-12-28. The amended statement dated 2026-08-12 is statewide, opposes, and is dated 11/03/2026. The purpose text is "Defending Catholic values" and does not name Question 1, Question 2, Question 3, reproductive freedom, marriage, or restoration of rights, so the committee stays unassigned.
+# YOUR VOTE MATTERS was rechecked. Its statement names the April 21, 2026 redistricting referendum, which is a different election.
+# Local referendum committees rechecked on 2026-12-28 are One For Prince Edward, Vote Yes for Staunton Schools, Yes For RPS, Commonwealth Wins, Respect The Vote Amherst, No New Taxes York County, and Richmond Association of REALTORS Communities of Opportunity. Each statement names a local referendum.
 # Local referendum committees are left out.
 # Raised amounts and contributions are Schedule A rows on the latest filing for each periodic reporting period in the Department of Elections CSV extracts from 2025-01 through 2026-12.
 # A one-day report is included only when its gift is not already on that committee's latest periodic report.
 # A committee whose purpose names more than one statewide question is listed on each, with no raised amount and no itemized gifts.
 # Virginians Against 3 is listed on Question 2 because its purpose text says it opposes the marriage amendment.
 # Committee and donor names are the names on the official filing.
-as_of: '2026-12-24'
+as_of: '2026-12-28'
 sources:
   elect:
     title: Virginia Department of Elections referendum committee statements and campaign-finance CSV extracts
     url: https://apps.elections.virginia.gov/SBE_CSV/CF/
-    fetched_at: '2026-12-24'
+    fetched_at: '2026-12-28'
   soo:
     title: Virginia referendum committee statements of organization
     url: https://cf.elections.virginia.gov/Printable/StatementOfOrganization/
-    fetched_at: '2026-12-24'
+    fetched_at: '2026-12-28'
 measures:
   Proposed Constitutional Amendment Question 1:
     committees:
