@@ -1,10 +1,2399 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Ballot Measure No. 2:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Committees are 2026 Alaska Public Offices Commission ballot-proposition or initiative groups whose registration names the measure subject and a side.
+# Ballot Measure No. 2 is the initiative to repeal ranked-choice voting, open primaries, and related campaign-finance rules. Repeal Now and Real Repeal support that repeal. No on 2 and Protect Alaska's Elections oppose it.
+# Ballot Measure No. 3 requires United States citizenship to vote. Alaskans for Citizen Voting supports it. The 2026 ballot-proposition and initiative registration lists were searched, and no committee registration opposing Ballot Measure No. 3 was found.
+# Alaska Ballot Fund supports "PAE" / "Protecting Alaska's Elections" and does not name Ballot Measure No. 2 or Ballot Measure No. 3, so it is not assigned.
+# Local 2026 ballot groups, including Anchorage for School Board Elections by District, Juneau Yes!, School Bonds Yes!, and Yes on 1 - Citizens Against Money in Politics, are not statewide November measures.
+# NATURAL MEDICINE AK is a 2026 initiative proposal that is not on this ballot.
+# Raised amounts are the latest 2026 disclosure Total Income To Date, plus a later 24-hour gift when that gift is after the seven-day period and no later full report was on the disclosure list.
+# Repeal Now: seven-day Total Income To Date $2,572,088.82 through 2026-10-24, plus the 2026-10-26 gift of $7,614.00. The 2026 first quarterly report starts previous income at $0.00, so 2025 Repeal Now receipts are not included.
+# Real Repeal: thirty-day report marked Final Report, Total Income To Date $743.35.
+# No on 2: seven-day Total Income To Date $10,458,805.62, plus the 24-hour gifts totaling $300.00. The first quarterly report carries previous income of $208,535.88, the 2025 total reported by Protect Alaska's Elections. Those 2025 gifts are not re-itemized on the 2026 No on 2 reports, so they are in the raised amount and not listed again as contributions.
+# Protect Alaska's Elections has a 2026 ballot registration opposing Repeal Now and no 2026 disclosure report, so it is listed with no raised amount.
+# Alaskans for Citizen Voting: seven-day Total Income To Date $992,887.84. That total includes 2025 income of $388,737.84.
+# Contributions are itemized APOC income rows, with repeated gifts from the same filed name summed. Two income rows present on the official reports and absent from the income export are included: Capital City Republican Women $300.25 to Repeal Now, and Unite America PAC, Inc $12,927.45 to No on 2. A $140,000.00 non-monetary gift from Americans for Citizen Voting on 2025-12-08 is on the fourth quarterly report and is included.
+# The primary thirty-day report repeats gifts already listed on the quarterly reports. Those repeated rows are counted once. Gifts that appear only on the primary report are kept.
+# Refunds are subtracted from the named contributor. A contributor whose net is not positive is omitted.
+# Committee and donor names are the names on the official filing.
+as_of: '2026-12-28'
+sources:
+  apoc:
+    title: Alaska Public Offices Commission group registrations, campaign disclosure reports, and income search
+    url: https://aws.state.ak.us/ApocReports/CampaignDisclosure/CDForms.aspx
+    fetched_at: '2026-12-28'
+measures:
+  Ballot Measure No. 2:
+    committees:
+    - entity: ak-c-repeal-now
+      side: support
+      raised_usd: 2579702.82
+      source: apoc
+    - entity: ak-c-real-repeal
+      side: support
+      raised_usd: 743.35
+      source: apoc
+    - entity: ak-c-no-on-2
+      side: oppose
+      raised_usd: 10459105.62
+      source: apoc
+    - entity: ak-c-protect-alaska-s-elections
+      side: oppose
+      source: apoc
+    contributions:
+    - from: o-aurora-action-network
+      to: ak-c-repeal-now
+      amount_usd: 2436614.0
+      source: apoc
+    - from: ak-p-bates-kyle
+      to: ak-c-repeal-now
+      amount_usd: 30000.0
+      source: apoc
+    - from: ak-c-repeal-now
+      to: ak-c-repeal-now
+      amount_usd: 16365.24
+      source: apoc
+    - from: ak-p-cruz-david
+      to: ak-c-repeal-now
+      amount_usd: 10000.0
+      source: apoc
+    - from: o-lot-inc
+      to: ak-c-repeal-now
+      amount_usd: 10000.0
+      source: apoc
+    - from: ak-p-kroenke-seth
+      to: ak-c-repeal-now
+      amount_usd: 5000.0
+      source: apoc
+    - from: ak-p-hultquist-dave
+      to: ak-c-repeal-now
+      amount_usd: 2732.82
+      source: apoc
+    - from: o-kruzof-fisheries-llc
+      to: ak-c-repeal-now
+      amount_usd: 2575.0
+      source: apoc
+    - from: ak-p-gionet-susanne
+      to: ak-c-repeal-now
+      amount_usd: 2500.0
+      source: apoc
+    - from: ak-p-kudryn-dmitry
+      to: ak-c-repeal-now
+      amount_usd: 2500.0
+      source: apoc
+    - from: ak-p-lindsey-carol
+      to: ak-c-repeal-now
+      amount_usd: 2500.0
+      source: apoc
+    - from: ak-p-lindsey-kurt
+      to: ak-c-repeal-now
+      amount_usd: 2500.0
+      source: apoc
+    - from: ak-p-lindsey-tammi-lee
+      to: ak-c-repeal-now
+      amount_usd: 2500.0
+      source: apoc
+    - from: ak-p-overstreet-carolyn
+      to: ak-c-repeal-now
+      amount_usd: 2500.0
+      source: apoc
+    - from: ak-p-sims-john
+      to: ak-c-repeal-now
+      amount_usd: 2500.0
+      source: apoc
+    - from: ak-p-sundquist-mark
+      to: ak-c-repeal-now
+      amount_usd: 2500.0
+      source: apoc
+    - from: ak-p-babb-kimberly
+      to: ak-c-repeal-now
+      amount_usd: 2060.0
+      source: apoc
+    - from: o-mat-su-reublican-women-s-club
+      to: ak-c-repeal-now
+      amount_usd: 2000.0
+      source: apoc
+    - from: o-republican-women-of-fairbanks
+      to: ak-c-repeal-now
+      amount_usd: 1800.0
+      source: apoc
+    - from: ak-p-azimi-quincy
+      to: ak-c-repeal-now
+      amount_usd: 1500.0
+      source: apoc
+    - from: ak-p-robinette-karen
+      to: ak-c-repeal-now
+      amount_usd: 1110.0
+      source: apoc
+    - from: ak-p-gallamore-jodie
+      to: ak-c-repeal-now
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-gibson-kurtis
+      to: ak-c-repeal-now
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-hoshaw-donald
+      to: ak-c-repeal-now
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-hoshaw-susan
+      to: ak-c-repeal-now
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-house-jennifer
+      to: ak-c-repeal-now
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-jones-eden
+      to: ak-c-repeal-now
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-stouffer-james
+      to: ak-c-repeal-now
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-toms-kathy
+      to: ak-c-repeal-now
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-worthen-tim
+      to: ak-c-repeal-now
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-mccabe-linn
+      to: ak-c-repeal-now
+      amount_usd: 787.5
+      source: apoc
+    - from: o-subs-properties-llc
+      to: ak-c-repeal-now
+      amount_usd: 770.0
+      source: apoc
+    - from: ak-p-slane-elizabeth
+      to: ak-c-repeal-now
+      amount_usd: 710.0
+      source: apoc
+    - from: o-capital-city-republican-women
+      to: ak-c-repeal-now
+      amount_usd: 600.5
+      source: apoc
+    - from: o-arcticorp
+      to: ak-c-repeal-now
+      amount_usd: 600.0
+      source: apoc
+    - from: ak-p-deal-glen
+      to: ak-c-repeal-now
+      amount_usd: 515.0
+      source: apoc
+    - from: ak-p-baxter-loran
+      to: ak-c-repeal-now
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-crews-peter
+      to: ak-c-repeal-now
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-hove-brian
+      to: ak-c-repeal-now
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-martsolf-lisa
+      to: ak-c-repeal-now
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-randolph-tammera
+      to: ak-c-repeal-now
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-smoldon-carrie
+      to: ak-c-repeal-now
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-webb-trudy
+      to: ak-c-repeal-now
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-zimmerle-georgianna
+      to: ak-c-repeal-now
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-isabelle-sue
+      to: ak-c-repeal-now
+      amount_usd: 499.0
+      source: apoc
+    - from: ak-p-aune-lyle
+      to: ak-c-repeal-now
+      amount_usd: 495.0
+      source: apoc
+    - from: ak-p-brewer-terrell
+      to: ak-c-repeal-now
+      amount_usd: 490.0
+      source: apoc
+    - from: o-eleanor-investments
+      to: ak-c-repeal-now
+      amount_usd: 472.0
+      source: apoc
+    - from: ak-p-candopoulos-robert
+      to: ak-c-repeal-now
+      amount_usd: 450.0
+      source: apoc
+    - from: ak-p-simpson-paulette
+      to: ak-c-repeal-now
+      amount_usd: 443.99
+      source: apoc
+    - from: ak-p-anderson-john
+      to: ak-c-repeal-now
+      amount_usd: 400.0
+      source: apoc
+    - from: ak-p-polley-william
+      to: ak-c-repeal-now
+      amount_usd: 400.0
+      source: apoc
+    - from: ak-p-sande-julie
+      to: ak-c-repeal-now
+      amount_usd: 400.0
+      source: apoc
+    - from: ak-p-wallace-renae
+      to: ak-c-repeal-now
+      amount_usd: 390.0
+      source: apoc
+    - from: ak-p-unsicker-daniel
+      to: ak-c-repeal-now
+      amount_usd: 350.0
+      source: apoc
+    - from: ak-p-hall-kevin
+      to: ak-c-repeal-now
+      amount_usd: 300.0
+      source: apoc
+    - from: ak-p-tyndall-gary
+      to: ak-c-repeal-now
+      amount_usd: 300.0
+      source: apoc
+    - from: ak-p-wallace-robert
+      to: ak-c-repeal-now
+      amount_usd: 300.0
+      source: apoc
+    - from: ak-p-scoresby-bryan
+      to: ak-c-repeal-now
+      amount_usd: 280.0
+      source: apoc
+    - from: ak-p-johnson-ginger
+      to: ak-c-repeal-now
+      amount_usd: 276.22
+      source: apoc
+    - from: ak-p-boots-michael
+      to: ak-c-repeal-now
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-burns-lynn
+      to: ak-c-repeal-now
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-franz-charles
+      to: ak-c-repeal-now
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-kilbourn-aldean
+      to: ak-c-repeal-now
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-lee-james
+      to: ak-c-repeal-now
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-shower-michelle
+      to: ak-c-repeal-now
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-webb-stella-trudy
+      to: ak-c-repeal-now
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-tilton-cathy
+      to: ak-c-repeal-now
+      amount_usd: 223.0
+      source: apoc
+    - from: ak-p-anderson-marilyn
+      to: ak-c-repeal-now
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-blazy-sandra
+      to: ak-c-repeal-now
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-crabtree-lyle
+      to: ak-c-repeal-now
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-frain-kimberley
+      to: ak-c-repeal-now
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-mabeus-dave
+      to: ak-c-repeal-now
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-mccollum-pat
+      to: ak-c-repeal-now
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-mckay-thomas
+      to: ak-c-repeal-now
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-moore-pam
+      to: ak-c-repeal-now
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-sherman-colleen
+      to: ak-c-repeal-now
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-sullivan-leonard-colleen
+      to: ak-c-repeal-now
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-tardy-leo
+      to: ak-c-repeal-now
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-wallace-joann
+      to: ak-c-repeal-now
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-fimon-kevin
+      to: ak-c-repeal-now
+      amount_usd: 150.0
+      source: apoc
+    - from: ak-p-joyner-joseph
+      to: ak-c-repeal-now
+      amount_usd: 150.0
+      source: apoc
+    - from: ak-p-mackinnon-e-neil
+      to: ak-c-repeal-now
+      amount_usd: 150.0
+      source: apoc
+    - from: o-mat-su-republican-women-s-club
+      to: ak-c-repeal-now
+      amount_usd: 150.0
+      source: apoc
+    - from: ak-p-reid-tracey
+      to: ak-c-repeal-now
+      amount_usd: 150.0
+      source: apoc
+    - from: ak-p-slane-danny
+      to: ak-c-repeal-now
+      amount_usd: 150.0
+      source: apoc
+    - from: ak-p-sun-yoo-chang
+      to: ak-c-repeal-now
+      amount_usd: 150.0
+      source: apoc
+    - from: ak-p-baum-patricia
+      to: ak-c-repeal-now
+      amount_usd: 140.0
+      source: apoc
+    - from: ak-p-becker-eileen
+      to: ak-c-repeal-now
+      amount_usd: 125.0
+      source: apoc
+    - from: ak-p-leman-loren
+      to: ak-c-repeal-now
+      amount_usd: 125.0
+      source: apoc
+    - from: ak-p-jones-larry
+      to: ak-c-repeal-now
+      amount_usd: 120.0
+      source: apoc
+    - from: ak-p-bockelman-dawn
+      to: ak-c-repeal-now
+      amount_usd: 117.25
+      source: apoc
+    - from: ak-p-beaulieu-dean
+      to: ak-c-repeal-now
+      amount_usd: 103.0
+      source: apoc
+    - from: ak-p-coon-jaimee
+      to: ak-c-repeal-now
+      amount_usd: 103.0
+      source: apoc
+    - from: ak-p-duncan-stanley
+      to: ak-c-repeal-now
+      amount_usd: 103.0
+      source: apoc
+    - from: ak-p-perkins-jefferson
+      to: ak-c-repeal-now
+      amount_usd: 103.0
+      source: apoc
+    - from: ak-p-rice-jimmy
+      to: ak-c-repeal-now
+      amount_usd: 103.0
+      source: apoc
+    - from: ak-p-anderson-denise
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-andre-susan
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-becker-michael
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-berger-paulette
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-boyle-linda
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-brandon-stewart
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-brooking-jean
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-brooking-larry
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-brotherton-douglas
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-chong-song-ki
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-claus-gayle
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-cook-william
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-curtis-susan
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-dahlberg-myong
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-demboski-amy
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-farkas-gerald
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-farnstrom-bethany
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-graham-sandra
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-grunwald-edith
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-henry-cynthia
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-hwang-yong-ja
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-ja-kim-kyo
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-jones-michael
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-kreitzer-annette
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-kugel-kristine
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-lee-david
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-lee-marc
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-lomedico-anthony
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-lorenzo-jennifer
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-lovdahl-patrina
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-mackinnon-charity
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-maher-mike
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-martin-brian
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-mckim-ann
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-obermiller-matt
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-rauscher-george
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-simmons-jay
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-song-he-jen
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-sturman-cathy
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-thompson-aves
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-tilley-robert
+      to: ak-c-repeal-now
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-burgoyne-kathy
+      to: ak-c-repeal-now
+      amount_usd: 80.0
+      source: apoc
+    - from: ak-p-easterly-sue
+      to: ak-c-repeal-now
+      amount_usd: 80.0
+      source: apoc
+    - from: ak-p-kottra-lorraine
+      to: ak-c-repeal-now
+      amount_usd: 80.0
+      source: apoc
+    - from: ak-p-bailey-l-martina
+      to: ak-c-repeal-now
+      amount_usd: 75.0
+      source: apoc
+    - from: ak-p-webb-shirley
+      to: ak-c-repeal-now
+      amount_usd: 70.0
+      source: apoc
+    - from: ak-p-holt-elizabeth
+      to: ak-c-repeal-now
+      amount_usd: 60.0
+      source: apoc
+    - from: ak-p-kiffmeyer-teresa
+      to: ak-c-repeal-now
+      amount_usd: 60.0
+      source: apoc
+    - from: ak-p-magone-daniel
+      to: ak-c-repeal-now
+      amount_usd: 60.0
+      source: apoc
+    - from: ak-p-struffert-abby
+      to: ak-c-repeal-now
+      amount_usd: 60.0
+      source: apoc
+    - from: ak-p-sasse-christine
+      to: ak-c-repeal-now
+      amount_usd: 51.5
+      source: apoc
+    - from: ak-p-gozdor-debbie
+      to: ak-c-repeal-now
+      amount_usd: 50.5
+      source: apoc
+    - from: ak-p-bannock-duane
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-benzl-jerry
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-carle-arlene
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-colegrove-eric
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-coleman-sandra
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-czerski-norman
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-derner-lorna
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-dyches-michael
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-gavazza-jeff
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-glenn-ann
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-hanley-alyce
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-hunter-marian
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-keller-scott
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-lamb-shelly
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-lindstrom-richard
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-mccollum-kathy
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-mckenzie-constance
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-newell-rebecca
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-oaks-dow
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-rickenbacher-denise
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-st-clair-abby
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-szopa-carolyn
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-voiles-cheri
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-vozar-charlene
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-zola-harry
+      to: ak-c-repeal-now
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-howard-carl
+      to: ak-c-repeal-now
+      amount_usd: 49.49
+      source: apoc
+    - from: ak-p-glenn-beverly
+      to: ak-c-repeal-now
+      amount_usd: 40.0
+      source: apoc
+    - from: ak-p-hendrick-lisa
+      to: ak-c-repeal-now
+      amount_usd: 40.0
+      source: apoc
+    - from: ak-p-henry-john
+      to: ak-c-repeal-now
+      amount_usd: 40.0
+      source: apoc
+    - from: ak-p-kelly-michael
+      to: ak-c-repeal-now
+      amount_usd: 40.0
+      source: apoc
+    - from: ak-p-kim-kyu-ja
+      to: ak-c-repeal-now
+      amount_usd: 40.0
+      source: apoc
+    - from: ak-p-portera-melissa
+      to: ak-c-repeal-now
+      amount_usd: 40.0
+      source: apoc
+    - from: ak-p-sell-becky
+      to: ak-c-repeal-now
+      amount_usd: 40.0
+      source: apoc
+    - from: ak-p-swain-elizabeth
+      to: ak-c-repeal-now
+      amount_usd: 35.0
+      source: apoc
+    - from: ak-p-massie-daniel
+      to: ak-c-repeal-now
+      amount_usd: 30.9
+      source: apoc
+    - from: ak-p-aamodt-patsy
+      to: ak-c-repeal-now
+      amount_usd: 30.0
+      source: apoc
+    - from: ak-p-alsworth-john
+      to: ak-c-repeal-now
+      amount_usd: 30.0
+      source: apoc
+    - from: ak-p-callahan-patrick
+      to: ak-c-repeal-now
+      amount_usd: 30.0
+      source: apoc
+    - from: ak-p-easton-kristen
+      to: ak-c-repeal-now
+      amount_usd: 30.0
+      source: apoc
+    - from: ak-p-kajdan-cheryl
+      to: ak-c-repeal-now
+      amount_usd: 30.0
+      source: apoc
+    - from: ak-p-kang-jung-ja
+      to: ak-c-repeal-now
+      amount_usd: 30.0
+      source: apoc
+    - from: ak-p-maughan-jeanne
+      to: ak-c-repeal-now
+      amount_usd: 30.0
+      source: apoc
+    - from: ak-p-williams-kathleen
+      to: ak-c-repeal-now
+      amount_usd: 30.0
+      source: apoc
+    - from: ak-p-terrel-laurie
+      to: ak-c-repeal-now
+      amount_usd: 25.75
+      source: apoc
+    - from: ak-p-widdifield-james
+      to: ak-c-repeal-now
+      amount_usd: 25.75
+      source: apoc
+    - from: ak-p-dickey-gregory
+      to: ak-c-repeal-now
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-maness-dawn
+      to: ak-c-repeal-now
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-simmons-stephen
+      to: ak-c-repeal-now
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-turrel-laurie
+      to: ak-c-repeal-now
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-milosevic-thomas
+      to: ak-c-repeal-now
+      amount_usd: 20.86
+      source: apoc
+    - from: ak-p-almeida-jacob
+      to: ak-c-repeal-now
+      amount_usd: 20.6
+      source: apoc
+    - from: ak-p-taylor-robert
+      to: ak-c-repeal-now
+      amount_usd: 20.6
+      source: apoc
+    - from: ak-p-johnson-william
+      to: ak-c-repeal-now
+      amount_usd: 20.2
+      source: apoc
+    - from: ak-p-boots-mike
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-breshears-craig
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-carpenter-brandy
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-carpenter-susan
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-chase-john
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-coons-michael
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-dringle-dave
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-gause-caroline
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-george-rodney
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-green-donna
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-grunwald-edie
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-holmstrom-kit
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-johnson-david
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-johnson-todd
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-just-susan
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-kallus-gene
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-kircher-margaret
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-kong-jung
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-kruger-phyllis
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-lance-craig
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-maynor-martha
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-mcneal-rita
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-minnery-mike
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-mitchell-mark
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-murphy-sean
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-norman-janice
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-oppagaard-donna
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-parrott-tracy
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-preston-eleilia
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-pyo-ok
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-ravetta-mary
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-sappa-michelle
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-sherburne-ben
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-stallone-joseph
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-thompson-donald
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-tucker-carolyn
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-veal-nancy
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-weaver-shelby
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-wiseman-steve
+      to: ak-c-repeal-now
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-anderson-landon
+      to: ak-c-repeal-now
+      amount_usd: 15.45
+      source: apoc
+    - from: ak-p-mahanna-mari
+      to: ak-c-repeal-now
+      amount_usd: 15.45
+      source: apoc
+    - from: ak-p-schaefer-jill
+      to: ak-c-repeal-now
+      amount_usd: 15.45
+      source: apoc
+    - from: ak-p-nelson-joni
+      to: ak-c-repeal-now
+      amount_usd: 15.0
+      source: apoc
+    - from: ak-p-lamb-tammi
+      to: ak-c-repeal-now
+      amount_usd: 13.0
+      source: apoc
+    - from: ak-p-diers-laura
+      to: ak-c-repeal-now
+      amount_usd: 10.3
+      source: apoc
+    - from: ak-p-ordaz-azabel
+      to: ak-c-repeal-now
+      amount_usd: 10.3
+      source: apoc
+    - from: ak-p-renk-jim
+      to: ak-c-repeal-now
+      amount_usd: 10.2
+      source: apoc
+    - from: ak-p-bohman-trina
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-carmen-carolyn
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-carter-mac
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-clinton-barbara
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-curry-frank
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-deaver-mike
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-eady-carl
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-gugel-gerold
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-hansen-karolee
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-hay-karen
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-hong-sung-s
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-kelly-dawn
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-kiffmeyer-adam
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-kron-gloria
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-kurka-dan
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-lane-adrian
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-manka-brenda
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-moseley-tom
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-papineau-greg
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-park-in-chul
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-ramilo-rebecca
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-rannals-shirleen
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-short-sarah
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-sook-you-in
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-stansbury-karen
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-turner-james
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-tyree-cris
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-uttecht-carter
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-williamson-lisa
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-winters-chuck
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-yoo-in-sook
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-ziegler-james
+      to: ak-c-repeal-now
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-mccarty-ken
+      to: ak-c-real-repeal
+      amount_usd: 623.03
+      source: apoc
+    - from: ak-p-schneider-teresa
+      to: ak-c-real-repeal
+      amount_usd: 71.32
+      source: apoc
+    - from: ak-p-howard-carl
+      to: ak-c-real-repeal
+      amount_usd: 49.0
+      source: apoc
+    - from: o-unite-america-pac-inc
+      to: ak-c-no-on-2
+      amount_usd: 5332414.93
+      source: apoc
+    - from: o-voters-for-the-american-center-inc
+      to: ak-c-no-on-2
+      amount_usd: 1500000.0
+      source: apoc
+    - from: o-national-education-association
+      to: ak-c-no-on-2
+      amount_usd: 700500.0
+      source: apoc
+    - from: ak-p-carroll-jason
+      to: ak-c-no-on-2
+      amount_usd: 500000.0
+      source: apoc
+    - from: ak-p-murdoch-kathryn
+      to: ak-c-no-on-2
+      amount_usd: 500000.0
+      source: apoc
+    - from: o-laborers-international-union-of-north-america
+      to: ak-c-no-on-2
+      amount_usd: 300000.0
+      source: apoc
+    - from: o-way-back-pac
+      to: ak-c-no-on-2
+      amount_usd: 275000.0
+      source: apoc
+    - from: o-afscme
+      to: ak-c-no-on-2
+      amount_usd: 250000.0
+      source: apoc
+    - from: o-seiu-775-ballot-fund
+      to: ak-c-no-on-2
+      amount_usd: 250000.0
+      source: apoc
+    - from: o-aft-solidarity
+      to: ak-c-no-on-2
+      amount_usd: 170000.0
+      source: apoc
+    - from: ak-p-sandell-scott
+      to: ak-c-no-on-2
+      amount_usd: 100000.0
+      source: apoc
+    - from: ak-p-tullman-glen
+      to: ak-c-no-on-2
+      amount_usd: 100000.0
+      source: apoc
+    - from: ak-p-michaels-laurie
+      to: ak-c-no-on-2
+      amount_usd: 75000.0
+      source: apoc
+    - from: o-international-association-of-firefighters
+      to: ak-c-no-on-2
+      amount_usd: 50000.0
+      source: apoc
+    - from: ak-p-bonderman-django
+      to: ak-c-no-on-2
+      amount_usd: 25000.0
+      source: apoc
+    - from: o-working-americans-building-a-stronger-america-sponsored-
+      to: ak-c-no-on-2
+      amount_usd: 25000.0
+      source: apoc
+    - from: o-employees-political-information-committee-apea-aft
+      to: ak-c-no-on-2
+      amount_usd: 15000.0
+      source: apoc
+    - from: o-alaska-professional-fire-fighters-association-pac
+      to: ak-c-no-on-2
+      amount_usd: 10000.0
+      source: apoc
+    - from: o-fairvote-action
+      to: ak-c-no-on-2
+      amount_usd: 10000.0
+      source: apoc
+    - from: o-asea-afscme-local-52-pac
+      to: ak-c-no-on-2
+      amount_usd: 5000.0
+      source: apoc
+    - from: o-alaska-nurses-association
+      to: ak-c-no-on-2
+      amount_usd: 5000.0
+      source: apoc
+    - from: o-public-employees-local-71-pac
+      to: ak-c-no-on-2
+      amount_usd: 5000.0
+      source: apoc
+    - from: o-washington-state-council-of-firefighters-support-team-fa
+      to: ak-c-no-on-2
+      amount_usd: 2500.0
+      source: apoc
+    - from: ak-p-du-alan
+      to: ak-c-no-on-2
+      amount_usd: 2000.0
+      source: apoc
+    - from: ak-p-wrentmore-janice
+      to: ak-c-no-on-2
+      amount_usd: 1500.0
+      source: apoc
+    - from: ak-p-schafer-elizabeth
+      to: ak-c-no-on-2
+      amount_usd: 1100.0
+      source: apoc
+    - from: ak-p-casper-chuck
+      to: ak-c-no-on-2
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-craig-charley
+      to: ak-c-no-on-2
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-curtis-claudette
+      to: ak-c-no-on-2
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-dubrock-roger
+      to: ak-c-no-on-2
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-mendenhall-vivian
+      to: ak-c-no-on-2
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-miner-mary
+      to: ak-c-no-on-2
+      amount_usd: 1000.0
+      source: apoc
+    - from: o-rw-property-llc
+      to: ak-c-no-on-2
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-wolbers-mark
+      to: ak-c-no-on-2
+      amount_usd: 1000.0
+      source: apoc
+    - from: ak-p-brennan-andrew
+      to: ak-c-no-on-2
+      amount_usd: 600.0
+      source: apoc
+    - from: ak-p-hostina-mike
+      to: ak-c-no-on-2
+      amount_usd: 600.0
+      source: apoc
+    - from: ak-p-murtagh-john
+      to: ak-c-no-on-2
+      amount_usd: 600.0
+      source: apoc
+    - from: ak-p-coney-paul
+      to: ak-c-no-on-2
+      amount_usd: 550.0
+      source: apoc
+    - from: ak-p-bailey-danielle
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-barle-stanko
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-basler-jon
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-churchill-beverly
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-clark-arthur
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-dickinson-dan
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-grant-madeleine
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-hull-dan
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-leggett-billman-anne-sarah
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-molyneaux-douglas
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-navarre-mike
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-norton-barbara
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-orlansky-susan
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-seifert-richard-d
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-smith-doug
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-smith-robin
+      to: ak-c-no-on-2
+      amount_usd: 500.0
+      source: apoc
+    - from: ak-p-hassett-terry
+      to: ak-c-no-on-2
+      amount_usd: 400.0
+      source: apoc
+    - from: ak-p-jorgensen-bronk
+      to: ak-c-no-on-2
+      amount_usd: 400.0
+      source: apoc
+    - from: ak-p-coonjohn-jeffrey
+      to: ak-c-no-on-2
+      amount_usd: 350.0
+      source: apoc
+    - from: ak-p-barnes-richard
+      to: ak-c-no-on-2
+      amount_usd: 300.0
+      source: apoc
+    - from: ak-p-billman-daniel
+      to: ak-c-no-on-2
+      amount_usd: 300.0
+      source: apoc
+    - from: ak-p-eiseman-nicole
+      to: ak-c-no-on-2
+      amount_usd: 300.0
+      source: apoc
+    - from: ak-p-jodwalis-thomas
+      to: ak-c-no-on-2
+      amount_usd: 300.0
+      source: apoc
+    - from: ak-p-austerman-alan
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-beam-carla
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-blanchet-dave
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-blanchet-david
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-drummond-harriet
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-ivy-mark
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-jorgenson-janet
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: o-juneau-pro-choice-coalition-pac
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-lucky-juli
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-nielsen-kimberly
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-satterberg-jr-william
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-sieberts-gail
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-valentine-kirsten
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-wiese-wilhelm
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-wrede-walter
+      to: ak-c-no-on-2
+      amount_usd: 250.0
+      source: apoc
+    - from: ak-p-aderhold-j-w
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-allaby-andrew
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-baring-thomas
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-crosby-jennifer
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-freeman-martha
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-gray-tyler
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-kassel-karl
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-lilley-benjamin
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-macneille-margie
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-mcneil-brian
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-nielsen-kim
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-robinson-wayne
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-saltonstall-will
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-slotnick-kate
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-st-pierre-william
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-sykes-james
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-szymanski-mike
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-zechmann-jenna
+      to: ak-c-no-on-2
+      amount_usd: 200.0
+      source: apoc
+    - from: ak-p-schlichting-sally
+      to: ak-c-no-on-2
+      amount_usd: 155.0
+      source: apoc
+    - from: ak-p-bettine-cindy
+      to: ak-c-no-on-2
+      amount_usd: 150.0
+      source: apoc
+    - from: ak-p-childers-cheryl
+      to: ak-c-no-on-2
+      amount_usd: 150.0
+      source: apoc
+    - from: ak-p-hall-keith
+      to: ak-c-no-on-2
+      amount_usd: 150.0
+      source: apoc
+    - from: ak-p-muse-ben
+      to: ak-c-no-on-2
+      amount_usd: 150.0
+      source: apoc
+    - from: ak-p-steininger-neil
+      to: ak-c-no-on-2
+      amount_usd: 150.0
+      source: apoc
+    - from: ak-p-zinck-beate
+      to: ak-c-no-on-2
+      amount_usd: 150.0
+      source: apoc
+    - from: ak-p-smith-jackie
+      to: ak-c-no-on-2
+      amount_usd: 140.0
+      source: apoc
+    - from: ak-p-remillard-michael
+      to: ak-c-no-on-2
+      amount_usd: 125.0
+      source: apoc
+    - from: o-wells-fargo-bank
+      to: ak-c-no-on-2
+      amount_usd: 116.1
+      source: apoc
+    - from: ak-p-russell-tim
+      to: ak-c-no-on-2
+      amount_usd: 115.0
+      source: apoc
+    - from: ak-p-anderson-stosh
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-arnett-heather
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-auth-margaret
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-barbeau-pamela
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-bingham-charles
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-bishop-william
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-bolling-kathy
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-butera-bob
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-campbell-seth
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-chalcroft-gina
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-cohen-suzanne
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-cole-henry
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-collett-paule-david
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-crevensten-douglas
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-crow-andrew
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-dahl-james
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-delapp-tina-d
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-dewar-john
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-donart-george
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-ervine-eugene
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-everett-christine
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-everett-christy
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-fahrney-scott
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-gardey-kari
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-griffeth-gary
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-haley-sharman
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-hardy-jan-carolyn
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-hickey-susan
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-highland-lynn
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-johansen-anton
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-kuchle-jo
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-kuizenga-marin
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-mackinnon-robert
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-mason-gordon
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-miller-ed
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-mueller-marta
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-muench-eric
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-nordlund-beth
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-owens-shelley
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-patel-vikram
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-picard-james
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-pillifant-frances
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-platt-janet
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-raidmae-wello
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-reif-michael
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-szender-james
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-scarbrough-david
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-schonenbach-ron
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-sexton-sharyn
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-signor-sue
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-sinz-jeffrey
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-st-louis-mathieu
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-steffen-jim
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-stevenson-richard
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-suchland-carol
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-teo-michael
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-valentine-david
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-warbelow-art
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-whittaker-jetta
+      to: ak-c-no-on-2
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-zamzow-kendra
+      to: ak-c-no-on-2
+      amount_usd: 95.0
+      source: apoc
+    - from: ak-p-morning-mindee
+      to: ak-c-no-on-2
+      amount_usd: 80.0
+      source: apoc
+    - from: ak-p-cypra-steven
+      to: ak-c-no-on-2
+      amount_usd: 75.0
+      source: apoc
+    - from: ak-p-emanuel-richard
+      to: ak-c-no-on-2
+      amount_usd: 60.0
+      source: apoc
+    - from: ak-p-williams-paula
+      to: ak-c-no-on-2
+      amount_usd: 60.0
+      source: apoc
+    - from: ak-p-agner-margaret
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-anderson-todd
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-ann-pope-elisabeth
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-asher-larry
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-banks-kevin
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-becker-emily
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-berry-kathryn
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-blount-mary-alice
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-bokar-emily
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-buckman-bryan
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-bury-alex
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-carroll-geoffry
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-cook-billie
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-crisenbery-pat
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-crisenbery-richard
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-crupi-lori
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-demmert-makenzie
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-dickson-ian
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-egan-suzanne
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-gage-penny
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-gill-kenneth
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-glover-matthew
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-goodstein-penny
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-gordon-melissa
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-gould-meaghan
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-henson-charlotte
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-heyman-carolyn
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-himschoot-rebecca
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-howell-russell
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-howell-wayne
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-hunter-sharon
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-ingallinera-kathy
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-johnson-ashlee
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-johnson-marc
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-kimball-courtney
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-kirchner-elsita
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-lessard-jason
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-lewandowski-theresa
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-mann-frances
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-mccready-donna
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-menish-paul
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-miles-jane
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-miller-douglas
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-o-connell-chandler
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-payne-daniel
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-phillips-claudia
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-powers-susanne
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-radzinski-laurie
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-ramsay-gail
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-rappoport-ann
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-reynolds-martha
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-rininger-lisa
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-robertson-roy
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-roth-mitchell
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-ruby-mike
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-shore-melinda
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-simmons-kristyn
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-smale-jacquelyn
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-stanek-judith
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-swartz-jeanne
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-tifental-walter
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-tracy-quinn
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-treinen-charles
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-waltenbaugh-evelyn
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-watson-christie
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-woolf-wendy
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-worcester-fiona-rose
+      to: ak-c-no-on-2
+      amount_usd: 50.0
+      source: apoc
+    - from: ak-p-knutsen-forest
+      to: ak-c-no-on-2
+      amount_usd: 40.0
+      source: apoc
+    - from: ak-p-persson-kayla
+      to: ak-c-no-on-2
+      amount_usd: 40.0
+      source: apoc
+    - from: ak-p-philemonoff-ron
+      to: ak-c-no-on-2
+      amount_usd: 40.0
+      source: apoc
+    - from: ak-p-smith-jacqueline
+      to: ak-c-no-on-2
+      amount_usd: 40.0
+      source: apoc
+    - from: ak-p-curtis-joel-c
+      to: ak-c-no-on-2
+      amount_usd: 35.0
+      source: apoc
+    - from: ak-p-kotlarov-sacha
+      to: ak-c-no-on-2
+      amount_usd: 30.0
+      source: apoc
+    - from: ak-p-snyder-tom
+      to: ak-c-no-on-2
+      amount_usd: 30.0
+      source: apoc
+    - from: ak-p-demmert-bettina
+      to: ak-c-no-on-2
+      amount_usd: 25.47
+      source: apoc
+    - from: ak-p-aqil-faraz
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-blaine-john
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-brown-kathy
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-bryant-patty
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-camfield-kevin
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-davies-john
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-dickerson-john
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-dixon-carol
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-eames-talia
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-eib-julie
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-galvan-ramon
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-gilbertson-joan
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-gilder-cindy
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-hart-david
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-hennessey-stephen
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-hettinger-john
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-keifer-aileen
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-landry-larry
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-larson-james
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-martin-robert
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-morrison-paul
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-notar-michael
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-power-john
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-reed-allan
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-ruiz-miguel
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-thomason-sharon
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-townsend-jr-darin
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-ward-daniel
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-wayne-daniel
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-windeler-ron
+      to: ak-c-no-on-2
+      amount_usd: 25.0
+      source: apoc
+    - from: ak-p-johnson-richard
+      to: ak-c-no-on-2
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-lagoudakis-cynthia
+      to: ak-c-no-on-2
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-sheaffer-matthew
+      to: ak-c-no-on-2
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-stearns-david
+      to: ak-c-no-on-2
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-tordoff-spencer
+      to: ak-c-no-on-2
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-whalen-jan
+      to: ak-c-no-on-2
+      amount_usd: 20.0
+      source: apoc
+    - from: ak-p-espenshade-jeremy
+      to: ak-c-no-on-2
+      amount_usd: 16.67
+      source: apoc
+    - from: ak-p-bortnick-irene
+      to: ak-c-no-on-2
+      amount_usd: 15.0
+      source: apoc
+    - from: ak-p-ebi-anastacia
+      to: ak-c-no-on-2
+      amount_usd: 15.0
+      source: apoc
+    - from: ak-p-hanuske-sarah
+      to: ak-c-no-on-2
+      amount_usd: 15.0
+      source: apoc
+    - from: ak-p-andrews-christine
+      to: ak-c-no-on-2
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-bishop-adam
+      to: ak-c-no-on-2
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-fisher-lawrence
+      to: ak-c-no-on-2
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-mcconnell-mim
+      to: ak-c-no-on-2
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-moreland-gretchen
+      to: ak-c-no-on-2
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-schneider-eric
+      to: ak-c-no-on-2
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-thoresen-joyce
+      to: ak-c-no-on-2
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-tonsmeire-john
+      to: ak-c-no-on-2
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-wagner-ashley
+      to: ak-c-no-on-2
+      amount_usd: 10.0
+      source: apoc
+    - from: ak-p-sullivan-finn
+      to: ak-c-no-on-2
+      amount_usd: 6.57
+      source: apoc
+    - from: ak-p-camarena-freddy
+      to: ak-c-no-on-2
+      amount_usd: 5.0
+      source: apoc
+    - from: ak-p-erskine-aden
+      to: ak-c-no-on-2
+      amount_usd: 5.0
+      source: apoc
+    - from: ak-p-ramnandan-iftikhar
+      to: ak-c-no-on-2
+      amount_usd: 5.0
+      source: apoc
+    - from: ak-p-schablein-jared
+      to: ak-c-no-on-2
+      amount_usd: 5.0
+      source: apoc
+    - from: ak-p-schowen-roberta
+      to: ak-c-no-on-2
+      amount_usd: 5.0
+      source: apoc
+  Ballot Measure No. 3:
+    committees:
+    - entity: ak-c-alaskans-for-citizen-voting
+      side: support
+      raised_usd: 992887.84
+      source: apoc
+    contributions:
+    - from: o-americans-for-citizen-voting
+      to: ak-c-alaskans-for-citizen-voting
+      amount_usd: 892737.84
+      source: apoc
+    - from: o-american-principles-pac
+      to: ak-c-alaskans-for-citizen-voting
+      amount_usd: 100000.0
+      source: apoc
+    - from: ak-p-cheault-mike
+      to: ak-c-alaskans-for-citizen-voting
+      amount_usd: 100.0
+      source: apoc
+    - from: ak-p-huard-joseph
+      to: ak-c-alaskans-for-citizen-voting
+      amount_usd: 50.0
+      source: apoc
