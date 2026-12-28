@@ -9,7 +9,20 @@
 # Older committees whose names mention Amendment 2 or Amendment 3 were disbanded before 2026 and are not used.
 # Raised amounts and contributions are the Division of Elections contribution-query totals and rows.
 # Repeated gifts from the same contributor name are summed.
-# Amendment No. 1 is left out because the 2026 committee search is not finished.
+# Amendment No. 1 was checked on 2026-12-28. Committee-name searches for Amendment 1,
+# Amendment No. 1, Budget Stabilization, Rainy Day, and Stabilization Fund returned no committee.
+# The contribution-total query for a committee name containing Amendment 1 returned no rows.
+# The 2025-2026 political-committee statement list and the 2025-2026 electioneering-communication
+# statement list were reviewed. Statements read for committees whose names could relate to a
+# 2026 amendment, including Florida Constitutional Amendment Network, Save Florida Farmers,
+# Lower Property Taxes Now, Lower Our Costs Now, Keep Decisions Local, American Property PAC -
+# Florida, Let Florida Vote II, Let Florida Vote III, Let Florida Vote IV, Pinellas Taxpayers for
+# Affordability, Preserve Florida PC, Taxpayers for Lower Taxes, The Bold Ballot Florida, and
+# Voters for Positive Change, do not name Amendment No. 1 or the budget stabilization fund.
+# Yes on 1- Save Our Homes NOW, Inc. is a closed committee. No usable filing names Amendment No. 1.
+# Save Florida Farmers supports Amendment No. 2 on the 2026-09-23 statement. Its contribution
+# total is $1,946,450.00. Florida Farmers contributed $100,000.00 to Save Florida Farmers; the
+# Florida Farmers statement does not name an amendment, so that committee is not listed.
 # Committee and donor names are the names on the official filing.
 as_of: '2026-12-28'
 sources:
@@ -22,8 +35,15 @@ sources:
     url: https://dos.elections.myflorida.com/campaign-finance/contributions/
     fetched_at: '2026-12-28'
 measures:
+  Amendment No. 1:
+    committees: []
+    contributions: []
   Amendment No. 2:
     committees:
+    - entity: fl-c-93364
+      side: support
+      raised_usd: 1946450.0
+      source: contrib
     - entity: fl-c-93336
       side: oppose
       source: soo
@@ -33,7 +53,31 @@ measures:
     - entity: fl-c-93338
       side: oppose
       source: soo
-    contributions: []
+    contributions:
+    - from: o-florida-courage
+      to: fl-c-93364
+      amount_usd: 567500.0
+      source: contrib
+    - from: o-florida-trust
+      to: fl-c-93364
+      amount_usd: 525000.0
+      source: contrib
+    - from: o-florida-farm-bureau-federation
+      to: fl-c-93364
+      amount_usd: 500000.0
+      source: contrib
+    - from: o-the-american-promise-inc
+      to: fl-c-93364
+      amount_usd: 200000.0
+      source: contrib
+    - from: o-florida-farmers
+      to: fl-c-93364
+      amount_usd: 100000.0
+      source: contrib
+    - from: o-greater-florida-foundation
+      to: fl-c-93364
+      amount_usd: 53950.0
+      source: contrib
   Amendment No. 3:
     committees:
     - entity: fl-c-93318
