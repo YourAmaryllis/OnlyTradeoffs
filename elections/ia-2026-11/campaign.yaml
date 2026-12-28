@@ -5,18 +5,36 @@
 # Raised amounts and contributions are the Iowa data hub contribution rows for those committee codes, including unnamed rows in the raised total.
 # Unnamed contribution rows are included in raised amounts and are not listed as named funders.
 # A committee gift from Iowa Farmers Union EF Vote NO Committee to Fair Taxes for Iowa's Future is recorded as that committee's contribution.
-# No official independent-expenditure filing tying another committee to Amendment 1 was retrieved.
+# The 2026 statements of organization for ballot committees were searched. Only these three name Amendment 1.
+# Other 2026 ballot statements name local bond, levy, or county questions.
+# All 388 independent-expenditure reports dated in 2026 were read. IOWANS FOR TAX RELIEF and AMERICANS FOR PROSPERITY expressly advocate for Iowa Amendment 1.
+# IOWA CITIZENS FOR COMMUNITY IMPROVEMENT ACTION FUND expressly advocates against Iowa Amendment 1.
+# Those independent-expenditure reports do not state a committee raised total, and the listed funding is the filer's own general fund or is blank, so no raised amount and no itemized gifts are listed for them.
 # Committee and donor names are the names on the official filing.
-as_of: '2026-12-24'
+as_of: '2026-12-28'
 sources:
   iecdb:
     title: Iowa Ethics and Campaign Disclosure Board ballot-committee statements and Iowa data hub campaign
       contributions received
     url: https://data.iowa.gov/
     fetched_at: '2026-12-24'
+  ie:
+    title: Iowa Ethics and Campaign Disclosure Board 2026 independent-expenditure reports
+    url: https://webapp.iecdb.iowa.gov/publicReports/independent-expenditure-reports
+    fetched_at: '2026-12-28'
+  statements:
+    title: Iowa Ethics and Campaign Disclosure Board statements of organization
+    url: https://webapp.iecdb.iowa.gov/publicReports/statement-of-organization-and-dissolution-reports
+    fetched_at: '2026-12-28'
 measures:
   Constitutional Amendment 1:
     committees:
+    - entity: ia-c-iowans-for-tax-relief
+      side: support
+      source: ie
+    - entity: ia-c-americans-for-prosperity
+      side: support
+      source: ie
     - entity: ia-c-ballot51723
       side: oppose
       raised_usd: 31720.04
@@ -29,6 +47,9 @@ measures:
       side: oppose
       raised_usd: 150000.0
       source: iecdb
+    - entity: ia-c-iowa-cci-action-fund
+      side: oppose
+      source: ie
     contributions:
     - from: o-common-good-iowa
       to: ia-c-ballot51723
