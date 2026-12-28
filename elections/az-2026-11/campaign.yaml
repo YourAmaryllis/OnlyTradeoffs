@@ -7,19 +7,181 @@
 # Raised amount for No on Prop 320 PAC is the sum of cash receipts on those three reports, which equals total income to date on the November 20 report.
 # Multiple Contributors on the $100-or-less schedule is included in the raised amount and is not listed as a named funder.
 # An operating-expense reimbursement is not treated as a contribution.
-# Other Arizona propositions were not fully searched and are left out of measures.
+# Other committees are listed when the See The Money 2026 ballot-measure transaction record marks the expenditure Benefited or Opposed for that proposition.
+# Filers split one proposition across several filer-added measure records. Those records were combined by proposition number.
+# A ballot-measure expenditure is not a raised amount. Committees whose expenditures cover more than one proposition are listed without a raised amount and without itemized gifts.
+# Worker Power PAC is marked both Benefited and Opposed on Proposition 144, so it is not assigned a side on that proposition.
+# Center for Arizona Policy Action is marked both Benefited and Opposed on Proposition 318, so it is not assigned a side on that proposition.
+# A name search did not find a separate committee whose filed name is Proposition 141, 142, 144, 316, 317, 318, or 319.
 # Committee and donor names are the names on the official filing.
-as_of: '2026-12-24'
+as_of: '2026-12-28'
 sources:
   azsos:
     title: Arizona Secretary of State See The Money filed campaign finance reports
     url: https://seethemoney.az.gov/
-    fetched_at: '2026-12-24'
+    fetched_at: '2026-12-28'
   pay:
     title: Pay Teachers First amended pre-general report, committee 102263, filed 2026-10-22
     url: https://seethemoney.az.gov/PublicReports/2026/B0147790-5208-4F6E-976D-3414E7D07ECE.pdf
     fetched_at: '2026-12-24'
+  azbme:
+    title: Arizona Secretary of State See The Money 2026 ballot-measure expenditures
+    url: https://seethemoney.az.gov/Reporting/Explore#JurisdictionId=0|Page=6|startYear=2026|endYear=2026
+    fetched_at: '2026-12-28'
 measures:
+  Proposition 141:
+    committees:
+    - entity: az-c-201000733
+      side: support
+      source: azbme
+    - entity: az-c-201200553
+      side: oppose
+      source: azbme
+    - entity: az-c-200402515
+      side: oppose
+      source: azbme
+    - entity: az-c-200602784
+      side: support
+      source: azbme
+    - entity: az-c-201200432
+      side: oppose
+      source: azbme
+    - entity: az-c-200202472
+      side: oppose
+      source: azbme
+    contributions: []
+  Proposition 142:
+    committees:
+    - entity: az-c-201000733
+      side: support
+      source: azbme
+    - entity: az-c-201200553
+      side: oppose
+      source: azbme
+    - entity: az-c-200402515
+      side: oppose
+      source: azbme
+    - entity: az-c-201200432
+      side: oppose
+      source: azbme
+    - entity: az-c-200202472
+      side: oppose
+      source: azbme
+    - entity: az-c-100251
+      side: oppose
+      source: azbme
+    - entity: az-c-101319
+      side: support
+      source: azbme
+    - entity: az-c-101267
+      side: oppose
+      source: azbme
+    contributions: []
+  Proposition 144:
+    committees:
+    - entity: az-c-201000733
+      side: support
+      source: azbme
+    - entity: az-c-201200553
+      side: oppose
+      source: azbme
+    - entity: az-c-200402515
+      side: oppose
+      source: azbme
+    - entity: az-c-200602784
+      side: support
+      source: azbme
+    - entity: az-c-201200432
+      side: oppose
+      source: azbme
+    - entity: az-c-200202472
+      side: oppose
+      source: azbme
+    - entity: az-c-100251
+      side: oppose
+      source: azbme
+    contributions: []
+  Proposition 316:
+    committees:
+    - entity: az-c-201000733
+      side: support
+      source: azbme
+    - entity: az-c-201200553
+      side: oppose
+      source: azbme
+    - entity: az-c-200402515
+      side: oppose
+      source: azbme
+    - entity: az-c-201200432
+      side: oppose
+      source: azbme
+    - entity: az-c-200202472
+      side: oppose
+      source: azbme
+    contributions: []
+  Proposition 317:
+    committees:
+    - entity: az-c-201000733
+      side: support
+      source: azbme
+    - entity: az-c-201200553
+      side: oppose
+      source: azbme
+    - entity: az-c-200402515
+      side: oppose
+      source: azbme
+    - entity: az-c-201200432
+      side: oppose
+      source: azbme
+    - entity: az-c-200202472
+      side: oppose
+      source: azbme
+    contributions: []
+  Proposition 318:
+    committees:
+    - entity: az-c-201000733
+      side: support
+      source: azbme
+    - entity: az-c-102302
+      side: support
+      source: azbme
+    - entity: az-c-201200553
+      side: oppose
+      source: azbme
+    - entity: az-c-200402515
+      side: oppose
+      source: azbme
+    - entity: az-c-201200432
+      side: oppose
+      source: azbme
+    - entity: az-c-200202472
+      side: oppose
+      source: azbme
+    - entity: az-c-100251
+      side: oppose
+      source: azbme
+    - entity: az-c-101267
+      side: oppose
+      source: azbme
+    contributions: []
+  Proposition 319:
+    committees:
+    - entity: az-c-201000733
+      side: support
+      source: azbme
+    - entity: az-c-201200553
+      side: oppose
+      source: azbme
+    - entity: az-c-200402515
+      side: oppose
+      source: azbme
+    - entity: az-c-201200432
+      side: oppose
+      source: azbme
+    - entity: az-c-200202472
+      side: oppose
+      source: azbme
+    contributions: []
   Proposition 320:
     committees:
     - entity: az-c-102263
@@ -30,6 +192,33 @@ measures:
       side: oppose
       raised_usd: 32214.31
       source: azsos
+    - entity: az-c-201000733
+      side: support
+      source: azbme
+    - entity: az-c-201200553
+      side: oppose
+      source: azbme
+    - entity: az-c-200402515
+      side: oppose
+      source: azbme
+    - entity: az-c-201200432
+      side: oppose
+      source: azbme
+    - entity: az-c-200202472
+      side: oppose
+      source: azbme
+    - entity: az-c-101112
+      side: oppose
+      source: azbme
+    - entity: az-c-100251
+      side: oppose
+      source: azbme
+    - entity: az-c-101319
+      side: support
+      source: azbme
+    - entity: az-c-101267
+      side: oppose
+      source: azbme
     contributions:
     - from: az-p-smead-william
       to: az-c-102263

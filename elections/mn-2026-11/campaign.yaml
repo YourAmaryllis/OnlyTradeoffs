@@ -4,15 +4,24 @@
 # The committee report marks ballot-question expenditures For Increasing funding to school districts.
 # Raised amount is the pre-general report total contributions through 2026-10-19, including non-itemized receipts.
 # Itemized contributions use the report names and totals. Non-itemized receipts are not listed as named funders.
-# A later report after 2026-10-19 was not confirmed.
+# Large-contribution notices cover gifts received from 2026-10-20 through 2026-11-02.
+# Those later gifts are listed. The raised amount stays the pre-general total through 2026-10-19,
+# because a later full report total was not retrieved.
+# The $1,500 notice is printed twice. One print names MLB-MAH MAH WI NO MN and the other names MLB-MAH MAH WI NO MIN.
+# The Board-received large-contribution notice name is used.
+# No other 2026 committee name in the contribution download matched this amendment.
 # Committee and donor names are the names on the official filing.
-as_of: '2026-12-24'
+as_of: '2026-12-28'
 sources:
   cfb:
     title: Minnesota Campaign Finance and Public Disclosure Board report of receipts and expenditures,
       registration 60102, period through 2026-10-19
     url: https://cfb.mn.gov/reports-and-data/viewers/campaign-finance/60102/
     fetched_at: '2026-12-24'
+  notices:
+    title: Minnesota Campaign Finance and Public Disclosure Board large-contribution notices, registration 60102
+    url: https://cfb.mn.gov/reports-and-data/viewers/campaign-finance/large-contribution-notices/
+    fetched_at: '2026-12-28'
 measures:
   Constitutional Amendment 1:
     committees:
@@ -105,3 +114,11 @@ measures:
       to: mn-c-60102
       amount_usd: 1000.0
       source: cfb
+    - from: o-alliance-for-student-achievement
+      to: mn-c-60102
+      amount_usd: 23593.35
+      source: notices
+    - from: mn-p-mlb-mah-mah-wi-no-mn
+      to: mn-c-60102
+      amount_usd: 1500.0
+      source: notices

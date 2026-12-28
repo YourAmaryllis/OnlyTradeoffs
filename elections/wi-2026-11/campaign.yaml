@@ -1,10 +1,29 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  wec: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Question 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: wec}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: wec}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# The Wisconsin Ethics Commission Sunshine registrant list was checked on 2026-12-28.
+# Statewide referendum events on that list are Prohibit Partial Veto to Increase Tax or Fee,
+# Prohibit Government Closure of Places of Worship During Emergencies, and
+# Prohibit Government Discrimination or Preferential Treatment Amendment, all dated 2026-11-03.
+# No registrant is connected to those three events.
+# All 126 referendum registrants were reviewed. The newest is Americans for Citizen Voting - Wisconsin,
+# connected to the April 1, 2025 photographic-identification question, not a November 2026 question.
+# Vote Yes For Our Kids PAC and Vote Yes For Our Kids Action Fund have 2026 transactions for a Racine Common Council race, so they are not assigned.
+# Name searches for the three question subjects returned no registrant.
+# These measures were checked and have no usable statewide filing on the Ethics Commission list.
+as_of: '2026-12-28'
+sources:
+  sunshine:
+    title: Wisconsin Ethics Commission Sunshine registrant and transaction search
+    url: https://campaignfinance.wi.gov/browse-data/registrants
+    fetched_at: '2026-12-28'
+measures:
+  Question 1:
+    committees: []
+    contributions: []
+  Question 2:
+    committees: []
+    contributions: []
+  Question 3:
+    committees: []
+    contributions: []
