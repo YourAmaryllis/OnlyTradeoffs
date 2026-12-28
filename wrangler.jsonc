@@ -13,5 +13,8 @@
   "routes": [
     { "pattern": "onlytradeoffs.org", "custom_domain": true },
     { "pattern": "www.onlytradeoffs.org", "custom_domain": true }
-  ]
+  ],
+  // Pull-request builds run `npx wrangler preview`, which requires this block.
+  // An empty block keeps preview settings the same as the top-level static assets.
+  "previews": {}
 }
