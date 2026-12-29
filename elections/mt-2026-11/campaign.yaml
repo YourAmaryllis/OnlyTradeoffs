@@ -1,10 +1,52 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  CI-132:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Montana Commissioner of Political Practices Campaign Electronic Reporting System committee registrations for election year 2026 were read on 2026-12-29.
+# The ballot-issue committee search returned 14 committees. Each statement of organization was read for the ballot issue named and the position.
+# The Secretary of State lists CI-132 as Ballot Issue #5, CI-133 as Ballot Issue #8, and I-194 as Ballot Issue #10.
+# CI-132: Montanans for Nonpartisan Courts supports CI-132 Ballot Issue #5. Planned Parenthood Advocates of Montana - Nonpartisan Courts supports CI 132.
+# CI-133: Montanans Decide supports Ballot Issue #8, described as a constitutional initiative to protect Montanans' right to propose and pass ballot issues. Planned Parenthood Advocates of Montana - Montanans Decide supports CI-133 (Ballot Issue #8) with that same description. The Secretary of State lists CI-133 as Ballot Issue #8.
+# I-194: The Montana Plan supports 2026 Ballot Issue I-194. Transparent Election Initiative supports I-194 and also prints BI 4, 9, 10. Montanans for Free Speech opposes I-194.
+# Cap the Tax supports 2026 Ballot Issue CI-134, which is not a November statewide measure in this election record. Other 2026 ballot-issue committees name local levies, a county jail bond, a Butte DATA Center, or a Bozeman charter question. Montanans for Fair and Impartial Judges lists the issue as N/A.
+# Closing and later periodic C-6 and C-4 reports print receipts for the reporting period, not a campaign raised total. Raised amounts and gifts are omitted.
+as_of: '2026-12-29'
+sources:
+  cers:
+    title: Montana Commissioner of Political Practices Campaign Electronic Reporting System committee registrations and finance reports
+    url: https://cers-ext.mt.gov/CampaignTracker/public/search
+    fetched_at: '2026-12-29'
+  mtsos:
+    title: Montana Secretary of State proposed 2026 ballot issues
+    url: https://sosmt.gov/elections/ballot_issues/proposed-2026-ballot-issues/
+    fetched_at: '2026-12-29'
+measures:
+  CI-132:
+    committees:
+    - entity: mt-c-15193
+      side: support
+      source: cers
+    - entity: mt-c-15963
+      side: support
+      source: cers
+    contributions: []
+  CI-133:
+    committees:
+    - entity: mt-c-15307
+      side: support
+      source: cers
+    - entity: mt-c-16845
+      side: support
+      source: cers
+    contributions: []
+  I-194:
+    committees:
+    - entity: mt-c-14895
+      side: support
+      source: cers
+    - entity: mt-c-15338
+      side: support
+      source: cers
+    - entity: mt-c-16212
+      side: oppose
+      source: cers
+    contributions: []
