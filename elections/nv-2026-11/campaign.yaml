@@ -1,10 +1,38 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Question 6:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Nevada Secretary of State Contributions and Expenses group search, committee registrations, and 2026 C&E reports were read on 2026-12-29.
+# The group search lists 207 committees advocating passage or defeat of a ballot question. Each of those names was opened. Active committees and committees with a 2026 report had the registration read.
+# Question 6: Nevadans for Reproductive Freedom registration purpose is "To support a statewide ballot measure constitutionalizing reproductive freedom". The Nevada Constitution lead line for the Question 6 addition is "Fundamental right to reproductive freedom."
+# Question 6 and Question 7: Yea7Nay6DotNet registration purpose is "Supporting Measure #7; Not Supporting Measure #6". The committee is listed on both questions. Raised amounts and gifts are omitted because the filing covers both measures.
+# Nix 6 - Nevadans Against Question 6 and Yes on Question 6 are inactive committees whose latest reports are from 2004 through 2008. Those Question 6 filings are not the November 3, 2026 question.
+# Students for Life Action Nevada registered on 2024-10-22 with purpose "Opposing Amendment 6 - Abortion Amendment", is inactive, and has no 2026 report. The November 2026 measure is Question 6, so that 2024 registration is not assigned.
+# Students for Life Action Ballot PAC filed 2026 C&E reports. The registration image on file is a notice of inactivity, and the 2026 reports do not name Question 6 or a side.
+# Nevada Voter ID Coalition registration purpose is activity on ballot measures and other lawful purposes, and does not name Question 7 or a side. Nevada Voter Freedom Alliance purpose is to prevent undue burdens on Nevada voters, and does not name Question 7. Repair The Vote purpose is to circulate and advocate for a ballot initiative, and does not name Question 7.
+# Protect Girls' Sports PAC purpose names athletic eligibility based on biological sex, which is not Question 6 or Question 7. Other active ballot-question committees name local questions, brothel legalization, school districts, medical-innovation initiatives, streets and highways, or candidate activity.
+# Maggy's Campaign for Choice purpose is "To advocate for the passage of a ballot question" and does not name Question 6. Its latest reports are from 2024.
+# Flags and Freedoms Outfront PAC purpose is "Advocating for Constitutional Freedoms" and does not name Question 6 or Question 7.
+# Name searches for Question 7, Question #7, Yes on 7, No on 7, photo ID, and abortion returned no group. Independent-expenditure name searches for Question, Voter, abortion, reproductive, and identification returned no group.
+# 2026 C&E reports print period receipts and a cumulative total from the start of report period #1. Those figures are not a campaign raised total for one measure. Raised amounts and gifts are omitted.
+as_of: '2026-12-29'
+sources:
+  nvsos:
+    title: Nevada Secretary of State Contributions and Expenses group search, committee registrations, and C&E reports
+    url: https://www.nvsos.gov/SOSCandidateServices/AnonymousAccess/CEFDSearchUU/Search.aspx
+    fetched_at: '2026-12-29'
+measures:
+  Question 6:
+    committees:
+    - entity: nv-c-11241
+      side: support
+      source: nvsos
+    - entity: nv-c-11575
+      side: oppose
+      source: nvsos
+    contributions: []
+  Question 7:
+    committees:
+    - entity: nv-c-11575
+      side: support
+      source: nvsos
+    contributions: []
