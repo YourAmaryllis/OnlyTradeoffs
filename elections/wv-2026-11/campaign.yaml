@@ -1,10 +1,23 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Amendment No. 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# West Virginia Secretary of State Campaign Finance Reporting System records were read on 2026-12-29.
+# The November 3, 2026 statewide question is Amendment No. 1, the Citizenship Requirement to Vote in West Virginia Elections Amendment.
+# The public committee list holds 3108 unique committees. No committee subtype is a ballot-measure committee. The public ballot-measure list and the public petition list are empty.
+# All 660 non-candidate committee profiles leave ballotMeasure, petition, and ballotCommitteeName blank. The only committee with a stance is West Virginia Strong, Inc., Support, 2018 Election. Its profile leaves ballotMeasure blank.
+# Official Form F-4, the statement of organization, lists committee type and the districts the committee will influence. It has no ballot-measure field. Statements were read for every non-candidate committee registered in 2025 or 2026, and for every statement of organization or statement amendment received in 2026. None names Amendment No. 1.
+# Ballot Boosters, registered 2026-06-04, checks Municipal District. Its statement does not name Amendment No. 1. The 2026 contributions extract prints gifts from Steven White $5,000.00 and Catherine White $5,000.00, and prints Ballot Boosters as a contributor to Danielle D. for WV.
+# First Amendment LLC is an independent-expenditure committee. Its name is not Amendment No. 1. Vote For Equality, Constitutional First Fund, Citizens for Better Communities, and Defeating Communism PAC West Virginia have statements that do not name Amendment No. 1.
+# The 2026 contributions, expenditures, debts, loans, filed-report, and registration extracts were searched. No committee name, contributor, recipient, or expenditure purpose names Amendment No. 1, a constitutional amendment, a citizenship requirement, or a ballot measure.
+# All 299 unique 2026 independent-expenditure and electioneering-communication reports were read. None names Amendment No. 1. Report checkboxes labeled Amendment are filing-type marks.
+# This measure was checked and has no committee whose official filing names Amendment No. 1.
+as_of: '2026-12-29'
+sources:
+  cfrs:
+    title: West Virginia Secretary of State Campaign Finance Reporting System committee profiles, statements of organization, 2026 extracts, and independent-expenditure reports
+    url: https://cfrs.wvsos.gov/
+    fetched_at: '2026-12-29'
+measures:
+  Amendment No. 1:
+    committees: []
+    contributions: []
