@@ -1,10 +1,19 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Question No. 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# The New Hampshire Campaign Finance System public filing-entity, expenditure, and independent-expenditure searches were read on 2026-12-29.
+# All 8,842 political-committee records were scanned by name and committee purpose. Name searches for probate, CACR, constitutional, amendment, Question 1, register of probate, and CACR 13 returned no committee whose purpose names Question No. 1, CACR 13, or eliminating the office of register of probate and a side.
+# Older-cycle hits were not assigned: Yes on NH 1 supported the 2018 taxpayer-standing amendment; Poutre, Griffin T. was a 2018 candidate for Register of Probate; New Hampshire Abolitionists names a slavery-amendment proposal from the 2020 cycle.
+# AFT Solidarity NH opposed a local Question 2 Limit Property Tax Growth for School Districts for Two Years Measure. That filing does not name Question No. 1.
+# Expenditure and independent-expenditure searches for Question 1, Question No. 1, probate, CACR 13, register of probate, and eliminating the office of register returned no row.
+# Question No. 1 was checked on 2026-12-29 and has no usable filing that names the question and a side.
+as_of: '2026-12-29'
+sources:
+  nhcfs:
+    title: New Hampshire Campaign Finance System public filing entities and expenditures
+    url: https://cfs.sos.nh.gov/public/cf/publiccandidate
+    fetched_at: '2026-12-29'
+measures:
+  Question No. 1:
+    committees: []
+    contributions: []
