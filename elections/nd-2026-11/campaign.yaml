@@ -1,10 +1,64 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Constitutional Measure No. 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# North Dakota Campaign Finance Reporting System committee records, registration reports, and independent-expenditure statements were read on 2026-12-29.
+# The Secretary of State Measures on Ballot page lists Constitutional Measure 1 as HCR 3003 and Constitutional Measure 2 as the school-lunch measure.
+# The CFRS ballot-measure list names 2026 HCR 3003 Constitutional Measure 1 and 2026 Constitutional Measure 2: Funding School Lunches.
+# Constitutional Measure No. 1: Protect the North Dakota Constitution and American Cancer Society Cancer Action Network (ACS CAN) are ballot-measure committees whose profiles name 2026 HCR 3003. Each registration report prints Opposes. Term Limits Action opposes 2026 HCR 3003 Constitutional Measure 1. North Dakota Right to Life supports that measure. The Fairness Project opposes 2026 HCR 3003. Western Leadership opposes 2026 HCR 3003; one statement prints Constitutional Measure 2 for that resolution. StrongND Fund filed an amended statement that marks 2026 HCR 3003 Constitutional Measure 1 both In Support and In Opposition, so it is not assigned.
+# Initiated Constitutional Measure No. 2: Together for School Meals ballot-measure committee 1628 supports, and its profile names 2026 Constitutional Measure 2: Funding School Lunches. Together for School Meals initiated-petition committee 1469 supports petition 1031, Funding of School Lunches - Constitutional. Bismark-Mandan Building and Construction Trades Council, Center for Science in the Public Interest, Western Leadership, and The Fairness Project each support 2026 Constitutional Measure 2: Funding School Lunches.
+# ProtectND and Respect ND Voters name 2026 SCR 4007 Constitutional Measure 1, the June primary measure, and are not assigned. REAL Property Tax Relief and Keep It Local name property-tax petitions that are not November measures in this record. North Dakota Citizens Protecting the Constitution names 2024 SCR 4013 Constitutional Measure 2.
+# Independent-expenditure statements for National Federation of Independent Business, Bold Alliance, Prairie Leadership Partners, North Dakotans for Public Schools, and David Moch name candidates and do not name a November measure.
+# Pre-general reports print receipts for 2026-01-01 through 2026-09-24, and later 48-hour contribution reports were filed. Those period receipts are not a campaign raised total. Independent-expenditure amounts are expenditures, not raised totals. Raised amounts and gifts are omitted.
+as_of: '2026-12-29'
+sources:
+  cfrs:
+    title: North Dakota Campaign Finance Reporting System committee profiles, registration reports, and independent-expenditure statements
+    url: https://cfrs.sos.nd.gov
+    fetched_at: '2026-12-29'
+  ndsos:
+    title: North Dakota Secretary of State Measures on Ballot
+    url: https://www.sos.nd.gov/elections/voter/ballot-measures/measures-ballot
+    fetched_at: '2026-12-29'
+measures:
+  Constitutional Measure No. 1:
+    committees:
+    - entity: nd-c-1634
+      side: oppose
+      source: cfrs
+    - entity: nd-c-1633
+      side: oppose
+      source: cfrs
+    - entity: nd-c-1644
+      side: oppose
+      source: cfrs
+    - entity: nd-c-1642
+      side: support
+      source: cfrs
+    - entity: nd-c-1637
+      side: oppose
+      source: cfrs
+    - entity: nd-c-1638
+      side: oppose
+      source: cfrs
+    contributions: []
+  Initiated Constitutional Measure No. 2:
+    committees:
+    - entity: nd-c-1628
+      side: support
+      source: cfrs
+    - entity: nd-c-1469
+      side: support
+      source: cfrs
+    - entity: nd-c-1643
+      side: support
+      source: cfrs
+    - entity: nd-c-1640
+      side: support
+      source: cfrs
+    - entity: nd-c-1638
+      side: support
+      source: cfrs
+    - entity: nd-c-1637
+      side: support
+      source: cfrs
+    contributions: []
