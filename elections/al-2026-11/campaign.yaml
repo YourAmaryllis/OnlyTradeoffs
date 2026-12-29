@@ -1,10 +1,37 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Statewide Amendment 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# The Alabama FCPA public download files for 2026 cash contributions, in-kind contributions, other receipts, and expenditures were updated 2026-12-28.
+# No 2026 committee name in those extracts names a statewide amendment, the lieutenant-governor vacancy, county school consolidation, the Pledge of Allegiance, student-led prayer, or the Star-Spangled Banner.
+# Expenditure and in-kind text searches for Amendment 1, Amendment 2, Amendment 3, Amendment 4, constitutional amendment, and the four act numbers returned no row.
+# Three expenditure rows contain the letters "amend" and describe an amended beginning balance, an amended text-message purchase, and a plan to amend a filing. None names a ballot amendment.
+# The FCPA PAC search was run for committee names and purposes containing Amendment, Ballot, Pledge, Banner, Lieutenant, Consolidate, Prayer, Vote Yes, Vote No, Constitution, Question, Allegiance, school, anthem, flag, and constitutional amendment.
+# Name hits are older dissolved committees, including ALABAMA STUDENTS VOTING NO ON AMENDMENT 2 dissolved 2018-09-13, EDUCATION LEADERS IN SUPPORT OF AMENDMENT 4 dissolved 2014-09-26, and TEN COMMANDMENTS AMENDMENT PAC dissolved 2018-03-28.
+# BALLOTENTRY supports nominating-petition ballot access, not a 2026 amendment.
+# NATIONAL ASSOCIATION OF REALTORS BALLOT ISSUE COMMITTEE states that it supports state and local propositions and does not name a 2026 Alabama amendment. It has no 2026 expenditure in the extract.
+# ALABAMA POSITIVE POLITICAL ACTION COMMMITTEE states that it protects existing constitutional amendments and advances future constitutional amendments, and does not name Statewide Amendment 1, 2, 3, or 4. It has no 2026 expenditure in the extract.
+# FAMILY LIFE PAC states that it supports candidates and ballot initiatives. Its 2026 expenditures are a $500.00 contribution and a $1,000.00 reimbursement for copies and postage, and neither row names a statewide amendment.
+# OUTOKUMPU STAINLESS USA PAC may contribute to ballot measures and does not name a 2026 amendment. Its 2026 expenditures are candidate and committee contributions.
+# BAMA CARRY refers to Second Amendment rights and candidate messaging.
+# All 48 PACs registered in 2026 were read. OM Legacy PAC names a St. Clair County referendum. Paving the Future for Choctaw County PAC names a Choctaw County road referendum. Neither names a statewide amendment.
+# The 80 PACs registered in 2025 were read. PRATTVILLE DESERVES BETTER names local ballot initiatives. No 2025 registration names Statewide Amendment 1, 2, 3, or 4.
+# Statewide Amendment 1, Statewide Amendment 2, Statewide Amendment 3, and Statewide Amendment 4 were checked on 2026-12-28 and have no usable filing that names the amendment and a side.
+as_of: '2026-12-28'
+sources:
+  fcpa:
+    title: Alabama Secretary of State FCPA public download files, PAC search, and committee purposes
+    url: https://fcpa.alabamavotes.gov/page.request.do?page=page.acfPublicDownloadData
+    fetched_at: '2026-12-28'
+measures:
+  Statewide Amendment 1:
+    committees: []
+    contributions: []
+  Statewide Amendment 2:
+    committees: []
+    contributions: []
+  Statewide Amendment 3:
+    committees: []
+    contributions: []
+  Statewide Amendment 4:
+    committees: []
+    contributions: []

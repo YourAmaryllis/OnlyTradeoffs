@@ -1,10 +1,27 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Public Question 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Indiana Election Division campaign-finance committee statements were searched on 2026-12-29.
+# Political action committees registered from 1998 through 2026-12-29 were listed by registration year, and each committee detail page was read for the purpose and the Public Question field.
+# Regular party committees registered from 1998 through 2026-12-29, and legislative caucus committees registered in 2025 or 2026, were read the same way. No caucus committee registered from 2018 through 2024.
+# Purpose searches for Public Question, constitution, referendum, and amendment, and a committee-name search for Question, returned no committee whose statement names Public Question 1 or Public Question 2.
+# Public Question fields that name a question name older or local questions, including Public Question #1 on 11-04-08, school referenda, the Fort Wayne casino referendum, and Supreme Court retention. None names the November 3, 2026 bail question or the city-or-town-court residency question.
+# Hoosier Values Leadership Fund and ICV Victory Fund state a purpose of supporting candidates, referenda, and constitutional amendments, and leave the Public Question field blank. They are not assigned.
+# Indiana Lunch Pail Republicans PAC states that it supports issues regarding public questions and lists the Public Question field as N/A. It is not assigned.
+# Surety Bail Political Action Committee supports the surety bail industry and does not name Public Question 1.
+# The 2025 and 2026 contribution and expenditure extracts, current as of 2026-12-15, were searched for Public Question 1, Public Question 2, bail, and the court-residency question. The only public-question expenditure text names local Public Question #3, Vote Yes for Red Devil Schools, and does not name Public Question 1 or Public Question 2.
+# The 2026 Election On Ballot race list prints statewide offices and does not list a public-question committee.
+# Public Question 1 and Public Question 2 were checked on 2026-12-29 and have no usable filing that names the question and a side.
+as_of: '2026-12-29'
+sources:
+  cf:
+    title: Indiana Election Division campaign finance committee statements, contribution extracts, and expenditure extracts
+    url: https://campaignfinance.in.gov/PublicSite/SearchPages/CommitteeSearch.aspx
+    fetched_at: '2026-12-29'
+measures:
+  Public Question 1:
+    committees: []
+    contributions: []
+  Public Question 2:
+    committees: []
+    contributions: []

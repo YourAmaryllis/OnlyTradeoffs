@@ -1,5 +1,52 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-measures: {}
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# New Mexico Campaign Finance Information System committee records, ballot-question records, and the 2025 and 2026 contribution and expenditure extracts were read on 2026-12-29.
+# The public ballot-question list contains 2020 statewide and local questions and no 2026 statewide question.
+# All 378 committees and independent-expenditure filers in the 2026 election-year committee index were listed. Name searches for amendment, bond, constitutional, question, veto, regent, school election, and related phrases found no additional 2026 committee whose name alone identifies a November statewide question and a side.
+# The 2025 and 2026 expenditure extracts were scanned for a reason or stance that names a 2026 statewide amendment or bond question.
+# Constitutional Amendment 4: Vote for Change expenditures name 2026 Constitutional Amendment 4 and Support. Our Values PAC expenditures name 2026 Amendment 4 and Oppose.
+# Bond Question 3: Go Bonds For Education expenditures name Higher Education Bond 3 and Support. Bond Question 3 is the higher-education general-obligation bond question.
+# Rio Grande Chapter of Sierra Club PAC expenditures name 2020 Constitutional Amendment 1, 2020 Constitutional Amendment 2, and constitutional amendment no. 4, and do not name a 2026 amendment. Those rows are not assigned.
+# Better Bernalillo County Bond Committee and Flood Control Bond Education Committee 2024 name local bond work. Their expenditure reasons do not name a 2026 statewide bond question.
+# Local mill-levy and gross-receipts questions named in other expenditure reasons are not November statewide measures in this record.
+# No scanned expenditure names Constitutional Amendment 1, Constitutional Amendment 2, Constitutional Amendment 3, Bond Question 1, or Bond Question 2 and a side.
+# Committee index totals and report-period receipts are not a campaign raised total for one measure. Vote for Change, Our Values PAC, and Go Bonds For Education also report other activity or earlier cycles. Raised amounts and gifts are omitted.
+# Constitutional Amendment 1, Constitutional Amendment 2, Constitutional Amendment 3, Bond Question 1, and Bond Question 2 were checked on 2026-12-29 and have no usable filing that names the question and a side.
+as_of: '2026-12-29'
+sources:
+  cfis:
+    title: New Mexico Campaign Finance Information System committee records and contribution and expenditure extracts
+    url: https://login.cfis.sos.state.nm.us/
+    fetched_at: '2026-12-29'
+measures:
+  Constitutional Amendment 1:
+    committees: []
+    contributions: []
+  Constitutional Amendment 2:
+    committees: []
+    contributions: []
+  Constitutional Amendment 3:
+    committees: []
+    contributions: []
+  Constitutional Amendment 4:
+    committees:
+    - entity: nm-c-1113798
+      side: support
+      source: cfis
+    - entity: nm-c-1895
+      side: oppose
+      source: cfis
+    contributions: []
+  Bond Question 1:
+    committees: []
+    contributions: []
+  Bond Question 2:
+    committees: []
+    contributions: []
+  Bond Question 3:
+    committees:
+    - entity: nm-c-1627
+      side: support
+      source: cfis
+    contributions: []

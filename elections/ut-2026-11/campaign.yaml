@@ -1,10 +1,30 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Constitutional Amendment A:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Utah Lieutenant Governor political disclosures were read on 2026-12-29.
+# The November 3, 2026 statewide questions are Constitutional Amendment A, on publication of proposed amendments, and Constitutional Amendment B, on a 60 percent threshold for citizen initiatives that increase taxes.
+# All 287 political-issues-committee statements of organization were read. None names 2026 Constitutional Amendment A or 2026 Constitutional Amendment B.
+# Utahns For Student Success names 2024 Constitutional Amendment A, Against, created 5/1/2024. That statement is not the 2026 publication amendment.
+# Save Our Utah Constitution names Amendments A B C D, Against, created 10/27/2010. That statement is not the 2026 pair.
+# Utahns Protecting Our Constitution names Amendment B, Against, created 9/12/2024. Its 2024 General Report for 9/26/2024 through 10/24/2024 already prints Ballot Proposition Amendment B and Ballot Position Against, when the 2024 Constitutional Amendment B was the State School Fund amendment. The 2025 and 2026 general reports repeat that statement. The committee is not assigned to 2026 Constitutional Amendment B.
+# Dont Amend Alliance, created 12/22/2008, leaves Ballot Proposition blank and marks Ballot Position Against. Utah Lawyers For Sound Constitutional Amendments, created 12/12/2008, leaves both ballot fields blank. Neither statement names a 2026 amendment.
+# Political-action-committee statements of organization list officers and addresses and have no ballot-proposition field. Statements were read for every PAC with a 2026 transaction in the year export, every PAC whose name contains amend, constitution, ballot, initiative, shield, or citizen, the nine 2026 filers whose export names did not match the PAC list, and every remaining PAC folder numbered 1423000 or higher. None of those statements names Constitutional Amendment A or Constitutional Amendment B.
+# The 2026 PAC, corporation, labor, independent-expenditure, and electioneering transaction exports were searched. No purpose, payee, or comment names either 2026 amendment. The electioneering export says there are no recorded transactions for 2026.
+# OPERATING ENGINEERS LOCAL UNION NO 3 ISSUES ADVOCACY BALLOT INITIATIVE PAC filed 2026 Convention, Primary, September 30th, and General reports. Each report prints total contributions of $0.00 and total expenditures of $0.00. The 2026 CSV contains only the header row. The statement and reports do not name a 2026 amendment.
+# Taxpayer SHIELD PAC statement of organization does not name an amendment. Its 2026 transactions are contributions and advertising, supplies, and campaign expenses. The filing does not name Constitutional Amendment A or Constitutional Amendment B.
+# Independent-expenditure filer Ron Hatfield's 2026 Year End Report prints advertising expenditures and does not name a measure. Petra Mangini's 2026 Year End Report prints one expenditure supporting Brooks Benson (SD-11).
+# Name searches for Constitutional Amendment, Amendment A, and Amendment B returned Utah Lawyers For Sound Constitutional Amendments, or no filer.
+# These measures were checked and have no committee whose official filing names the 2026 amendment.
+as_of: '2026-12-29'
+sources:
+  utlg:
+    title: Utah Lieutenant Governor political disclosures, statements of organization, and 2026 financial reports
+    url: https://disclosures.utah.gov/
+    fetched_at: '2026-12-29'
+measures:
+  Constitutional Amendment A:
+    committees: []
+    contributions: []
+  Constitutional Amendment B:
+    committees: []
+    contributions: []

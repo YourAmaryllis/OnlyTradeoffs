@@ -1,10 +1,20 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Constitutional Amendment:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# The Kansas Public Disclosure Commission 2026 General Election Cycle list of receipts and expenditures for a person promoting or opposing a Kansas constitutional ballot question was last updated November 13, 2026, and was read on 2026-12-29.
+# That list names Women 4 Kansas PAC, League of Women Voters of Kansas, and Defend US PAC. Later report files for November 2026, December 2026, and February 2027 returned no posted report.
+# Women 4 Kansas PAC filed a receipts and expenditures report due October 19, 2026. The report prints calendar-year 2026 contributions of $31,733.74 and expenditures of $31,945.74. The cover, contribution attachment, and expenditure attachment do not name the citizenship-voting constitutional amendment and do not mark support or opposition.
+# League of Women Voters of Kansas filed an independent-expenditure report for palm cards. The report marks the spending Opposed and prints $1,298.21. The question column prints the committee name and address and does not name the constitutional amendment.
+# Defend US PAC filed five independent-expenditure reports. Each report names Emporia, Kansas Ballot Questions 2 and 3, and does not name the statewide constitutional amendment.
+# The 2026 political-action-committee index lists Women 4 Kansas PAC. Other committee names on that index that contain Amendment, Citizens, or Vote do not, on the index, name the November 2026 constitutional amendment.
+# The Constitutional Amendment was checked on 2026-12-29 and has no usable filing that names the measure and a side.
+as_of: '2026-12-29'
+sources:
+  kpdc:
+    title: Kansas Public Disclosure Commission 2026 general-election constitutional ballot question reports
+    url: https://www.kansas.gov/ethics/CFAScanned/ConstitutionalBallot/2026/ConstitutionalBallotLinkGeneral2026EC.htm
+    fetched_at: '2026-12-29'
+measures:
+  Constitutional Amendment:
+    committees: []
+    contributions: []

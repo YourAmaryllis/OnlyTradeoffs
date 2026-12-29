@@ -1,10 +1,100 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Issue No. 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Arkansas Ethics Commission ballot-question and legislative-question committee statements and financial reports were read from the Commission filings already retrieved for this election.
+# The 2025 and 2026 new-committee lists, and the statewide committee index, were checked for a statement that names Issue No. 1, Issue No. 2, Issue No. 3, Issue No. 4, Citizens Only Voting, right to bear arms, economic development districts, or the water general-obligation bond.
+# Issue No. 1: no statement of organization names the Citizens Only Voting amendment or Issue No. 1. Arkansas Citizens First Congress reports contributions to Protect AR Rights BQC for a ballot-measure-rights campaign and does not name Issue No. 1.
+# Issue No. 2: GO-AR for Issue 2 states that it supports passage of Issue 2, the right to keep and bear arms amendment, on the November 2026 ballot. The final report filed 2026-12-03 prints cumulative monetary contributions of $20,191.73. The contribution schedule names Gun Owners of and an address, and the rest of the donor name was not read, so that gift is omitted.
+# Issue No. 3: Arkansans for Strong Communities states that it advocates passage of SJR 15 of 2025, which is expected to be Issue #3. The amended report filed 2026-12-03 prints cumulative monetary contributions of $2,515,006.66. Itemized gifts listed here are the clearly read rows on that report, including Arvest Bank interest of $83.26 and $26.57. Earlier schedules were not re-listed where a donor line was not reconfirmed.
+# Truth in Politics Against Issue 3 states that it supports defeat of Issue 3, SJR 15. The preelection report filed 2026-10-27 prints monetary contributions of $16,204.86. Clearly read gifts are Political Strategies $6,204.86 and Commerce In Action $5,000.00. The remaining $5,000.00 is not assigned to a donor whose name was not read on that schedule.
+# Scott County Republican Party Committee is filed for a local Economic Development District and does not name Issue No. 3.
+# Issue No. 4: Water Infrastructure For AR states that it advocates passage of Issue 4, the Arkansas Water, Waste Disposal, and Pollution Abatement Facilities Financing Act of 2025. A raised amount is omitted because the final-report total was not reconfirmed from a clear cover figure in this record.
+# The Committee For Water Infrastructure Now (WIN) For Arkansas states that it supports the general-obligation bond issue Arkansas voters will decide in the November 2026 general election. Issue No. 4 is that bond question. The report filed 2026-12-03 prints cumulative monetary contributions of $98,500.00. Clearly read gifts are Arkansas Rural Water Association $5,000.00 and Arkansas Farm Bureau Federal PAC $25,000.00. Other handwritten donor lines are omitted where the name was not read clearly.
+# Contributions are omitted when the donor name could not be read. Unitemized amounts and unread gifts stay inside the raised total when that total is printed.
+# Issue No. 1 was checked on 2026-12-28 and has no usable filing that names the measure and a side.
+as_of: '2026-12-28'
+sources:
+  aec:
+    title: Arkansas Ethics Commission ballot-question and legislative-question committee statements and financial reports
+    url: https://www.arkansasethics.com/filings/
+    fetched_at: '2026-12-28'
+measures:
+  Issue No. 1:
+    committees: []
+    contributions: []
+  Issue No. 2:
+    committees:
+    - entity: ar-c-go-ar-for-issue-2
+      side: support
+      raised_usd: 20191.73
+      source: aec
+    contributions: []
+  Issue No. 3:
+    committees:
+    - entity: ar-c-arkansans-for-strong-communities
+      side: support
+      raised_usd: 2515006.66
+      source: aec
+    - entity: ar-c-truth-in-politics-against-issue-3
+      side: oppose
+      raised_usd: 16204.86
+      source: aec
+    contributions:
+    - from: o-ar-home-builders-association-pac
+      to: ar-c-arkansans-for-strong-communities
+      amount_usd: 8000.0
+      source: aec
+    - from: o-hospitality-pac-inc
+      to: ar-c-arkansans-for-strong-communities
+      amount_usd: 2500.0
+      source: aec
+    - from: o-nwa-council
+      to: ar-c-arkansans-for-strong-communities
+      amount_usd: 2000.0
+      source: aec
+    - from: ar-p-jeffrey-kirtland
+      to: ar-c-arkansans-for-strong-communities
+      amount_usd: 1000.0
+      source: aec
+    - from: ar-p-james-freeman
+      to: ar-c-arkansans-for-strong-communities
+      amount_usd: 5000.0
+      source: aec
+    - from: ar-p-everett-tucker-iii
+      to: ar-c-arkansans-for-strong-communities
+      amount_usd: 500.0
+      source: aec
+    - from: o-central-arkansas-council
+      to: ar-c-arkansans-for-strong-communities
+      amount_usd: 8000.0
+      source: aec
+    - from: o-arvest-bank
+      to: ar-c-arkansans-for-strong-communities
+      amount_usd: 109.83
+      source: aec
+    - from: o-political-strategies
+      to: ar-c-truth-in-politics-against-issue-3
+      amount_usd: 6204.86
+      source: aec
+    - from: o-commerce-in-action
+      to: ar-c-truth-in-politics-against-issue-3
+      amount_usd: 5000.0
+      source: aec
+  Issue No. 4:
+    committees:
+    - entity: ar-c-water-infrastructure-for-ar
+      side: support
+      source: aec
+    - entity: ar-c-the-committee-for-water-infrastructure-now-win-for-arkansas
+      side: support
+      raised_usd: 98500.0
+      source: aec
+    contributions:
+    - from: o-arkansas-rural-water-association
+      to: ar-c-the-committee-for-water-infrastructure-now-win-for-arkansas
+      amount_usd: 5000.0
+      source: aec
+    - from: o-arkansas-farm-bureau-federal-pac
+      to: ar-c-the-committee-for-water-infrastructure-now-win-for-arkansas
+      amount_usd: 25000.0
+      source: aec

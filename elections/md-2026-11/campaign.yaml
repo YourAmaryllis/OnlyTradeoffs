@@ -1,10 +1,1882 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Question 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Statements of organization name the ballot issue and the position. The filings print Election Gubernatorial - 11/08/2026.
+# Fight Back Agenda supports Q1, Q2, and Q3, so it is listed on each with no raised amount and no itemized gifts.
+# Fight Back MD supports clarifying state and federal districting standards, which is Question 3.
+# PROTECT MARYLAND VOTES opposes QUESTION 3: ELECTION DISTRICTS.
+# Truth for Maryland PAC independent expenditures oppose Question 3. Those expenditures do not allocate the committee's receipts, so no raised amount and no gifts are listed.
+# Raised amounts are the committee-list total contributions.
+# Contributions are the public contribution rows for that committee, with returned amounts subtracted from the named contributor.
+# A contributor whose gifts were fully returned is omitted.
+# The 2026 ballot-issue committee list was checked. Other 2026 ballot committees name county questions, HB 1036, FY2026 Operating Budget, or HB 1035/SB 937.
+# 2026 independent expenditures were checked. Only Truth for Maryland PAC names Question 3. No 2026 independent expenditure names Question 1 or Question 2.
+# Committee and donor names are the names on the official filing.
+as_of: '2026-12-28'
+sources:
+  mdcris:
+    title: Maryland Campaign Reporting Information System ballot-issue statements, committee totals, contributions, and independent expenditures
+    url: https://campaignfinance.maryland.gov/
+    fetched_at: '2026-12-28'
+measures:
+  Question 1:
+    committees:
+    - entity: md-c-16020343
+      side: support
+      source: mdcris
+    contributions: []
+  Question 2:
+    committees:
+    - entity: md-c-16020343
+      side: support
+      source: mdcris
+    contributions: []
+  Question 3:
+    committees:
+    - entity: md-c-16020343
+      side: support
+      source: mdcris
+    - entity: md-c-16020303
+      side: support
+      raised_usd: 5289576.3
+      source: mdcris
+    - entity: md-c-16020315
+      side: oppose
+      raised_usd: 346915.0
+      source: mdcris
+    - entity: md-c-truth-for-maryland-pac
+      side: oppose
+      source: mdcris
+    contributions:
+    - from: o-moore-miller-for-maryland-slate
+      to: md-c-16020303
+      amount_usd: 1695960.51
+      source: mdcris
+    - from: o-dga-action-pac
+      to: md-c-16020303
+      amount_usd: 800000.0
+      source: mdcris
+    - from: o-dga-action
+      to: md-c-16020303
+      amount_usd: 550000.0
+      source: mdcris
+    - from: o-democracy-pac
+      to: md-c-16020303
+      amount_usd: 500000.0
+      source: mdcris
+    - from: o-afscme-working-families-fund
+      to: md-c-16020303
+      amount_usd: 250000.0
+      source: mdcris
+    - from: md-p-martinez-yolanda
+      to: md-c-16020303
+      amount_usd: 200000.0
+      source: mdcris
+    - from: o-ameripac-future
+      to: md-c-16020303
+      amount_usd: 150000.0
+      source: mdcris
+    - from: o-american-federation-of-teachers-afl-cio
+      to: md-c-16020303
+      amount_usd: 100000.0
+      source: mdcris
+    - from: md-p-efroymson-debra
+      to: md-c-16020303
+      amount_usd: 100000.0
+      source: mdcris
+    - from: o-mid-atlantic-laborers-political-education-fund
+      to: md-c-16020303
+      amount_usd: 100000.0
+      source: mdcris
+    - from: md-p-weiman-amanda
+      to: md-c-16020303
+      amount_usd: 100000.0
+      source: mdcris
+    - from: md-p-foster-lauren
+      to: md-c-16020303
+      amount_usd: 90000.0
+      source: mdcris
+    - from: o-jeffries-for-congress
+      to: md-c-16020303
+      amount_usd: 50000.0
+      source: mdcris
+    - from: md-p-mosberger-tang-ning
+      to: md-c-16020303
+      amount_usd: 50000.0
+      source: mdcris
+    - from: md-p-nunez-fabian
+      to: md-c-16020303
+      amount_usd: 50000.0
+      source: mdcris
+    - from: o-seiu
+      to: md-c-16020303
+      amount_usd: 50000.0
+      source: mdcris
+    - from: o-national-democratic-redistricting-pac
+      to: md-c-16020303
+      amount_usd: 49488.44
+      source: mdcris
+    - from: md-p-patel-ashish
+      to: md-c-16020303
+      amount_usd: 38000.0
+      source: mdcris
+    - from: o-pena-melnyk-joseline-friends-of
+      to: md-c-16020303
+      amount_usd: 30000.0
+      source: mdcris
+    - from: o-1199-seiu-uhwe-new-york-state-paf
+      to: md-c-16020303
+      amount_usd: 25000.0
+      source: mdcris
+    - from: md-p-brackpool-keith
+      to: md-c-16020303
+      amount_usd: 25000.0
+      source: mdcris
+    - from: md-p-ehrenfest-steinglass-david
+      to: md-c-16020303
+      amount_usd: 25000.0
+      source: mdcris
+    - from: md-p-gates-rory
+      to: md-c-16020303
+      amount_usd: 25000.0
+      source: mdcris
+    - from: md-p-gelman-susan
+      to: md-c-16020303
+      amount_usd: 25000.0
+      source: mdcris
+    - from: md-p-matzzie-thomas
+      to: md-c-16020303
+      amount_usd: 25000.0
+      source: mdcris
+    - from: o-seiu-local-32bj
+      to: md-c-16020303
+      amount_usd: 25000.0
+      source: mdcris
+    - from: o-veterans-services-corporation
+      to: md-c-16020303
+      amount_usd: 25000.0
+      source: mdcris
+    - from: o-april-mcclain-delaney-for-congress
+      to: md-c-16020303
+      amount_usd: 20000.0
+      source: mdcris
+    - from: o-democrats-fight-back-pac
+      to: md-c-16020303
+      amount_usd: 20000.0
+      source: mdcris
+    - from: md-p-dicarlo-dana
+      to: md-c-16020303
+      amount_usd: 20000.0
+      source: mdcris
+    - from: o-democracy-summer-leadership-pac
+      to: md-c-16020303
+      amount_usd: 15000.0
+      source: mdcris
+    - from: md-p-floyd-aric
+      to: md-c-16020303
+      amount_usd: 10000.0
+      source: mdcris
+    - from: md-p-joseph-mark
+      to: md-c-16020303
+      amount_usd: 10000.0
+      source: mdcris
+    - from: md-p-snell-peter
+      to: md-c-16020303
+      amount_usd: 10000.0
+      source: mdcris
+    - from: md-p-hunt-scott-shannon
+      to: md-c-16020303
+      amount_usd: 6000.0
+      source: mdcris
+    - from: o-montgomery-co-career-firefighters-assn-local-1664-pac
+      to: md-c-16020303
+      amount_usd: 6000.0
+      source: mdcris
+    - from: o-moore-wes-for-maryland
+      to: md-c-16020303
+      amount_usd: 3041.62
+      source: mdcris
+    - from: o-harry-dunn-s-democratic-defenders
+      to: md-c-16020303
+      amount_usd: 2500.0
+      source: mdcris
+    - from: md-p-hall-dwayne
+      to: md-c-16020303
+      amount_usd: 2000.0
+      source: mdcris
+    - from: o-stand-up-america
+      to: md-c-16020303
+      amount_usd: 1034.73
+      source: mdcris
+    - from: o-jones-julian-citizens-for
+      to: md-c-16020303
+      amount_usd: 1000.0
+      source: mdcris
+    - from: o-pittman-law-group
+      to: md-c-16020303
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-leblanc-patricia
+      to: md-c-16020303
+      amount_usd: 500.0
+      source: mdcris
+    - from: md-p-saucier-mckinley
+      to: md-c-16020303
+      amount_usd: 500.0
+      source: mdcris
+    - from: md-p-waite-sam
+      to: md-c-16020303
+      amount_usd: 350.0
+      source: mdcris
+    - from: md-p-brown-robert
+      to: md-c-16020303
+      amount_usd: 250.0
+      source: mdcris
+    - from: md-p-chesley-claudia
+      to: md-c-16020303
+      amount_usd: 250.0
+      source: mdcris
+    - from: md-p-buhler-lynn
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-dixon-spencer
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-e-evans-gerard
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-earley-keith
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-edwards-douglas
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-fort-peter
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-hall-pamela
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-kaufman-aaron
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-lasher-patricia
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-lorch-anna
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-meyerhoff-john
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-reed-vincent
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-ridley-emmett
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-tchantchou-flaubert
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-winston-p
+      to: md-c-16020303
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-berner-keith
+      to: md-c-16020303
+      amount_usd: 90.0
+      source: mdcris
+    - from: md-p-easley-mary
+      to: md-c-16020303
+      amount_usd: 75.0
+      source: mdcris
+    - from: md-p-ellick-karen
+      to: md-c-16020303
+      amount_usd: 75.0
+      source: mdcris
+    - from: md-p-farran-diane
+      to: md-c-16020303
+      amount_usd: 60.0
+      source: mdcris
+    - from: md-p-anderson-darryl
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-beasley-roy
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-braveboy-norma
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-byrnes-james
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-cojocari-gladys
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-difolco-stephen
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-dunmoodie-heather
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-elliot-elisa
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-emling-elaine
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-green-grenda
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-hall-ester
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-johnson-helen
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-kirby-deborah
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-kissinger-robert
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-marshall-judy
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-mitchell-barbara
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-morris-marcia
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-nelson-melissa
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-nwankwo-adiele
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-richardson-lynette
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-ritter-loretta
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-robinson-leland
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-siewert-margaret
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-smith-harry
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-sternheimer-steve
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-walton-flavia
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-whiting-clara
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-winik-sylvia
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-withrow-mitzi
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-woodward-charles
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-wright-michele
+      to: md-c-16020303
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-asafo-agyei-kwame
+      to: md-c-16020303
+      amount_usd: 45.0
+      source: mdcris
+    - from: md-p-joray-evelyn
+      to: md-c-16020303
+      amount_usd: 45.0
+      source: mdcris
+    - from: md-p-chapin-margaret
+      to: md-c-16020303
+      amount_usd: 40.0
+      source: mdcris
+    - from: md-p-kaiser-helen
+      to: md-c-16020303
+      amount_usd: 36.0
+      source: mdcris
+    - from: md-p-duncan-kenneth
+      to: md-c-16020303
+      amount_usd: 35.0
+      source: mdcris
+    - from: md-p-alderson-george
+      to: md-c-16020303
+      amount_usd: 32.5
+      source: mdcris
+    - from: md-p-blacker-nancy
+      to: md-c-16020303
+      amount_usd: 30.0
+      source: mdcris
+    - from: md-p-caivano-joan
+      to: md-c-16020303
+      amount_usd: 30.0
+      source: mdcris
+    - from: md-p-jones-deborah
+      to: md-c-16020303
+      amount_usd: 30.0
+      source: mdcris
+    - from: md-p-orlicki-jean
+      to: md-c-16020303
+      amount_usd: 30.0
+      source: mdcris
+    - from: md-p-poole-eugene
+      to: md-c-16020303
+      amount_usd: 30.0
+      source: mdcris
+    - from: md-p-addy-rosemary
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-benton-valerie
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-berkenbilt-naomi
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-bramble-jennifer
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-brooks-barbara
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-burrows-karen
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-carr-william
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-cook-katherine
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-cooks-albert
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-crandell-kenneth
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-dalton-jacqueline
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-daniel-james
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-davis-jeffrey
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-dupuy-ellen
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-eisenstein-david
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-elliott-suzie
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-gales-ernestine
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-garcia-marilyn
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-gay-maria
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-gooding-frederic-iii
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-hettchen-william
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-hilliard-gloria
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-homer-elizabeth
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-ikonne-victor
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-johnson-james
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-johnson-michael
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-jones-sylvester
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-marshall-ranette
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-mccrimmon-vena
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-mcdonald-rashida
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-merritt-clevette
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-mitchell-carolyn
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-munroe-kecia
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-murphy-martha
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-okonmah-delores
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-paige-tonya
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-parham-lawrence
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-peregoy-alan
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-philllips-caswell-piper
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-pickar-catherine
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-rector-chad
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-robertson-jacquelyn
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-rosenberg-martin
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-rutherford-eustace
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-singleton-tara
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-smith-rhonda
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-thayer-kramers-susanne
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-vazirani-jyotika
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-weaver-juanita
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-wells-kendra
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-wray-eugenia
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-yarbrough-byron
+      to: md-c-16020303
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-barnes-celeste
+      to: md-c-16020303
+      amount_usd: 20.0
+      source: mdcris
+    - from: md-p-gellert-christine
+      to: md-c-16020303
+      amount_usd: 20.0
+      source: mdcris
+    - from: md-p-gilmore-regina
+      to: md-c-16020303
+      amount_usd: 20.0
+      source: mdcris
+    - from: md-p-hoffman-claire
+      to: md-c-16020303
+      amount_usd: 20.0
+      source: mdcris
+    - from: md-p-lollar-edward
+      to: md-c-16020303
+      amount_usd: 20.0
+      source: mdcris
+    - from: md-p-mbye-isatou
+      to: md-c-16020303
+      amount_usd: 20.0
+      source: mdcris
+    - from: md-p-wilson-bill
+      to: md-c-16020303
+      amount_usd: 20.0
+      source: mdcris
+    - from: md-p-travis-karen
+      to: md-c-16020303
+      amount_usd: 18.0
+      source: mdcris
+    - from: md-p-bolling-lillian
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-burkart-mary-kay
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-cooke-kevin
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-duggan-arthur
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-grant-nuria
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-insley-gloria
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-knight-winston
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-la-point-eric
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-powell-ernest-jr
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-shabow-meg
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-smalley-sara
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-stahl-rick
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-thomason-ron
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-watson-reginald
+      to: md-c-16020303
+      amount_usd: 15.0
+      source: mdcris
+    - from: md-p-sandidge-charlean
+      to: md-c-16020303
+      amount_usd: 13.0
+      source: mdcris
+    - from: md-p-selkirk-william
+      to: md-c-16020303
+      amount_usd: 13.0
+      source: mdcris
+    - from: md-p-stewart-audrey
+      to: md-c-16020303
+      amount_usd: 13.0
+      source: mdcris
+    - from: md-p-lankford-howell
+      to: md-c-16020303
+      amount_usd: 12.5
+      source: mdcris
+    - from: md-p-livingston-pam
+      to: md-c-16020303
+      amount_usd: 12.5
+      source: mdcris
+    - from: md-p-schramke-corine
+      to: md-c-16020303
+      amount_usd: 12.5
+      source: mdcris
+    - from: md-p-stokes-sharon
+      to: md-c-16020303
+      amount_usd: 12.5
+      source: mdcris
+    - from: md-p-teichroew-jean
+      to: md-c-16020303
+      amount_usd: 12.5
+      source: mdcris
+    - from: md-p-thompson-j-michael
+      to: md-c-16020303
+      amount_usd: 12.5
+      source: mdcris
+    - from: md-p-blaha-susan
+      to: md-c-16020303
+      amount_usd: 12.0
+      source: mdcris
+    - from: md-p-dixon-arrington
+      to: md-c-16020303
+      amount_usd: 11.0
+      source: mdcris
+    - from: md-p-adkinson-n-franklin
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-ali-nizam
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-anthony-regina
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-armstrong-mary
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-auerbach-alvin
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-barry-sheila
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-baumgardner-brenda
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-benson-stephanie
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-bradley-m
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-butler-de-von
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-campbell-workeman-iris
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-cernosek-marianne
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-christian-letha
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-cushing-ann-marie
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-dammons-iya
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-diener-lauren
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-everett-sandra
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-faison-charles
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-gee-flora
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-goldstein-jerry
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-grecco-mary-ellen
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-grudzinskas-julie
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-hill-aston-tessa
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-holmberg-beth
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-howard-alycia
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-hudson-frank
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-irick-george
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-jackson-garry
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-james-lori
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-johnson-loretta
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-katz-kimberly
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-kronser-lori
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-kushner-susan
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-kweme-cooper
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-lafranque-adele
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-levay-patricia
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-lockwood-sean
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-love-betty
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-lynch-mary
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-mahy-tyler
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-mayo-lydia
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-miller-lindsey
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-milstien-julie
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-minor-gloria
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-moore-angeline
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-moore-annellen
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-moten-gerri
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-osborne-mildred
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-parker-george
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-parkinson-theresa
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-payne-lida
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-perez-erika
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-polochick-edward
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-pugh-catherine
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-ragsdale-alexandra
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-richardson-deborah
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-ridley-marilyn
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-rossi-erika
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-sanford-gaynell
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-sheridan-nick
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-siotka-loretta
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-skinner-michelle
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-slade-joyce
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-slyomm-eleni
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-smith-candace
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-smythe-robert
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-thompson-essie
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-tidgewell-mark
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-tourville-bethany
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-vickery-mary
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-vincent-mary
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-watson-yvonne
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-weinberg-david
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-welzant-julia
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-wheeler-bullock-ann
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-wingate-diedra
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-zirkin-stephanie
+      to: md-c-16020303
+      amount_usd: 10.0
+      source: mdcris
+    - from: md-p-grossman-susan
+      to: md-c-16020303
+      amount_usd: 9.0
+      source: mdcris
+    - from: md-p-wells-renee
+      to: md-c-16020303
+      amount_usd: 8.0
+      source: mdcris
+    - from: md-p-balfour-patsy
+      to: md-c-16020303
+      amount_usd: 7.5
+      source: mdcris
+    - from: md-p-fuhrbach-patricia
+      to: md-c-16020303
+      amount_usd: 7.5
+      source: mdcris
+    - from: md-p-klarl-marjorie
+      to: md-c-16020303
+      amount_usd: 7.5
+      source: mdcris
+    - from: md-p-shambarger-peter
+      to: md-c-16020303
+      amount_usd: 7.5
+      source: mdcris
+    - from: md-p-thomeczek-frank
+      to: md-c-16020303
+      amount_usd: 7.5
+      source: mdcris
+    - from: md-p-weeks-dolores
+      to: md-c-16020303
+      amount_usd: 7.5
+      source: mdcris
+    - from: md-p-white-linda
+      to: md-c-16020303
+      amount_usd: 7.5
+      source: mdcris
+    - from: md-p-voeltner-glenn
+      to: md-c-16020303
+      amount_usd: 6.5
+      source: mdcris
+    - from: md-p-akinola-olumuyiwa
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-alleyne-asia
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-barnes-redmond
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-belz-kathy
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-beverley-cassandra
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-bowers-mary-lou
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-brecht-kristine
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-calloway-mary
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-carbone-brown-arlene
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-cataldo-rose-alma
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-clark-janice
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-coulter-linda
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-daniels-annie
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-demarco-shalene
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-duren-doris
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-early-boyd
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-eisenberg-bonnie
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-fox-harold
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-francaviglia-joseph
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-gabor-barbara
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-gates-vanessa
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-gill-brion
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-godfrey-angela
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-griffin-ernest
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-hart-r
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-henderson-lisa
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-hightower-mamie
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-hilliard-pauline
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-holt-alex
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-jackson-lachonia
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-jarrett-jonathan
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-jefferson-porter
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-jeffries-alice
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-johnson-barbara
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-johnson-shelley
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-long-tedra
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-madlock-jerome
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-mofor-nicole
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-moody-trena
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-oniovosa-sammuel
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-poole-judy
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-powell-alice
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-sheehan-michele
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-shields-janet
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-stewart-stacy
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-thurman-janine
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-toureille-diane
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-westermann-george
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-whitby-linda
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-white-gregory
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-wiggins-katrina
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-wigglesworth-sharon
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-williams-green-judy
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-youngk-anna
+      to: md-c-16020303
+      amount_usd: 5.0
+      source: mdcris
+    - from: md-p-marshall-karon
+      to: md-c-16020303
+      amount_usd: 4.0
+      source: mdcris
+    - from: md-p-cooper-michelle
+      to: md-c-16020303
+      amount_usd: 3.0
+      source: mdcris
+    - from: md-p-cunegin-fredricia
+      to: md-c-16020303
+      amount_usd: 3.0
+      source: mdcris
+    - from: md-p-degrezia-mary
+      to: md-c-16020303
+      amount_usd: 3.0
+      source: mdcris
+    - from: md-p-kapur-veena
+      to: md-c-16020303
+      amount_usd: 3.0
+      source: mdcris
+    - from: md-p-meister-deborah
+      to: md-c-16020303
+      amount_usd: 3.0
+      source: mdcris
+    - from: md-p-walker-delores
+      to: md-c-16020303
+      amount_usd: 3.0
+      source: mdcris
+    - from: md-p-harrison-walter
+      to: md-c-16020303
+      amount_usd: 2.5
+      source: mdcris
+    - from: md-p-johnson-freddie
+      to: md-c-16020303
+      amount_usd: 2.5
+      source: mdcris
+    - from: md-p-miller-barbara
+      to: md-c-16020303
+      amount_usd: 2.5
+      source: mdcris
+    - from: md-p-o-malley-kathy
+      to: md-c-16020303
+      amount_usd: 2.5
+      source: mdcris
+    - from: md-p-southard-carol
+      to: md-c-16020303
+      amount_usd: 2.5
+      source: mdcris
+    - from: md-p-weiss-deborah
+      to: md-c-16020303
+      amount_usd: 2.5
+      source: mdcris
+    - from: md-p-milio-raphael
+      to: md-c-16020303
+      amount_usd: 2.0
+      source: mdcris
+    - from: md-p-warner-marlee
+      to: md-c-16020303
+      amount_usd: 2.0
+      source: mdcris
+    - from: md-p-russell-dempsey-gay
+      to: md-c-16020303
+      amount_usd: 1.5
+      source: mdcris
+    - from: md-p-bogat-albert
+      to: md-c-16020303
+      amount_usd: 1.0
+      source: mdcris
+    - from: md-p-brown-priscilla
+      to: md-c-16020303
+      amount_usd: 1.0
+      source: mdcris
+    - from: md-p-chatfield-peter
+      to: md-c-16020303
+      amount_usd: 1.0
+      source: mdcris
+    - from: md-p-lewis-linda
+      to: md-c-16020303
+      amount_usd: 1.0
+      source: mdcris
+    - from: md-p-luetkemeyer-john
+      to: md-c-16020315
+      amount_usd: 50000.0
+      source: mdcris
+    - from: md-p-st-john-edward
+      to: md-c-16020315
+      amount_usd: 50000.0
+      source: mdcris
+    - from: md-p-dorsey-scott
+      to: md-c-16020315
+      amount_usd: 35000.0
+      source: mdcris
+    - from: o-american-society-of-anesthesiologists-pac-asa-pac
+      to: md-c-16020315
+      amount_usd: 25000.0
+      source: mdcris
+    - from: md-p-merritt-robb
+      to: md-c-16020315
+      amount_usd: 25000.0
+      source: mdcris
+    - from: md-p-topper-joseph
+      to: md-c-16020315
+      amount_usd: 25000.0
+      source: mdcris
+    - from: md-p-altschuler-randolph
+      to: md-c-16020315
+      amount_usd: 20000.0
+      source: mdcris
+    - from: md-p-gaines-w-lee
+      to: md-c-16020315
+      amount_usd: 20000.0
+      source: mdcris
+    - from: o-freedom-caucus-fund
+      to: md-c-16020315
+      amount_usd: 10000.0
+      source: mdcris
+    - from: md-p-gossett-barry
+      to: md-c-16020315
+      amount_usd: 10000.0
+      source: mdcris
+    - from: md-p-griswold-benjamin
+      to: md-c-16020315
+      amount_usd: 10000.0
+      source: mdcris
+    - from: md-p-smith-frederick
+      to: md-c-16020315
+      amount_usd: 10000.0
+      source: mdcris
+    - from: o-fink-derek-citizens-to-elect
+      to: md-c-16020315
+      amount_usd: 6000.0
+      source: mdcris
+    - from: o-jennings-j-b-friends-of
+      to: md-c-16020315
+      amount_usd: 6000.0
+      source: mdcris
+    - from: o-ready-justin-friends-of
+      to: md-c-16020315
+      amount_usd: 6000.0
+      source: mdcris
+    - from: o-sunmed-growers
+      to: md-c-16020315
+      amount_usd: 5000.0
+      source: mdcris
+    - from: md-p-west-christopher
+      to: md-c-16020315
+      amount_usd: 5000.0
+      source: mdcris
+    - from: md-p-bray-andrew
+      to: md-c-16020315
+      amount_usd: 2500.0
+      source: mdcris
+    - from: md-p-hogan-ilona-m
+      to: md-c-16020315
+      amount_usd: 2500.0
+      source: mdcris
+    - from: md-p-parker-mitchell
+      to: md-c-16020315
+      amount_usd: 2500.0
+      source: mdcris
+    - from: md-p-clark-charles
+      to: md-c-16020315
+      amount_usd: 2000.0
+      source: mdcris
+    - from: md-p-bowen-howard
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-bowman-donald
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-brock-sandy
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-baur-gregory
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-collins-carville
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-epstein-michael
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-gill-gary
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-holzapfel-cynthia
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-jacobs-ruth
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-madden-martin-g
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-malone-dennis
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-neall-robert
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-pascal-colin
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-rauda-alexander
+      to: md-c-16020315
+      amount_usd: 1000.0
+      source: mdcris
+    - from: md-p-o-neill-joseph
+      to: md-c-16020315
+      amount_usd: 500.0
+      source: mdcris
+    - from: md-p-tucker-barrett
+      to: md-c-16020315
+      amount_usd: 350.0
+      source: mdcris
+    - from: md-p-helm-robert
+      to: md-c-16020315
+      amount_usd: 250.0
+      source: mdcris
+    - from: md-p-jacobson-steven
+      to: md-c-16020315
+      amount_usd: 250.0
+      source: mdcris
+    - from: md-p-shapiro-stephen
+      to: md-c-16020315
+      amount_usd: 200.0
+      source: mdcris
+    - from: md-p-owens-chris
+      to: md-c-16020315
+      amount_usd: 150.0
+      source: mdcris
+    - from: md-p-braden-donald
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-carlstrom-jr-robert
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-dipietro-joseph
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-finan-jean
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-fuchs-kurt
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-harrison-richard
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-huppert-kurt
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-lubell-paul
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-lehmann-richard
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-lewis-elliot
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-miller-craig
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-peric-sinisa
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-petry-susan
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-redmer-alfred
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-sullivan-mark
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-szymczak-raymond
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-simon-victor
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-somerville-william
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-woodward-donald
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-ziglar-james
+      to: md-c-16020315
+      amount_usd: 100.0
+      source: mdcris
+    - from: md-p-canton-susie
+      to: md-c-16020315
+      amount_usd: 75.0
+      source: mdcris
+    - from: md-p-hincke-bob
+      to: md-c-16020315
+      amount_usd: 75.0
+      source: mdcris
+    - from: md-p-sharpless-bradford
+      to: md-c-16020315
+      amount_usd: 75.0
+      source: mdcris
+    - from: md-p-berlinrut-richard
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-cason-jen
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-coffey-james
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-e-weimer-jr-theron
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-frank-anthony
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-guess-lori
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-hicks-dolores
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-haas-linda
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-irwin-jay
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-johnson-george
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-kilroy-george
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-lacour-greg
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-lechlider-doug
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-mitchell-william
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-miclean-robert
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-quinn-robert
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-radford-william
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-sayler-ric
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-sikora-christina
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-walbert-janet
+      to: md-c-16020315
+      amount_usd: 50.0
+      source: mdcris
+    - from: md-p-breeden-karen
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-davy-bryan
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-files-jon
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-fador-vicki
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-griswold-david
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-harmon-marianne
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-langford-calvin
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-langford-calvin-2
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-levett-linda
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-like-laura
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-macglashan-carolyn
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-rohrer-amy
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-schaefer-jerome
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-scuffins-cathy
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-whieldon-charles
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-werner-james
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-whieldon-charles-2
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-wienecke-lou
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-wollein-karl-r
+      to: md-c-16020315
+      amount_usd: 25.0
+      source: mdcris
+    - from: md-p-rabel-sandra
+      to: md-c-16020315
+      amount_usd: 15.0
+      source: mdcris

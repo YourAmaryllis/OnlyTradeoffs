@@ -1,10 +1,67 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Constitutional Amendment - Require Photo ID for Voting:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# The statement of organization for NC By The People names all three November 3, 2026 referendums and marks Oppose.
+# The filing does not allocate receipts by referendum, so the committee is listed on each measure with no raised amount and no itemized gifts.
+# CARE IN ACTION INC independent-expenditure reports oppose the property-tax levy limit and the income-tax rate cap. Those reports do not allocate receipts by referendum.
+# DOWN HOME NORTH CAROLINA independent-expenditure reports oppose HB1089 PROPERTY TAX LEVY LIMIT and SB1080 LOWER TAXES FOR ALL NC as ballot measures. Receipts are not allocated by measure.
+# The November 2-3, 2026 DOWN HOME NC report uses the same Greensboro post-office box and names the same two ballot measures.
+# CAROLINA LEADERSHIP COALITION, INC. supports the NC Property Tax Levy Limit Amendment. The third-quarter report lists no receipts.
+# CAROLINA FEDERATION independent-expenditure rows mark both Support and Oppose on the named referendums, so that filer is not assigned a side.
+# The 2026 pre-referendum committees Citizens Supporting Raleigh, Friends of Wake County, Coalition for a Better 2050, Vote Yes for Bonds Committee, and Wake Tech Forward do not name these three statewide amendments on the filings reviewed.
+# Citizens Supporting Raleigh's April 15, 2026 statement names the November 3, 2026 referendum as TBD and does not mark Support or Oppose.
+# NC VOTER ID 2026 reports list accounting expenses and do not name a referendum.
+# Committee names are the names on the official filing.
+as_of: '2026-12-28'
+sources:
+  ncsbe:
+    title: North Carolina State Board of Elections statement of organization, NC By The People, document
+      340937
+    url: https://cf.ncsbe.gov/CFOrgLkup/ViewDocumentImage/?DID=340937
+    fetched_at: '2026-12-24'
+  care:
+    title: North Carolina State Board of Elections independent-expenditure report, CARE IN ACTION INC, third quarter 2026
+    url: https://cf.ncsbe.gov/CFOrgLkup/ReportDetail?RID=234792&TP=ALL
+    fetched_at: '2026-12-28'
+  downhome:
+    title: North Carolina State Board of Elections independent-expenditure report, DOWN HOME NORTH CAROLINA, third quarter 2026
+    url: https://cf.ncsbe.gov/CFOrgLkup/ReportDetail?RID=234084&TP=ALL
+    fetched_at: '2026-12-28'
+  leadership:
+    title: North Carolina State Board of Elections independent-expenditure report, CAROLINA LEADERSHIP COALITION, INC., third quarter 2026
+    url: https://cf.ncsbe.gov/CFOrgLkup/ReportDetail?RID=234798&TP=ALL
+    fetched_at: '2026-12-28'
+measures:
+  Constitutional Amendment - Require Photo ID for Voting:
+    committees:
+    - entity: nc-c-nc-by-the-people
+      side: oppose
+      source: ncsbe
+    contributions: []
+  Constitutional Amendment - Maximum Income Tax Rate of 3.5%:
+    committees:
+    - entity: nc-c-nc-by-the-people
+      side: oppose
+      source: ncsbe
+    - entity: nc-c-care-in-action
+      side: oppose
+      source: care
+    - entity: nc-c-down-home-north-carolina
+      side: oppose
+      source: downhome
+    contributions: []
+  Constitutional Amendment - Property Tax Levy Limit:
+    committees:
+    - entity: nc-c-nc-by-the-people
+      side: oppose
+      source: ncsbe
+    - entity: nc-c-care-in-action
+      side: oppose
+      source: care
+    - entity: nc-c-down-home-north-carolina
+      side: oppose
+      source: downhome
+    - entity: nc-c-carolina-leadership-coalition
+      side: support
+      source: leadership
+    contributions: []

@@ -1,10 +1,280 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Amendment 3:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Missouri Ethics Commission ballot-measure committee search for the November 3, 2026 election, committee statements, and continuing-committee ballot-measure expenditures were read on 2026-12-29.
+# A campaign committee is listed when its statement names the November measure, House Joint Resolution No. 73, initiative petition 2026-106, the House Bill No. 1 referendum, or Proposition A, and a side.
+# The Secretary of State certified Amendment 3 as HCS HJR 73, Amendment 6 as the initiative petition whose certified title matches petition 2026-106, and Proposition A as the referendum on House Bill No. 1 (2025 Second Extraordinary Session).
+# A continuing committee is listed when a 2026 expenditure row for the November 3, 2026 election names that measure and one side. A ballot-measure expenditure is not a raised amount, so no raised amount is written.
+# Protect Freedom and Democracy names Amendment 3, Amendment 6, and the HB1 veto referendum, so it is listed without a raised amount and without gifts.
+# Freedom Principle MO Missouri First PAC expenditure rows mark Amendment 6 both Support and Oppose, so that committee is not assigned a side on Amendment 6. Its Amendment 3 rows mark Support only.
+# Missourians for Fair Governance opposes HJR3. The Secretary of State lists HCS HJR 3 as August Amendment 4, not a November measure.
+# HALL FOR SHERIFF COMMITTEE names Amendment 8 in the subject line and describes the Mississippi County sheriff race. It is not assigned.
+# Respect Missouri Voters PAC expenditure rows name Respect Missouri Voters and do not name Amendment 6 or petition 2026-106. Johnson County Republican Women expenditure rows name information on Amendments 3, 6, 7, 8 and Prop. A and do not name a side for one measure. Laborers Union Local #110 has a row that names People Not Politicians rather than Proposition A. Those rows are not assigned.
+# Missouri Students for Life Action names 2024 abortion ballot questions and is not assigned. Missouri Right to Education and UnPlug Musk list TBD and do not name a November measure number.
+# Committee statements and the expenditure search were read for raised totals only where a report printed a clear contribution total. Those report covers were not retrieved in this record, so raised amounts and gifts are omitted.
+as_of: '2026-12-29'
+sources:
+  mec:
+    title: Missouri Ethics Commission ballot-measure committee search, committee statements, and continuing-committee ballot-measure expenditures
+    url: https://mec.mo.gov/MEC/Campaign_Finance/CF12_BallotSearch.aspx
+    fetched_at: '2026-12-29'
+  mecxp:
+    title: Missouri Ethics Commission continuing-committee expenditures for ballot measures, November 3, 2026
+    url: https://mec.mo.gov/MEC/Campaign_Finance/CF_SearchPOCD4_B.aspx
+    fetched_at: '2026-12-29'
+measures:
+  Amendment 3:
+    committees:
+    - entity: mo-c-c253512
+      side: oppose
+      source: mec
+    - entity: mo-c-c253648
+      side: support
+      source: mec
+    - entity: mo-c-c264177
+      side: support
+      source: mec
+    - entity: mo-c-c264301
+      side: oppose
+      source: mec
+    - entity: mo-c-c264444
+      side: support
+      source: mec
+    - entity: mo-c-c000474
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c000579
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c000627
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c000628
+      side: support
+      source: mecxp
+    - entity: mo-c-c000854
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c101515
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c121057
+      side: support
+      source: mecxp
+    - entity: mo-c-c131094
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c161237
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c180271
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c190855
+      side: support
+      source: mecxp
+    - entity: mo-c-c191004
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c191028
+      side: support
+      source: mecxp
+    - entity: mo-c-c211690
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c222141
+      side: support
+      source: mecxp
+    - entity: mo-c-c232655
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c253446
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c253489
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c264265
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c264340
+      side: support
+      source: mecxp
+    contributions: []
+  Amendment 6:
+    committees:
+    - entity: mo-c-c253623
+      side: support
+      source: mec
+    - entity: mo-c-c264301
+      side: support
+      source: mec
+    - entity: mo-c-c264382
+      side: support
+      source: mec
+    - entity: mo-c-c000327
+      side: support
+      source: mecxp
+    - entity: mo-c-c000541
+      side: support
+      source: mecxp
+    - entity: mo-c-c000579
+      side: support
+      source: mecxp
+    - entity: mo-c-c000628
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c000719
+      side: support
+      source: mecxp
+    - entity: mo-c-c000854
+      side: support
+      source: mecxp
+    - entity: mo-c-c101515
+      side: support
+      source: mecxp
+    - entity: mo-c-c121057
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c121062
+      side: support
+      source: mecxp
+    - entity: mo-c-c161237
+      side: support
+      source: mecxp
+    - entity: mo-c-c180271
+      side: support
+      source: mecxp
+    - entity: mo-c-c180624
+      side: support
+      source: mecxp
+    - entity: mo-c-c180626
+      side: support
+      source: mecxp
+    - entity: mo-c-c211690
+      side: support
+      source: mecxp
+    - entity: mo-c-c222150
+      side: support
+      source: mecxp
+    - entity: mo-c-c232655
+      side: support
+      source: mecxp
+    - entity: mo-c-c243139
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c253396
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c253446
+      side: support
+      source: mecxp
+    - entity: mo-c-c253728
+      side: support
+      source: mecxp
+    - entity: mo-c-c264265
+      side: support
+      source: mecxp
+    - entity: mo-c-c264461
+      side: support
+      source: mecxp
+    contributions: []
+  Amendment 7:
+    committees:
+    - entity: mo-c-c000541
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c000579
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c000719
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c000854
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c101515
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c161237
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c180271
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c211690
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c232655
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c253446
+      side: oppose
+      source: mecxp
+    contributions: []
+  Amendment 8:
+    committees:
+    - entity: mo-c-c000579
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c000854
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c101515
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c161237
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c180271
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c211690
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c232655
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c253446
+      side: oppose
+      source: mecxp
+    contributions: []
+  Proposition A:
+    committees:
+    - entity: mo-c-c253606
+      side: oppose
+      source: mec
+    - entity: mo-c-c264301
+      side: oppose
+      source: mec
+    - entity: mo-c-c000541
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c000579
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c000719
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c000854
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c101515
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c161237
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c180271
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c211690
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c232655
+      side: oppose
+      source: mecxp
+    - entity: mo-c-c253446
+      side: oppose
+      source: mecxp
+    contributions: []

@@ -1,10 +1,30 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Constitutional Amendment 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# The PeachFile non-candidate committee download as of 2026-12-28 19:41 lists 511 committees, including 503 active and 8 terminated.
+# Committee types in that download are political action committees, independent committees, leadership committees, political parties, individual committees, and county or municipal ballot question committees.
+# No committee type is Constitutional Amendment or Statewide Referendum.
+# Ballot Question Name is blank on every committee row.
+# The ten county or municipal ballot question committees name local SPLOST, FLOST, school, or city questions, not Constitutional Amendment 1, Constitutional Amendment 2, or Constitutional Amendment 3.
+# First Amendment LLC is an independent committee. Its name is not a filing for a 2026 constitutional amendment.
+# The eight terminated committees are political action committees.
+# The PeachFile 2026 expenditure download includes independent expenditures. One independent expenditure names a ballot question: Sports Betting Alliance Independent Expenditure Only Committee supports HR 450 in the 2026 primary. HR 450 is not House Resolution No. 32, House Resolution No. 251, or House Resolution No. 1243.
+# The PeachFile independent-expenditure download as of 2026-12-28 19:35 lists 4,642 transaction rows. Candidate or measure titles, offices, purposes, and descriptions were searched for constitutional amendment, farmland, probate, 9-1-1, conservation use, and statewide referendum. No row names Constitutional Amendment 1, Constitutional Amendment 2, or Constitutional Amendment 3.
+# A Planned Parenthood Votes independent expenditure describes a ballot guide and does not name Constitutional Amendment 1, Constitutional Amendment 2, or Constitutional Amendment 3.
+# Constitutional Amendment 1, Constitutional Amendment 2, and Constitutional Amendment 3 were checked on 2026-12-28 and have no usable filing that names the amendment and a side.
+as_of: '2026-12-28'
+sources:
+  peachfile:
+    title: Georgia PeachFile non-candidate committee download, expenditure download, and independent-expenditure download
+    url: https://peachfile.ethics.ga.gov/public/cf/downloads
+    fetched_at: '2026-12-28'
+measures:
+  Constitutional Amendment 1:
+    committees: []
+    contributions: []
+  Constitutional Amendment 2:
+    committees: []
+    contributions: []
+  Constitutional Amendment 3:
+    committees: []
+    contributions: []

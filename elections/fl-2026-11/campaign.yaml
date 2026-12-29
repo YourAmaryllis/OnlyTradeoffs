@@ -1,10 +1,406 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Amendment No. 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Statements of organization filed in 2026 name the amendment and the side.
+# Vote Yes on 2 PC, Yes on 2 PC, and Yes on 2 each oppose Amendment 2 on the statement, despite the committee name.
+# Vote Yes on 3 supports Amendment 3 and other property-tax issues, so it is listed without a raised amount and without gifts.
+# Floridians for Shared Prosperity, Inc. opposes a property tax constitutional amendment and does not print an amendment number, so it is not assigned.
+# End Florida Property Tax has a 2026 contribution record, but no public statement of organization was retrieved, so it is not assigned.
+# Older committees whose names mention Amendment 2 or Amendment 3 were disbanded before 2026 and are not used.
+# Raised amounts and contributions are the Division of Elections contribution-query totals and rows.
+# Repeated gifts from the same contributor name are summed.
+# Amendment No. 1 was checked on 2026-12-28. Committee-name searches for Amendment 1,
+# Amendment No. 1, Budget Stabilization, Rainy Day, and Stabilization Fund returned no committee.
+# The contribution-total query for a committee name containing Amendment 1 returned no rows.
+# The 2025-2026 political-committee statement list and the 2025-2026 electioneering-communication
+# statement list were reviewed. Statements read for committees whose names could relate to a
+# 2026 amendment, including Florida Constitutional Amendment Network, Save Florida Farmers,
+# Lower Property Taxes Now, Lower Our Costs Now, Keep Decisions Local, American Property PAC -
+# Florida, Let Florida Vote II, Let Florida Vote III, Let Florida Vote IV, Pinellas Taxpayers for
+# Affordability, Preserve Florida PC, Taxpayers for Lower Taxes, The Bold Ballot Florida, and
+# Voters for Positive Change, do not name Amendment No. 1 or the budget stabilization fund.
+# Yes on 1- Save Our Homes NOW, Inc. is a closed committee. No usable filing names Amendment No. 1.
+# Save Florida Farmers supports Amendment No. 2 on the 2026-09-23 statement. Its contribution
+# total is $1,946,450.00. Florida Farmers contributed $100,000.00 to Save Florida Farmers; the
+# Florida Farmers statement does not name an amendment, so that committee is not listed.
+# Committee and donor names are the names on the official filing.
+as_of: '2026-12-28'
+sources:
+  soo:
+    title: Florida Division of Elections statements of organization for 2026 political committees
+    url: https://dos.elections.myflorida.com/campaign-docs/
+    fetched_at: '2026-12-28'
+  contrib:
+    title: Florida Division of Elections campaign finance contribution query
+    url: https://dos.elections.myflorida.com/campaign-finance/contributions/
+    fetched_at: '2026-12-28'
+measures:
+  Amendment No. 1:
+    committees: []
+    contributions: []
+  Amendment No. 2:
+    committees:
+    - entity: fl-c-93364
+      side: support
+      raised_usd: 1946450.0
+      source: contrib
+    - entity: fl-c-93336
+      side: oppose
+      source: soo
+    - entity: fl-c-93337
+      side: oppose
+      source: soo
+    - entity: fl-c-93338
+      side: oppose
+      source: soo
+    contributions:
+    - from: o-florida-courage
+      to: fl-c-93364
+      amount_usd: 567500.0
+      source: contrib
+    - from: o-florida-trust
+      to: fl-c-93364
+      amount_usd: 525000.0
+      source: contrib
+    - from: o-florida-farm-bureau-federation
+      to: fl-c-93364
+      amount_usd: 500000.0
+      source: contrib
+    - from: o-the-american-promise-inc
+      to: fl-c-93364
+      amount_usd: 200000.0
+      source: contrib
+    - from: o-florida-farmers
+      to: fl-c-93364
+      amount_usd: 100000.0
+      source: contrib
+    - from: o-greater-florida-foundation
+      to: fl-c-93364
+      amount_usd: 53950.0
+      source: contrib
+  Amendment No. 3:
+    committees:
+    - entity: fl-c-93318
+      side: support
+      source: soo
+    - entity: fl-c-93273
+      side: oppose
+      raised_usd: 336000.0
+      source: contrib
+    - entity: fl-c-92021
+      side: oppose
+      raised_usd: 512930.93
+      source: contrib
+    - entity: fl-c-93307
+      side: oppose
+      raised_usd: 100.0
+      source: contrib
+    contributions:
+    - from: fl-p-our-democracy
+      to: fl-c-93273
+      amount_usd: 310000.0
+      source: contrib
+    - from: fl-p-badia-joseph
+      to: fl-c-93273
+      amount_usd: 25000.0
+      source: contrib
+    - from: o-our-democracy-pc
+      to: fl-c-93273
+      amount_usd: 1000.0
+      source: contrib
+    - from: o-stop-unfair-tax-shifts-today-inc
+      to: fl-c-92021
+      amount_usd: 280000.0
+      source: contrib
+    - from: o-florida-association-of-special-districts
+      to: fl-c-92021
+      amount_usd: 100000.0
+      source: contrib
+    - from: o-children-s-funding-accelerator-inc
+      to: fl-c-92021
+      amount_usd: 50000.0
+      source: contrib
+    - from: o-palm-beach-county-league-of-cities
+      to: fl-c-92021
+      amount_usd: 26108.0
+      source: contrib
+    - from: o-dean-ringers-morgan-and-lawton
+      to: fl-c-92021
+      amount_usd: 10000.0
+      source: contrib
+    - from: o-johnson-anselmo-murdoch-burke-piper-hochman-pa
+      to: fl-c-92021
+      amount_usd: 10000.0
+      source: contrib
+    - from: o-orlando-pac
+      to: fl-c-92021
+      amount_usd: 10000.0
+      source: contrib
+    - from: o-florida-chapter-of-american-public-works-association
+      to: fl-c-92021
+      amount_usd: 5000.0
+      source: contrib
+    - from: fl-p-friends-of-lee-constantine
+      to: fl-c-92021
+      amount_usd: 5000.0
+      source: contrib
+    - from: o-the-florida-recreation-and-park-association-inc
+      to: fl-c-92021
+      amount_usd: 5000.0
+      source: contrib
+    - from: fl-p-smoot-matthew
+      to: fl-c-92021
+      amount_usd: 1050.0
+      source: contrib
+    - from: fl-p-cohen-jeremy
+      to: fl-c-92021
+      amount_usd: 1000.0
+      source: contrib
+    - from: fl-p-harris-juliano-eliza
+      to: fl-c-92021
+      amount_usd: 1000.0
+      source: contrib
+    - from: fl-p-spearman-guy
+      to: fl-c-92021
+      amount_usd: 1000.0
+      source: contrib
+    - from: fl-p-tipton-lynn
+      to: fl-c-92021
+      amount_usd: 1000.0
+      source: contrib
+    - from: fl-p-burris-david
+      to: fl-c-92021
+      amount_usd: 521.15
+      source: contrib
+    - from: fl-p-glass-virginia
+      to: fl-c-92021
+      amount_usd: 521.15
+      source: contrib
+    - from: fl-p-marazzito-josh
+      to: fl-c-92021
+      amount_usd: 521.15
+      source: contrib
+    - from: fl-p-rising-susan
+      to: fl-c-92021
+      amount_usd: 521.15
+      source: contrib
+    - from: fl-p-tsi-video
+      to: fl-c-92021
+      amount_usd: 521.15
+      source: contrib
+    - from: fl-p-clemons-scott
+      to: fl-c-92021
+      amount_usd: 260.73
+      source: contrib
+    - from: fl-p-richards-elin
+      to: fl-c-92021
+      amount_usd: 260.73
+      source: contrib
+    - from: fl-p-tyrone-melissa
+      to: fl-c-92021
+      amount_usd: 260.73
+      source: contrib
+    - from: fl-p-mandler-jeffrey
+      to: fl-c-92021
+      amount_usd: 250.0
+      source: contrib
+    - from: fl-p-robert-brantley
+      to: fl-c-92021
+      amount_usd: 156.56
+      source: contrib
+    - from: fl-p-pagenkopf-kris
+      to: fl-c-92021
+      amount_usd: 104.8
+      source: contrib
+    - from: fl-p-gantt-james
+      to: fl-c-92021
+      amount_usd: 104.48
+      source: contrib
+    - from: fl-p-glynn-gerry
+      to: fl-c-92021
+      amount_usd: 104.48
+      source: contrib
+    - from: fl-p-goss-zaf
+      to: fl-c-92021
+      amount_usd: 104.48
+      source: contrib
+    - from: fl-p-hunter-edward
+      to: fl-c-92021
+      amount_usd: 104.48
+      source: contrib
+    - from: fl-p-kucenski-david
+      to: fl-c-92021
+      amount_usd: 104.48
+      source: contrib
+    - from: fl-p-macfall-kate
+      to: fl-c-92021
+      amount_usd: 104.48
+      source: contrib
+    - from: fl-p-mandley-francis
+      to: fl-c-92021
+      amount_usd: 104.48
+      source: contrib
+    - from: fl-p-nelson-arden-denny
+      to: fl-c-92021
+      amount_usd: 104.48
+      source: contrib
+    - from: fl-p-pardue-howard
+      to: fl-c-92021
+      amount_usd: 104.48
+      source: contrib
+    - from: fl-p-roberts-doug
+      to: fl-c-92021
+      amount_usd: 104.48
+      source: contrib
+    - from: fl-p-tipton-howard
+      to: fl-c-92021
+      amount_usd: 104.48
+      source: contrib
+    - from: fl-p-berkowitz-daniel
+      to: fl-c-92021
+      amount_usd: 100.0
+      source: contrib
+    - from: fl-p-cagnina-james
+      to: fl-c-92021
+      amount_usd: 100.0
+      source: contrib
+    - from: fl-p-flowers-rene
+      to: fl-c-92021
+      amount_usd: 100.0
+      source: contrib
+    - from: fl-p-roberts-douglas
+      to: fl-c-92021
+      amount_usd: 100.0
+      source: contrib
+    - from: fl-p-stratton-douglas
+      to: fl-c-92021
+      amount_usd: 100.0
+      source: contrib
+    - from: fl-p-tedtmann-diana
+      to: fl-c-92021
+      amount_usd: 100.0
+      source: contrib
+    - from: fl-p-montenegro-michael
+      to: fl-c-92021
+      amount_usd: 87.13
+      source: contrib
+    - from: o-3-degrees-florida
+      to: fl-c-92021
+      amount_usd: 52.4
+      source: contrib
+    - from: fl-p-davis-jed
+      to: fl-c-92021
+      amount_usd: 52.4
+      source: contrib
+    - from: fl-p-dumas-gloria
+      to: fl-c-92021
+      amount_usd: 52.4
+      source: contrib
+    - from: fl-p-johns-grace
+      to: fl-c-92021
+      amount_usd: 52.4
+      source: contrib
+    - from: fl-p-kaplan-annette
+      to: fl-c-92021
+      amount_usd: 52.4
+      source: contrib
+    - from: fl-p-meadows-taylor-david
+      to: fl-c-92021
+      amount_usd: 52.4
+      source: contrib
+    - from: fl-p-reed-hal
+      to: fl-c-92021
+      amount_usd: 52.4
+      source: contrib
+    - from: fl-p-reichman-ronald
+      to: fl-c-92021
+      amount_usd: 52.4
+      source: contrib
+    - from: fl-p-vogelgesang-denise
+      to: fl-c-92021
+      amount_usd: 52.4
+      source: contrib
+    - from: fl-p-waters-vicki
+      to: fl-c-92021
+      amount_usd: 52.4
+      source: contrib
+    - from: fl-p-williams-fredrica
+      to: fl-c-92021
+      amount_usd: 52.4
+      source: contrib
+    - from: fl-p-arlington-daniel
+      to: fl-c-92021
+      amount_usd: 50.0
+      source: contrib
+    - from: fl-p-bailey-paul
+      to: fl-c-92021
+      amount_usd: 50.0
+      source: contrib
+    - from: fl-p-brenner-joanne
+      to: fl-c-92021
+      amount_usd: 50.0
+      source: contrib
+    - from: fl-p-thompson-jean
+      to: fl-c-92021
+      amount_usd: 50.0
+      source: contrib
+    - from: fl-p-lander-janet
+      to: fl-c-92021
+      amount_usd: 26.35
+      source: contrib
+    - from: fl-p-lewis-paul
+      to: fl-c-92021
+      amount_usd: 26.35
+      source: contrib
+    - from: fl-p-madden-susan
+      to: fl-c-92021
+      amount_usd: 26.35
+      source: contrib
+    - from: fl-p-page-kevin
+      to: fl-c-92021
+      amount_usd: 26.35
+      source: contrib
+    - from: fl-p-phelps-leslie
+      to: fl-c-92021
+      amount_usd: 26.35
+      source: contrib
+    - from: fl-p-devine-neil
+      to: fl-c-92021
+      amount_usd: 25.0
+      source: contrib
+    - from: fl-p-borchers-cassandra
+      to: fl-c-92021
+      amount_usd: 21.15
+      source: contrib
+    - from: fl-p-denton-richard
+      to: fl-c-92021
+      amount_usd: 20.0
+      source: contrib
+    - from: fl-p-larkin-david
+      to: fl-c-92021
+      amount_usd: 10.73
+      source: contrib
+    - from: fl-p-licari-steven
+      to: fl-c-92021
+      amount_usd: 10.73
+      source: contrib
+    - from: fl-p-morgan-henry
+      to: fl-c-92021
+      amount_usd: 10.73
+      source: contrib
+    - from: fl-p-rodriguez-richard
+      to: fl-c-92021
+      amount_usd: 10.73
+      source: contrib
+    - from: fl-p-gavulic-alexander
+      to: fl-c-92021
+      amount_usd: 10.0
+      source: contrib
+    - from: fl-p-rushnak-jonathan
+      to: fl-c-92021
+      amount_usd: 10.0
+      source: contrib
+    - from: o-g4-consulting-group-inc
+      to: fl-c-93307
+      amount_usd: 100.0
+      source: contrib

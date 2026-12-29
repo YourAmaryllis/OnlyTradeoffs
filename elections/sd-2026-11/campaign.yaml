@@ -1,10 +1,179 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Constitutional Amendment I:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Statewide ballot-question committee statements and disclosure reports were read from the South Dakota Secretary of State campaign-finance filings.
+# No on I opposes Constitutional Amendment I. The pre-general report covers 2026-05-14 through 2026-10-15 and prints total income of $12,220.00. Itemized entity gifts are Community Catalyst Inc. $10,000.00 and Change Agents SD $2,000.00. Unitemized individual contributions of $220.00 are in the raised amount and are not listed as named funders.
+# L No opposes Constitutional Amendment L. The pre-general report covers 2026-05-14 through 2026-10-15 and prints total income of $2,208,520.00. Repeated gifts from the same filed name are summed. The Fairness Project gave $1,697,000.00. National Education Association gave $500,000.00. South Dakota Education Association gave $10,000.00. Change Agents of SD gave $1,500.00. Unitemized individual contributions of $20.00 are in the raised amount and are not listed. The same report lists donated staff time from American Cancer Society Cancer Action Network of $7,318.56. That in-kind amount is not in the printed total income, and it is listed as a contribution.
+# No on Amendment L opposes Amendment L. Its 2026 pre-primary report and termination report each print total income of $0.00.
+# Save our South Dakota Constitution supports passage of Amendment L. The first 2026 report prints total income of $47,458.80. The termination report filed 2026-12-03 prints total income of $73,200.00, including $66,000.00 previously reported on supplemental reports. Raised amount is the sum of those two report totals, $120,658.80. Supplemental gifts are listed from the supplemental reports, and the termination report's $66,000.00 other-income line is not listed again as a separate donor.
+# Dakotans for Health 2026 statements say the committee supports ballot measures that promote health and opposes ballot measures that endanger health. They do not name Constitutional Amendment I or Constitutional Amendment L. A 2021 statement refers to HJR 5003 and is not a 2026 filing for Amendment L.
+# South Dakotans for Fair Taxes opposes SB 245. Abolish Property Taxes SD, cannabis committees, Dairy Food Freedom Committee, Drawn Together South Dakota, Life Defense Fund, Protecting SD Kids, and other active ballot-question committees name measures that are not on this November ballot.
+# Vote Yes for Our Kids supports Ordinance 868. Vote "No" on Amendment F, Vote No on H, VoteNoSD, Vote Yes for a Strong South Dakota, and Yes on 29 Ballot Committee name 2024 measures.
+# Active and terminated ballot-question committee lists were read on 2026-12-28. Terminated committees include No on Amendment L and Save our South Dakota Constitution. No active or terminated ballot-question committee name is Constitutional Amendment J or Constitutional Amendment K.
+# The public communication-expenditure list contains 144 statements. Each statement was read. 2026 statements that name a November amendment are American Heart Association, American Cancer Society Cancer Action Network, and The Fairness Project.
+# American Heart Association communication expenditures describe get-out-the-vote texts for No on Amendment I. Those statements were made upon consultation with the No on I campaign. The organization is listed as opposing Constitutional Amendment I, with no raised amount, because the statements report communication spending rather than committee receipts.
+# American Cancer Society Cancer Action Network communication expenditures say No on I, vote no on Amendment I, No on L, and no votes on Amendment L. The organization is listed as opposing Constitutional Amendment I and Constitutional Amendment L, with no raised amount. Its donated staff time to L No remains a contribution to that committee.
+# The Fairness Project communication expenditures describe educational information about amendment L and do not state support or opposition, so those statements are not assigned a side. The Fairness Project gifts to L No are listed as contributions.
+# No communication expenditure names Constitutional Amendment J or Constitutional Amendment K.
+# Constitutional Amendment J and Constitutional Amendment K were checked on 2026-12-28 and have no usable filing.
+# Committee and donor names are the names on the official filing.
+as_of: '2026-12-28'
+sources:
+  sdcfr:
+    title: South Dakota Secretary of State campaign-finance committee filings and disclosure reports
+    url: https://sdcfr.sdsos.gov/
+    fetched_at: '2026-12-28'
+measures:
+  Constitutional Amendment I:
+    committees:
+    - entity: sd-c-no-on-i
+      side: oppose
+      raised_usd: 12220.0
+      source: sdcfr
+    - entity: sd-c-american-heart-association
+      side: oppose
+      source: sdcfr
+    - entity: sd-c-american-cancer-society-cancer-action-network
+      side: oppose
+      source: sdcfr
+    contributions:
+    - from: o-community-catalyst-inc
+      to: sd-c-no-on-i
+      amount_usd: 10000.0
+      source: sdcfr
+    - from: o-change-agents-sd
+      to: sd-c-no-on-i
+      amount_usd: 2000.0
+      source: sdcfr
+  Constitutional Amendment J:
+    committees: []
+    contributions: []
+  Constitutional Amendment K:
+    committees: []
+    contributions: []
+  Constitutional Amendment L:
+    committees:
+    - entity: sd-c-l-no
+      side: oppose
+      raised_usd: 2208520.0
+      source: sdcfr
+    - entity: sd-c-no-on-amendment-l
+      side: oppose
+      raised_usd: 0.0
+      source: sdcfr
+    - entity: sd-c-save-our-south-dakota-constitution
+      side: support
+      raised_usd: 120658.8
+      source: sdcfr
+    - entity: sd-c-american-cancer-society-cancer-action-network
+      side: oppose
+      source: sdcfr
+    contributions:
+    - from: o-the-fairness-project
+      to: sd-c-l-no
+      amount_usd: 1697000.0
+      source: sdcfr
+    - from: o-national-education-association
+      to: sd-c-l-no
+      amount_usd: 500000.0
+      source: sdcfr
+    - from: o-south-dakota-education-association
+      to: sd-c-l-no
+      amount_usd: 10000.0
+      source: sdcfr
+    - from: o-change-agents-of-sd
+      to: sd-c-l-no
+      amount_usd: 1500.0
+      source: sdcfr
+    - from: o-american-cancer-society-cancer-action-network
+      to: sd-c-l-no
+      amount_usd: 7318.56
+      source: sdcfr
+    - from: sd-p-kathy-sullivan
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 25000.0
+      source: sdcfr
+    - from: sd-p-jerald-a-berg
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 10648.8
+      source: sdcfr
+    - from: sd-p-donald-jacobs
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 1500.0
+      source: sdcfr
+    - from: sd-p-doug-bierschbach
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 1000.0
+      source: sdcfr
+    - from: sd-p-dwight-gutzmer
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 1000.0
+      source: sdcfr
+    - from: sd-p-emily-stiegelmeier
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 500.0
+      source: sdcfr
+    - from: sd-p-walter-bones
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 300.0
+      source: sdcfr
+    - from: o-south-dakotans-for-a-secure-constitution
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 2500.0
+      source: sdcfr
+    - from: o-sd-right-to-life-committee
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 5000.0
+      source: sdcfr
+    - from: sd-p-anthony-kayser
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 5000.0
+      source: sdcfr
+    - from: o-lincoln-county-republicans
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 6000.0
+      source: sdcfr
+    - from: o-heartland-values-pac
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 40000.0
+      source: sdcfr
+    - from: o-patriot-ripple-effect
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 1000.0
+      source: sdcfr
+    - from: o-patriot-pac
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 10000.0
+      source: sdcfr
+    - from: o-dakota-legacy-pac
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 1000.0
+      source: sdcfr
+    - from: sd-p-rob-broin
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 500.0
+      source: sdcfr
+    - from: sd-p-kathryn-thorson
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 1000.0
+      source: sdcfr
+    - from: sd-p-luann-reynolds
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 1000.0
+      source: sdcfr
+    - from: o-novstrop-for-house
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 500.0
+      source: sdcfr
+    - from: sd-p-leslie-heineman
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 200.0
+      source: sdcfr
+    - from: o-south-dakota-retailers
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 2000.0
+      source: sdcfr
+    - from: o-dusty-pac
+      to: sd-c-save-our-south-dakota-constitution
+      amount_usd: 5000.0
+      source: sdcfr

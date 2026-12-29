@@ -1,10 +1,93 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Initiative Measure 440:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Committee sides come from the Nebraska Accountability and Disclosure Commission organization pages.
+# TAX RELIEF NEBRASKA supports Initiative Measure 440 and Initiative Measure 441. SAVE NEBRASKA SPORTS opposes both. Those committees are listed on both measures without a raised amount and without allocated gifts.
+# The 2026 contribution extract includes a FANDUEL INC pledge of $1,162,500.00 and a later pledge payment of the same amount. The pledge row is not a second receipt.
+# FAIRNESS FOR GIRLS supports Initiative Measure 442. Raised amount is the sum of its 2026 contribution-extract rows, $3,252,242.94.
+# FAIRNESS FOR ALL opposes Initiative Measure 442. Raised amount is the net of its 2026 contribution-extract rows after amendment offsets, excluding one $516.49 in-kind row whose description says it was previously included, $124,160.88.
+# Other 2026 ballot-question committees name local questions, earlier measures, or initiatives that are not on this ballot, including CHOOSE LIFE NOW, PROTECT OUR RIGHTS, NMM, RESPECT NEBRASKA VOTERS, and GOOD GOVERNMENT LINCOLN PROJECT.
+# Proposed Amendment No. 1 was checked on 2026-12-28. The active and terminated ballot-question committee searches, and the ballot-question dropdown, list no committee for legislative terms, three consecutive terms, or Proposed Amendment No. 1. LINCOLN TERM LIMITS FOR CITY COUNCIL 2026 and LINCOLN MAYOR TERM LIMITS 2018 are local questions. GROW NEBRASKA supported LR283CA (2022) - CONSTITUTIONAL AMENDMENT NO. 1, a 2022 question.
+# The 2026 expenditure extract names Initiative Measures 440, 441, and 442 and does not name Proposed Amendment No. 1 or a legislative-term question. NEBRASKA BANKERS STATE POLITICAL ACTION COMMITTEE spent $1,136.36 on 2026-08-07 for "TERM LIMIT BALLOT INITIATIVE RESEARCH". That row names no side and no ballot issue, so it is not assigned.
+# No usable filing names Proposed Amendment No. 1.
+# Committee and donor names are the names on the official filing.
+as_of: '2026-12-28'
+sources:
+  nadc:
+    title: Nebraska Accountability and Disclosure Commission committee pages and 2026
+      contribution extract
+    url: https://nadc-e.nebraska.gov/PublicSite/Docs/BulkDataDownloads/2026_ContributionLoanExtract.csv.zip
+    fetched_at: '2026-12-28'
+measures:
+  Proposed Amendment No. 1:
+    committees: []
+    contributions: []
+  Initiative Measure 440:
+    committees:
+    - entity: ne-c-tax-relief-nebraska
+      side: support
+      source: nadc
+    - entity: ne-c-save-nebraska-sports
+      side: oppose
+      source: nadc
+    contributions: []
+  Initiative Measure 441:
+    committees:
+    - entity: ne-c-tax-relief-nebraska
+      side: support
+      source: nadc
+    - entity: ne-c-save-nebraska-sports
+      side: oppose
+      source: nadc
+    contributions: []
+  Initiative Measure 442:
+    committees:
+    - entity: ne-c-fairness-for-girls
+      side: support
+      source: nadc
+      raised_usd: 3252242.94
+    - entity: ne-c-fairness-for-all
+      side: oppose
+      source: nadc
+      raised_usd: 124160.88
+    contributions:
+    - from: o-restore-the-good-life-inc
+      to: ne-c-fairness-for-girls
+      amount_usd: 3250000.0
+      source: nadc
+    - from: o-nebraska-family-alliance
+      to: ne-c-fairness-for-girls
+      amount_usd: 2242.94
+      source: nadc
+    - from: o-second-house-collaborative
+      to: ne-c-fairness-for-all
+      amount_usd: 75275.3
+      source: nadc
+    - from: o-lead-the-change-fund
+      to: ne-c-fairness-for-all
+      amount_usd: 27800.0
+      source: nadc
+    - from: o-outnebraska-outlinc-inc-dba
+      to: ne-c-fairness-for-all
+      amount_usd: 13209.6
+      source: nadc
+    - from: o-nebraska-appleseed-action-fund
+      to: ne-c-fairness-for-all
+      amount_usd: 4928.17
+      source: nadc
+    - from: o-women-s-fund-of-omaha
+      to: ne-c-fairness-for-all
+      amount_usd: 1254.9
+      source: nadc
+    - from: o-nebraska-appleseed-center-for-law-in-the-public-interest
+      to: ne-c-fairness-for-all
+      amount_usd: 821.93
+      source: nadc
+    - from: o-aclu-nebraska
+      to: ne-c-fairness-for-all
+      amount_usd: 458.78
+      source: nadc
+    - from: o-nebraska-civic-engagement-table
+      to: ne-c-fairness-for-all
+      amount_usd: 412.2
+      source: nadc

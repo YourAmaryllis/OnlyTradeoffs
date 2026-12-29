@@ -1,10 +1,66 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Amendment 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# KEEP LOUISIANA AFFORDABLE reports LA-138195 and LA-138993 cover 2026-09-24 through 2026-12-04 and mark Support AMENDMENT 2 for the 11/3/2026 election.
+# Raised amount is the sum of contributions received on those two reports.
+# Schedule A-1 on both reports names the committee itself as the contributor, so no outside donor is recorded.
+# PROTECT LOUISIANA VALUES report LA-137303 marks Support CONSTITUTIONAL AMENDMENT 3 for 11/3/2026.
+# That committee's raised amount is omitted because the retrieved report covers only 2026-09-25 through 2026-10-14 and its schedule names the committee itself.
+# The filer page lists no later November 3, 2026 report. LA-138398 is election 12/12/2026, contributions $0, and does not name Amendment 3.
+# Reports filed for the May 2026 election are not used. May reports for Protect Louisiana Values name Amendment 3 and Amendment 4 and are not used for the November ballot.
+# The Louisiana Ethics e-file contribution and expenditure extracts updated 2026-12-28 were checked for 2026 proposition reports.
+# November proposition filers in those extracts are Keep Louisiana Affordable, Protect Louisiana Values, and local propositions.
+# THE LOUISIANA POWER COALITION FOR EQUALITY AND JUSTICE report LA-138711 says it opposed constitutional amendments and does not name which ones, so its gifts were not allocated.
+# Candidate reports LA-138319 and LA-139121 mention amendments or propositions and do not name a numbered statewide amendment.
+# Name searches for Amendment, Yes On, No On, Proposition, Constitutional, millage, homestead, veteran, retirement, blight, and foreign found no November 2026 committee for Amendments 1 or 4 through 10.
+# Yes On 1 PAC, Yes On Two Ballot Committee, and LOUISIANA PRO-LIFE AMENDMENT COALITION have no November 2026 report.
+# Amendments 1 and 4 through 10 were checked on 2026-12-28 and have no usable filing that names the amendment.
+# Committee names are the names on the official filing.
+as_of: '2026-12-28'
+sources:
+  ethics:
+    title: Louisiana Board of Ethics campaign finance reports for the November 3, 2026 election
+    url: https://www.ethics.la.gov/CampaignFinanceSearch/
+    fetched_at: '2026-12-28'
+  extracts:
+    title: Louisiana Board of Ethics e-filed contribution and expenditure extracts, 2024-2027
+    url: https://ethics.la.gov/CampaignFinanceSearch/ShowPremadereports.aspx
+    fetched_at: '2026-12-28'
+measures:
+  Amendment 1:
+    committees: []
+    contributions: []
+  Amendment 2:
+    committees:
+    - entity: la-c-keep-louisiana-affordable
+      side: support
+      raised_usd: 1089668.1
+      source: ethics
+    contributions: []
+  Amendment 3:
+    committees:
+    - entity: la-c-protect-louisiana-values
+      side: support
+      source: ethics
+    contributions: []
+  Amendment 4:
+    committees: []
+    contributions: []
+  Amendment 5:
+    committees: []
+    contributions: []
+  Amendment 6:
+    committees: []
+    contributions: []
+  Amendment 7:
+    committees: []
+    contributions: []
+  Amendment 8:
+    committees: []
+    contributions: []
+  Amendment 9:
+    committees: []
+    contributions: []
+  Amendment 10:
+    committees: []
+    contributions: []
