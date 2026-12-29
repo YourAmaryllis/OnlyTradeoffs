@@ -1,10 +1,19 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Constitutional Amendment 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# The Kentucky Registry of Election Finance organization search was read on 2026-12-29.
+# The issues-committee export lists 399 committees. None has a 2026 election date. The latest election dates in the export are 11/25/2025 for the Powell County school tax levy and 1/14/2025 for the Bath County nickel tax recall.
+# No exported ballot-measure text names the 2026 pardon-and-commutation amendment, Constitutional Amendment 1, or a November 3, 2026 election.
+# Name searches for pardon and Amendment 1 returned no organization. A name search for Amendment returned older committees, including Democratic Socialists Against Amendment 2 for the 2024 education amendment. A name search for Constitutional returned Laurel County Citizens For Ky Constitutional Amendment for a 2004 amendment.
+# The three active issues committees name the 2024 education amendment, a 2018 unauthorized campaign committee question, and a 2015 Marshall County wet/dry issue.
+# Constitutional Amendment 1 was checked on 2026-12-29 and has no usable filing that names the amendment and a side.
+as_of: '2026-12-29'
+sources:
+  kref:
+    title: Kentucky Registry of Election Finance issues-committee search and export
+    url: https://secure.kentucky.gov/kref/publicsearch/Home/OrganizationSearch?OrganizationType=IssuesCommittee
+    fetched_at: '2026-12-29'
+measures:
+  Constitutional Amendment 1:
+    committees: []
+    contributions: []
