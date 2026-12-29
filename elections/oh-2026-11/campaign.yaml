@@ -1,10 +1,23 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  State Issue 3:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Ohio Secretary of State Campaign Finance System committee search, designations of treasurer, filed reports, and 2026 contribution and expenditure extracts were read on 2026-12-29.
+# The committee search lists 157 ballot-issue political action committees. Active ballot-issue committees, and ballot-issue committees with a 2026 report, had the designation of treasurer read when the official download returned the file.
+# State Issue 3: Protect the Vote Ohio, Inc. designation of treasurer, received 2026-07-15, lists the ballot issue as "Require Identification to Vote Amendment". The certified Issue 3 ballot language is "TO REQUIRE VOTERS TO PRESENT PHOTO IDENTIFICATION IN ORDER TO VOTE". The designation, the committee profile, and the 2026 Pre-General report do not state support or oppose. The committee is not assigned.
+# The Protect the Vote Ohio, Inc. 2026 Pre-General report prints total monetary contributions of $2,668,000.00. That figure is not recorded because the filing does not state a side.
+# Ohio Equal Rights and Conserve Ohio designations describe the ballot issue with the committee name and leave stance blank. Buy Energy Strategically Together and We Are Ohio 2026 designation updates leave the ballot-issue line blank.
+# Other readable designations name paid sick leave, data-center restrictions, hemp, dialysis, voter-registration modernization, House Bill 6, ranked choice voting, Carolyn's Law, a minimum-wage amendment, reproductive freedom, a local marijuana issue, or Issue 1 from an earlier year. Those filings do not name State Issue 3.
+# Designation files for Ohio Coalition for Consumer Choice PAC, Ohioans for Cannabis Choice PAC, AxOhioTax PAC, Labor Education and Diversity Ohio, Raise the Wage Ohio PAC, Ohioans for Workplace Freedom, and Neighbors for Responsible Business are listed, and the official download says the document was not available. Those committee profiles leave stance blank and repeat the committee name as the ballot issue. Their 2026 expenditure rows do not name State Issue 3 or a side.
+# Name searches for Issue 3 returned terminated committees whose latest reports are from 2008 through 2015. Those Issue 3 filings are not the November 3, 2026 State Issue 3.
+# Independent-expenditure searches for Issue 3, State Issue 3, photo, identification, and voter identification returned no 2026 expenditure that names State Issue 3. The seven Form 30-B-2 reports and the one Form 30-E report filed in 2026 name candidates.
+# Form 30-B-1 searches returned no filed report. Miscellaneous-report searches for Issue 3, State Issue 3, Require Identification, and photo identification returned no report.
+as_of: '2026-12-29'
+sources:
+  ohcf:
+    title: Ohio Secretary of State Campaign Finance System committee designations, filed reports, and contribution and expenditure extracts
+    url: https://campaignfinance.ohiosos.gov/public/cf/publiccommitte
+    fetched_at: '2026-12-29'
+measures:
+  State Issue 3:
+    committees: []
+    contributions: []
