@@ -1,10 +1,235 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Constitutional Amendment #1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Tennessee Registry of Election Finance registered referendum committee page and the single-measure committee appointments and reports posted there were read on 2026-12-29.
+# The Secretary of State proposed-amendments page lists Constitutional Amendment #1 as the bail amendment, Constitutional Amendment #2 as the state property-tax amendment, and Constitutional Amendment #3 as the crime-victims amendment.
+# Constitutional Amendment #1: Vote Yes on 1 PAC appointment of treasurer names Tennessee Amendment 1, Supported, election date 11/03/2026. The Registry lists Vote Yes on 1 under Constitutional Amendment Proposal #1. The pre-general report for 10/5/2026 through 10/24/2026 prints total contributions of $50,000.00 and one itemized gift, The Revitalization Project $50,000.00.
+# Tennesseans Protecting Tennessee appointment and reports name Constitutional Amendment Proposal #1 and the November 3 election, and do not state support or oppose. The Registry lists Tennesseeans Protecting Tennessee under Constitutional Amendment Proposal #1. Because the filing does not state a side, the committee is not assigned.
+# Constitutional Amendment #2: Yes on 2 appointment of treasurer and reports name Supporting Amendment 2 to the State Constitution. The Registry lists Yes on 2 under Referendum 2. Contribution totals printed on the reports are year-end supplemental $75,000.00, first quarter $30,000.00, second quarter $4,500.00, third quarter $63,025.00, and pre-general $35,250.00. The raised amount is the sum of those contribution totals, $207,775.00. The third-quarter unitemized $25.00 is inside that total and is not assigned to a donor.
+# Constitutional Amendment #3: Marsy's Law for Tennessee, LLC appointment and reports name Support Marsy's Law Crime Victims Rights and election date November 3, 2026. Constitutional Amendment #3 is the November 3, 2026 crime-victims amendment. The Secretary of State amendments page does not print the words Marsy's Law. The year-end supplemental report for 12/19/2025 through 1/15/2026 is exempt and prints receipts of $0.00. Later reports print contribution totals of $200,000.00, $200,000.00, $2,468,000.00, and $1,732,000.00. The raised amount is the sum of those contribution totals, $4,600,000.00. Interest is not included.
+# Citizens for Servant Leadership names a Germantown mayoral ballot measure and is not assigned. Local referendum committees on the Registry page are not assigned.
+# No opposition committee for these three amendments was found on the Registry page.
+as_of: '2026-12-29'
+sources:
+  tref:
+    title: Tennessee Registry of Election Finance registered referendum committees, appointments of treasurer, and single-measure committee reports
+    url: https://www.tn.gov/tref/tref-referendum-committees/tref-registered-referendum-committee.html
+    fetched_at: '2026-12-29'
+  tnsos:
+    title: Tennessee Secretary of State proposed constitutional amendments for the November 2026 ballot
+    url: https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments
+    fetched_at: '2026-12-29'
+measures:
+  "Constitutional Amendment #1":
+    committees:
+    - entity: tn-c-vote-yes-on-1-pac
+      side: support
+      raised_usd: 50000.0
+      source: tref
+    contributions:
+    - from: tn-o-the-revitalization-project
+      to: tn-c-vote-yes-on-1-pac
+      amount_usd: 50000.0
+      source: tref
+  "Constitutional Amendment #2":
+    committees:
+    - entity: tn-c-yes-on-2
+      side: support
+      raised_usd: 207775.0
+      source: tref
+    contributions:
+    - from: tn-o-tennessee-realtors
+      to: tn-c-yes-on-2
+      amount_usd: 50000.0
+      source: tref
+    - from: tn-o-tennessee-farm-bureau-federation
+      to: tn-c-yes-on-2
+      amount_usd: 25000.0
+      source: tref
+    - from: tn-o-tennessee-chamber-of-commerce
+      to: tn-c-yes-on-2
+      amount_usd: 25000.0
+      source: tref
+    - from: tn-o-beacon-center-of-tennessee
+      to: tn-c-yes-on-2
+      amount_usd: 5000.0
+      source: tref
+    - from: tn-o-eldridge-for-state-representative
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+    - from: tn-o-rick-scarbrough-for-state-representative
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+    - from: tn-o-vote-clark-boyd
+      to: tn-c-yes-on-2
+      amount_usd: 2500.0
+      source: tref
+    - from: tn-o-shane-reeves-for-tennessee
+      to: tn-c-yes-on-2
+      amount_usd: 2000.0
+      source: tref
+    - from: tn-o-jack-pac
+      to: tn-c-yes-on-2
+      amount_usd: 5000.0
+      source: tref
+    - from: tn-o-nfib-tennessee-pac
+      to: tn-c-yes-on-2
+      amount_usd: 25000.0
+      source: tref
+    - from: tn-o-freeman-webb-company-realtors
+      to: tn-c-yes-on-2
+      amount_usd: 2000.0
+      source: tref
+    - from: tn-o-elect-dan-howell
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+    - from: tn-o-massey-for-senate
+      to: tn-c-yes-on-2
+      amount_usd: 5000.0
+      source: tref
+    - from: tn-o-ed-jackson-for-state-senate
+      to: tn-c-yes-on-2
+      amount_usd: 2500.0
+      source: tref
+    - from: tn-o-caleb-hemmer-for-state-rep
+      to: tn-c-yes-on-2
+      amount_usd: 500.0
+      source: tref
+    - from: tn-o-aron-mayberry-for-state-rep
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+    - from: tn-o-tandy-darby-for-state-representative
+      to: tn-c-yes-on-2
+      amount_usd: 2500.0
+      source: tref
+    - from: tn-o-committee-to-elect-timothy-hill
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+    - from: tn-o-friends-of-bo-watson
+      to: tn-c-yes-on-2
+      amount_usd: 2500.0
+      source: tref
+    - from: tn-o-bow-pac
+      to: tn-c-yes-on-2
+      amount_usd: 2500.0
+      source: tref
+    - from: tn-o-paul-rose-for-senate
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+    - from: tn-o-sabi-kumar-for-state-rep
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+    - from: tn-p-greg-vital
+      to: tn-c-yes-on-2
+      amount_usd: 5000.0
+      source: tref
+    - from: tn-p-william-legg
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+    - from: tn-o-hailepac
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+    - from: tn-o-clay-doggett-for-state-representative
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+    - from: tn-o-fred-atchley-for-state-representative
+      to: tn-c-yes-on-2
+      amount_usd: 500.0
+      source: tref
+    - from: tn-o-terry-frank-for-anderson-co-mayor
+      to: tn-c-yes-on-2
+      amount_usd: 250.0
+      source: tref
+    - from: tn-o-renea-jones-for-state-representative
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+    - from: tn-o-belco-associates
+      to: tn-c-yes-on-2
+      amount_usd: 20000.0
+      source: tref
+    - from: tn-o-jordan-henderson-for-state-representative
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+    - from: tn-o-brett-giannini-for-tn-house-81
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+    - from: tn-o-tom-hatcher-for-state-senate
+      to: tn-c-yes-on-2
+      amount_usd: 500.0
+      source: tref
+    - from: tn-o-william-slater-for-state-house
+      to: tn-c-yes-on-2
+      amount_usd: 500.0
+      source: tref
+    - from: tn-p-david-colquitt
+      to: tn-c-yes-on-2
+      amount_usd: 10000.0
+      source: tref
+    - from: tn-o-todd-for-a-better-tennessee-pac
+      to: tn-c-yes-on-2
+      amount_usd: 1000.0
+      source: tref
+  "Constitutional Amendment #3":
+    committees:
+    - entity: tn-c-marsys-law-for-tennessee-llc
+      side: support
+      raised_usd: 4600000.0
+      source: tref
+    contributions:
+    - from: tn-o-marsys-law-for-all-foundation
+      to: tn-c-marsys-law-for-tennessee-llc
+      amount_usd: 100000.0
+      source: tref
+    - from: tn-o-marsys-law-for-all-foundation
+      to: tn-c-marsys-law-for-tennessee-llc
+      amount_usd: 100000.0
+      source: tref
+    - from: tn-o-marsys-law-for-all-foundation
+      to: tn-c-marsys-law-for-tennessee-llc
+      amount_usd: 100000.0
+      source: tref
+    - from: tn-o-marsys-law-for-all-foundation
+      to: tn-c-marsys-law-for-tennessee-llc
+      amount_usd: 100000.0
+      source: tref
+    - from: tn-o-marsys-law-for-all-foundation
+      to: tn-c-marsys-law-for-tennessee-llc
+      amount_usd: 200000.0
+      source: tref
+    - from: tn-o-marsys-law-for-all-foundation
+      to: tn-c-marsys-law-for-tennessee-llc
+      amount_usd: 150000.0
+      source: tref
+    - from: tn-o-marsys-law-for-all-foundation
+      to: tn-c-marsys-law-for-tennessee-llc
+      amount_usd: 68000.0
+      source: tref
+    - from: tn-o-marsys-law-for-all-foundation
+      to: tn-c-marsys-law-for-tennessee-llc
+      amount_usd: 400000.0
+      source: tref
+    - from: tn-o-marsys-law-for-all-foundation
+      to: tn-c-marsys-law-for-tennessee-llc
+      amount_usd: 1650000.0
+      source: tref
+    - from: tn-o-marsys-law-for-all-foundation
+      to: tn-c-marsys-law-for-tennessee-llc
+      amount_usd: 1600000.0
+      source: tref
+    - from: tn-o-marsys-law-for-all-foundation
+      to: tn-c-marsys-law-for-tennessee-llc
+      amount_usd: 132000.0
+      source: tref
