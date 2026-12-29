@@ -1,10 +1,309 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Question 1:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Rhode Island Board of Elections scanned CF-8 reports and ballot-question advocacy reports posted on the Electronic Reporting and Tracking System were read on 2026-12-29.
+# The 2026 scanned-report list has 200 filings. Each filing was read. Ten additional listed filings are dated 2024 and were not used for this November 3, 2026 record.
+# Question 1: Rhode Islanders for Higher Education CF-8 reports name Vote Yes on Question 1 and Support. The 2026-10-05 report lists Rhode Island College Alumni & Foundation $90,000.00, URI Foundation $300,000.00, and Community College of Rhode Island $110,000.00. The 2026-10-21 report lists BUILDRI $60,000.00.
+# Question 2: Housing Network of Rhode Island CF-8 reports name Question 2 - Housing and Homeownership and Support. The 2026-10-27 report lists Rhode Island Foundation $25,000.00 and United Way of Rhode Island $7,000.00. The 2026-11-02 report lists Partnership for Rhode Island $50,000.00. The Partnership for Rhode Island covered-transfer report prints the same $50,000.00 on 2026-10-27. The 2026-11-10 report lists Rhode Island Foundation $7,000.00.
+# Question 3: RI READY CF-8 reports name Question 3: Economic and Infrastructure Development Bond Measure and Support. The 2026-10-26 report lists RI Laborers' Political League $20,000 and Partnership for Rhode Island $9,000. The 2026-10-30 report lists Partnership for Rhode Island $5,000 and $9,000. The 2026-11-24 report lists BuildRI $20,000.
+# Question 3: RI Ports Coalition CF-8 reports name Question #3 and Support. The 2026-09-30 report lists Electric Boat $250,000, Seaview Transportation Company Inc $5,000, New England Waste Systems, LLC $7,500, J.R. Vinagro Corp $7,500, DiPrete Engineering Associates, Inc $5,000, J. Goodison Company $10,000, and Keough Construction Management Corp $1,000. The 2026-10-07 report lists Vision 3 Architects $5,000, Pare Corporation $10,000, North Atlantic Distribution, Inc. $30,000, Subaru of New England, Inc. $10,000, Crossman Engineering $5,000, and JF Brennan Company, Inc. $25,000. The 2026-10-23 report lists Apple Valley Alarms LLC $1,000, Flex Technology Park 12 LLC $2,200, Harold Glass Co., Inc $1,000, Mid City Steel Corp $1,000, Flex Technology Park LLC $10,800, Parma Doors Inc $1,000, Ports America Share Services $5,000, Roofing Concepts LLC $2,000, Tighe & Bond Inc $5,000, and Carol & Bruce Waterson $5,000. The 2026-10-30 report lists Rhode Island Heavy & Highway $15,000, Foth Infrastructure & Environment $5,000, Lincoln Energy Mechanical Services, Inc $1,000, and Northeast Marine Pilots Inc $15,000.
+# Question 4: Coalition to Preserve RI's History CF-8 reports name Question 4 and Support. The 2026-10-19 report lists BuildRI $25,000.00, Matthew A. Lopes $1,000.00, and RI AFL-CIO $5,000.00. The 2026-11-09 report lists NEARI $5,000.00, Edward Weil $2,000.00, Rhode Island AFL-CIO $5,000.00, Attorney's Partridge Snow and Hahn $1,000.00, NEARI $5,000.00, and RIFTHP (AFT-RI) $5,000.00. The Partridge Snow & Hahn PAC covered-transfer report names Question 4 Support and $1,000.00 to The Coalition to Preserve RI's History. Matthew A. Lopes, Jr. filed a covered transfer of $1,000.00 to the same committee; the recipient report lists one $1,000.00 gift, so one gift is recorded.
+# Question 5: RI Green Bond Initiative CF-8 reports name Ballot Question 5 (Green Economy Bond) and Support. The 2026-10-02 report lists Save The Bay $10,000.00, RI Food Policy Council $500.00, and TNC (501c3) $1,744.03. The 2026-10-15 report lists TNC (501c3) $872.75. The 2026-10-23 report lists TNC (501c3) $489.32 and RI Builders Association $5,000.00. The 2026-12-02 report lists TNC (501c3) $1,469.28 and TNC (501c3) $5,000.00. BuildRI covered-transfer reports list $5,000.00 to Rhode Island Green Bond Initiative for Statewide Question 5. The 2026-10-09 transfer and the 2026-10-15 report print the same $5,000.00, so one gift is recorded.
+# BuildRI CF-8 reports name Questions 1, 3, 4, and 5 and Support. BuildRI transferred funds to the single-question committees. The BuildRI contribution attachment lists donors to BuildRI and covers more than one statewide question, so those BuildRI receipts are not allocated to one measure.
+# Build New England Fund covered-transfer report names Questions 1, 3, 4 and Support, and lists $25,000.00 to BuildRI. That gift went to BuildRI, which covers more than one question, so it is not allocated to one measure.
+# CF-8 year-to-date figures are covered disbursements, not a raised total. Raised amounts are omitted.
+# Ballot-question advocacy reports for Jewish Voice for Peace - Rhode Island, Jewish Alliance of Greater Rhode Island, BuildRI, Hopkinton Taxpayers United, Mary Meagher, Citizens Concerned About Casino Gambling, Friends of Michael Colasante, and SK United name local or municipal questions. Friends of Central Falls names Questions 1-9 on the Central Falls ballot. Those filings are not assigned to the statewide bond questions.
+# No opposition committee was found on the scanned CF-8 or ballot-question advocacy reports for Questions 1 through 5.
+as_of: '2026-12-29'
+sources:
+  riberts:
+    title: Rhode Island Board of Elections Electronic Reporting and Tracking System scanned CF-8 and ballot-question advocacy reports
+    url: https://www.ricampaignfinance.com/RIPublic/Homepage.aspx
+    fetched_at: '2026-12-29'
+measures:
+  Question 1:
+    committees:
+    - entity: ri-c-rhode-islanders-for-higher-education
+      side: support
+      source: riberts
+    - entity: ri-c-buildri
+      side: support
+      source: riberts
+    - entity: ri-c-build-new-england-fund
+      side: support
+      source: riberts
+    contributions:
+    - from: ri-o-rhode-island-college-alumni-and-foundation
+      to: ri-c-rhode-islanders-for-higher-education
+      amount_usd: 90000.0
+      source: riberts
+    - from: ri-o-uri-foundation
+      to: ri-c-rhode-islanders-for-higher-education
+      amount_usd: 300000.0
+      source: riberts
+    - from: ri-o-community-college-of-rhode-island
+      to: ri-c-rhode-islanders-for-higher-education
+      amount_usd: 110000.0
+      source: riberts
+    - from: ri-c-buildri
+      to: ri-c-rhode-islanders-for-higher-education
+      amount_usd: 60000.0
+      source: riberts
+  Question 2:
+    committees:
+    - entity: ri-c-housing-network-of-rhode-island
+      side: support
+      source: riberts
+    contributions:
+    - from: ri-o-rhode-island-foundation
+      to: ri-c-housing-network-of-rhode-island
+      amount_usd: 25000.0
+      source: riberts
+    - from: ri-o-united-way-of-rhode-island
+      to: ri-c-housing-network-of-rhode-island
+      amount_usd: 7000.0
+      source: riberts
+    - from: ri-o-partnership-for-rhode-island
+      to: ri-c-housing-network-of-rhode-island
+      amount_usd: 50000.0
+      source: riberts
+    - from: ri-o-rhode-island-foundation
+      to: ri-c-housing-network-of-rhode-island
+      amount_usd: 7000.0
+      source: riberts
+  Question 3:
+    committees:
+    - entity: ri-c-ri-ready
+      side: support
+      source: riberts
+    - entity: ri-c-ri-ports-coalition
+      side: support
+      source: riberts
+    - entity: ri-c-buildri
+      side: support
+      source: riberts
+    - entity: ri-c-build-new-england-fund
+      side: support
+      source: riberts
+    contributions:
+    - from: ri-o-ri-laborers-political-league
+      to: ri-c-ri-ready
+      amount_usd: 20000.0
+      source: riberts
+    - from: ri-o-partnership-for-rhode-island
+      to: ri-c-ri-ready
+      amount_usd: 9000.0
+      source: riberts
+    - from: ri-o-partnership-for-rhode-island
+      to: ri-c-ri-ready
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-o-partnership-for-rhode-island
+      to: ri-c-ri-ready
+      amount_usd: 9000.0
+      source: riberts
+    - from: ri-c-buildri
+      to: ri-c-ri-ready
+      amount_usd: 20000.0
+      source: riberts
+    - from: ri-o-electric-boat
+      to: ri-c-ri-ports-coalition
+      amount_usd: 250000.0
+      source: riberts
+    - from: ri-o-seaview-transportation-company-inc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-o-new-england-waste-systems-llc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 7500.0
+      source: riberts
+    - from: ri-o-jr-vinagro-corp
+      to: ri-c-ri-ports-coalition
+      amount_usd: 7500.0
+      source: riberts
+    - from: ri-o-diprete-engineering-associates-inc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-o-j-goodison-company
+      to: ri-c-ri-ports-coalition
+      amount_usd: 10000.0
+      source: riberts
+    - from: ri-o-keough-construction-management-corp
+      to: ri-c-ri-ports-coalition
+      amount_usd: 1000.0
+      source: riberts
+    - from: ri-o-vision-3-architects
+      to: ri-c-ri-ports-coalition
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-o-pare-corporation
+      to: ri-c-ri-ports-coalition
+      amount_usd: 10000.0
+      source: riberts
+    - from: ri-o-north-atlantic-distribution-inc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 30000.0
+      source: riberts
+    - from: ri-o-subaru-of-new-england-inc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 10000.0
+      source: riberts
+    - from: ri-o-crossman-engineering
+      to: ri-c-ri-ports-coalition
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-o-jf-brennan-company-inc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 25000.0
+      source: riberts
+    - from: ri-o-apple-valley-alarms-llc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 1000.0
+      source: riberts
+    - from: ri-o-flex-technology-park-12-llc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 2200.0
+      source: riberts
+    - from: ri-o-harold-glass-co-inc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 1000.0
+      source: riberts
+    - from: ri-o-mid-city-steel-corp
+      to: ri-c-ri-ports-coalition
+      amount_usd: 1000.0
+      source: riberts
+    - from: ri-o-flex-technology-park-llc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 10800.0
+      source: riberts
+    - from: ri-o-parma-doors-inc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 1000.0
+      source: riberts
+    - from: ri-o-ports-america-share-services
+      to: ri-c-ri-ports-coalition
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-o-roofing-concepts-llc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 2000.0
+      source: riberts
+    - from: ri-o-tighe-and-bond-inc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-p-carol-and-bruce-waterson
+      to: ri-c-ri-ports-coalition
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-o-rhode-island-heavy-and-highway
+      to: ri-c-ri-ports-coalition
+      amount_usd: 15000.0
+      source: riberts
+    - from: ri-o-foth-infrastructure-and-environment
+      to: ri-c-ri-ports-coalition
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-o-lincoln-energy-mechanical-services-inc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 1000.0
+      source: riberts
+    - from: ri-o-northeast-marine-pilots-inc
+      to: ri-c-ri-ports-coalition
+      amount_usd: 15000.0
+      source: riberts
+  Question 4:
+    committees:
+    - entity: ri-c-coalition-to-preserve-ris-history
+      side: support
+      source: riberts
+    - entity: ri-c-buildri
+      side: support
+      source: riberts
+    - entity: ri-c-build-new-england-fund
+      side: support
+      source: riberts
+    contributions:
+    - from: ri-c-buildri
+      to: ri-c-coalition-to-preserve-ris-history
+      amount_usd: 25000.0
+      source: riberts
+    - from: ri-p-matthew-a-lopes
+      to: ri-c-coalition-to-preserve-ris-history
+      amount_usd: 1000.0
+      source: riberts
+    - from: ri-o-rhode-island-afl-cio
+      to: ri-c-coalition-to-preserve-ris-history
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-o-neari
+      to: ri-c-coalition-to-preserve-ris-history
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-p-edward-weil
+      to: ri-c-coalition-to-preserve-ris-history
+      amount_usd: 2000.0
+      source: riberts
+    - from: ri-o-rhode-island-afl-cio
+      to: ri-c-coalition-to-preserve-ris-history
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-o-partridge-snow-and-hahn-pac
+      to: ri-c-coalition-to-preserve-ris-history
+      amount_usd: 1000.0
+      source: riberts
+    - from: ri-o-neari
+      to: ri-c-coalition-to-preserve-ris-history
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-o-rifthp-aft-ri
+      to: ri-c-coalition-to-preserve-ris-history
+      amount_usd: 5000.0
+      source: riberts
+  Question 5:
+    committees:
+    - entity: ri-c-ri-green-bond-initiative
+      side: support
+      source: riberts
+    - entity: ri-c-buildri
+      side: support
+      source: riberts
+    contributions:
+    - from: ri-o-save-the-bay
+      to: ri-c-ri-green-bond-initiative
+      amount_usd: 10000.0
+      source: riberts
+    - from: ri-o-ri-food-policy-council
+      to: ri-c-ri-green-bond-initiative
+      amount_usd: 500.0
+      source: riberts
+    - from: ri-o-tnc-501c3
+      to: ri-c-ri-green-bond-initiative
+      amount_usd: 1744.03
+      source: riberts
+    - from: ri-o-tnc-501c3
+      to: ri-c-ri-green-bond-initiative
+      amount_usd: 872.75
+      source: riberts
+    - from: ri-o-tnc-501c3
+      to: ri-c-ri-green-bond-initiative
+      amount_usd: 489.32
+      source: riberts
+    - from: ri-o-ri-builders-association
+      to: ri-c-ri-green-bond-initiative
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-o-tnc-501c3
+      to: ri-c-ri-green-bond-initiative
+      amount_usd: 1469.28
+      source: riberts
+    - from: ri-o-tnc-501c3
+      to: ri-c-ri-green-bond-initiative
+      amount_usd: 5000.0
+      source: riberts
+    - from: ri-c-buildri
+      to: ri-c-ri-green-bond-initiative
+      amount_usd: 5000.0
+      source: riberts
