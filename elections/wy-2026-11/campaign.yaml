@@ -1,10 +1,166 @@
 # Who funds, supports, and opposes each measure. Never sent to a model.
 # Every row cites a source; every person or organization is listed in data/entities.yaml.
-as_of: null
-sources: {}
-#  sos: {title: (filing database name), url: (URL), fetched_at: YYYY-MM-DD}
-measures: {}
-#  Proposed Initiative Proposition Number One:
-#    committees:    [{entity: <id>, side: support|oppose, raised_usd: 0, source: sos}]
-#    contributions: [{from: <id>, to: <committee id>, amount_usd: 0, source: sos}]
-#    endorsements:  [{entity: <id>, side: support|oppose, source: <id>}]
+# Names and amounts come from the cited official filing. Nothing here is invented.
+# Wyoming Campaign Finance Information System PAC roster, filed reports, organization reports, and the contributions-to-sponsoring-PACs report were read on 2026-12-29.
+# The November 3, 2026 statewide question is Proposed Initiative Proposition Number One, the homeowner property-tax exemption. The Secretary of State ballot-proposition PDF prints that title. The Governor's October 12, 2026 release calls the same initiative Prop 1.
+# VOTE NO ON PROP 1 is a political action committee formed 6/4/2026 and terminated 11/11/2026. Its 2026 primary and general reports print the account name VOTE NO ON PROP 1 and state that the report is filed for a committee supporting or opposing a statewide initiative or referendum. The account name states opposition. The committee is listed as oppose.
+# The primary report filed 8/25/2026 covers 1/1/2026 through 8/18/2026 and prints total contributions of $400,000.00. The earlier primary report filed 8/7/2026 prints $55,195.57 for the same period. The later report is the one used. Primary amendments add no contributions.
+# The general report filed 10/27/2026 covers 8/19/2026 through 12/31/2026 and prints total contributions of $1,852,147.09. The amendment filed 11/11/2026 adds contributions of $50,161.12. The raised amount is $400,000.00 plus $1,852,147.09 plus $50,161.12, which is $2,302,308.21.
+# Gifts listed here are the contribution rows printed on those reports. The National Education Association in-kind row on the general report prints ANALYSIS and $1,442.33.
+# BCR VOTER INITIATIVES is the sponsoring PAC named on the official report Contributions to PACs Sponsoring Initiatives or Referendums for the people's initiative to limit property tax through a homeowner's property exemption. Its 2025 odd-year report, 2026 primary report, and 2026 general report and amendment say the committee is supporting or opposing a statewide initiative or referendum. Those reports do not name the proposition and do not state support or oppose. The committee is not assigned.
+# The 2026 PAC roster and the terminated PAC list were searched for Prop, proposition, initiative, ballot, and property tax. VOTE NO ON PROP 1 and BCR VOTER INITIATIVES are the matching committees.
+# Organization reports filed for election year 2026 were read. None names Proposed Initiative Proposition Number One, Prop 1, or the homeowner property-tax exemption. SHELTERJH - BALLOT INITIATIVE has no election-year 2026 filed report in this search.
+as_of: '2026-12-29'
+sources:
+  wycfis:
+    title: Wyoming Campaign Finance Information System PAC roster, filed reports, and contributions to PACs sponsoring initiatives or referendums
+    url: https://www.wycampaignfinance.gov/WYCFWebApplication/GSF_SystemConfiguration/PublicSearch.aspx
+    fetched_at: '2026-12-29'
+measures:
+  Proposed Initiative Proposition Number One:
+    committees:
+    - entity: wy-c-vote-no-on-prop-1
+      side: oppose
+      raised_usd: 2302308.21
+      source: wycfis
+    contributions:
+    - from: o-national-education-association
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 400000.0
+      source: wycfis
+    - from: wy-p-adelaide-meyers
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 263.9
+      source: wycfis
+    - from: wy-p-anne-mackinnon
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 527.47
+      source: wycfis
+    - from: wy-p-dan-rea
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 500.0
+      source: wycfis
+    - from: wy-p-jim-ramo
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 105.75
+      source: wycfis
+    - from: wy-p-brandon-dimcheff
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 105.75
+      source: wycfis
+    - from: wy-p-carol-chidsey
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 527.47
+      source: wycfis
+    - from: wy-p-jim-accardo
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 105.75
+      source: wycfis
+    - from: wy-p-hollis-marriot
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 100.0
+      source: wycfis
+    - from: wy-o-wyoming-civic-engagement-network
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 15000.0
+      source: wycfis
+    - from: o-national-education-association
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 450000.0
+      source: wycfis
+    - from: wy-o-wyoming-civic-engagement-network
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 15000.0
+      source: wycfis
+    - from: wy-o-wyoming-civic-engagement-network
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 25000.0
+      source: wycfis
+    - from: o-national-education-association
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 300000.0
+      source: wycfis
+    - from: wy-o-wyoming-association-of-community-college-trustees
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 24000.0
+      source: wycfis
+    - from: wy-o-wyoming-community-foundation
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 10000.0
+      source: wycfis
+    - from: wy-o-wyoming-heritage-foundation
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 25000.0
+      source: wycfis
+    - from: wy-o-wyoming-donor-alliance
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 105000.0
+      source: wycfis
+    - from: o-national-education-association
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 550000.0
+      source: wycfis
+    - from: wy-o-wyoming-civic-engagement-network
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 25000.0
+      source: wycfis
+    - from: o-national-education-association
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 100000.0
+      source: wycfis
+    - from: wy-o-wyoming-realtors-association
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 25000.0
+      source: wycfis
+    - from: wy-o-better-wyoming
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 25000.0
+      source: wycfis
+    - from: wy-o-wyoming-donor-alliance
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 51000.0
+      source: wycfis
+    - from: wy-o-wyoming-realtors-association
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 25000.0
+      source: wycfis
+    - from: o-national-education-association
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 25000.0
+      source: wycfis
+    - from: wy-o-wyoming-donor-alliance
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 50000.0
+      source: wycfis
+    - from: wy-o-conpac-contractors-pac
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 2500.0
+      source: wycfis
+    - from: o-national-education-association
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 1442.33
+      source: wycfis
+    - from: wy-o-natrona-county-one-cent-pac
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 968.67
+      source: wycfis
+    - from: wy-p-mark-gordon
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 5000.0
+      source: wycfis
+    - from: wy-o-teton-county-library-foundation
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 10000.0
+      source: wycfis
+    - from: wy-o-wyoming-community-foundation
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 10000.0
+      source: wycfis
+    - from: wy-o-wyoming-hospital-association
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 25000.0
+      source: wycfis
+    - from: wy-o-people-for-provenza
+      to: wy-c-vote-no-on-prop-1
+      amount_usd: 161.12
+      source: wycfis
