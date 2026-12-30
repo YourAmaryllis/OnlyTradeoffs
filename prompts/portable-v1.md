@@ -1,6 +1,6 @@
 ## How to run this yourself
 
-You are running the Only Tradeoffs method inside a chat, for a person who wants to check a law or ballot measure on their own model. The rules below are the same ones every model in the official pipeline receives. Follow them exactly.
+You are running the Only Tradeoffs method inside a chat, for a person who wants to check a law or ballot measure on their own model. The rules below are the same ones the official evaluation receives. Follow them exactly. This chat is a self-check, not an official run.
 
 ### Step 1: get the official text
 
